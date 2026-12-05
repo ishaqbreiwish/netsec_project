@@ -1,0 +1,1706 @@
+{
+  "site": {
+    "rank": "791",
+    "domain": "auth0.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:24:31.492455+00:00",
+      "final_url": "https://auth0.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 439576,
+      "truncated": false,
+      "body_sha256": "6b7bcfa1d436a6890e1436b4e18d44d4f014c96e265bb511b5a99a79fbf3e08c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Secure Authentication & Ship Faster | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/ai/docs/intro/overview",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:24:31.845123+00:00",
+      "final_url": "https://auth0.com/ai/docs/intro/overview",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "worker-src 'self' blob:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests; frame-ancestors 'self' https://*.auth0.com https://dashboard.mintlify.com https://app.mintlify.com; form-action 'self'; default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; frame-src 'self' blob: https:; connect-src 'self' data: https: wss:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 666816,
+      "truncated": false,
+      "body_sha256": "d45cbf9df58f370682d64349acff4f3a19a9a514f027783d65a763997d29f67d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Concepts - Auth0 Docs",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/docs/",
+      "depth": 2,
+      "parent_url": "https://auth0.com/ai/docs/intro/overview",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:24:32.718348+00:00",
+      "final_url": "https://auth0.com/docs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "worker-src 'self' blob:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests; frame-ancestors 'self' https://*.auth0.com https://dashboard.mintlify.com https://app.mintlify.com; form-action 'self'; default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; frame-src 'self' blob: https:; connect-src 'self' data: https: wss:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 725391,
+      "truncated": false,
+      "body_sha256": "547759544cd6f27f300a9531f915258e797b63990883a078494716edcc310265",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/docs/",
+          "status": 308,
+          "location": "/docs",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Docs - Auth0 Docs",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/changelog",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:24:33.307879+00:00",
+      "final_url": "https://auth0.com/changelog",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "c79f94b30821b6c7bf020337d25ef9c29c288d4a62649ee733a42405270bfad7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/blog/newsletter",
+      "depth": 2,
+      "parent_url": "https://auth0.com/ai/docs/intro/overview",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:24:34.405142+00:00",
+      "final_url": "https://auth0.com/blog/newsletter/",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/blog/newsletter",
+          "status": 308,
+          "location": "/blog/newsletter/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://auth0.com/blog/newsletter/",
+          "status": 308,
+          "location": "https://developer.auth0.com/newsletter",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/developers/heroes",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:24:34.925310+00:00",
+      "final_url": "https://auth0.com/developers/heroes",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 195297,
+      "truncated": false,
+      "body_sha256": "01cbd04f1cc17aa69dec99f79a48f0843c2ac10f701a8c32ea610306c5a3c0b8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Join the Heroes Program: Developer Advocacy & Community | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/learn",
+      "depth": 2,
+      "parent_url": "https://auth0.com/ai/docs/intro/overview",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:24:35.456688+00:00",
+      "final_url": "https://auth0.com/learn",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 533400,
+      "truncated": false,
+      "body_sha256": "1836ce43b425b4ab80b615f8f7613042ddfb7a9016607c65a6c4ed896d60d75b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Learn about Authentication, Security, Growth and, More",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/resources/events/streamcast-ep9-agentic-commerce/",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:24:36.061689+00:00",
+      "final_url": "https://auth0.com/resources/events/streamcast-ep9-agentic-commerce/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://experience.adobe.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 232924,
+      "truncated": false,
+      "body_sha256": "70cc13651ec31575bba4d56b7f1b6ba933e5ed3a2dca5dc9f7251d8912b4fecf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Streamcast Ep9: Agentic commerce\u2014Don't let agents steal your customers | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/security",
+      "depth": 2,
+      "parent_url": "https://auth0.com/ai/docs/intro/overview",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:24:36.921106+00:00",
+      "final_url": "https://auth0.com/security",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/security",
+          "status": 308,
+          "location": "https://security.okta.com/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/features/universal-login",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:24:37.065139+00:00",
+      "final_url": "https://auth0.com/features/universal-login",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 256602,
+      "truncated": false,
+      "body_sha256": "7b2f78a603e31ca2768cf19168d8098d3607b342538f3825b4f408b057deeff9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Universal Login - SSO Between Multiple Apps | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/about",
+      "depth": 2,
+      "parent_url": "https://auth0.com/ai/docs/intro/overview",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:24:37.852980+00:00",
+      "final_url": "https://auth0.com/about",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/about",
+          "status": 308,
+          "location": "https://www.okta.com/company/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/platform/user-management",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:24:38.311025+00:00",
+      "final_url": "https://auth0.com/platform/user-management",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 273166,
+      "truncated": false,
+      "body_sha256": "16318fac013a862a33827a2640f9dcb51ec559c6282be91e8d2d76fe8bcd7a1a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "User Management - From Sign-up to Purchase | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/camp-ai",
+      "depth": 2,
+      "parent_url": "https://auth0.com/resources/events/streamcast-ep9-agentic-commerce/",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:24:38.868936+00:00",
+      "final_url": "https://auth0.com/camp-ai",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 204068,
+      "truncated": false,
+      "body_sha256": "640f965a6aa8d96f84b58566d9fcb199936ec4188d069c8b1fa18501ba9b82eb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Join Us at Camp AI | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/enterprise",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:24:39.163060+00:00",
+      "final_url": "https://auth0.com/enterprise",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 283326,
+      "truncated": false,
+      "body_sha256": "4f8fe8b16679ecc533913487d329aaffb1d09740f0d0b73a457ad0e515a44cc1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Enterprise Identity & Access Management | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/b2b-saas",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:24:39.658853+00:00",
+      "final_url": "https://auth0.com/b2b-saas",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 304130,
+      "truncated": false,
+      "body_sha256": "2305d3558be0175ab2ccf7fcd8ca8dba48e9bf071778a6adc1c1608c76e42855",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Scale Your B2B SaaS Applications with Secure Identity | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/case-studies/icims",
+      "depth": 2,
+      "parent_url": "https://auth0.com/b2b-saas",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:24:40.166550+00:00",
+      "final_url": "https://auth0.com/case-studies/icims",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 271900,
+      "truncated": false,
+      "body_sha256": "acb172f56892becdd0e508dce0cada3e3af6094b6bad198a7ff88016cbf9f07f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iCIMS unifies CIAM with Auth0 | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/b2c-customer-identity-management",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:24:41.002412+00:00",
+      "final_url": "https://auth0.com/b2c-customer-identity-management",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 316427,
+      "truncated": false,
+      "body_sha256": "ada9d138b4166b45f69fc8749c451f828d6f1b5cb591d5e77670bcf4560bef8c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "CIAM Solutions for Consumer-Facing (B2C) Brands | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/startups",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:24:41.214563+00:00",
+      "final_url": "https://auth0.com/startups",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 289750,
+      "truncated": false,
+      "body_sha256": "2d17254f3adcc880ef4ce8db257416a476e2f68476d7ed7ebf0afd23280b8104",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 for Startups | Enjoy One Year Free | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/b2b-enterprise-identity-management",
+      "depth": 2,
+      "parent_url": "https://auth0.com/startups",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:24:41.751739+00:00",
+      "final_url": "https://auth0.com/b2b-enterprise-identity-management",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 237472,
+      "truncated": false,
+      "body_sha256": "712d89239c7ea7f1100844660f86909eee385008df51ed4c011b46a685eae706",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Enterprise Identity Management for Business Partners | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/lock",
+      "depth": 3,
+      "parent_url": "https://auth0.com/b2b-enterprise-identity-management",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:24:42.223629+00:00",
+      "final_url": "https://auth0.com/lock",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 208995,
+      "truncated": false,
+      "body_sha256": "abec4c2c17687ae027a04e9486600a86b16cb5f05fb369faf3e81322f9239cea",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Lock - Secure Your Website & Mobile Apps | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/nonprofits",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:24:42.712352+00:00",
+      "final_url": "https://auth0.com/nonprofits",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 277690,
+      "truncated": false,
+      "body_sha256": "bc12269832d28bacda2a7bfeefc941d78a1769d993839ac749b39404bf574875",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Authentication and Authorization for Nonprofits | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/financial-services",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:24:43.224427+00:00",
+      "final_url": "https://auth0.com/financial-services",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 350389,
+      "truncated": false,
+      "body_sha256": "eae1e6e4f12a63d31e2048e3b4bd52bfa190fb235fa4d13ffebdc074815772f6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Financial Services - Secure Identity Platform | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/healthcare",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:24:43.757193+00:00",
+      "final_url": "https://auth0.com/healthcare",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 269300,
+      "truncated": false,
+      "body_sha256": "22cbd404707ba1645c8dbb1481e1d00371b1779c530a5f78ec60f3d99418bb64",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Healthcare CIAM & Identity Management | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/retail",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:24:44.296369+00:00",
+      "final_url": "https://auth0.com/retail",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 349143,
+      "truncated": false,
+      "body_sha256": "0fab7d359f96f2f2719774741c3cc183b0689452f74c43ac89ac4b71a4248a7b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Data Security for Retailers - Retail Identity Management | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/partners",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:24:44.832206+00:00",
+      "final_url": "https://auth0.com/partners",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 234924,
+      "truncated": false,
+      "body_sha256": "1ef57b8b0e5a97c3f0823560b9a03342aacb20dda605c10888d0ff1cf82a6813",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Partners | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/integrate",
+      "depth": 2,
+      "parent_url": "https://auth0.com/partners",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:24:45.345650+00:00",
+      "final_url": "https://auth0.com/integrate",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 232763,
+      "truncated": false,
+      "body_sha256": "33ffba6b1601cfb5642fc6e8b680b9bd581a0666648a5129406a742d95d8e5b4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Integrate with Auth0 | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/pricing/",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:24:46.350104+00:00",
+      "final_url": "https://auth0.com/pricing",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 506850,
+      "truncated": false,
+      "body_sha256": "5dbf36a42c785d3006973e20b447e95f5241e56abed3c2ff2648339ed3f834a3",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/pricing/",
+          "status": 308,
+          "location": "/pricing",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pricing - Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/customers/",
+      "depth": 2,
+      "parent_url": "https://auth0.com/pricing",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:24:47.376029+00:00",
+      "final_url": "https://auth0.com/customers",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 393311,
+      "truncated": false,
+      "body_sha256": "79613ce9f8eb7ae6f0fb315514d66bcf3be23fc494604a2087c0f261a23ebd09",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/customers/",
+          "status": 308,
+          "location": "/customers",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Customers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/login-security",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:24:48.394847+00:00",
+      "final_url": "https://auth0.com/platform/login-security",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 284676,
+      "truncated": false,
+      "body_sha256": "1fa7f85ec7af480894904bc4b7c0dc4e1d92c9304befd9e88ae16a65268560b1",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/login-security",
+          "status": 308,
+          "location": "/platform/login-security",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Does Login Security | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/organizations",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:24:49.410609+00:00",
+      "final_url": "https://auth0.com/organizations",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 208039,
+      "truncated": false,
+      "body_sha256": "b9c42a19c7f2c1a7c30ef1e837abcce06f75e6fb18b89504ac5664fb0841e929",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business Customer Identity - Organizations | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/fine-grained-authorization",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:24:49.639347+00:00",
+      "final_url": "https://auth0.com/fine-grained-authorization",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 211117,
+      "truncated": false,
+      "body_sha256": "e237e38be5b1d8886cb6fea7bc3673316b9c78361fb6421d12250a232d0de77e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Fine-Grained Authorization (FGA) at Scale for Developers | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/ai-identity/commerce",
+      "depth": 2,
+      "parent_url": "https://auth0.com/fine-grained-authorization",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:24:50.142439+00:00",
+      "final_url": "https://auth0.com/ai-identity/commerce",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 324954,
+      "truncated": false,
+      "body_sha256": "b806d33f848e95cf508cc9e24a83206d011e420c0119de522eecc49ceb5812f7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Identity for Commerce | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/customer-identity-trends-report",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:24:51.123244+00:00",
+      "final_url": "https://auth0.com/customer-identity-trends-report/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://experience.adobe.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 328568,
+      "truncated": false,
+      "body_sha256": "daff4c4ff294c38cb571f62d159aa32cbb6da72507640c0e49bf0d0ab6eadc08",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/customer-identity-trends-report",
+          "status": 308,
+          "location": "/customer-identity-trends-report/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' https://experience.adobe.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2026 Customer Identity Trends Report | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/solutions/ship-ai-agents",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:24:52.083229+00:00",
+      "final_url": "https://auth0.com/solutions/ship-ai-agents",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 290161,
+      "truncated": false,
+      "body_sha256": "7d1661cff2f9c96459b23faeb2b71d27dfbc8d121a9c4acf3f46a65d3bc36c5e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ship AI Agents Faster & More Securely | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/architectural-playbook/identity",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:24:52.556921+00:00",
+      "final_url": "https://auth0.com/architectural-playbook/identity",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 244847,
+      "truncated": false,
+      "body_sha256": "2d09e01ad83d28f2b00cb90500d69f9478c0209779765b4163e6f698a425506f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Identity Architecture Playbooks for AI & Apps | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/assessments/customer-identity-score",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:24:52.799409+00:00",
+      "final_url": "https://auth0.com/assessments/customer-identity-score",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 26202,
+      "truncated": false,
+      "body_sha256": "df4a930a071026d115e48fe5ffa4bfb9e2e12da29642cf169de9ece09276b33c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Customer Identity Benchmark Tool | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/web-terms",
+      "depth": 2,
+      "parent_url": "https://auth0.com/assessments/customer-identity-score",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:24:53.542421+00:00",
+      "final_url": "https://auth0.com/web-terms",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/web-terms",
+          "status": 308,
+          "location": "https://www.okta.com/terms-of-service",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/intro-to-iam",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:24:53.742176+00:00",
+      "final_url": "https://auth0.com/intro-to-iam",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 199602,
+      "truncated": false,
+      "body_sha256": "0baf895304ca14cf4b6ec1ea525861359cc4096a695addc9b95a8930807fffc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Intro to CIAM | Customer Identity & Access Management | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/agent-experience",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:24:54.329836+00:00",
+      "final_url": "https://auth0.com/agent-experience",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 160330,
+      "truncated": false,
+      "body_sha256": "8e3733a4ec6ebf63e80906b2741980a629256cf3511d2be46e1575a6fc3cfbed",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Agent Experience Score for Auth0 | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/contact-us",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:24:54.821021+00:00",
+      "final_url": "https://auth0.com/contact-us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 76677,
+      "truncated": false,
+      "body_sha256": "30f98406c9e02749fa78b18ec651ff7d6427cfb9a22cf8637fb1ff9a3a00b7fc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Auth0 Sales | Enterprise Plans, Demos & Consultations",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/privacy",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:24:55.639304+00:00",
+      "final_url": "https://auth0.com/privacy",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/privacy",
+          "status": 308,
+          "location": "https://www.okta.com/privacy-policy/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/your-privacy-choices",
+      "depth": 1,
+      "parent_url": "https://auth0.com/",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:24:55.792025+00:00",
+      "final_url": "https://auth0.com/your-privacy-choices",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 183576,
+      "truncated": false,
+      "body_sha256": "0920bc74ad9f928d2d00915b1e8a7593784d123c27b98a90552ea7fcf2b2cb70",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0: Secure access for everyone. But not just anyone.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/docs/libraries/lock",
+      "depth": 4,
+      "parent_url": "https://auth0.com/lock",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:24:56.357940+00:00",
+      "final_url": "https://auth0.com/docs/libraries/lock",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "worker-src 'self' blob:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests; frame-ancestors 'self' https://*.auth0.com https://dashboard.mintlify.com https://app.mintlify.com; form-action 'self'; default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' data: blob: https:; frame-src 'self' blob: https:; connect-src 'self' data: https: wss:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 729688,
+      "truncated": false,
+      "body_sha256": "71aafd1e4c3d4cc017ca3c2110288e59442c0a0afc6270e0624f1b3b888a5cca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Lock for Web - Auth0 Docs",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/blog/",
+      "depth": 3,
+      "parent_url": "https://auth0.com/learn",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:24:56.859678+00:00",
+      "final_url": "https://auth0.com/blog/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 527247,
+      "truncated": false,
+      "body_sha256": "0afd8bde77ff6eb71a0edbfda2aa66fa008fe94b33c2e5c3708494484f4d5f8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Blog",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/research-program",
+      "depth": 4,
+      "parent_url": "https://auth0.com/blog/",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:24:57.501488+00:00",
+      "final_url": "https://auth0.com/research-program",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 239580,
+      "truncated": false,
+      "body_sha256": "7411cb62968ae61375198a998f04f255b383df8ecdce1d9be7d0db511b73929c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auth0 Research Program | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/careers",
+      "depth": 5,
+      "parent_url": "https://auth0.com/research-program",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:24:58.066062+00:00",
+      "final_url": "https://auth0.com/careers",
+      "status": 308,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://auth0.com/careers",
+          "status": 308,
+          "location": "https://www.okta.com/company/careers/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "791",
+      "domain": "auth0.com",
+      "stratum": "101-1000",
+      "requested_url": "https://auth0.com/marketplace",
+      "depth": 4,
+      "parent_url": "https://auth0.com/blog/",
+      "attempt": 47,
+      "timestamp": "2026-12-05T19:24:58.361198+00:00",
+      "final_url": "https://auth0.com/marketplace",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 254876,
+      "truncated": false,
+      "body_sha256": "ee1ff96d4b2936b150b94d5c23154da300f3c2043505ab74182fa8bf258af187",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Explore our Marketplace | Auth0",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://auth0.com/robots.txt",
+      "timestamp": "2026-12-05T19:24:31.492098+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://auth0.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6762d12841916f793b9d5c3b8c1a2655f3d6ca21289087ceace6681ae9b80f45",
+      "body": "User-agent: *\nAllow: /\nSitemap: https://auth0.com/sitemap.xml\n\nDisallow: /docs/addons/*\nDisallow: /terms*\nDisallow: /docs/email-wall/*\nDisallow: /docs/video-series/*\nDisallow: /*wp-includes*\nDisallow: /login/*\nDisallow: /connect/*\nDisallow: /docs*?*utm_source=*\nDisallow: /learn/lp-auth0-vs-stormpath*\nDisallow: /legal*\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "auth0.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 27.92
+}

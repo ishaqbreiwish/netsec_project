@@ -1,0 +1,1587 @@
+{
+  "site": {
+    "rank": "104",
+    "domain": "sentry.io",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:09.323694+00:00",
+      "final_url": "https://sentry.io/welcome/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-dBaeuAbZrIoCQ9cmMw80cVNca1ktQy6u' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 625061,
+      "truncated": false,
+      "body_sha256": "a0e4e5396b9dee24e0aa7465657b1333c9969ab0af75b7e4e9c3b6a2f96b829a",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/",
+          "status": 302,
+          "location": "/welcome/",
+          "headers": {
+            "content-security-policy": [
+              "report-to sentry-csp; img-src blob: data: *; style-src 'unsafe-inline' *; object-src 'none'; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io; font-src * data:; default-src 'none'; media-src *; worker-src 'self' blob:; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; frame-ancestors 'self' *.sentry.io; base-uri 'none'; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Application Performance Monitoring & Error Tracking Software | SentrylyftFactory.ai LogolyftFactory.ai Logo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/welcome/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:23:09.990634+00:00",
+      "final_url": "https://sentry.io/welcome/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-LHBNBishpXLfIdJw81D0hyguIxWbRBhX' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 625061,
+      "truncated": false,
+      "body_sha256": "4c998a0c6b9dccf975fa4a404d8c4b3f63d2aa40c914dbe38fbdf40fced22f5c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Application Performance Monitoring & Error Tracking Software | SentrylyftFactory.ai LogolyftFactory.ai Logo",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/product/error-monitoring/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:23:10.474789+00:00",
+      "final_url": "https://sentry.io/product/error-monitoring/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-P2j5gEuL06ADcJz1u6pjS6LdoZblsMs6' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1350761,
+      "truncated": false,
+      "body_sha256": "5db3f463643034ec2cb2a7250c5438060f070981fca2cd2b0610b6c32f862c26",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Error Monitoring Software | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/product/error-monitoring/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:23:11.102588+00:00",
+      "final_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-CS6VY1Z7gvDy6MX0Xe3pmrghT8jjFNOb' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 245736,
+      "truncated": false,
+      "body_sha256": "f6f2ebf6509f0efc9cb92ec4d3d4ee6a78dcf6fc4b69ffb7a7bc39cf5b83ae5d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Build a dashboard and alert from Next.js custom metrics | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/features/dashboards/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:23:11.483472+00:00",
+      "final_url": "https://sentry.io/features/dashboards/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-8Fi4LgWo8Ej64BLh5FrYWpjcX4biV6h0' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 183798,
+      "truncated": false,
+      "body_sha256": "1c55a034b89d1b257d241f75abd00edae7af4cf0fdb9eb229546a05b22ad37ee",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Application Dashboards | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/customers/disney-plus/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/product/error-monitoring/",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:23:12.025433+00:00",
+      "final_url": "https://sentry.io/customers/disney-plus/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-GUYYe4pHjGtuVPpuX1RaggmTcn4TOe93' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 187025,
+      "truncated": false,
+      "body_sha256": "9876da62f7b24cc2dda96f2838df36b6a6d1d7d8460cd0aff5c1b68a71785f4c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Error Logging and Tooling for Disney+ | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/orgredirect/organizations/:orgslug/explore/metrics/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:23:13.207600+00:00",
+      "final_url": "https://sentry.io/auth/login/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; object-src 'none'; style-src 'unsafe-inline' *; base-uri 'none'; img-src blob: data: *; frame-ancestors 'self' *.sentry.io; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; report-to sentry-csp; media-src *; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io 'nonce-18iKUeKMaWR8wqjUkzJCVg=='; worker-src 'self' blob:; font-src * data:; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 27413,
+      "truncated": false,
+      "body_sha256": "c00f44fda02b3b2a6d3cd51946947e70e1ae042e6ce0a5fd23fae72d67746978",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/orgredirect/organizations/:orgslug/explore/metrics/",
+          "status": 302,
+          "location": "/auth/login/",
+          "headers": {
+            "content-security-policy": [
+              "base-uri 'none'; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io; object-src 'none'; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; report-to sentry-csp; media-src *; font-src * data:; img-src blob: data: *; frame-ancestors 'self' *.sentry.io; default-src 'none'; worker-src 'self' blob:; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; style-src 'unsafe-inline' *; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/integrations/github/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:23:13.483822+00:00",
+      "final_url": "https://sentry.io/integrations/github/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-g7GstWeODOdTdEY6jbf9SatIsOuii5dn' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 203916,
+      "truncated": false,
+      "body_sha256": "53cca4cef7477824284dc4d39eb941e0def34937f989b1691bc33409518cca52",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GitHub + Sentry Integration | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/platforms",
+      "depth": 2,
+      "parent_url": "https://sentry.io/product/error-monitoring/",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:23:14.427941+00:00",
+      "final_url": "https://sentry.io/platforms/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-RN0ngV4bxYe3Dr3KoamoSSE8r1ZAz56m' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 229436,
+      "truncated": false,
+      "body_sha256": "27af94340fae940a222d2d0e44b0d1041f9e937623ba9456b21ce4a0f3247de7",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/platforms",
+          "status": 302,
+          "location": "https://sentry.io/platforms/?",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Platforms | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/for/dotnet-maui/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/platforms/",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:23:15.290211+00:00",
+      "final_url": "https://sentry.io/for/dotnet-maui/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-EkIHFYdqCKg64DKYez2FIZenWeqMqUfA' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 247930,
+      "truncated": false,
+      "body_sha256": "9e6ebcf06fa3b1e55d574202f78fc7d14ecf8f8dc42815a7c1fe035f8cd9b74a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": ".NET MAUI Error & Performance Monitoring | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/vs/logging/",
+      "depth": 4,
+      "parent_url": "https://sentry.io/for/dotnet-maui/",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:23:15.593542+00:00",
+      "final_url": "https://sentry.io/vs/logging/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-OEf0qC51HRDDqz8k4sfuIxpEntBrabwi' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 248462,
+      "truncated": false,
+      "body_sha256": "d82e4b0538cf160d992afe577760bc7a7bb1c6dc4e0c421f96eba7f886f6846f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry vs Logging | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/solutions/mobile-developers/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:23:16.564339+00:00",
+      "final_url": "https://sentry.io/solutions/mobile-developers/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-dEgMLrReobABSScXWbSxdZxa5VCpYJh3' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1200733,
+      "truncated": false,
+      "body_sha256": "701f004060aaed1d14b93f9cd4816aaed656c5ded9b907ccb5491f0591a1f7de",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mobile App Monitoring: Crashes, ANRs, and Performance | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/resources/sentry-vs-crashlytics-mobile-developers-guide/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/solutions/mobile-developers/",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:23:17.185541+00:00",
+      "final_url": "https://sentry.io/resources/sentry-vs-crashlytics-mobile-developers-guide/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-9RZkyS9idASzjZ5pzGpNS5Q9oQo1EiCT' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 190678,
+      "truncated": false,
+      "body_sha256": "1071aaa82c21d49d3827a63719bc0aa05f2dba3ab13073a7a88fdf08e2d033fe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry vs. Crashlytics: The Mobile Developer's Decision-Making Guide | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/changelog/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:23:17.583742+00:00",
+      "final_url": "https://sentry.io/changelog/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; font-src 'self' changelog.sentry.dev; style-src 'self' 'unsafe-inline'; script-src 'self' plausible.io 'unsafe-inline' 'unsafe-eval' 'report-sample'; img-src 'self' changelog.sentry.dev lh7-qw.googleusercontent.com lh3.googleusercontent.com *.public.blob.vercel-storage.com images.ctfassets.net; worker-src blob:; connect-src o1.ingest.us.sentry.io plausible.io 'self' changelog.sentry.dev sentry.io sentry.sentry.io https://vercel.com https://*.public.blob.vercel-storage.com; report-uri https://o1.ingest.us.sentry.io/api/4507670276341760/security/?sentry_key=e90f5ea060a4102c0a4c50c740e43ae1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 19526,
+      "truncated": false,
+      "body_sha256": "fd518f3e2a8fb828f0c71dfbb28982fd3a311917684bd6cdb59fc4a45f13e650",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/contact/enterprise/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:23:17.775649+00:00",
+      "final_url": "https://sentry.io/contact/enterprise/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-cQFiC579YiqzyyAxd0cRxs14p3ui2uWD' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 207773,
+      "truncated": false,
+      "body_sha256": "5651923e6c344c09a4a7ca88ed108169d3bbdb0ba04912b0a8ef709a202dd108",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact The Sales Team | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/community/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:23:18.640894+00:00",
+      "final_url": "https://sentry.io/community/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-3Q5Vbd724QYkAt7dzHHb1Eg3aW8gKNPK' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 207777,
+      "truncated": false,
+      "body_sha256": "222f5d1d392639273c3f56502be7081a4e4cc6e8a9755c7a620b8b0d7c2f3ecb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry Community | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/events/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:23:18.931228+00:00",
+      "final_url": "https://sentry.io/events/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-AZ9PYn0gfLB3NeUmOdWcnzgdoqFgEsEc' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 274887,
+      "truncated": false,
+      "body_sha256": "27d1289d8949e92acefcf0a4d6045603093b6a9177d0bb4ffac62a1e601f3f7a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry Events | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/pricing/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:23:19.514866+00:00",
+      "final_url": "https://sentry.io/pricing/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-AEOilLpFHHFLbyNt24HlztTTEJNl0VYz' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1113946,
+      "truncated": false,
+      "body_sha256": "2ce3b71b913d26f8139f30bc3896b2dc41124ed9442ff5bbc3e8a026341a18ae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pricing: Free Developer Plan, Pay as You Grow | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/demo",
+      "depth": 2,
+      "parent_url": "https://sentry.io/pricing/",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:23:20.319461+00:00",
+      "final_url": "https://sentry.io/demo/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-3m8zRAJw7PZiONczKl0AO8QTT5fzvlmR' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 237053,
+      "truncated": false,
+      "body_sha256": "9eff29fd4d7244e6a8f16040c5aebf3258c1f6a6b5c783f7854be4b869c599b7",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/demo",
+          "status": 302,
+          "location": "https://sentry.io/demo/?",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Request a Demo | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/privacy/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:23:21.009434+00:00",
+      "final_url": "https://sentry.io/privacy/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-2L8yfOtXhaADDXZbahx4vDDcpcbIkH7O' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 207931,
+      "truncated": false,
+      "body_sha256": "7e221ebbff928f25cc585d54435176d59bd8c429c93f889559d67da21af2353a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy Policy 3.3.2 (October 29, 2025) | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/legal/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/privacy/",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:23:21.529789+00:00",
+      "final_url": "https://sentry.io/legal/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-Nkoke5xLGRHjmOOqoS9saFaRbP7ooiAZ' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 180301,
+      "truncated": false,
+      "body_sha256": "ce92459967d86024a802cd56fc91178ec0bb6c076ff20f2fd5b1779aa14ece41",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry Legal | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/trust/privacy/california/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/privacy/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:23:22.304785+00:00",
+      "final_url": "https://sentry.io/trust/privacy/california/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-DJc3aIj03OTTdhh4xdljUhs4FNeylQaA' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 183164,
+      "truncated": false,
+      "body_sha256": "cbfc83f2e3d9f639bdcf1011dec4eb6c81103c4361d13c974185f66e33865fe8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Supplemental Notice for California Residents \u2014 Sentry Legal | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/about/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:23:22.557678+00:00",
+      "final_url": "https://sentry.io/about/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-z84LzkVgsdvSdLfNf32iXagpf1qR0HFK' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 269615,
+      "truncated": false,
+      "body_sha256": "1aaeb7a76d13c3db80c5c97482b584890b0d20434428f3a0730a329e0e9611b0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Sentry | SentrylyftFactory.ai Logo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/careers/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:23:23.378257+00:00",
+      "final_url": "https://sentry.io/careers/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-sdbx6q3hRVxSlozh09RXvNYFFc6EWdVI' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 658984,
+      "truncated": false,
+      "body_sha256": "65d05bd283c0404dccb23e4270d789f8b987a4a826ef7ca6f6beb77b6c3cedec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Careers | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/terms/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:23:23.643626+00:00",
+      "final_url": "https://sentry.io/terms/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-G7CitTRx0i2rod5Jt50ecAATt5GyNpYP' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 220455,
+      "truncated": false,
+      "body_sha256": "e1d714d99b320e3474a13ae2d007b33079bc42a3a7059d9458dfc5e810f5b229",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Terms of Service 3.0.0 (February 12, 2024) | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/security/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:23:24.195004+00:00",
+      "final_url": "https://sentry.io/security/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-frVRhtZYJYB0DuayOniDhyzXfQywNIav' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 207182,
+      "truncated": false,
+      "body_sha256": "ad0535abd626cbc6550944707c1813b85d1b228e28ec4f3b7b44084cc13671b2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security, Privacy, and Compliance Practices | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/api",
+      "depth": 2,
+      "parent_url": "https://sentry.io/security/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:23:24.664916+00:00",
+      "final_url": "https://sentry.io/api",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/api",
+          "status": 301,
+          "location": "http://sentry.io:8000/api/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/features/cross-project-issues/",
+      "depth": 4,
+      "parent_url": "https://sentry.io/features/dashboards/",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:23:24.970844+00:00",
+      "final_url": "https://sentry.io/features/cross-project-issues/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-fjxT4jCd4cGidxGEjA1lefGAHFexl05M' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 181449,
+      "truncated": false,
+      "body_sha256": "6efabcde196db8dd9e4224acf2261fe23e879d03200a197bc7a1ddbca79dd043",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cross-project Issues | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/orgredirect/organizations/:orgslug/dashboards/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:23:26.036654+00:00",
+      "final_url": "https://sentry.io/auth/login/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; report-to sentry-csp; worker-src 'self' blob:; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; frame-ancestors 'self' *.sentry.io; object-src 'none'; default-src 'none'; img-src blob: data: *; style-src 'unsafe-inline' *; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; font-src * data:; media-src *; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io 'nonce-E0s7ea1mNz9rdbKh8WirOQ=='; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 27388,
+      "truncated": false,
+      "body_sha256": "4f6a6a3fb235db096de373ae27add89888d24f2de17485c904854e0ff0cc2ffa",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/orgredirect/organizations/:orgslug/dashboards/",
+          "status": 302,
+          "location": "/auth/login/",
+          "headers": {
+            "content-security-policy": [
+              "report-to sentry-csp; img-src blob: data: *; style-src 'unsafe-inline' *; object-src 'none'; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io; font-src * data:; default-src 'none'; media-src *; worker-src 'self' blob:; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; frame-ancestors 'self' *.sentry.io; base-uri 'none'; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/for/aspnet/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/platforms/",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:23:26.572023+00:00",
+      "final_url": "https://sentry.io/for/aspnet/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-PUbWcuuH5Zy3wrml1229YLaBtp6G4ohc' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 256218,
+      "truncated": false,
+      "body_sha256": "1f278bfe8add512703ff2661ca862c12a37368d65d228c6e8f7ff4d79640dbfb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASP.NET Error Tracking and Performance Monitoring | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/customers/skimmer/",
+      "depth": 4,
+      "parent_url": "https://sentry.io/for/aspnet/",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:23:27.248074+00:00",
+      "final_url": "https://sentry.io/customers/skimmer/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-c5H9xczzv0boAJi6pQ81UU4vKkQuBGlm' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 190691,
+      "truncated": false,
+      "body_sha256": "fd97414423f5b551460e9dbc7b08cda2bd8d1c3369e932831b7e5f303c3103be",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How the #1 pool management system is shipping ~65% faster with 50% YoY growth and 0 extra tabs | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/privacy",
+      "depth": 3,
+      "parent_url": "https://sentry.io/trust/privacy/california/",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:23:28.153862+00:00",
+      "final_url": "https://sentry.io/privacy/",
+      "status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 25166,
+      "truncated": false,
+      "body_sha256": "dff9db250a73449b1bc33e767420ac630596dd35c66e2675e1c601ba873d6e7b",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/privacy",
+          "status": 302,
+          "location": "https://sentry.io/privacy/?",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/cookbook/setup-supabase-log-drain-monitoring/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/product/error-monitoring/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:23:28.719933+00:00",
+      "final_url": "https://sentry.io/cookbook/setup-supabase-log-drain-monitoring/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-Ie1szJU9WmBYGYTDGHW6lQeiexS2Zftf' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 238401,
+      "truncated": false,
+      "body_sha256": "d5c4de32774a2fd3c692fbc69c80347f22f3617f77ce252e90ee87d8d0755b54",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Monitor and alert on a Supabase log drain | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/integrations/gitlab/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/integrations/github/",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:23:29.302971+00:00",
+      "final_url": "https://sentry.io/integrations/gitlab/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-BHte75h8KlSB5IpZAznfAhh7ATk1gZca' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 202770,
+      "truncated": false,
+      "body_sha256": "9fff05efb2503bb80fcf8995fbca85ff563a7bf8204ebd9f651f2b01e84ed62f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Gitlab + Sentry Integration | SentryGitLab logo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/resources/react-native-workshop/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/solutions/mobile-developers/",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:23:29.872777+00:00",
+      "final_url": "https://sentry.io/resources/react-native-workshop/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-0GABaBeN8QRaQNHlm2KlgcYntBmPAxxP' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 190917,
+      "truncated": false,
+      "body_sha256": "c733efd25f0ceb1c6ba81e7bdf05835abd9294570c5ec8764422268a802fc09e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Beyond Crashes: Improve React Native Performance using Tracing and Logs | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/events/github-universe-2026/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/events/",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:23:30.206850+00:00",
+      "final_url": "https://sentry.io/events/github-universe-2026/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-q1iscZUIA1Y7lseJrh4HZ8b0VKHjhjJP' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 191075,
+      "truncated": false,
+      "body_sha256": "74247bcef16a0ff8e9d60a14835043a2eb95332dcc6b8a9bb8467032ff709728",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Quit Buggin'. Sentry's at GitHub Universe 2026 | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/legal/baa/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/privacy/",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:23:30.867270+00:00",
+      "final_url": "https://sentry.io/legal/baa/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-ILdUzxj7psNKW8CCwe9mgyYH1tPAORiu' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 190687,
+      "truncated": false,
+      "body_sha256": "8189f61ad7f70d067e002e27b56801321c8e87e1a7674b6386dc8c1308f74546",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business Associate Amendment 1.0.1 (January 15, 2026) | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/contact/gdpr/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/privacy/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:23:31.249527+00:00",
+      "final_url": "https://sentry.io/contact/gdpr/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-sv1IvYTrUGQ7Eh22N3w5noBu4REKCgYE' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 185720,
+      "truncated": false,
+      "body_sha256": "ae9979c20f81f8ef0e48a0b21dc0fbd45cabb010b8108ac3e4122967d53b369d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GDPR Data Requests | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/product/logs/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:23:31.766393+00:00",
+      "final_url": "https://sentry.io/product/logs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-Ih47dangZH1uK5fsJ0egnJ0pv5ILUfqp' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1284216,
+      "truncated": false,
+      "body_sha256": "574230a9cbd20a75104776de26d1e945ca130e6a7fb26bd8db90621c64b6bb98",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Structured Logging Connected to Errors and Traces | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/careers/internships-and-early-careers/",
+      "depth": 2,
+      "parent_url": "https://sentry.io/careers/",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:23:32.367294+00:00",
+      "final_url": "https://sentry.io/careers/internships-and-early-careers/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-m6Ad9kRxSPnVWPQKyL2xp4tqA99I4QiN' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 211675,
+      "truncated": false,
+      "body_sha256": "f62e6664b93df9efa6bf4eeb6c7cd941793611a00fde008f565a1e2b43096209",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internships and Early Careers | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/solutions/game-developers/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:23:32.814807+00:00",
+      "final_url": "https://sentry.io/solutions/game-developers/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-CvOBARaCJldMWMgpIfxkACc1LVwQYT77' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1211785,
+      "truncated": false,
+      "body_sha256": "325c26990c9d811f19f7c123f7fc6777103965cba1d675b1930bc307e8d14e0a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Game Development Debugging and Real-time Crash Reporting | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/platforms/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:23:33.390920+00:00",
+      "final_url": "https://sentry.io/platforms/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-WkSG9waiXhvNfjxRmEh1YmSrpzD7qdr8' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 229436,
+      "truncated": false,
+      "body_sha256": "33f0bd2b73c8e45d3a3ad73954b19ae13757eb2233f4ba56902c3edcfac4b2d0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Platforms | Sentry",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/demo/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:23:33.893955+00:00",
+      "final_url": "https://sentry.io/demo/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-4wagMymf9ssqeyFpHxcWeGWjFqOS2QzV' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 237053,
+      "truncated": false,
+      "body_sha256": "28e9f47c1770dd4d2161beac0d534d03fb15b266856abd3da30a0760043d124e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Request a Demo | Sentry",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/trust/",
+      "depth": 1,
+      "parent_url": "https://sentry.io/welcome/",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:23:34.372246+00:00",
+      "final_url": "https://sentry.io/trust/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-U3g1NEBWii3T7JIcdJyrvgYwNfo4NXgg' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 186025,
+      "truncated": false,
+      "body_sha256": "3666a5be398679ca58fbf29cfc658094278bba96838594ee1aa293272617e4b1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry Trust Center | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/security",
+      "depth": 2,
+      "parent_url": "https://sentry.io/trust/",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:23:35.048668+00:00",
+      "final_url": "https://sentry.io/security/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-nYeSKcc9uCWqM1sQDgUvHx6VaoZ1OjWt' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 207182,
+      "truncated": false,
+      "body_sha256": "2ecfa330bf2bf58781de3efedef024807d7f2261ef136b33e8b7324d5e9b14db",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/security",
+          "status": 302,
+          "location": "https://sentry.io/security/?",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security, Privacy, and Compliance Practices | Sentry",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/features/custom-queries/",
+      "depth": 4,
+      "parent_url": "https://sentry.io/features/dashboards/",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:23:35.769050+00:00",
+      "final_url": "https://sentry.io/features/custom-queries/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-im4B2bJ63QshcgB5P89YEiddu1OY2OeG' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 185698,
+      "truncated": false,
+      "body_sha256": "8732c761a5ad3801f81a87b99140c269bb8aa451c33398c42205d810b65c6425",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Build Custom Queries to Find Code Errors and Performance Issues | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/orgredirect/organizations/:orgslug/monitors/alerts/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/cookbook/custom-metrics-dashboard-alerts-nextjs/",
+      "attempt": 47,
+      "timestamp": "2026-12-05T19:23:36.566112+00:00",
+      "final_url": "https://sentry.io/auth/login/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; worker-src 'self' blob:; style-src 'unsafe-inline' *; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io 'nonce-1uJLbnpJXVXw+uX//ohuIw=='; report-to sentry-csp; frame-ancestors 'self' *.sentry.io; font-src * data:; default-src 'none'; base-uri 'none'; object-src 'none'; media-src *; img-src blob: data: *; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 27388,
+      "truncated": false,
+      "body_sha256": "f12c1a8e54ad9ee5d00b86e21f8062e6ef03cef3710964ce6053ea9f93218718",
+      "redirect_chain": [
+        {
+          "url": "https://sentry.io/orgredirect/organizations/:orgslug/monitors/alerts/",
+          "status": 302,
+          "location": "/auth/login/",
+          "headers": {
+            "content-security-policy": [
+              "style-src 'unsafe-inline' *; default-src 'none'; frame-src demo.arcade.software js.stripe.com app.pendo.io sentry.io 'self' intercom-sheets.com www.intercom-reporting.com; connect-src 'self' *.algolia.net *.algolianet.com *.algolia.io browser.sentry-cdn.com sentry.io *.sentry.io reload.getsentry.net t687h3m0nh65.statuspage.io s1.sentry-cdn.com api2.amplitude.com app.pendo.io data.pendo.io maps.googleapis.com *.intercom.io wss://*.intercom.io *.intercom-messenger.com wss://*.intercom-messenger.com uploads.intercomcdn.com uploads.intercomusercontent.com plausible.io api.github.com; object-src 'none'; base-uri 'none'; media-src *; worker-src 'self' blob:; font-src * data:; img-src blob: data: *; frame-ancestors 'self' *.sentry.io; script-src 'self' 'unsafe-inline' 'report-sample' 'strict-dynamic' s1.sentry-cdn.com js.sentry-cdn.com browser.sentry-cdn.com statuspage-production.s3.amazonaws.com aui-cdn.atlassian.com connect-cdn.atl-paas.net js.stripe.com cdn.pendo.io data.pendo.io pendo-io-static.storage.googleapis.com pendo-static-5634074999128064.storage.googleapis.com app.intercom.io widget.intercom.io js.intercomcdn.com plausible.io; report-to sentry-csp; report-uri https://o1.ingest.sentry.io/api/54785/security/?sentry_key=f724a8a027db45f5b21507e7142ff78e&sentry_release=13a075f939340eedcc19bdda0fd8eb27d625f2d8"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sentry",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "104",
+      "domain": "sentry.io",
+      "stratum": "101-1000",
+      "requested_url": "https://sentry.io/for/aspnetcore/",
+      "depth": 3,
+      "parent_url": "https://sentry.io/platforms/",
+      "attempt": 48,
+      "timestamp": "2026-12-05T19:23:37.115655+00:00",
+      "final_url": "https://sentry.io/for/aspnetcore/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src 'none'; script-src 'strict-dynamic' 'nonce-COXfERPENkTEhBia65CgcttxoERwvZw1' 'report-sample' 'self' 'unsafe-inline' 'unsafe-eval' *.sentry.dev www.googletagmanager.com plausible.io player.vimeo.com prod-assets.sequelvideo.com; connect-src 'self' sentry.io *.sentry.io *.sentry.dev reload.getsentry.net www.google.com unpkg.com vimeo.com plausible.io *.sequelvideo.com *.sequel.io; img-src 'self' sentry.io *.sentry.io data: *.sentry.dev storage.googleapis.com sentry-blog.storage.googleapis.com www.googletagmanager.com i.vimeocdn.com images.ctfassets.net images.lumacdn.com *.sequelvideo.com *.cloudinary.com; style-src 'self' 'unsafe-inline' *.sentry.dev; media-src 'self' videos.ctfassets.net; font-src 'self' *.sentry.dev data: fonts.gstatic.com; frame-src player.vimeo.com demo.arcade.software recaptcha.google.com www.google.com *.sequel.io *.sequelvideo.com; manifest-src 'self' *.sentry.dev; base-uri 'none'; frame-ancestors *.sentry.io; report-uri https://o1.ingest.sentry.io/api/1297627/security/?sentry_key=e811b9077ef64dcf8a279ec18a61b222"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 252519,
+      "truncated": false,
+      "body_sha256": "a36f80a58ef5578d4bfe770ab9a169f306dc018d73e0cda05bce1847afdf10ab",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASP.NET Core Error Tracking and Performance Monitoring | Sentry",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://sentry.io/robots.txt",
+      "timestamp": "2026-12-05T19:23:08.814500+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://sentry.io/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c0f7d803d97db6c0bf75804b97eed4a533f7249c27994e253ad4fa403652da96",
+      "body": "User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nDisallow: /api/\nAllow: /\n\nSitemap: https://sentry.io/sitemap-index.xml\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "sentry.io",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 29.31
+}

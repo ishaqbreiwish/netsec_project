@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "92",
+    "domain": "qq.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "92",
+      "domain": "qq.com",
+      "stratum": "1-100",
+      "requested_url": "https://qq.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:10.771103+00:00",
+      "final_url": "https://www.qq.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 129831,
+      "truncated": false,
+      "body_sha256": "e452ab82cee8ac88ca0f0895db10806430a732313947f0fbb9d49fb3a660c038",
+      "redirect_chain": [
+        {
+          "url": "https://qq.com/",
+          "status": 302,
+          "location": "https://www.qq.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u817e\u8baf\u7f51",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://qq.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:09.034951+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.qq.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://qq.com/robots.txt",
+          "status": 302,
+          "location": "https://www.qq.com/robots.txt"
+        }
+      ],
+      "body_sha256": "d7b1a2550cecf2eae226918314e2ca6db2dbceed9070bc0733cd2bc8b008c17d",
+      "body": "User-agent: *\\nDisallow: \\nSitemap: https://news.qq.com/sitemap/index.xml"
+    },
+    {
+      "url": "https://www.qq.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:10.771066+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.qq.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "d7b1a2550cecf2eae226918314e2ca6db2dbceed9070bc0733cd2bc8b008c17d",
+      "body": "User-agent: *\\nDisallow: \\nSitemap: https://news.qq.com/sitemap/index.xml"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.qq.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 4.24
+}

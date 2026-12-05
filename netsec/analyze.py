@@ -126,19 +126,8 @@ def describe(run):
     return pages, sites, visits, examples, curves
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--run', type=Path, default=Path('data/run'))
-    p.add_argument('--output', type=Path, default=Path('data/exports'))
-    a = p.parse_args()
-    a.output.mkdir(parents=True, exist_ok=True)
-    pages, sites, visits, examples, curves = describe(a.run)
-    for name, rows, fields in [('pages', pages, ['domain', 'requested_url', 'eligible']),
-                               ('sites', sites, ['domain', 'eligible_pages', 'comparable']),
-                               ('visits', visits, ['domain', 'kind', 'url']),
-                               ('difference_examples', examples, ['domain', 'header', 'homepage_url', 'interior_url', 'homepage_headers', 'interior_headers']),
-                               ('page_budget', curves, ['domain', 'page_budget', 'header', 'normalized_difference_detected', 'presence_difference_detected'])]:
-        write_csv(a.output / (name + '.csv'), rows, None if rows else fields)
+def summarize(pages, sites):
+    """Compute counts from reviewed page attempts and their matching sites."""
     eligible = [r for r in pages if r['eligible']]
     comparable = [s for s in sites if s['comparable']]
     summary = {'measured_domains': len(sites), 'attempted_pages': len(pages), 'eligible_pages': len(eligible),
@@ -155,6 +144,23 @@ def main():
         summary['headers'][alias] = {'eligible_page_denominator': len(eligible), 'pages_present': sum(r[alias + '_present'] for r in eligible),
             'eligible_homepage_denominator': summary['domains_with_eligible_homepage'], 'homepages_present': sum(s[alias + '_home_present'] is True for s in sites),
             'comparable_domain_denominator': len(comparable), **{metric: sum(s[alias + '_' + metric] is True for s in comparable) for metric in ('presence_mismatch', 'raw_mismatch', 'normalized_mismatch', 'home_present_interior_absent', 'home_absent_interior_present')}}
+    return summary
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--run', type=Path, default=Path('data/run'))
+    p.add_argument('--output', type=Path, default=Path('data/exports'))
+    a = p.parse_args()
+    a.output.mkdir(parents=True, exist_ok=True)
+    pages, sites, visits, examples, curves = describe(a.run)
+    for name, rows, fields in [('pages', pages, ['domain', 'requested_url', 'eligible']),
+                               ('sites', sites, ['domain', 'eligible_pages', 'comparable']),
+                               ('visits', visits, ['domain', 'kind', 'url']),
+                               ('difference_examples', examples, ['domain', 'header', 'homepage_url', 'interior_url', 'homepage_headers', 'interior_headers']),
+                               ('page_budget', curves, ['domain', 'page_budget', 'header', 'normalized_difference_detected', 'presence_difference_detected'])]:
+        write_csv(a.output / (name + '.csv'), rows, None if rows else fields)
+    summary = summarize(pages, sites)
     (a.output / 'summary.json').write_text(json.dumps(summary, indent=2) + '\n')
     # Machine-readable audit hashes let teammates verify that exports came from these inputs.
     manifest = {str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(a.run.glob('*.json'))}

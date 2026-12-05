@@ -70,3 +70,25 @@ Looked up Tranco's latest-list ID endpoint (<https://tranco-list.eu/top-1m-id>),
 ## Final handoff request
 
 The user accepted CSV and JSON and requested a ZIP as well. The handoff includes source code, raw data, cleaned descriptive exports, source citations, the process log, and a data dictionary. It includes no narrative project report or conclusions. The readable website inventory lists all 150 domains; detailed page/redirect/robots records are in the CSV audit, with the diagnostic pilot kept separately.
+
+## Requested rerun with minimum page coverage — 2026-12-05
+
+The user requested a fresh collection and removal of sites with fewer than approximately eight pages. We fixed the operational inclusion rule before collecting: retain a domain only if it has an eligible homepage and at least **8 distinct eligible pages total, including that homepage**, after the same post-collection review. This means at least seven eligible interior pages. Failed requests, redirects, duplicates, and excluded responses do not contribute to the threshold. The crawler continues toward its original 40-page cap rather than stopping at eight.
+
+The rerun uses the exact original `data/sample.csv` and Tranco list PY2NJ, rather than silently replacing unsuccessful sites or drawing a newer sample. New observations live in `data/rerun_2026-12-05/raw/`; the November observations remain in `data/run/`. The final filtered CSV/JSON data goes in `data/rerun_2026-12-05/exports_min8/`. The all-site audit is separate, in `all_exports/` and `selection.csv` under the rerun directory.
+
+Added `netsec/cohort.py` to apply the threshold after review, recompute denominators for retained domains, and output only eligible page rows from those domains. It also emits a separate selection audit for every originally sampled domain. Added regression tests for seven/eight/nine-page boundary cases, failed-attempt inflation, an excluded homepage despite enough interior pages, review reducing a site below the cutoff, empty cohorts, and preservation of raw files.
+
+The current collector already includes the supplemental robots checks added after the November run. Before the rerun, it was updated to stop when a required request delay would exceed the remaining site budget, rather than sleeping beyond the budget or shortening that delay. Rate-limit stops are now labeled explicitly. Each new run automatically archives all measurement source modules alongside its raw data. Seventeen offline tests passed before collection began. The original page budget, depth, maximum attempts, concurrency, delay, and timeout settings are retained.
+
+The threshold improves minimum within-site coverage, but it does not make the discarded observations inherently invalid or remove selection bias. Results from the filtered dataset describe the retained, crawlable domains. This rerun is not a controlled temporal comparison with November because collector fixes and the inclusion rule differ.
+
+### Rerun outcome and checks
+
+The new collection ran from 2026-12-05 19:23:05 UTC to 19:28:51 UTC and completed all 150 domains. It recorded 2,321 page attempts and 1,832 collector-eligible pages. Post-review excluded three pages, leaving 1,829 eligible pages before the site-level cutoff. No collector-eligible final pages were flagged by the supplemental robots-pattern audit in this run.
+
+The minimum-eight rule retained **47 domains and 1,805 eligible pages**, with observed coverage ranging from **12 to 40 pages per retained domain** (mean 38.40). It excluded 103 domains; their 24 eligible pages and unsuccessful attempts remain only in the full audit data. The filtered tables contain no below-threshold domains or ineligible page rows. The summary denominators were recomputed for this retained cohort.
+
+Independent verification passed for all 150 raw result files, membership in the frozen sample, the exact inclusion rule, distinct final URLs, one eligible homepage per retained site, raw header/timestamp correspondence, CSV/JSON equality (preserving embedded line endings), per-site and overall counts, and raw-input/source hashes. The standalone verifier is included with the rerun and can be executed offline. The original November summary was also reproduced exactly after extracting the reusable summary function.
+
+Updated the main README to point to the filtered December CSV/JSON, kept the original collection available under its original paths, and regenerated the ZIP handoff to include the new run and selection audit.

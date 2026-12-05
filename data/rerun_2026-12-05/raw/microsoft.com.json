@@ -1,0 +1,2143 @@
+{
+  "site": {
+    "rank": "11",
+    "domain": "microsoft.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://microsoft.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:06.193728+00:00",
+      "final_url": "https://www.microsoft.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [
+        {
+          "url": "https://microsoft.com/",
+          "status": 301,
+          "location": "https://www.microsoft.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-365",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:23:10.231905+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-365",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-365",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-365",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:23:10.328886+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/edge",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:23:10.892060+00:00",
+      "final_url": "https://www.microsoft.com/edge",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/edge",
+          "status": 301,
+          "location": "https://explore.microsoft.com/edge/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/licensing/default",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:23:17.584646+00:00",
+      "final_url": "https://www.microsoft.com/en-us/licensing",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 303661,
+      "truncated": false,
+      "body_sha256": "146fa641fb384982a99a28633594bf2cc17cefd7fbb80ec949dcb3ba79880f69",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/licensing/default",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/licensing/default",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/licensing/default",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/licensing",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home | Microsoft Licensing ResourcesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/Licensing/product-licensing/azure",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:23:23.984452+00:00",
+      "final_url": "https://www.microsoft.com/en-us/Licensing/product-licensing/azure",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 149184,
+      "truncated": false,
+      "body_sha256": "78e26b57beae2ac0713c19eea7f066de4f9581a6bcbd59144c7a82792dffb3d4",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/Licensing/product-licensing/azure",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/Licensing/product-licensing/azure",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Azure | Microsoft Licensing ResourcesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/solution-providers/home",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:23:28.579902+00:00",
+      "final_url": "https://www.microsoft.com/en-us/solution-providers/home",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/solution-providers/home",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/solution-providers/home",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/solution-providers/home",
+          "status": 302,
+          "location": "https://marketplace.microsoft.com/en-us/marketplace/partner-dir",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/education/students",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:23:32.794429+00:00",
+      "final_url": "https://www.microsoft.com/en-us/education/students",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 162286,
+      "truncated": false,
+      "body_sha256": "ab71585259627b455746862742827e9cb507cc389d8510b40cf5ca3b0364e926",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/education/students",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/education/students",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Free Technology & Software for Students (Microsoft Office, Microsoft 365, Word, Excel) | Microsoft Education\u202fYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/surface/devices/surface-pro",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:23:37.165717+00:00",
+      "final_url": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1298544,
+      "truncated": false,
+      "body_sha256": "d9f7ceabfc3a0359464002eda0def5eace51ec52bb5b602b293791ed7998a079",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/surface/devices/surface-pro",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Surface Pro 12th Edition (12\", 13\") 2-in-1 laptop tablet | Microsoft SurfaceYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/store/b/surface-repair-parts",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:23:39.685988+00:00",
+      "final_url": "https://www.microsoft.com/en-us/store/b/surface-repair-parts",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 348321,
+      "truncated": false,
+      "body_sha256": "ac36d99e01eec07c7082c6a8f405260cef53df5c9e0b64be2f9f316fc7d0822b",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/store/b/surface-repair-parts",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/store/b/surface-repair-parts",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Surface Repair & Replacement Parts - Microsoft StoreYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/net/",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:23:48.559011+00:00",
+      "final_url": "https://www.microsoft.com/net/",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/net/",
+          "status": 301,
+          "location": "https://dotnet.microsoft.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/about",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:23:51.743531+00:00",
+      "final_url": "https://www.microsoft.com/en-us/about",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 215196,
+      "truncated": false,
+      "body_sha256": "4c5f7dffe2f1e5abd7bce6714e0dd737fdd9553a2461f9ed0600fe35ed70a6f5",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/about",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/about",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Mission and Values | About MicrosoftYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/ai",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/about",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:23:57.017905+00:00",
+      "final_url": "https://www.microsoft.com/en-us/ai",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 596110,
+      "truncated": false,
+      "body_sha256": "77fcd83f8b74e90d4578a0462faec2118af45c57064ac5949a7cd8106df130e0",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/ai",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/ai",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft AI - Business Solutions and ToolsYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/ai",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:23:58.270199+00:00",
+      "final_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 247085,
+      "truncated": false,
+      "body_sha256": "819b30fa78c4eabfa8d8909c4cfbccd2318e3e78c8e4426d0c00de0e2fae61fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Brown Health scales Microsoft Dragon Copilot and AI agents to ease care delivery | Microsoft Customer StoriesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/customers",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:24:01.291191+00:00",
+      "final_url": "https://www.microsoft.com/en-us/customers",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 339473,
+      "truncated": false,
+      "body_sha256": "2433437a4d5a3f3d51fd56f92136a4d90df9c7444019ea17036591289611d5ca",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/customers",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/customers",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Customer Success Stories | Microsoft Customer StoriesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/security",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:24:03.733063+00:00",
+      "final_url": "https://www.microsoft.com/en-us/security",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 312135,
+      "truncated": false,
+      "body_sha256": "639a641445d66196dfa35862903dae779db8255d00360d3b40ed8acf87af266c",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/security",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/security",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cybersecurity Solutions for AI and Agentic Security | Microsoft SecurityYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-cloud",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/about",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:24:08.055114+00:00",
+      "final_url": "https://www.microsoft.com/en-us/ai",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 596110,
+      "truncated": false,
+      "body_sha256": "283dde588f2bbc415e60504c8c28ad59f82d8e8f48cfedb45c819a94b2a22f44",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-cloud",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-cloud",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/microsoft-cloud",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/ai",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft AI - Business Solutions and ToolsYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-teams/group-chat-software",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:24:10.536119+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-teams/group-chat-software",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-products-and-apps",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/about",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:24:15.295318+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 364930,
+      "truncated": false,
+      "body_sha256": "551e548cc7920119c9290c607fc120f099aa7af9956044c28c8530f70df02413",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-products-and-apps",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/redir/microsoft-products-and-apps/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/redir/microsoft-products-and-apps/",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Explore Microsoft apps, products, and devices \u2013 AI apps, cloud security, and more | Microsoft Your Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/windows",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:24:21.101040+00:00",
+      "final_url": "https://www.microsoft.com/en-us/windows/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 739142,
+      "truncated": false,
+      "body_sha256": "02b928ec3eb9995b49f268f11f724deaba6dfc1f5897c0d404afd2c43f8882a3",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/windows",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/windows/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Experience the Windows difference with Windows 11 OS, Laptops, PCs & Apps | Microsoft WindowsYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/d/surface-laptop-go-3/8p0wwgj6c6l2",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:24:22.375617+00:00",
+      "error": "timeout: The read operation timed out",
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-365-copilot/pricing/individuals",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:24:39.914420+00:00",
+      "final_url": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 522261,
+      "truncated": false,
+      "body_sha256": "8811f442136d07be40ba5e1970b863c418fa9871c872633590736dd6d3f9bd14",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-365-copilot/pricing/individuals",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/individuals",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/individuals",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/copilot/pricing/individuals",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Copilot Pricing Plans for Individuals | Microsoft CopilotIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedIncludedInc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/mixed-reality/windows-mixed-reality",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:24:43.172818+00:00",
+      "final_url": "https://www.microsoft.com/mixed-reality/windows-mixed-reality",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/mixed-reality/windows-mixed-reality",
+          "status": 301,
+          "location": "https://learn.microsoft.com/windows/mixed-reality/enthusiast-guide",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/investor",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/about",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:24:46.807949+00:00",
+      "final_url": "https://www.microsoft.com/en-us/investor/default",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 313498,
+      "truncated": false,
+      "body_sha256": "432e5f1d7165a7f4d1b11d407dab6b585cbb939af94cc7803159fc183ee8494b",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/investor",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/investor",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/investor",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/investor/default",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home pageYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/accessibility/",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:24:49.987255+00:00",
+      "final_url": "https://www.microsoft.com/en-us/accessibility",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 215618,
+      "truncated": false,
+      "body_sha256": "3f009dc04a7a1d597afceca18f2f3f78ca68fb6ad35d2c72cc2583015f34604a",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/accessibility/",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/accessibility",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accessibility Technology & Tools | Microsoft AccessibilityYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/hololens",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:24:53.303751+00:00",
+      "final_url": "https://www.microsoft.com/hololens",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/hololens",
+          "status": 301,
+          "location": "https://learn.microsoft.com/hololens/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/cloud-platform/windows-server",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:24:58.884875+00:00",
+      "final_url": "https://www.microsoft.com/en-us/windows-server",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 225516,
+      "truncated": false,
+      "body_sha256": "9e3d70de2e9d5b8ec608ceafbf288a77e81c2e9ca8a0c23b24fdec5b542e9251",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/cloud-platform/windows-server",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/cloud-platform/windows-server",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/cloud-platform/windows-server",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/windows-server",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Windows Server Operating System | MicrosoftYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-loop",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:25:03.525648+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-loop",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 180968,
+      "truncated": false,
+      "body_sha256": "c9dd15b2d711e00bf4d1caba814a0587c97907b30377192f5cf371c4852bccca",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-loop",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-loop",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Loop: Collaborative App | Microsoft 365Your Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-viva",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:25:09.827972+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-viva",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 215532,
+      "truncated": false,
+      "body_sha256": "1ca7ad0e30b1ceb2f9e3e7fe3f159b37fda87bc3d1d79d8ae3c76039cb351b10",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-viva",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-viva",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Employee Experience and Engagement | Microsoft VivaYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/rewards",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:25:12.035868+00:00",
+      "final_url": "https://www.microsoft.com/rewards",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/rewards",
+          "status": 301,
+          "location": "https://rewards.bing.com/about",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/swiftkey",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-products-and-apps/",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:25:17.287104+00:00",
+      "final_url": "https://www.microsoft.com/en-us/swiftkey",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 185004,
+      "truncated": false,
+      "body_sha256": "ad1d1ed8b6c118c34bdba756afb82f58249492c47e7fa01ff10e168fe81143cc",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/swiftkey",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/swiftkey",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft SwiftKeyYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/industry/automotive",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:25:24.071177+00:00",
+      "final_url": "https://www.microsoft.com/en-us/ai/mobility/automotive",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 261557,
+      "truncated": false,
+      "body_sha256": "c3f88c3a55f04e74de1c27f3e93819df60e1c3a813714dfb009fa2c607c572c6",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/industry/automotive",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/industry/automotive",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/industry/automotive",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/industry/mobility/automotive",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/industry/mobility/automotive",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/ai/mobility/automotive",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Automotive, mobility, and transportation solutions | Microsoft AIYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/trademarks",
+      "depth": 1,
+      "parent_url": "https://www.microsoft.com/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:25:30.408024+00:00",
+      "final_url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 228341,
+      "truncated": false,
+      "body_sha256": "5f3d97219a51c2bc29230c6030d75456b1397fe03c3784700b56f99996bcf0b2",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/trademarks",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Trademark and Brand Guidelines | Microsoft LegalYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/legal/intellectualproperty",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:25:37.121126+00:00",
+      "final_url": "https://www.microsoft.com/en-us/legal/intellectualproperty",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 174317,
+      "truncated": false,
+      "body_sha256": "9e6fcc10c5aeba47d75f1f41a83e47d305f867bbc4e7fe9ad2e545f0cb88d4bb",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/legal/intellectualproperty",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/legal/intellectualproperty",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Intellectual Property & Open Innovation | Microsoft LegalYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/events",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:25:42.409311+00:00",
+      "final_url": "https://www.microsoft.com/en-us/events",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 350305,
+      "truncated": false,
+      "body_sha256": "ea6dffe617ab694612e2b036db251fa90b28ec1772bbc867f89b377b5268af74",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/events",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/events",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Events, Webinars, and ConferencesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/research/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:25:45.984962+00:00",
+      "final_url": "https://www.microsoft.com/en-us/research/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 225038,
+      "truncated": false,
+      "body_sha256": "18b8ccad01fb237bded29ebddd808382100cbcec27370999bfa78e6624fd5acd",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/research/",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/research/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Research \u2013 Emerging Technology, Computer, & Software ResearchYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/en-au/p/surface-book-3/8XBW9G3Z71F1",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en/customers/story/26765-brown-university-health-microsoft-365-copilot",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:25:49.142326+00:00",
+      "final_url": "https://www.microsoft.com/en-au/store/b/buy-surface-laptop",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 267145,
+      "truncated": false,
+      "body_sha256": "4ce40f26bae0a65e661c23f6901999c7af0a25d0bec47f4ca4bf52eedf04dcca",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/en-au/p/surface-book-3/8XBW9G3Z71F1",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-au/store/b/buy-surface-laptop",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Buy Surface Laptop \u2013 Compare Latest Models, Specs, Price | Microsoft StoreYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/software-download/windows11",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-us/windows/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:26:00.782320+00:00",
+      "final_url": "https://www.microsoft.com/en-us/software-download/windows11",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 162738,
+      "truncated": false,
+      "body_sha256": "258406b017e0a5ccd0d44b10047dc4a61a7cfb308d0dd35d7771bad4623ecf8f",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/software-download/windows11",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/software-download/windows11",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download Windows 11Your Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/corporate-responsibility/trusted-technology-group",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-us/accessibility",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:26:07.182281+00:00",
+      "final_url": "https://www.microsoft.com/en-us/corporate-responsibility/trusted-technology-group",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 170050,
+      "truncated": false,
+      "body_sha256": "a399e298d1185b4324a40e4e353e0153f68c06093721e6b42cf1a31a3b462b04",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/corporate-responsibility/trusted-technology-group",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/corporate-responsibility/trusted-technology-group",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Trusted Technology Group | MicrosoftYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/en-us/Licensing/product-licensing/azure",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/Licensing/product-licensing/azure",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:26:10.699056+00:00",
+      "final_url": "https://www.microsoft.com/en-us/Licensing/product-licensing/azure",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 149184,
+      "truncated": false,
+      "body_sha256": "fd7e8869b6d105aa8f03ab07de0f7909bab78ca64988bc5770b9a5804129f3fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Azure | Microsoft Licensing ResourcesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/Licensing/product-licensing/dynamics365",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:26:15.389271+00:00",
+      "final_url": "https://www.microsoft.com/en-us/Licensing/product-licensing/dynamics365",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 166970,
+      "truncated": false,
+      "body_sha256": "d6b4aea9f16a4b8ad987b8648851d66da81640f6287d662b9dca30217274f851",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/Licensing/product-licensing/dynamics365",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/Licensing/product-licensing/dynamics365",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Dynamics 365 | Microsoft Licensing ResourcesYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/surface",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:26:20.213668+00:00",
+      "final_url": "https://www.microsoft.com/en-us/surface",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 781319,
+      "truncated": false,
+      "body_sha256": "31ddd27976234da4713cb0de31f8834117089a26aa944aff626f38d0531f3439",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/surface",
+          "status": 301,
+          "location": "https://www.microsoft.com/en-us/surface",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Surface: Laptops, Tablets & Computers | Microsoft SurfaceYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/licensing/product-licensing/office",
+      "depth": 2,
+      "parent_url": "https://www.microsoft.com/en-us/licensing",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:26:25.947739+00:00",
+      "final_url": "https://www.microsoft.com/en-us/licensing/product-licensing/office",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 173910,
+      "truncated": false,
+      "body_sha256": "078ab59061b1e6e23097ca43ba86909c8fe8e5ecab1ef36f434f2c131f805801",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/licensing/product-licensing/office",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/licensing/product-licensing/office",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft Office | Microsoft Volume LicensingYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/microsoft-365/try",
+      "depth": 3,
+      "parent_url": "https://www.microsoft.com/en-us/surface/devices/surface-pro",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:26:30.575751+00:00",
+      "final_url": "https://www.microsoft.com/en-us/microsoft-365/try",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 228299,
+      "truncated": false,
+      "body_sha256": "6989f5a63ea29f66616883d48ee5152231224dbcd8384135db8c0b8c2fd3e638",
+      "redirect_chain": [
+        {
+          "url": "https://www.microsoft.com/microsoft-365/try",
+          "status": 302,
+          "location": "https://www.microsoft.com/en-us/microsoft-365/try",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Free Trial - Try a Microsoft 365 Subscription for a month - Microsoft StoreYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "depth": 4,
+      "parent_url": "https://www.microsoft.com/en-us/microsoft-365/try",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:26:32.857785+00:00",
+      "final_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 152339,
+      "truncated": false,
+      "body_sha256": "d82abd31f4a0c080d0bf8b1fc3195ac47481a61acda46ee4916dbc2655531ec7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Microsoft 365 - choose your localeYour Privacy Choices Opt-Out IconYour Privacy Choices Opt-Out Icon",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/cs-cz/microsoft-365/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:26:35.332775+00:00",
+      "final_url": "https://www.microsoft.com/cs-cz/microsoft-365/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/da-dk/microsoft-365/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "attempt": 47,
+      "timestamp": "2026-12-05T19:26:35.525085+00:00",
+      "final_url": "https://www.microsoft.com/da-dk/microsoft-365/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/de-de/microsoft-365/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "attempt": 48,
+      "timestamp": "2026-12-05T19:26:36.056778+00:00",
+      "final_url": "https://www.microsoft.com/de-de/microsoft-365/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/de-at/microsoft-365/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "attempt": 49,
+      "timestamp": "2026-12-05T19:26:36.593994+00:00",
+      "final_url": "https://www.microsoft.com/de-at/microsoft-365/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "11",
+      "domain": "microsoft.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.microsoft.com/de-ch/microsoft-365/",
+      "depth": 5,
+      "parent_url": "https://www.microsoft.com/en-US/microsoft-365/locale",
+      "attempt": 50,
+      "timestamp": "2026-12-05T19:26:37.102906+00:00",
+      "final_url": "https://www.microsoft.com/de-ch/microsoft-365/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 201253,
+      "truncated": false,
+      "body_sha256": "5965b2c5472aaca1cd66ea5b0d07a971b961fee72fc27eb1f6c760042084b21b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your request has been blocked. This could be\r\n                        due to several reasons.",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://microsoft.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:05.697345+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.microsoft.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://microsoft.com/robots.txt",
+          "status": 301,
+          "location": "https://www.microsoft.com/robots.txt"
+        }
+      ],
+      "body_sha256": "79a2a24e3e2c00deaba2fc1922b9113f5508e74133911eadea4ebb00b5de9768",
+      "body": "# Robots.txt file for www.microsoft.com v2.11\r\n\r\nUser-agent: *\r\nDisallow: /*?*ep_*\r\nDisallow: /*&ep_*\r\nDisallow: /store/XboxComMsCom3PAdsOptOutCookieSync.html\r\nDisallow: /store/XboxComMsComCartMuidSync.html\r\nDisallow: /*/store/locations/store-locations-sitemap.xml\r\nDisallow: /en-us/windows/si/matrix.html\r\nDisallow: /en-us/windows/si/matrix.html\r\nDisallow: /*/security/search-results.aspx?\r\nDisallow: /*/music/*/search/\r\nDisallow: /*/store/buynow?\r\nDisallow: /*/store/cart\r\nDisallow: /store/buy/cartcount\r\nDisallow: /*/search/\r\nDisallow: /*/music/*/Search/\r\nDisallow: /*/Search/\r\nDisallow: /*/newsearch/\r\nDisallow: *action=catalogsearch&\r\nDisallow: /*/store/d/groove-music-pass/cfq7ttc0k5dq/0001\r\nDisallow: /*/store/best-rated/*?*&*&*\r\nDisallow: /*/store/best-selling/*?*&*&*\r\nDisallow: /*/store/coming-soon/*?*&*&*\r\nDisallow: /*/store/deals/*?*&*&*\r\nDisallow: /*/store/game-demos/*?*&*&*\r\nDisallow: /*/store/game-previews/*?*&*&*\r\nDisallow: /*/store/most-played/*?*&*&*\r\nDisallow: /*/store/most-popular/*?*&*&*\r\nDisallow: /*/store/new/*?*&*&*\r\nDisallow: /*/store/new-and-rising/*?*&*&*\r\nDisallow: /*/store/top-free/*?*&*&*\r\nDisallow: /*/store/top-paid/*?*&*&*\r\nDisallow: /*/store/collections/helpmechoosepc?*&*&*\r\nDisallow: /*/store/collections/helpmechoosepc/?*&*&*\r\nDisallow: /*/store/movies-and-tv/*?*&*&*\r\nDisallow: /cascadeauth/microsoft-365/account/silentauth\r\nDisallow: /*/microsoft-365/site-search\r\nDisallow: /news/search\r\nDisallow: /video/search\r\nDisallow: */qa-folder\r\nAllow: /*/store/*/search/\r\nAllow: /*/store/*/layout/\r\nAllow: /*/store/music/groove-music-pass/*\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=2$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=3$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=4$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=5$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=6$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=7$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=8$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=2$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=3$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=4$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=5$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=6$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=7$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=8$\r\nDisallow: *action=accessorysearch&product=*&*\r\nAllow: *action=accessorysearch&product=*$\r\nDisallow: *action=accessorysearch&\r\nAllow: *action=accessorysearch&page=2$\r\nAllow: *action=accessorysearch&page=3$\r\nAllow: *action=accessorysearch&page=4$\r\nAllow: *action=accessorysearch&page=5$\r\nAllow: *action=accessorysearch&page=6$\r\nAllow: *action=accessorysearch&page=7$\r\nAllow: *action=accessorysearch&page=8$\r\nDisallow: *action=productcompareaction&\r\nDisallow: *action=productLinkAction&\r\nDisallow: *action=overlay&\r\nDisallow: *action=quickSearch&\r\nDisallow: *action=writeReview\r\nDisallow: *rep=hc\r\nDisallow: *fe=true\r\nDisallow: *?intc=\r\nDisallow: *&solved=\r\nDisallow: /music/*/wal/\r\nDisallow: */wal/\r\nDisallow: */layout/\r\nDisallow: */base-en/\r\nDisallow: *action=siteSearch\r\nDisallow: *action=productSupportSearch\r\nDisallow: *=imgmanager\r\nDisallow: */unsubscribe/\r\nDisallow: *ActivityUID=\r\nDisallow: /feeds/TechNet/fr-fr/screenshot/screenshot%20surface.jpg\r\nDisallow: /imaginecup/*\r\nDisallow: /*/download/confirmation.aspx?\r\nDisallow: /*HpOptOut=true$\r\nDisallow: /*TOCLinksForCrawlers*\r\nDisallow: /*mac/help.mspx?\r\nDisallow: /*mactopia/help.mspx?\r\nDisallow: */mediaapi/\r\nDisallow: /blacklisted*\r\nDisallow: /canada/Library/mnp/2/aspx/\r\nDisallow: /communities/bin.aspx?\r\nDisallow: /communities/blogs/PortalResults.mspx?\r\nDisallow: /communities/eventdetails.mspx?\r\nDisallow: /communities/rss.aspx*\r\nDisallow: /*/download/confirmation.aspx?\r\nDisallow: /*/download/registration-suggested.aspx?\r\nDisallow: /*/download/results.aspx?\r\nDisallow: /*/download/Browse.aspx?\r\nDisallow: /*/download/browse.aspx?\r\nDisallow: /*/download/info.aspx?\r\nDisallow: /*/download/thankyou.aspx\r\nDisallow: /*/download/thankyou.aspx?\r\nDisallow: /france/formation/centres/planning.asp?\r\nDisallow: /france/ie/default.asp?\r\nDisallow: /france/mnp_utility.mspx?\r\nDisallow: /genuine/\r\nDisallow: /Germany/kleinunternehmen/euga/detail.mspx?\r\nDisallow: /Germany/kleinunternehmen/euga/results.mspx?\r\nDisallow: /germany/library/images/mnp/\r\nDisallow: /germany/video/de/de/related*\r\nDisallow: /hpc/*/supported-applications.aspx?\r\nDisallow: /ie/ie40/\r\nDisallow: /info/customerror.htm*\r\nDisallow: /info/smart404.asp*\r\nDisallow: /intlkb/\r\nDisallow: /isapi/\r\nDisallow: /Japan/DirectX/default.asp?\r\nDisallow: /japan/directx/default.asp?\r\nDisallow: /japan/enable/textview.asp?\r\nDisallow: /japan/products/library/search.asp?\r\nDisallow: /japan/showcase/print/default.aspx?\r\nDisallow: /japan/terminology/query.asp?\r\nDisallow: /*mnp_utility.mspx?\r\nDisallow: /rus/licensing/Unilateral.aspx/*\r\nDisallow: /spain/empresas/\r\nDisallow: /spain/medianaempresa/\r\nDisallow: /windows/compatibility/windows-vista/\r\nDisallow: /windows/compatibility/windows-7/\r\nDisallow: /windows/compatibility/windows-7/*\r\nDisallow: /windows/404.aspx?*\r\nDisallow: /windows/campaign/meet-start.aspx\r\nDisallow: /windows/campaign/meet-apps.aspx\r\nDisallow: /windows/campaign/features-built-in-apps.aspx\r\nDisallow: /ru-ru/events/platforma/materials/default.aspx?speaker*\r\nDisallow: /de-de/corporate/rechtliche-hinweise/impressum_de.aspx\r\nDisallow: /en/microsoft-365\r\nDisallow: /en/microsoft-365/\r\nAllow: /en/microsoft-365/word\r\nAllow: /en/microsoft-365/outlook/web-email-login-for-outlook\r\nAllow: /en/microsoft-365/free-office-online-for-the-web\r\nAllow: /en/microsoft-365/planner/microsoft-planner\r\nAllow: /en/microsoft-365/yammer/yammer-overview\r\nAllow: /en/microsoft-365/publisher\r\nAllow: /en/microsoft-365/products-apps-services\r\nAllow: /en/microsoft-365/onenote/digital-note-taking-app\r\nAllow: /en/microsoft-365/powerpoint\r\nAllow: /en/microsoft-365/excel\r\nAllow: /en/microsoft-365/microsoft-office\r\nAllow: /en/microsoft-365/business/microsoft-365-administration\r\nAllow: /en/microsoft-365-copilot/microsoft-copilot-studio\r\nAllow: /en/microsoft-365/project/project-management-software\r\nAllow: /en/microsoft-365/project/microsoft-project-enterprise-plans-and-pricing\r\nAllow: /en/microsoft-365/onedrive/online-cloud-storage\r\nAllow: /en/microsoft-365/business\r\nAllow: /en/microsoft-365/clipchamp\r\nAllow: /en/microsoft-viva/engage\r\nDisallow: /en/microsoft-365/\r\nDisallow: /es/microsoft-365\r\nDisallow: /es/microsoft-365/\r\nDisallow: /fr/microsoft-365\r\nDisallow: /fr/microsoft-365/\r\nDisallow: /en/security\r\nDisallow: /en/security/\r\nDisallow: /es/security\r\nDisallow: /es/security/\r\nDisallow: /fr/security\r\nDisallow: /fr/security/\r\nDisallow: /en/microsoft-teams\r\nDisallow: /en/microsoft-teams/\r\nDisallow: /es/microsoft-teams\r\nDisallow: /es/microsoft-teams/\r\nDisallow: /fr/microsoft-teams\r\nDisallow: /fr/microsoft-teams/\r\nDisallow: /en/microsoft-viva\r\nDisallow: /en/microsoft-viva/\r\nDisallow: /es/microsoft-viva\r\nDisallow: /es/microsoft-viva/\r\nDisallow: /fr/microsoft-viva\r\nDisallow: /fr/microsoft-viva/\r\nDisallow: */isv/*?\r\nDisallow: /wp-admin/post.php \r\nAllow: /wp-admin/admin-ajax.php \r\nAllow: /wp-content/uploads/ \r\nDisallow: /blog/feed/ \r\nDisallow: /wp-login.php \r\nDisallow: /xmlrpc.php \r\nDisallow: /*?p= \r\nDisallow: /*?*p=* \r\nDisallow: /cdn-cgi/* \r\nDisallow: /page/*/?s= \r\nDisallow: /login/ \r\nDisallow: /*/embed/ \r\nDisallow: /cgi-bin/ \r\nAllow: /?display=wide \r\nDisallow: /readme.html \r\nDisallow: /*noItems= \r\nDisallow: /?s=* \r\nDisallow: /?sort-by=*\r\n\r\nSitemap: https://www.microsoft.com/store/sitemap-index.xml\r\nSitemap: https://www.microsoft.com/en-us/surface/surface.index.xml\r\nSitemap: https://www.microsoft.com/en-us/windows/windows-index.xml\r\nSitemap: https://www.microsoft.com/sitemaps/ai/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/dynamics-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/isv/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-copilot/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-fabric/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-teams/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/power-platform/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-viva/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/security/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/trust-center/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/windows-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/customers/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/education/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/industry/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/sustainability/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml\r\nSitemap: https://www.microsoft.com/windows/business/sitemap.xml"
+    },
+    {
+      "url": "https://www.microsoft.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:06.193219+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.microsoft.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "79a2a24e3e2c00deaba2fc1922b9113f5508e74133911eadea4ebb00b5de9768",
+      "body": "# Robots.txt file for www.microsoft.com v2.11\r\n\r\nUser-agent: *\r\nDisallow: /*?*ep_*\r\nDisallow: /*&ep_*\r\nDisallow: /store/XboxComMsCom3PAdsOptOutCookieSync.html\r\nDisallow: /store/XboxComMsComCartMuidSync.html\r\nDisallow: /*/store/locations/store-locations-sitemap.xml\r\nDisallow: /en-us/windows/si/matrix.html\r\nDisallow: /en-us/windows/si/matrix.html\r\nDisallow: /*/security/search-results.aspx?\r\nDisallow: /*/music/*/search/\r\nDisallow: /*/store/buynow?\r\nDisallow: /*/store/cart\r\nDisallow: /store/buy/cartcount\r\nDisallow: /*/search/\r\nDisallow: /*/music/*/Search/\r\nDisallow: /*/Search/\r\nDisallow: /*/newsearch/\r\nDisallow: *action=catalogsearch&\r\nDisallow: /*/store/d/groove-music-pass/cfq7ttc0k5dq/0001\r\nDisallow: /*/store/best-rated/*?*&*&*\r\nDisallow: /*/store/best-selling/*?*&*&*\r\nDisallow: /*/store/coming-soon/*?*&*&*\r\nDisallow: /*/store/deals/*?*&*&*\r\nDisallow: /*/store/game-demos/*?*&*&*\r\nDisallow: /*/store/game-previews/*?*&*&*\r\nDisallow: /*/store/most-played/*?*&*&*\r\nDisallow: /*/store/most-popular/*?*&*&*\r\nDisallow: /*/store/new/*?*&*&*\r\nDisallow: /*/store/new-and-rising/*?*&*&*\r\nDisallow: /*/store/top-free/*?*&*&*\r\nDisallow: /*/store/top-paid/*?*&*&*\r\nDisallow: /*/store/collections/helpmechoosepc?*&*&*\r\nDisallow: /*/store/collections/helpmechoosepc/?*&*&*\r\nDisallow: /*/store/movies-and-tv/*?*&*&*\r\nDisallow: /cascadeauth/microsoft-365/account/silentauth\r\nDisallow: /*/microsoft-365/site-search\r\nDisallow: /news/search\r\nDisallow: /video/search\r\nDisallow: */qa-folder\r\nAllow: /*/store/*/search/\r\nAllow: /*/store/*/layout/\r\nAllow: /*/store/music/groove-music-pass/*\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=2$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=3$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=4$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=5$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=6$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=7$\r\nAllow: *action=catalogsearch&catalog_mode=grid&page=8$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=2$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=3$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=4$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=5$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=6$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=7$\r\nAllow: *action=catalogsearch&catalog_mode=list&page=8$\r\nDisallow: *action=accessorysearch&product=*&*\r\nAllow: *action=accessorysearch&product=*$\r\nDisallow: *action=accessorysearch&\r\nAllow: *action=accessorysearch&page=2$\r\nAllow: *action=accessorysearch&page=3$\r\nAllow: *action=accessorysearch&page=4$\r\nAllow: *action=accessorysearch&page=5$\r\nAllow: *action=accessorysearch&page=6$\r\nAllow: *action=accessorysearch&page=7$\r\nAllow: *action=accessorysearch&page=8$\r\nDisallow: *action=productcompareaction&\r\nDisallow: *action=productLinkAction&\r\nDisallow: *action=overlay&\r\nDisallow: *action=quickSearch&\r\nDisallow: *action=writeReview\r\nDisallow: *rep=hc\r\nDisallow: *fe=true\r\nDisallow: *?intc=\r\nDisallow: *&solved=\r\nDisallow: /music/*/wal/\r\nDisallow: */wal/\r\nDisallow: */layout/\r\nDisallow: */base-en/\r\nDisallow: *action=siteSearch\r\nDisallow: *action=productSupportSearch\r\nDisallow: *=imgmanager\r\nDisallow: */unsubscribe/\r\nDisallow: *ActivityUID=\r\nDisallow: /feeds/TechNet/fr-fr/screenshot/screenshot%20surface.jpg\r\nDisallow: /imaginecup/*\r\nDisallow: /*/download/confirmation.aspx?\r\nDisallow: /*HpOptOut=true$\r\nDisallow: /*TOCLinksForCrawlers*\r\nDisallow: /*mac/help.mspx?\r\nDisallow: /*mactopia/help.mspx?\r\nDisallow: */mediaapi/\r\nDisallow: /blacklisted*\r\nDisallow: /canada/Library/mnp/2/aspx/\r\nDisallow: /communities/bin.aspx?\r\nDisallow: /communities/blogs/PortalResults.mspx?\r\nDisallow: /communities/eventdetails.mspx?\r\nDisallow: /communities/rss.aspx*\r\nDisallow: /*/download/confirmation.aspx?\r\nDisallow: /*/download/registration-suggested.aspx?\r\nDisallow: /*/download/results.aspx?\r\nDisallow: /*/download/Browse.aspx?\r\nDisallow: /*/download/browse.aspx?\r\nDisallow: /*/download/info.aspx?\r\nDisallow: /*/download/thankyou.aspx\r\nDisallow: /*/download/thankyou.aspx?\r\nDisallow: /france/formation/centres/planning.asp?\r\nDisallow: /france/ie/default.asp?\r\nDisallow: /france/mnp_utility.mspx?\r\nDisallow: /genuine/\r\nDisallow: /Germany/kleinunternehmen/euga/detail.mspx?\r\nDisallow: /Germany/kleinunternehmen/euga/results.mspx?\r\nDisallow: /germany/library/images/mnp/\r\nDisallow: /germany/video/de/de/related*\r\nDisallow: /hpc/*/supported-applications.aspx?\r\nDisallow: /ie/ie40/\r\nDisallow: /info/customerror.htm*\r\nDisallow: /info/smart404.asp*\r\nDisallow: /intlkb/\r\nDisallow: /isapi/\r\nDisallow: /Japan/DirectX/default.asp?\r\nDisallow: /japan/directx/default.asp?\r\nDisallow: /japan/enable/textview.asp?\r\nDisallow: /japan/products/library/search.asp?\r\nDisallow: /japan/showcase/print/default.aspx?\r\nDisallow: /japan/terminology/query.asp?\r\nDisallow: /*mnp_utility.mspx?\r\nDisallow: /rus/licensing/Unilateral.aspx/*\r\nDisallow: /spain/empresas/\r\nDisallow: /spain/medianaempresa/\r\nDisallow: /windows/compatibility/windows-vista/\r\nDisallow: /windows/compatibility/windows-7/\r\nDisallow: /windows/compatibility/windows-7/*\r\nDisallow: /windows/404.aspx?*\r\nDisallow: /windows/campaign/meet-start.aspx\r\nDisallow: /windows/campaign/meet-apps.aspx\r\nDisallow: /windows/campaign/features-built-in-apps.aspx\r\nDisallow: /ru-ru/events/platforma/materials/default.aspx?speaker*\r\nDisallow: /de-de/corporate/rechtliche-hinweise/impressum_de.aspx\r\nDisallow: /en/microsoft-365\r\nDisallow: /en/microsoft-365/\r\nAllow: /en/microsoft-365/word\r\nAllow: /en/microsoft-365/outlook/web-email-login-for-outlook\r\nAllow: /en/microsoft-365/free-office-online-for-the-web\r\nAllow: /en/microsoft-365/planner/microsoft-planner\r\nAllow: /en/microsoft-365/yammer/yammer-overview\r\nAllow: /en/microsoft-365/publisher\r\nAllow: /en/microsoft-365/products-apps-services\r\nAllow: /en/microsoft-365/onenote/digital-note-taking-app\r\nAllow: /en/microsoft-365/powerpoint\r\nAllow: /en/microsoft-365/excel\r\nAllow: /en/microsoft-365/microsoft-office\r\nAllow: /en/microsoft-365/business/microsoft-365-administration\r\nAllow: /en/microsoft-365-copilot/microsoft-copilot-studio\r\nAllow: /en/microsoft-365/project/project-management-software\r\nAllow: /en/microsoft-365/project/microsoft-project-enterprise-plans-and-pricing\r\nAllow: /en/microsoft-365/onedrive/online-cloud-storage\r\nAllow: /en/microsoft-365/business\r\nAllow: /en/microsoft-365/clipchamp\r\nAllow: /en/microsoft-viva/engage\r\nDisallow: /en/microsoft-365/\r\nDisallow: /es/microsoft-365\r\nDisallow: /es/microsoft-365/\r\nDisallow: /fr/microsoft-365\r\nDisallow: /fr/microsoft-365/\r\nDisallow: /en/security\r\nDisallow: /en/security/\r\nDisallow: /es/security\r\nDisallow: /es/security/\r\nDisallow: /fr/security\r\nDisallow: /fr/security/\r\nDisallow: /en/microsoft-teams\r\nDisallow: /en/microsoft-teams/\r\nDisallow: /es/microsoft-teams\r\nDisallow: /es/microsoft-teams/\r\nDisallow: /fr/microsoft-teams\r\nDisallow: /fr/microsoft-teams/\r\nDisallow: /en/microsoft-viva\r\nDisallow: /en/microsoft-viva/\r\nDisallow: /es/microsoft-viva\r\nDisallow: /es/microsoft-viva/\r\nDisallow: /fr/microsoft-viva\r\nDisallow: /fr/microsoft-viva/\r\nDisallow: */isv/*?\r\nDisallow: /wp-admin/post.php \r\nAllow: /wp-admin/admin-ajax.php \r\nAllow: /wp-content/uploads/ \r\nDisallow: /blog/feed/ \r\nDisallow: /wp-login.php \r\nDisallow: /xmlrpc.php \r\nDisallow: /*?p= \r\nDisallow: /*?*p=* \r\nDisallow: /cdn-cgi/* \r\nDisallow: /page/*/?s= \r\nDisallow: /login/ \r\nDisallow: /*/embed/ \r\nDisallow: /cgi-bin/ \r\nAllow: /?display=wide \r\nDisallow: /readme.html \r\nDisallow: /*noItems= \r\nDisallow: /?s=* \r\nDisallow: /?sort-by=*\r\n\r\nSitemap: https://www.microsoft.com/store/sitemap-index.xml\r\nSitemap: https://www.microsoft.com/en-us/surface/surface.index.xml\r\nSitemap: https://www.microsoft.com/en-us/windows/windows-index.xml\r\nSitemap: https://www.microsoft.com/sitemaps/ai/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/dynamics-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/isv/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-copilot/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-fabric/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-teams/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/power-platform/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-viva/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/security/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/trust-center/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/windows-365/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/customers/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/education/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/industry/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/microsoft-cloud/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/sitemaps/sustainability/sitemapindex.xml\r\nSitemap: https://www.microsoft.com/en-us/microsoft-365-life-hacks/sitemap.xml\r\nSitemap: https://www.microsoft.com/windows/business/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "www.microsoft.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 212.54
+}

@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "9637",
+    "domain": "uc.pt",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "9637",
+      "domain": "uc.pt",
+      "stratum": "1001-10000",
+      "requested_url": "https://uc.pt/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:26:30.648570+00:00",
+      "final_url": "https://www.uc.pt/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2182,
+      "truncated": false,
+      "body_sha256": "b28b218a492203023eb5dcf6f126b34c2026f6e608bfee4351207123c6e753d2",
+      "redirect_chain": [
+        {
+          "url": "https://uc.pt/",
+          "status": 301,
+          "location": "https://www.uc.pt/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://uc.pt/robots.txt",
+      "timestamp": "2026-12-05T19:26:29.462903+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.uc.pt/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://uc.pt/robots.txt",
+          "status": 301,
+          "location": "https://www.uc.pt/robots.txt"
+        }
+      ],
+      "body_sha256": "9098e77995a0355d083afc6580c2b2151049629036ea7a2cd04dbc9307c6cd4f",
+      "body": "User-agent: *\nDisallow: /portaluclab/portal/?\nDisallow: /portaluclab/estruturas/*?\nDisallow: /*?q=\nDisallow: /*&q=\n# Crawl traps, added 2026-11-19 (~/hosts/frontends/seo-crawl-and-noise-phase2-2026-11-19.md on the agent VM).\n# cncg: a course is /cncg/<course>/ or /cncg/<programme>/<course>/. Deeper paths are facet combinations that\n# ProcessWire answers 200 with a canonical to the course; catalog facets have a canonical to /cncg/catalog/.\nDisallow: /cncg/*/*/*/\nDisallow: /en/cncg/*/*/*/\nDisallow: /es/cncg/*/*/*/\nDisallow: /cncg/catalog/*/\nDisallow: /en/cncg/catalog/*/\nDisallow: /es/cncg/catalog/*/\nDisallow: /*cncg-demo-course-\n# cncg filter parameters (catalog filters and the same parameters on course pages; canonical drops them).\n# Catalog pagination (?page=N) stays allowed: it is how crawlers reach the course pages.\nDisallow: /*cncg/*?catalog=\nDisallow: /*cncg/*scientific_areas=\nDisallow: /*cncg/*modes=\nDisallow: /*cncg/*programs=\nDisallow: /*cncg/*financings=\nDisallow: /*cncg/*status=\n# ceis20 list sections: an item is /ceis20/<section>/<item>/. Deeper paths are year/tag filters chained by relative\n# links, all with a canonical to /ceis20/<section>/.\nDisallow: /ceis20/noticias/*/*/\nDisallow: /ceis20/agenda/*/*/\nDisallow: /ceis20/conferencias/*/*/\nDisallow: /ceis20/outros-eventos-cientificos/*/*/\nDisallow: /ceis20/oficinas/*/*/\nDisallow: /ceis20/seminarios/*/*/\nDisallow: /ceis20/exposicao-investigacao-artisticas/*/*/\n"
+    },
+    {
+      "url": "https://www.uc.pt/robots.txt",
+      "timestamp": "2026-12-05T19:26:30.648477+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.uc.pt/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9098e77995a0355d083afc6580c2b2151049629036ea7a2cd04dbc9307c6cd4f",
+      "body": "User-agent: *\nDisallow: /portaluclab/portal/?\nDisallow: /portaluclab/estruturas/*?\nDisallow: /*?q=\nDisallow: /*&q=\n# Crawl traps, added 2026-11-19 (~/hosts/frontends/seo-crawl-and-noise-phase2-2026-11-19.md on the agent VM).\n# cncg: a course is /cncg/<course>/ or /cncg/<programme>/<course>/. Deeper paths are facet combinations that\n# ProcessWire answers 200 with a canonical to the course; catalog facets have a canonical to /cncg/catalog/.\nDisallow: /cncg/*/*/*/\nDisallow: /en/cncg/*/*/*/\nDisallow: /es/cncg/*/*/*/\nDisallow: /cncg/catalog/*/\nDisallow: /en/cncg/catalog/*/\nDisallow: /es/cncg/catalog/*/\nDisallow: /*cncg-demo-course-\n# cncg filter parameters (catalog filters and the same parameters on course pages; canonical drops them).\n# Catalog pagination (?page=N) stays allowed: it is how crawlers reach the course pages.\nDisallow: /*cncg/*?catalog=\nDisallow: /*cncg/*scientific_areas=\nDisallow: /*cncg/*modes=\nDisallow: /*cncg/*programs=\nDisallow: /*cncg/*financings=\nDisallow: /*cncg/*status=\n# ceis20 list sections: an item is /ceis20/<section>/<item>/. Deeper paths are year/tag filters chained by relative\n# links, all with a canonical to /ceis20/<section>/.\nDisallow: /ceis20/noticias/*/*/\nDisallow: /ceis20/agenda/*/*/\nDisallow: /ceis20/conferencias/*/*/\nDisallow: /ceis20/outros-eventos-cientificos/*/*/\nDisallow: /ceis20/oficinas/*/*/\nDisallow: /ceis20/seminarios/*/*/\nDisallow: /ceis20/exposicao-investigacao-artisticas/*/*/\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.uc.pt",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.84
+}

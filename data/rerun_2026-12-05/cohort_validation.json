@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "sampled_domains": 150,
+  "retained_domains": 47,
+  "excluded_domains": 103,
+  "eligible_page_rows": 1805,
+  "minimum_pages_per_retained_site": 12,
+  "checks": [
+    "all sample members have raw results",
+    "threshold after review and homepage requirement",
+    "distinct final URLs and one homepage per retained site",
+    "raw header and timestamp correspondence",
+    "CSV and JSON equality",
+    "summary denominators and header counts",
+    "raw input manifest and archived source hashes"
+  ]
+}

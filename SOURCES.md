@@ -33,3 +33,9 @@ This is the methodological reference from the proposal. The new dataset contains
 ## Primary measurement evidence
 
 `data/run/DOMAIN.json` is the primary evidence for each sampled site. It records response headers, URLs, UTC timestamps, status codes, redirect chains, body hashes, robots evidence, exclusions, and collection limits. `data/exports/visits.csv` is an attempt/redirect/robots audit, not a guarantee that every listed attempt received a network response. `data/exports/sites.csv` lists all sampled domains including unsuccessful ones. `WEBSITES.md` is the readable inventory. `data/pilot_robots_redirect/` contains an earlier diagnostic run, excluded from final exports.
+
+## December 5 rerun
+
+The December 5, 2026 collection reuses the original 150-domain sample from **Tranco PY2NJ**. Ranks remain those of the archived November sampling frame; they are not presented as December rankings. The new primary response evidence is in `data/rerun_2026-12-05/raw/`, with exact collection times and code snapshots in its metadata and `source/` directory. No November response observations are copied into the new exports.
+
+The main data for the user's updated minimum-coverage rule is `data/rerun_2026-12-05/exports_min8/`: only domains with an eligible homepage and at least eight eligible pages total are retained. `selection.csv` and `all_exports/` alongside that directory record the full original sample and exclusions.

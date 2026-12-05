@@ -1,0 +1,1839 @@
+{
+  "site": {
+    "rank": "12",
+    "domain": "apple.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://apple.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:06.128070+00:00",
+      "final_url": "https://www.apple.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 253406,
+      "truncated": false,
+      "body_sha256": "a1807e775cf9b5ba65320bca239ec8d60d23510c20493413c499b3234aded7fc",
+      "redirect_chain": [
+        {
+          "url": "https://apple.com/",
+          "status": 301,
+          "location": "https://www.apple.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/us/shop/goto/store",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:23:07.739897+00:00",
+      "final_url": "https://www.apple.com/store",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 926635,
+      "truncated": false,
+      "body_sha256": "4da87aa84d6241a704c3cb2dfb8be11b9bc0c69b803a5b2b93fcbb5b511d8948",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/us/shop/goto/store",
+          "status": 303,
+          "location": "https://www.apple.com/us/shop/go/store",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.apple.com/us/shop/go/store",
+          "status": 301,
+          "location": "/store",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Store Online - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/store",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:23:08.248093+00:00",
+      "final_url": "https://www.apple.com/store",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 926635,
+      "truncated": false,
+      "body_sha256": "4da87aa84d6241a704c3cb2dfb8be11b9bc0c69b803a5b2b93fcbb5b511d8948",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Store Online - Apple",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/mac/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:23:08.762329+00:00",
+      "final_url": "https://www.apple.com/mac/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 859946,
+      "truncated": false,
+      "body_sha256": "c540feef83685e4e7c898eeff5fb998b31b51465406ce81a273b0075801c6e52",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mac - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/services/",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:23:09.295074+00:00",
+      "final_url": "https://www.apple.com/services/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 172897,
+      "truncated": false,
+      "body_sha256": "c671d8238fbb675ab25f953441c858b14f84b669604db3690c19e3866dc398b4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Entertainment - Services - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/ipad/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:23:09.768329+00:00",
+      "final_url": "https://www.apple.com/ipad/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 664122,
+      "truncated": false,
+      "body_sha256": "324f6e85e4e6fdb620ad6afbff511eba5e13814bdee3eb5c64738af9051c4187",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iPad - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/shop/accessories/all",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:23:10.317243+00:00",
+      "final_url": "https://www.apple.com/shop/accessories/all",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1130876,
+      "truncated": false,
+      "body_sha256": "c4752f5be064752407e4fd5958cb382262d5ef73e593cef64dc81a3241765b18",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Accessories for Apple Watch, iPhone, iPad, Mac and Vision Pro - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/iphone/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:23:10.934179+00:00",
+      "final_url": "https://www.apple.com/iphone/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 421106,
+      "truncated": false,
+      "body_sha256": "12807f5f603242c62ff34a12c868bd3d21f84644940c20702e02117dac1d817b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iPhone - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/support/",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:23:11.373171+00:00",
+      "final_url": "https://www.apple.com/support/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/support/",
+          "status": 301,
+          "location": "https://support.apple.com",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/watch/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:23:11.848222+00:00",
+      "final_url": "https://www.apple.com/watch/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 631367,
+      "truncated": false,
+      "body_sha256": "daec8d3efa5d95c995f79472bcc4e96a5e318d400280107223029463e1a502d4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Watch - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/search",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:23:12.977960+00:00",
+      "final_url": "https://www.apple.com/us/search",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; report-uri 'https://www.apple.com/shop/mdp/api/csp-error'; report-to aos-csp-error"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 164350,
+      "truncated": false,
+      "body_sha256": "07d4edcdeaab17e44ae4ffe012687fa31ce0d56b9f06f4bd64d5530441dcf195",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/search",
+          "status": 303,
+          "location": "https://www.apple.com/us/search",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'none'; report-uri 'https://www.apple.com/shop/mdp/api/csp-error'; report-to aos-csp-error"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Store Search Results - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/apple-vision-pro/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:23:13.424944+00:00",
+      "final_url": "https://www.apple.com/apple-vision-pro/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 353378,
+      "truncated": false,
+      "body_sha256": "f07433b21e2b8d2b5087096684e321cd744984f5300400945718408af9d4da4c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Vision Pro - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airpods",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:23:14.196067+00:00",
+      "final_url": "https://www.apple.com/airpods/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 236451,
+      "truncated": false,
+      "body_sha256": "6a0f8f106c13dfedba90fcc2ac9ff3261294099d05932583ce2dce17112c1b80",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/airpods",
+          "status": 301,
+          "location": "https://www.apple.com/airpods/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirPods - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airpods-5/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/airpods/",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:23:15.018535+00:00",
+      "final_url": "https://www.apple.com/airpods-5/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 368172,
+      "truncated": false,
+      "body_sha256": "769196ba19485f4f441a43b06a187e1ecccefcc32abbbd3265ab6c11194f525e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirPods 5 - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/105/media/us/airpods-5/2026/1bae77a6-82ef-46c2-875f-571e880dbfe2/films/product/airpods-5-product-tpl-us-2026_16x9.m3u8",
+      "depth": 4,
+      "parent_url": "https://www.apple.com/airpods-5/",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:23:15.266272+00:00",
+      "final_url": "https://www.apple.com/105/media/us/airpods-5/2026/1bae77a6-82ef-46c2-875f-571e880dbfe2/films/product/airpods-5-product-tpl-us-2026_16x9.m3u8",
+      "status": 200,
+      "content_type": "application/x-mpegurl",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 5735,
+      "truncated": false,
+      "body_sha256": "c0ee76490a13d95ac8b48c34eb337ebd7d24382978e3c7b60c91e38c35e7b05c",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airpods-max/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/airpods/",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:23:16.007925+00:00",
+      "final_url": "https://www.apple.com/airpods-max/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 404393,
+      "truncated": false,
+      "body_sha256": "0915224f1dc80da3b28ae7a21c86c97059127f9b841cdf8ecb17548bc7492c90",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirPods Max 2 - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/ios/feature-availability/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/airpods/",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:23:16.274282+00:00",
+      "final_url": "https://www.apple.com/ios/feature-availability/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 525998,
+      "truncated": false,
+      "body_sha256": "e194ee5d9a12e60e3f3dba611eafbc3838b3b1e5a46b6ecbf80dffeb128217a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iOS and iPadOS 27 - Feature Availability - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airpods-pro/feature-availability/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/airpods/",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:23:16.833279+00:00",
+      "final_url": "https://www.apple.com/airpods-pro/feature-availability/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 144602,
+      "truncated": false,
+      "body_sha256": "35e82508747fc51479277f462f43395c222838c1ba9e103523e325ead3d5d4b5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirPods Pro 3 - Hearing Health Feature Availability - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/promo/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/airpods/",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:23:17.288573+00:00",
+      "final_url": "https://www.apple.com/promo/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 125139,
+      "truncated": false,
+      "body_sha256": "30efada12b33785199be5eddfa5f34a8ca8558bfb1b938a3ed38b86de656c3ce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Offers - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/home/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:23:18.280552+00:00",
+      "final_url": "https://www.apple.com/home/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 255316,
+      "truncated": false,
+      "body_sha256": "490626d16ace50e638b30816419a7c1de50456316e1f6e1dde9b8c1201807dcd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/red",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:23:18.905498+00:00",
+      "final_url": "https://www.apple.com/red/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 217107,
+      "truncated": false,
+      "body_sha256": "400dcfc0dc56b12318623016e496fe686713aa133db024d7c01706933f575d30",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/red",
+          "status": 301,
+          "location": "https://www.apple.com/red/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "(RED) - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/v/red/a/watchfaces/exactograph.watchface",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/red/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:23:19.404489+00:00",
+      "final_url": "https://www.apple.com/v/red/a/watchfaces/exactograph.watchface",
+      "status": 200,
+      "content_type": "application/vnd.apple.watchface",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 614914,
+      "truncated": false,
+      "body_sha256": "c8efeb4013abb03004ef28061b181542c54e7b3e4c2f047005443bd1326b1eda",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/entertainment/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:23:20.400397+00:00",
+      "final_url": "https://www.apple.com/services/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 172897,
+      "truncated": false,
+      "body_sha256": "c671d8238fbb675ab25f953441c858b14f84b669604db3690c19e3866dc398b4",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/entertainment/",
+          "status": 301,
+          "location": "https://www.apple.com/services/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Entertainment - Services - Apple",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/business/small-business",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:23:21.381073+00:00",
+      "final_url": "https://www.apple.com/business/small-business/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 192487,
+      "truncated": false,
+      "body_sha256": "3524cf6184e61cc3f52c203be688cb6c696c81c7276690c9295208c1a4d6f598",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/business/small-business",
+          "status": 301,
+          "location": "https://www.apple.com/business/small-business/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business - Small Business - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/us-smb/store",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/business/small-business/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:23:22.084249+00:00",
+      "final_url": "https://www.apple.com/us-smb/store",
+      "status": 303,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; report-uri 'https://www.apple.com/shop/mdp/api/csp-error'; report-to aos-csp-error"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/us-smb/store",
+          "status": 303,
+          "location": "https://secure.store.apple.com/us-smb/shop/signIn/smb?ssi=4AAABokepOfcBINHPYgO-tZ6LdmHKRsI2T66pStHDpn2mgtW9s_oPAvNZAAAAR2h0dHBzOi8vd3d3LmFwcGxlLmNvbS91cy1zbWIvc3RvcmU_c2lnbmluPXRydWV8aHR0cHM6Ly93d3cuYXBwbGUuY29tL3x8AAIBo5LWiP2WZlbe7OVLG5YMs1YSpMWzkHAhowAyd1tvLNYsFjfNO38gl8PGpH3HHsuT",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'none'; report-uri 'https://www.apple.com/shop/mdp/api/csp-error'; report-to aos-csp-error"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/batteries/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/business/small-business/",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:23:22.558955+00:00",
+      "final_url": "https://www.apple.com/batteries/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 126314,
+      "truncated": false,
+      "body_sha256": "0700e978299826e41308bd606d91eb8b3904aa174687c8acf82b1378d39608a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Batteries - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/ipad-11/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:23:22.965561+00:00",
+      "final_url": "https://www.apple.com/ipad-11/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 316238,
+      "truncated": false,
+      "body_sha256": "d3f4b84422b27ac7a886c8753595effc6effd19338614a60486573aa7e4d708e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iPad 11-inch (A16) - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/retail",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:23:23.892424+00:00",
+      "final_url": "https://www.apple.com/retail/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.apple.com *.apple.com.cn *.apple-mapkit.com *.cdn-apple.com *.akamaized.net;  script-src 'self' 'unsafe-eval' 'unsafe-inline' *.apple.com *.apple.com.cn *.apple-mapkit.com;  style-src 'self' 'unsafe-inline' blob: *.apple.com *.apple.com.cn;  img-src 'self' blob: data: *.apple.com *.apple.com.cn *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com;  font-src 'self';  object-src 'none';  worker-src 'self' blob: *.apple.com *.apple.com.cn;  base-uri 'self';  form-action 'self';  frame-ancestors 'none';",
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 269109,
+      "truncated": false,
+      "body_sha256": "ad78de4e1e500d992cb1dd0df95153d5ade517aacb5a2b9df9df2f3b8e57d048",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/retail",
+          "status": 308,
+          "location": "/retail/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Store - Find a Store - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/apple-watch-series-12/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:23:24.507969+00:00",
+      "final_url": "https://www.apple.com/apple-watch-series-12/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 720791,
+      "truncated": false,
+      "body_sha256": "901783d58c396f7949731a3a3d2ad53223c1e403db60d544ac20ec5074ced419",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Watch Series 12 - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/us-edu/shop/browse/open/salespolicies/edu",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:23:25.032874+00:00",
+      "final_url": "https://www.apple.com/us-edu/shop/browse/open/salespolicies/edu",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 171865,
+      "truncated": false,
+      "body_sha256": "4cfa0a7f88ddf30353fd240a221c141e69118e020dfc7eed4cd339a4802d902a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sales and Refunds - Education - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/legal/sales-support/iphoneupgrade_us",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/us-edu/shop/browse/open/salespolicies/edu",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:23:26.151718+00:00",
+      "final_url": "https://www.apple.com/legal/sales-support/iphoneupgrade_us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 114184,
+      "truncated": false,
+      "body_sha256": "3cacefdf9bf566b1b84108fb97be476402d47f971fe4080de275020638ac473a",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/legal/sales-support/iphoneupgrade_us",
+          "status": 301,
+          "location": "https://www.apple.com/legal/sales-support/iphoneupgrade_us/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iPhone Upgrade Program Terms and Conditions",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/privacy/government-information-requests/",
+      "depth": 4,
+      "parent_url": "https://www.apple.com/legal/sales-support/iphoneupgrade_us/",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:23:26.596361+00:00",
+      "final_url": "https://www.apple.com/privacy/government-information-requests/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 117209,
+      "truncated": false,
+      "body_sha256": "88631344319aa8b026442a05bd71924ae85c97c6cd14d7930cb142bd993c1bf8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy - Government Information Requests - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/macbook-neo/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:23:27.189521+00:00",
+      "final_url": "https://www.apple.com/macbook-neo/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 592088,
+      "truncated": false,
+      "body_sha256": "3060a58fd5192728eb3c93e39fca11373420f7c5689662bbc2f9b85a04b45892",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "MacBook Neo - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/tv/",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:23:28.055308+00:00",
+      "final_url": "https://www.apple.com/home/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 255316,
+      "truncated": false,
+      "body_sha256": "490626d16ace50e638b30816419a7c1de50456316e1f6e1dde9b8c1201807dcd",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/tv/",
+          "status": 301,
+          "location": "https://www.apple.com/home/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - Apple",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/ipad-air/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:23:28.664828+00:00",
+      "final_url": "https://www.apple.com/ipad-air/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 508652,
+      "truncated": false,
+      "body_sha256": "7f29cab62a7111c42d1a941cc7e463e863b3dec61a0e85aeb8428ab1759ab271",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "iPad Air - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/apple-tv-plus/",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:23:29.690380+00:00",
+      "final_url": "https://www.apple.com/apple-tv/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 185566,
+      "truncated": false,
+      "body_sha256": "adf479357da4a98cfe49a93a231fda93f2cd5d6f6c00bcd4798d6b87a7c0d525",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/apple-tv-plus/",
+          "status": 301,
+          "location": "https://www.apple.com/apple-tv/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\n\t\tApple TV - Apple\n\t\t\n\t",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airplay/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/apple-tv/",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:23:29.971785+00:00",
+      "final_url": "https://www.apple.com/airplay/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 180698,
+      "truncated": false,
+      "body_sha256": "625c2b363b8add49eb5cf4a598c6d893e437d0d376a0aff21a577d1f319c4bee",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirPlay - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/home-app/accessories/",
+      "depth": 4,
+      "parent_url": "https://www.apple.com/airplay/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:23:30.988150+00:00",
+      "final_url": "https://www.apple.com/home/accessories/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 449956,
+      "truncated": false,
+      "body_sha256": "c6aad5d5fedf4bdd0afb052cd981dd8616a6b768a75cb4d11d095312c9b3dabd",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/home-app/accessories/",
+          "status": 301,
+          "location": "https://www.apple.com/home/accessories/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home Accessories - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/contact/feedback/",
+      "depth": 5,
+      "parent_url": "https://www.apple.com/home/accessories/",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:23:31.507443+00:00",
+      "final_url": "https://www.apple.com/contact/feedback/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 125913,
+      "truncated": false,
+      "body_sha256": "f6eb754323dfdbd991c1abcb4fcca437170b16dbc8a6bccb5b0d429913903c6a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Feedback - Apple.com Website - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/homepod/",
+      "depth": 4,
+      "parent_url": "https://www.apple.com/airplay/",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:23:31.963607+00:00",
+      "final_url": "https://www.apple.com/homepod/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 119563,
+      "truncated": false,
+      "body_sha256": "434c9b0a0e2deedf5f05315dbb31678b67911616e2aeb836bfc20de78ab239b5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "HomePod - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/family-sharing/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/apple-tv/",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:23:32.821554+00:00",
+      "final_url": "https://www.apple.com/family-sharing/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 202435,
+      "truncated": false,
+      "body_sha256": "da6f15eb4b74c71bd6f74bcf80d7d2d87a1bdaca814a5f5bd6540ce44708a515",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Family Sharing - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/apple-card/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:23:32.990619+00:00",
+      "final_url": "https://www.apple.com/apple-card/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 209078,
+      "truncated": false,
+      "body_sha256": "e026479c62d8b095f6eeec1efb51fb435bbc499eb621a5bfc37f67a5a532accd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple Card - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/healthcare/apple-watch/",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:23:34.165307+00:00",
+      "final_url": "https://www.apple.com/healthcare/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 210877,
+      "truncated": false,
+      "body_sha256": "7b86c1c11ea91a33c8f207aad613bb068bbc82d076833249456c80a2aad8c759",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/healthcare/apple-watch/",
+          "status": 301,
+          "location": "https://www.apple.com/healthcare/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Healthcare - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/HRAccuracy/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:23:34.998666+00:00",
+      "final_url": "https://www.apple.com/health/pdf/Heart_Rate_Accuracy_Study_2026.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "265447046d24436478bba0f369ebc44c4b511369f7bdd2349cc0a904deffb3f5",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/HRAccuracy/",
+          "status": 301,
+          "location": "https://www.apple.com/health/pdf/Heart_Rate_Accuracy_Study_2026.pdf",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/r/store/government",
+      "depth": 2,
+      "parent_url": "https://www.apple.com/store",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:23:36.016113+00:00",
+      "final_url": "https://www.apple.com/government/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 282127,
+      "truncated": false,
+      "body_sha256": "cf86698eb5ae85b1137e47549ef0a930f0b1c63aeb706a630c5fbc10c8040f67",
+      "redirect_chain": [
+        {
+          "url": "https://www.apple.com/r/store/government",
+          "status": 301,
+          "location": "https://www.apple.com/government/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Government - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/government/resources/",
+      "depth": 3,
+      "parent_url": "https://www.apple.com/government/",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:23:36.692111+00:00",
+      "final_url": "https://www.apple.com/government/resources/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 163191,
+      "truncated": false,
+      "body_sha256": "f965c050b35b3b566b42e37fbdd0e2df0444522905a81ee9f148340ee8a6db74",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Government - Resources - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/us_epp_55499/shop/browse/home/veterans_military",
+      "depth": 4,
+      "parent_url": "https://www.apple.com/government/resources/",
+      "attempt": 47,
+      "timestamp": "2026-12-05T19:23:37.342228+00:00",
+      "final_url": "https://www.apple.com/us_epp_55499/shop/browse/home/veterans_military",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; report-uri 'https://www.apple.com/shop/mdp/api/csp-error'; report-to aos-csp-error"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 150485,
+      "truncated": false,
+      "body_sha256": "86e6ace6deed24fad553b6e60980d59610734494a72d287af9242597c2627d4a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Government Purchase Program - Shopping Agreement - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "12",
+      "domain": "apple.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.apple.com/airtag/",
+      "depth": 1,
+      "parent_url": "https://www.apple.com/",
+      "attempt": 48,
+      "timestamp": "2026-12-05T19:23:37.697549+00:00",
+      "final_url": "https://www.apple.com/airtag/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: data: *.akamaized.net *.apple.com *.apple-mapkit.com *.cdn-apple.com *.organicfruitapps.com; child-src blob: mailto: embed.music.apple.com embed.podcasts.apple.com https://recyclingprogram.apple.com https://smb.apple.com https://nova.apple.com swdlp.apple.com www.apple.com www.instagram.com platform.twitter.com www.youtube-nocookie.com; img-src 'unsafe-inline' blob: data: *.apple.com *.apple-mapkit.com *.cdn-apple.com *.mzstatic.com; script-src 'unsafe-inline' 'unsafe-eval' blob: *.apple.com *.apple-mapkit.com www.instagram.com platform.twitter.com; style-src 'unsafe-inline' *.apple.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 159642,
+      "truncated": false,
+      "body_sha256": "ece988763e442779d8a57968c3332b22407758c53e95edb0ba2ea473ce0df5d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AirTag - Apple",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://apple.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:05.649845+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.apple.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://apple.com/robots.txt",
+          "status": 301,
+          "location": "https://www.apple.com/robots.txt"
+        }
+      ],
+      "body_sha256": "047fd2eeec0d1d247d0f5983cf4602fe6250a63f115ee9ff8c04adaa9a40a54a",
+      "body": "# robots.txt for https://www.apple.com/\n\nUser-agent: *\nDisallow: /*shop/browse/overlay/*\nDisallow: /*shop/iphone/payments/overlay/*\nDisallow: /cn/*/aow/*\nDisallow: /tmall*\nAllow: /ac/globalnav/2.0/*/images/ac-globalnav/globalnav/search/*\n\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nAllow: /*shop/browse/overlay/*\nAllow: /*shop/iphone/payments/overlay/*\n\nUser-agent: Baiduspider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-edu/*\nAllow: /cn-k12/*\n\nUser-agent: HaoSouSpider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-edu/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou web spider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou inst spider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou spider2\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\n#DaumWebMasterTool:6ff40e0f09564a9d4e3bc80e7cbde7c196677a2f5f610eb9c029836774f9a8e9:D9a8IEFAzmC/NWsQ3tB0Wg==\n\nSitemap: https://www.apple.com/shop/sitemap.xml\nSitemap: https://www.apple.com/autopush/sitemap/sitemap-index.xml\nSitemap: https://www.apple.com/newsroom/sitemap.xml\nSitemap: https://www.apple.com/retail/sitemap/sitemap.xml\nSitemap: https://www.apple.com/today/sitemap-index.xml\n"
+    },
+    {
+      "url": "https://www.apple.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:06.127975+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.apple.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "047fd2eeec0d1d247d0f5983cf4602fe6250a63f115ee9ff8c04adaa9a40a54a",
+      "body": "# robots.txt for https://www.apple.com/\n\nUser-agent: *\nDisallow: /*shop/browse/overlay/*\nDisallow: /*shop/iphone/payments/overlay/*\nDisallow: /cn/*/aow/*\nDisallow: /tmall*\nAllow: /ac/globalnav/2.0/*/images/ac-globalnav/globalnav/search/*\n\nUser-agent: ChatGPT-User\nUser-agent: GPTBot\nUser-agent: OAI-SearchBot\nAllow: /*shop/browse/overlay/*\nAllow: /*shop/iphone/payments/overlay/*\n\nUser-agent: Baiduspider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-edu/*\nAllow: /cn-k12/*\n\nUser-agent: HaoSouSpider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-edu/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou web spider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou inst spider\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\nUser-agent: Sogou spider2\nDisallow: /*\nAllow: /cn/*\nAllow: /cn-k12/*\n\n#DaumWebMasterTool:6ff40e0f09564a9d4e3bc80e7cbde7c196677a2f5f610eb9c029836774f9a8e9:D9a8IEFAzmC/NWsQ3tB0Wg==\n\nSitemap: https://www.apple.com/shop/sitemap.xml\nSitemap: https://www.apple.com/autopush/sitemap/sitemap-index.xml\nSitemap: https://www.apple.com/newsroom/sitemap.xml\nSitemap: https://www.apple.com/retail/sitemap/sitemap.xml\nSitemap: https://www.apple.com/today/sitemap-index.xml\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "www.apple.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 32.99
+}

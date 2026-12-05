@@ -1,0 +1,1785 @@
+{
+  "site": {
+    "rank": "750",
+    "domain": "python.org",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://python.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:24:17.046233+00:00",
+      "final_url": "https://www.python.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-mFrgHmgQeKKGHqz189AuJA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 52860,
+      "truncated": false,
+      "body_sha256": "8f5c590444bf52cb7662dbf96af8af75a1fff711516391b327c8dc1a4734a4a4",
+      "redirect_chain": [
+        {
+          "url": "https://python.org/",
+          "status": 301,
+          "location": "https://www.python.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=315360000; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Welcome to Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/psf/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:24:18.142733+00:00",
+      "final_url": "https://www.python.org/psf-landing/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-KXlFssSesHXx/sZ4tI4oAg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 50701,
+      "truncated": false,
+      "body_sha256": "69b7959c88eae85553ae2cee678691cd25679dbafcf17389d38111197eba71e1",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/psf/",
+          "status": 301,
+          "location": "https://www.python.org/psf-landing/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-oUR5rVpZYX/lqEFWfJEj6w==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Software Foundation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/sponsors/application/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/psf-landing/",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:24:18.656932+00:00",
+      "final_url": "https://www.python.org/sponsors/application/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "frame-src 'self' https://console.python.org; object-src 'none'; font-src 'self' data:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; base-uri 'self'; frame-ancestors 'self'; default-src 'self'; form-action 'self'; script-src 'self' 'nonce-R9jXfHsYfdh/K6ARXfbWMg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 241700,
+      "truncated": false,
+      "body_sha256": "6147a935451792c2b4f9872b26cbff81560bad702a5acb7d4074b952fa493987",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sponsorship Application | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/jobs/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:24:20.057982+00:00",
+      "final_url": "https://www.python.org/jobs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; img-src 'self' data: https:; frame-src 'self' https://console.python.org; script-src 'self' 'nonce-m1nyR73zOK4NrW8XMyazXw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; base-uri 'self'; font-src 'self' data:; form-action 'self'; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; object-src 'none'; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 56561,
+      "truncated": false,
+      "body_sha256": "6f5ce753a3e1bd5b097b857121511426d5c16460a6b943980e82a8ccdb600bc9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Job Board | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/nominations/elections/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/psf-landing/",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:24:20.204932+00:00",
+      "final_url": "https://www.python.org/nominations/elections/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-LoE6sbqlDCanRMFy0aChQQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 42981,
+      "truncated": false,
+      "body_sha256": "7f3d590b3532f58d04277086c07ad1796ea3af88f6befc09f29ffb2d6800cef2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Elections | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/community/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:24:21.030593+00:00",
+      "final_url": "https://www.python.org/community/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-/cql4w+2Herb0hg3shZK0Q==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 35873,
+      "truncated": false,
+      "body_sha256": "0340c5168b62a718c84619b426f9ec049e5408195994949abbf09472663b6a8f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Community | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/about/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:24:21.216974+00:00",
+      "final_url": "https://www.python.org/about/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-Z+LutujioVyqbI3vqn4RXw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 41303,
+      "truncated": false,
+      "body_sha256": "62ca21fdfc986c700a16779651e89a50ee751a3b115095e0d8668078f53ee575",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Python\u2122 | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/downloads/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:24:21.757174+00:00",
+      "final_url": "https://www.python.org/downloads/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; img-src 'self' data: https:; frame-src 'self' https://console.python.org; script-src 'self' 'nonce-ZTVn+gBB8ug1s+jhA+AxpA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; base-uri 'self'; font-src 'self' data:; form-action 'self'; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; object-src 'none'; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 223973,
+      "truncated": false,
+      "body_sha256": "80b1d309d0e5d408243ed2fe14b62d66fca91bc014e696ab1abbf8f8ee0f5bfa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download Python | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz",
+      "depth": 2,
+      "parent_url": "https://www.python.org/downloads/",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:24:22.363212+00:00",
+      "final_url": "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "6eda1a2e36f6842c4e777a9c742a13e0a78a44e88ab066714fb097a772038e83",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/download/releases/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/downloads/",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:24:22.786493+00:00",
+      "final_url": "https://www.python.org/download/releases/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-ul65AAru427cIeBWNpTYZA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 33416,
+      "truncated": false,
+      "body_sha256": "20c7c7a4b7926401ea42b23c8dd1d0dbe27111011ae308e03f3ceae3dae460c0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Releases | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/doc/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:24:23.247441+00:00",
+      "final_url": "https://www.python.org/doc/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; default-src 'self'; font-src 'self' data:; frame-src 'self' https://console.python.org; form-action 'self'; base-uri 'self'; script-src 'self' 'nonce-AL0jSKta1VRTd+1R7cgcEg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 38526,
+      "truncated": false,
+      "body_sha256": "8ea504735c46ac34dd3071908ec8f7e05529ff24a86944995dc2c99d7d3831f4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Documentation | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/success-stories/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:24:23.734103+00:00",
+      "final_url": "https://www.python.org/success-stories/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; default-src 'self'; font-src 'self' data:; frame-src 'self' https://console.python.org; form-action 'self'; base-uri 'self'; script-src 'self' 'nonce-CKJ7YlY1OOwyPndi1ApLow==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 44193,
+      "truncated": false,
+      "body_sha256": "e6046ba2955f946f3c2e21c2178aa0284b1e7631c0d3cce1c534a45859f7205f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Success Stories | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/blogs/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:24:24.278152+00:00",
+      "final_url": "https://www.python.org/blogs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "frame-src 'self' https://console.python.org; object-src 'none'; font-src 'self' data:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; base-uri 'self'; frame-ancestors 'self'; default-src 'self'; form-action 'self'; script-src 'self' 'nonce-YDo1utGHVyISQoHKTKMO6g==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 39181,
+      "truncated": false,
+      "body_sha256": "fed532bf971309252d798a9c9986cbdd079af99fba376db10792a0ae01c62b23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Blogs | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/events/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:24:24.785439+00:00",
+      "final_url": "https://www.python.org/events/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; form-action 'self'; img-src 'self' data: https:; font-src 'self' data:; default-src 'self'; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; frame-src 'self' https://console.python.org; frame-ancestors 'self'; script-src 'self' 'nonce-JSe+KyzWhnXD8aJElB1nMA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 53600,
+      "truncated": false,
+      "body_sha256": "185b41176f4f4a1a90c70915d72dcdb3ee0d1125a088affbbcc5af5bab27fe8e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Events | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/shell/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:24:25.320352+00:00",
+      "final_url": "https://www.python.org/shell/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; base-uri 'self'; object-src 'none'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; form-action 'self'; default-src 'self'; frame-ancestors 'self'; font-src 'self' data:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; script-src 'self' 'nonce-prnRgSUOpav/OUxuf2d0RQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 44255,
+      "truncated": false,
+      "body_sha256": "6b3b4256e19537b8f4ec9d578f707d250c0c98a0a9d4733d94c951f1b1ba9ba3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Welcome to Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/dev/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:24:25.852153+00:00",
+      "final_url": "https://www.python.org/dev/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; img-src 'self' data: https:; frame-src 'self' https://console.python.org; script-src 'self' 'nonce-GbFs1+5wdldtyEyVXPJT/g==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; base-uri 'self'; font-src 'self' data:; form-action 'self'; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; object-src 'none'; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 32891,
+      "truncated": false,
+      "body_sha256": "6b53dfe5fcfddfc709b0db11ec79057ea0f532ff0ad95c780f7cd8ff6f6ce425",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Developer's Guide | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/psf-landing/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:24:26.388703+00:00",
+      "final_url": "https://www.python.org/psf-landing/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-KXlFssSesHXx/sZ4tI4oAg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 50701,
+      "truncated": false,
+      "body_sha256": "69b7959c88eae85553ae2cee678691cd25679dbafcf17389d38111197eba71e1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Software Foundation",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/",
+      "depth": 3,
+      "parent_url": "https://www.python.org/nominations/elections/",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:24:26.882201+00:00",
+      "final_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-vNsS/YD2kBAnbuWkO0M8Kg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 130314,
+      "truncated": false,
+      "body_sha256": "435e4a6f3e8be0300a77ad28cce82605c051504a50e9c298a027af8f38775a17",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\nNominees for 2026 Python Packaging Council Election\n| Python.org\n",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/psf/records/board/minutes/2022-02-24/",
+      "depth": 4,
+      "parent_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:24:27.651822+00:00",
+      "final_url": "https://www.python.org/psf/records/board/minutes/2022-02-24/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-BEqqoz6jzK1Q2SwHWlSXqw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 57729,
+      "truncated": false,
+      "body_sha256": "61794ad2f91b5e95113a2d5c5e1e50a314785fbcc444647a1bdaec13124b844d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Feb. 24, 2022 | PSF Meeting Minutes | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/downloads",
+      "depth": 3,
+      "parent_url": "https://www.python.org/download/releases/",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:24:28.047416+00:00",
+      "final_url": "https://www.python.org/downloads",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/downloads",
+          "status": 301,
+          "location": "http://www.python.org/downloads/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/download/releases/1.6.1",
+      "depth": 3,
+      "parent_url": "https://www.python.org/download/releases/",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:24:28.949559+00:00",
+      "final_url": "https://www.python.org/download/releases/1.6.1/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-ImqxI6/ufLiwxt/ZUxU0rQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 47944,
+      "truncated": false,
+      "body_sha256": "8a3c2fe7c3cd33a22f33e534e8ef04a0178c2b3436e9e23b194d564f0fb7aa1f",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/download/releases/1.6.1",
+          "status": 301,
+          "location": "https://www.python.org/download/releases/1.6.1/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-Ydz+66WGOXgpLBpIajbjLg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python 1.6.1 | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/idle/",
+      "depth": 4,
+      "parent_url": "https://www.python.org/download/releases/1.6.1/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:24:29.621283+00:00",
+      "final_url": "https://www.python.org/idle/",
+      "status": 301,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-du2OnZUE0hSojfpWaQnt5g==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/idle/",
+          "status": 301,
+          "location": "https://docs.python.org/3/library/idle.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-du2OnZUE0hSojfpWaQnt5g==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/community/awards/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/psf-landing/",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:24:29.920816+00:00",
+      "final_url": "https://www.python.org/community/awards/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; default-src 'self'; font-src 'self' data:; frame-src 'self' https://console.python.org; form-action 'self'; base-uri 'self'; script-src 'self' 'nonce-y4vu/9JD35BDTCeiRYuQjg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 32092,
+      "truncated": false,
+      "body_sha256": "8b2ea66d0b54702750faa62245da234622f5bdbe7d7a3f4e1d97648152431e35",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Community Awards | Python Software Foundation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/jobs/types/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/jobs/",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:24:30.509779+00:00",
+      "final_url": "https://www.python.org/jobs/types/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-KB7yyb0m0ekjie1jFSzayw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 36747,
+      "truncated": false,
+      "body_sha256": "d02401868effcd287ab65f013cf599820dd71dfebc7d4e143ce2322499e855c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Job Types | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix",
+      "depth": 2,
+      "parent_url": "https://www.python.org/downloads/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:24:31.038675+00:00",
+      "final_url": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msix",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "85d6b4950176e466c163885d0da28657eb4279345cc3594ba6be44fa3fdf0190",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/doc/versions/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/doc/",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:24:31.692045+00:00",
+      "final_url": "https://www.python.org/doc/versions/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-o1S8UtFASZZYyttRHRJG2A==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 96426,
+      "truncated": false,
+      "body_sha256": "cc31fd2dddb44542dccff57484efe8a47fc63eaa6967b0f9a6ed2e336cfc0b60",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python documentation by version | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/success-stories/python-on-arm-2025-update/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/success-stories/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:24:31.861021+00:00",
+      "final_url": "https://www.python.org/success-stories/python-on-arm-2025-update/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "frame-src 'self' https://console.python.org; object-src 'none'; font-src 'self' data:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; base-uri 'self'; frame-ancestors 'self'; default-src 'self'; form-action 'self'; script-src 'self' 'nonce-JQoIheIcMxD9cdHD8ew7Dw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 48238,
+      "truncated": false,
+      "body_sha256": "e5e920ec70aabd21d93f82777f423349f1415e6bdf026b8cbb1e55bc67791546",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python on Arm: 2025 Update | Our Success Stories | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/events/python-user-group/2213/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/events/",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:24:32.592176+00:00",
+      "final_url": "https://www.python.org/events/python-user-group/2213/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-kH94iTLn3kzy19873sihTw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 37324,
+      "truncated": false,
+      "body_sha256": "04da5726aa2a61f9322eb2d3f6252ab44048c5f5a96be3865536af84d87ef4c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "PyLadies Rivers In-Person Python Workshop | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/dev/buildbot/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/dev/",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:24:33.081585+00:00",
+      "final_url": "https://www.python.org/dev/buildbot/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-ThrC5V2L4K86PcbFMBxV1w==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 34470,
+      "truncated": false,
+      "body_sha256": "a2f447a89fa29223d906eba6b3a96c4445736bb110e52fbe4318fcbffb0056a8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Buildbot | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:24:33.603221+00:00",
+      "final_url": "https://www.python.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-mFrgHmgQeKKGHqz189AuJA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 52860,
+      "truncated": false,
+      "body_sha256": "8f5c590444bf52cb7662dbf96af8af75a1fff711516391b327c8dc1a4734a4a4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Welcome to Python.org",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/about/apps/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:24:33.874764+00:00",
+      "final_url": "https://www.python.org/about/apps/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; base-uri 'self'; script-src 'self' 'nonce-IR7BbiczAzrQ255ZYQeIfA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; default-src 'self'; font-src 'self' data:; img-src 'self' data: https:; form-action 'self'; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 39341,
+      "truncated": false,
+      "body_sha256": "66547378097b805f8a1669579c7a4c29ec8f442ae997cb2dac53d7f7e2a39739",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Applications for Python | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/psf/records/board/minutes/feed/",
+      "depth": 5,
+      "parent_url": "https://www.python.org/psf/records/board/minutes/2022-02-24/",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:24:34.415792+00:00",
+      "final_url": "https://www.python.org/psf/records/board/minutes/feed/",
+      "status": 200,
+      "content_type": "application/rss+xml; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; base-uri 'self'; object-src 'none'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; form-action 'self'; default-src 'self'; frame-ancestors 'self'; font-src 'self' data:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; script-src 'self' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 847091,
+      "truncated": false,
+      "body_sha256": "691817269eb57ba7654c0ce44a2cb66c5d97ccaf148c95ce995e8582162912cd",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/dan-yeaw/",
+      "depth": 4,
+      "parent_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:24:34.958647+00:00",
+      "final_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/dan-yeaw/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-d6OyW8QB9GVOunOddMudGg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 37127,
+      "truncated": false,
+      "body_sha256": "fbc1f16b4fafe59de53dfb21b92d891d93466ddca7652d6b2ee65640dc2b30ac",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\nNominee for 2026 Python Packaging Council Election\n| Python.org\n",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/download/releases/1.5",
+      "depth": 3,
+      "parent_url": "https://www.python.org/download/releases/",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:24:35.951065+00:00",
+      "final_url": "https://www.python.org/download/releases/1.5/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-yP3K9RFQQ/lfbdtAxD3dew==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 33762,
+      "truncated": false,
+      "body_sha256": "967ea6cc68c9d5d6a32722ae24e99f42908c460cda1232028097b7292d4ac522",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/download/releases/1.5",
+          "status": 301,
+          "location": "https://www.python.org/download/releases/1.5/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-POjV+fNi8oa+z7hYnO3jBw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python 1.5.2 | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/topics/tkinter/trouble.html",
+      "depth": 4,
+      "parent_url": "https://www.python.org/download/releases/1.5/",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:24:36.752336+00:00",
+      "final_url": "https://www.python.org/topics/tkinter/trouble.html",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-C1nG/SRJv5lX0Md2l2XaVg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 32576,
+      "truncated": false,
+      "body_sha256": "2829c1974afc25be1b80d58cd0b707cfd9ba7904889bd162e66825e962c6d21e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/community/awards/psf-awards/",
+      "depth": 3,
+      "parent_url": "https://www.python.org/community/awards/",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:24:36.969003+00:00",
+      "final_url": "https://www.python.org/community/awards/psf-awards/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-+bzihN3uLQGx+sEw9acc3g==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 97882,
+      "truncated": false,
+      "body_sha256": "b6e06b4d0e1469b798b0bf87f307d4eb65ecd58efa553254762c242fc434d7b6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "PSF Community Service Awards | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/ftp/python/src/py152.tgz",
+      "depth": 4,
+      "parent_url": "https://www.python.org/download/releases/1.5/",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:24:37.794716+00:00",
+      "final_url": "https://www.python.org/ftp/python/src/py152.tgz",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "83f6507658fac8be344bff0c6d05d5af6eac8bb21c9d0937509e0deef7aff490",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/events/python-user-group/locations/1704/",
+      "depth": 3,
+      "parent_url": "https://www.python.org/events/python-user-group/2213/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:24:38.118834+00:00",
+      "final_url": "https://www.python.org/events/python-user-group/locations/1704/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-JmTPJinYf+IKdsxVwCP/FA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 34499,
+      "truncated": false,
+      "body_sha256": "4803da7d6d1ff9ae53a67e2d3bcf64b42cb2f4c84e3aef912efc93fa6b6da73c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Our Events | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/jobs/type/back-end/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/jobs/",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:24:38.640091+00:00",
+      "final_url": "https://www.python.org/jobs/type/back-end/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; default-src 'self'; font-src 'self' data:; frame-src 'self' https://console.python.org; form-action 'self'; base-uri 'self'; script-src 'self' 'nonce-DDkLLmL0+zrcrjCDnQGZYw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-ancestors 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 49425,
+      "truncated": false,
+      "body_sha256": "136755f882f818a525d6fce91c365f3e377c0722f419c269aacb450d49809c22",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Job Board | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/downloads/latest/prerelease/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/downloads/",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:24:39.441751+00:00",
+      "final_url": "https://www.python.org/downloads/release/python-3160a2/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-ccJjL9i81IpwL1juMNeQWA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 44382,
+      "truncated": false,
+      "body_sha256": "4baaefb39e48b81df906acc51bf6977ce72f9064acc2820448fa5f06bef9d4f8",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/downloads/latest/prerelease/",
+          "status": 302,
+          "location": "/downloads/release/python-3160a2/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Release Python 3.16.0a2 | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/doc/sunset-python-2/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/doc/",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:24:40.016761+00:00",
+      "final_url": "https://www.python.org/doc/sunset-python-2/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-Zee37vKuvWUls030aF6UCQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 38189,
+      "truncated": false,
+      "body_sha256": "7366defeaec51c568b08ef68c7ee30579873902ce11609ddf674236e807cbee2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sunsetting Python 2 | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/about/quotes/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:24:40.504785+00:00",
+      "final_url": "https://www.python.org/about/quotes/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "object-src 'none'; form-action 'self'; img-src 'self' data: https:; font-src 'self' data:; default-src 'self'; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; frame-src 'self' https://console.python.org; frame-ancestors 'self'; script-src 'self' 'nonce-HrMcXe3rqDY6boG4OBQiSw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 40467,
+      "truncated": false,
+      "body_sha256": "643be974c74dd0347b8d5ea6fefe042c8a29751918bc90004998302452f05f93",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Quotes about Python | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/success-stories/using-python-to-build-a-solution-for-instant-tokenized-real-estate-redemptions/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/success-stories/",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:24:41.077181+00:00",
+      "final_url": "https://www.python.org/success-stories/using-python-to-build-a-solution-for-instant-tokenized-real-estate-redemptions/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-9MvjondRKzGPvX0TEngWhw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 39766,
+      "truncated": false,
+      "body_sha256": "0a6e5d022dafec249f473a744068be9e32d743d7e25f636ea6ff53531d9d5ea7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Using Python to build a solution for instant tokenized real estate redemptions | Our Success Stories | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/dev/core-mentorship/",
+      "depth": 1,
+      "parent_url": "https://www.python.org/",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:24:41.653322+00:00",
+      "final_url": "https://www.python.org/dev/core-mentorship/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-BT4g4CF7f5tvQ/Krug4+sA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 36445,
+      "truncated": false,
+      "body_sha256": "ccecb6c3f377d96b09cb21586d86375c44c084a049cfcb433b9439dbb5817c00",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Core Mentorship | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/psf/records/board/minutes/2022-01-25/",
+      "depth": 5,
+      "parent_url": "https://www.python.org/psf/records/board/minutes/2022-02-24/",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:24:42.098382+00:00",
+      "final_url": "https://www.python.org/psf/records/board/minutes/2022-01-25/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; base-uri 'self'; object-src 'none'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; form-action 'self'; default-src 'self'; frame-ancestors 'self'; font-src 'self' data:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; script-src 'self' 'nonce-OHAu2Wg0i9DfIq90mKOxhg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 60054,
+      "truncated": false,
+      "body_sha256": "63bb3c8d4a3dadffd8a03af865a83468e36cda4cb593143b97e4f6acf3d3db5f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Jan. 25, 2022 | PSF Meeting Minutes | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/jonathan-dekhtiar/",
+      "depth": 4,
+      "parent_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:24:42.801131+00:00",
+      "final_url": "https://www.python.org/nominations/elections/2026-python-packaging-council/nominees/jonathan-dekhtiar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; img-src 'self' data: https:; script-src 'self' 'nonce-mDC87HEwJCFI1ClAkDF2yQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; frame-src 'self' https://console.python.org; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; object-src 'none'; default-src 'self'; font-src 'self' data:"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 40921,
+      "truncated": false,
+      "body_sha256": "78a3efe4afe290141c031357e29f3448fb8d83083eaf45960402a85f171bc581",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\nNominee for 2026 Python Packaging Council Election\n| Python.org\n",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/download/releases/early",
+      "depth": 3,
+      "parent_url": "https://www.python.org/download/releases/",
+      "attempt": 47,
+      "timestamp": "2026-12-05T19:24:43.781752+00:00",
+      "final_url": "https://www.python.org/download/releases/early/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "frame-src 'self' https://console.python.org; object-src 'none'; font-src 'self' data:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com; base-uri 'self'; frame-ancestors 'self'; default-src 'self'; form-action 'self'; script-src 'self' 'nonce-brOJy6Vdezysl0GrZCZOCw==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 32929,
+      "truncated": false,
+      "body_sha256": "ee56570b02fc9cd0f14e084a0d09b78c18889621c883761d62c331e89c1963ec",
+      "redirect_chain": [
+        {
+          "url": "https://www.python.org/download/releases/early",
+          "status": 301,
+          "location": "https://www.python.org/download/releases/early/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-hy9a5N54qlfn9rTQkoGTgQ==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+            ],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ancient Releases | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/community/jobs/",
+      "depth": 4,
+      "parent_url": "https://www.python.org/community/awards/psf-awards/",
+      "attempt": 48,
+      "timestamp": "2026-12-05T19:24:44.395464+00:00",
+      "final_url": "https://www.python.org/community/jobs/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-1vIc54Dn9yp86ZlXfnc17w==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 33352,
+      "truncated": false,
+      "body_sha256": "cab56ba00410fad784a6c924cd5330811e5e02268451bb5bb6c25d2ae9bd9fb4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Job Board | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/downloads/release/python-3160a2/",
+      "depth": 3,
+      "parent_url": "https://www.python.org/downloads/release/python-3160a2/",
+      "attempt": 49,
+      "timestamp": "2026-12-05T19:24:44.774233+00:00",
+      "final_url": "https://www.python.org/downloads/release/python-3160a2/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "img-src 'self' data: https:; connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; frame-src 'self' https://console.python.org; font-src 'self' data:; form-action 'self'; object-src 'none'; script-src 'self' 'nonce-ccJjL9i81IpwL1juMNeQWA==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; default-src 'self'; base-uri 'self'; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 44382,
+      "truncated": false,
+      "body_sha256": "4baaefb39e48b81df906acc51bf6977ce72f9064acc2820448fa5f06bef9d4f8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Release Python 3.16.0a2 | Python.org",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/ftp/python/3.16.0/python-3.16.0a2-macos11.pkg",
+      "depth": 3,
+      "parent_url": "https://www.python.org/downloads/release/python-3160a2/",
+      "attempt": 50,
+      "timestamp": "2026-12-05T19:24:45.297265+00:00",
+      "final_url": "https://www.python.org/ftp/python/3.16.0/python-3.16.0a2-macos11.pkg",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "c86939bf32892d9f27646a042c70e01546a6c55b5fe9d23878b60852caaed430",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "750",
+      "domain": "python.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.python.org/jobs/type/big-data/",
+      "depth": 2,
+      "parent_url": "https://www.python.org/jobs/",
+      "attempt": 51,
+      "timestamp": "2026-12-05T19:24:45.786550+00:00",
+      "final_url": "https://www.python.org/jobs/type/big-data/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "connect-src 'self' https://console.python.org https://analytics.python.org https://server.ethicalads.io https://2p66nmmycsj3.statuspage.io; font-src 'self' data:; base-uri 'self'; object-src 'none'; script-src 'self' 'nonce-Gngh56vpZIaJ38t3eH6XRg==' https://analytics.python.org https://media.ethicalads.io https://server.ethicalads.io https://ajax.googleapis.com; frame-ancestors 'self'; frame-src 'self' https://console.python.org; form-action 'self'; default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://ajax.googleapis.com"
+        ],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 41007,
+      "truncated": false,
+      "body_sha256": "cf1f01c131a2fbddf5e2f9bef1d318c8e0db750049089a08a4422f7553290a2c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Python Job Board | Python.org",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://python.org/robots.txt",
+      "timestamp": "2026-12-05T19:24:16.524711+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.python.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://python.org/robots.txt",
+          "status": 301,
+          "location": "https://www.python.org/robots.txt"
+        }
+      ],
+      "body_sha256": "18cb4cd525df8528491845e76f3af26c29c6795d02ea8133974d3b341a2ddd9f",
+      "body": "# Directions for robots.  See this URL:\n# http://www.robotstxt.org/robotstxt.html\n# for a description of the file format.\n\nUser-agent: HTTrack\nUser-agent: puf\nUser-agent: MSIECrawler\nDisallow: /\n\n# The Krugle web crawler (though based on Nutch) is OK.\nUser-agent: Krugle\nAllow: /\nDisallow: /~guido/orlijn/\nDisallow: /webstats/\n\n# No one should be crawling us with Nutch.\nUser-agent: Nutch\nDisallow: /\n\n# Hide old versions of the documentation and various large sets of files.\nUser-agent: *\nDisallow: /~guido/orlijn/\nDisallow: /webstats/\n"
+    },
+    {
+      "url": "https://www.python.org/robots.txt",
+      "timestamp": "2026-12-05T19:24:17.046161+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.python.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "18cb4cd525df8528491845e76f3af26c29c6795d02ea8133974d3b341a2ddd9f",
+      "body": "# Directions for robots.  See this URL:\n# http://www.robotstxt.org/robotstxt.html\n# for a description of the file format.\n\nUser-agent: HTTrack\nUser-agent: puf\nUser-agent: MSIECrawler\nDisallow: /\n\n# The Krugle web crawler (though based on Nutch) is OK.\nUser-agent: Krugle\nAllow: /\nDisallow: /~guido/orlijn/\nDisallow: /webstats/\n\n# No one should be crawling us with Nutch.\nUser-agent: Nutch\nDisallow: /\n\n# Hide old versions of the documentation and various large sets of files.\nUser-agent: *\nDisallow: /~guido/orlijn/\nDisallow: /webstats/\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "www.python.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 30.39
+}

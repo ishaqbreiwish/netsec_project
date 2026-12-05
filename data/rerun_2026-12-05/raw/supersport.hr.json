@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "9124",
+    "domain": "supersport.hr",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "9124",
+      "domain": "supersport.hr",
+      "stratum": "1001-10000",
+      "requested_url": "https://supersport.hr/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:26:25.799455+00:00",
+      "error": "robots_denied",
+      "final_url": "https://supersport.hr/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://supersport.hr/robots.txt",
+      "timestamp": "2026-12-05T19:26:26.553602+00:00",
+      "status": 403,
+      "decision": "conservative_block_status_403",
+      "final_url": "https://supersport.hr/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "00a27b50372f0bca1be74b6a22fc1e9140ce518e07b7d675b59660f184b6c24a",
+      "body": "<!doctype html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <title>403 Forbidden</title</title>\n<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:15vh auto;padding:0 1rem;color:#333}h1{font-size:1.4rem}p{color:#666}</style>\n</head>\n<body>\n<center> 403 Forbidden </center>\n<p>This service can't be accessed from your current location/country or network</p>\n</body>\n</html>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.75
+}

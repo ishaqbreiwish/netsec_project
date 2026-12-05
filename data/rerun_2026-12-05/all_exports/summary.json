@@ -1,0 +1,88 @@
+{
+  "measured_domains": 150,
+  "attempted_pages": 2321,
+  "eligible_pages": 1829,
+  "domains_with_eligible_homepage": 62,
+  "review_excluded_pages": 3,
+  "comparable_domains": 52,
+  "domains_with_40_pages": 40,
+  "errors": {
+    "robots_denied": 101,
+    "redirect_out_of_scope": 53,
+    "timeout": 3,
+    "redirect_limit": 1,
+    "SiteBudgetExceeded": 2
+  },
+  "http_statuses": {
+    "403": 171,
+    "": 107,
+    "200": 1966,
+    "503": 1,
+    "301": 27,
+    "404": 19,
+    "302": 15,
+    "303": 2,
+    "308": 8,
+    "525": 1,
+    "410": 3,
+    "307": 1
+  },
+  "strata": {
+    "1-100": {
+      "sampled": 50,
+      "eligible_homepage": 13,
+      "comparable": 11,
+      "eligible_pages": 404
+    },
+    "1001-10000": {
+      "sampled": 50,
+      "eligible_homepage": 22,
+      "comparable": 16,
+      "eligible_pages": 594
+    },
+    "101-1000": {
+      "sampled": 50,
+      "eligible_homepage": 27,
+      "comparable": 25,
+      "eligible_pages": 831
+    }
+  },
+  "headers": {
+    "csp": {
+      "eligible_page_denominator": 1829,
+      "pages_present": 895,
+      "eligible_homepage_denominator": 62,
+      "homepages_present": 31,
+      "comparable_domain_denominator": 52,
+      "presence_mismatch": 5,
+      "raw_mismatch": 12,
+      "normalized_mismatch": 11,
+      "home_present_interior_absent": 5,
+      "home_absent_interior_present": 0
+    },
+    "csp_report_only": {
+      "eligible_page_denominator": 1829,
+      "pages_present": 273,
+      "eligible_homepage_denominator": 62,
+      "homepages_present": 10,
+      "comparable_domain_denominator": 52,
+      "presence_mismatch": 3,
+      "raw_mismatch": 6,
+      "normalized_mismatch": 6,
+      "home_present_interior_absent": 1,
+      "home_absent_interior_present": 2
+    },
+    "hsts": {
+      "eligible_page_denominator": 1829,
+      "pages_present": 1337,
+      "eligible_homepage_denominator": 62,
+      "homepages_present": 43,
+      "comparable_domain_denominator": 52,
+      "presence_mismatch": 4,
+      "raw_mismatch": 7,
+      "normalized_mismatch": 6,
+      "home_present_interior_absent": 1,
+      "home_absent_interior_present": 3
+    }
+  }
+}

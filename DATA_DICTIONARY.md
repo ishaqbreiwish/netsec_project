@@ -87,3 +87,13 @@ Only apex/`www` HTTPS canonicalization is allowed at bootstrap; then the exact o
 ## Diagnostic data
 
 `data/pilot_robots_redirect/` is an earlier diagnostic run before robots redirect handling was corrected. It is excluded from all primary exports and is not a controlled longitudinal repeat. `data/interim_validation/` preserves validation output made before collection and review were finished; it is superseded by `data/exports/validation.json`.
+
+## December rerun: minimum-eight-page dataset
+
+The new data lives under `data/rerun_2026-12-05/`. Its `exports_min8/pages.csv` and `pages.json` contain **only eligible pages from retained domains**. Its `sites.csv` and `sites.json` contain only domains with an eligible homepage and at least eight distinct eligible pages total after review, including the homepage. Thus every retained domain has at least seven eligible interior pages. No additional filtering is needed to establish the minimum page count.
+
+`exports_min8/summary.json` recomputes header and comparison denominators for the retained domains. `original_sampled_domains`, `retained_domains`, `excluded_domains`, and `minimum_eligible_pages` document the selection. `attempted_pages` in that summary counts all page attempts at retained domains; `exported_page_rows` and `eligible_pages` count the eligible rows actually provided in the filtered page table. The `*_pages_present` and comparison columns in `sites.csv` refer to the same eligible pages as `pages.csv`. JSON exports use native booleans and arrays; CSV uses the previously documented encodings.
+
+All 150 domains, including those below eight eligible pages or without an eligible homepage, remain in `selection.csv`, `all_exports/`, and `raw/` for provenance. The main filtered directory excludes them. `selection.csv` provides an explicit inclusion flag, exclusion reasons, attempt count, eligible count, and collection stop reason for each sampled domain. Original November data is retained separately and is not mixed into this rerun.
+
+The rerun's `raw/source/` directory preserves the exact Python modules present at collection start. Its metadata records the source and sample hashes and the collection timestamps. The collector now stops before a required politeness delay would exceed the remaining site budget; DNS lookup and active response reads are still not a hard wall-clock deadline. Low-coverage exclusion changes the population represented by the results: do not describe the retained domains as a fresh random sample or the exclusion itself as proof that low-count sites were noisy.

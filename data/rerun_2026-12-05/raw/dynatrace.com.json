@@ -1,0 +1,1837 @@
+{
+  "site": {
+    "rank": "370",
+    "domain": "dynatrace.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://dynatrace.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:39.127795+00:00",
+      "final_url": "https://www.dynatrace.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 149286,
+      "truncated": false,
+      "body_sha256": "44f765ecf97b4f3a977ebab22f575baaf3e28fa189024a3b9757e4a8ec62952c",
+      "redirect_chain": [
+        {
+          "url": "https://dynatrace.com/",
+          "status": 301,
+          "location": "https://www.dynatrace.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace | Observability built for the age of AI",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/perform/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:23:39.666918+00:00",
+      "final_url": "https://www.dynatrace.com/perform/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 121475,
+      "truncated": false,
+      "body_sha256": "9449d48279bb357a4e36a611bd86102a8eaa5a79bf5de2760e28629629995359",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Perform | Feb. 16\u201318, 2027",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/try-free/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:23:40.172633+00:00",
+      "final_url": "https://www.dynatrace.com/try-free/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 47478,
+      "truncated": false,
+      "body_sha256": "4b779c73a03d605043b7bbd5ed802045d2430cb8f7e98f03c8c1623b28a50695",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get started with Dynatrace",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/request-demo/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:23:40.703644+00:00",
+      "final_url": "https://www.dynatrace.com/request-demo/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 70782,
+      "truncated": false,
+      "body_sha256": "edee6e05fbd86788d386cc08e298dccd00db92114671634cd6c9dfcfe4fe6ab3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get a Dynatrace Demo today",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/company/locations/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/request-demo/",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:23:41.208798+00:00",
+      "error": "redirect_limit",
+      "final_url": "https://www.dynatrace.com/company/locations/",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.dynatrace.com/company/locations/",
+          "status": 302,
+          "location": "/company/locations/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/contact/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/request-demo/",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:23:45.644091+00:00",
+      "final_url": "https://www.dynatrace.com/contact/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 114515,
+      "truncated": false,
+      "body_sha256": "3d165cbaced08174c0b11fd25aec301f05c2b69340ef93b867c6361a6771832b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact us",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/customers/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:23:46.419716+00:00",
+      "final_url": "https://www.dynatrace.com/customers/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 49835,
+      "truncated": false,
+      "body_sha256": "915869fe79443cd37565403957af1e266747b97a344418e7343bf924c7c7c218",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Customer stories",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/platform/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:23:46.674578+00:00",
+      "final_url": "https://www.dynatrace.com/platform/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 166632,
+      "truncated": false,
+      "body_sha256": "61f5f5c7932730ddf1bf71ba675523cb5ff976a6e708652ff64aaef612dfcdc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace observability platform",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/platform/",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:23:47.505698+00:00",
+      "final_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 96159,
+      "truncated": false,
+      "body_sha256": "46d3ac4f58193ddaf370dc11efe09cfe5f62b6d226055ce7e2256935ed4e1470",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Runtime Vulnerability Analytics",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/gartner-magic-quadrant-for-observability-pipelines/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:23:47.679053+00:00",
+      "final_url": "https://www.dynatrace.com/gartner-magic-quadrant-for-observability-pipelines/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 71530,
+      "truncated": false,
+      "body_sha256": "d188aba4bd66283131fd2969b160f6336e3ec9030d067152bb055df7e9066533",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2026 Gartner\u00ae Magic Quadrant\u2122 for Observability Pipelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:23:48.200120+00:00",
+      "final_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 168895,
+      "truncated": false,
+      "body_sha256": "0b6ab547499debf292cf6f51a748d1df74d9a7707a6a382162d2f922ec40d545",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Tenable monitoring & observability | Dynatrace Hub",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/support/help/extend-dynatrace/extensions20/extension-lifecycle",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:23:48.713624+00:00",
+      "final_url": "https://www.dynatrace.com/support/help/extend-dynatrace/extensions20/extension-lifecycle",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/support/help/extend-dynatrace/extensions20/extension-lifecycle",
+          "status": 301,
+          "location": "https://docs.dynatrace.com/docs/extend-dynatrace/extensions20/extension-lifecycle",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/partners/partner-finder/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:23:49.204257+00:00",
+      "final_url": "https://www.dynatrace.com/partners/partner-finder/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 50106,
+      "truncated": false,
+      "body_sha256": "e3e4417ebb291d151b610dbf6f13a4d69cb2e8a8be6b60fc9df6a3ac04f16c2b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Partner finder",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/news/blog/cve-2025-55182-react2shell-critical-vulnerability-what-it-is-and-what-to-do/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:23:49.657482+00:00",
+      "final_url": "https://www.dynatrace.com/news/blog/cve-2025-55182-react2shell-critical-vulnerability-what-it-is-and-what-to-do/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 113507,
+      "truncated": false,
+      "body_sha256": "3b1e3da01f5406be9b123d796a27a231bc3ef71e409a2ea2a615b6e5c127d122",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "React2Shell CVE-2025-55182: What it is and what to do",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/security-labs/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:23:50.952400+00:00",
+      "final_url": "https://www.dynatrace.com/security-labs/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 109080,
+      "truncated": false,
+      "body_sha256": "8713c93dc12b4762fdf1d53d02ea8a6500be7082fc240d18f3834942a2242712",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Security Labs",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/pricing/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:23:51.146442+00:00",
+      "final_url": "https://www.dynatrace.com/pricing/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 156905,
+      "truncated": false,
+      "body_sha256": "6f7c0f03f4c32fec2e2076e3147f207e7a9781631b76aa983cabc2c2a27510b4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Pricing",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/perform-2026/highlights/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:23:51.715293+00:00",
+      "final_url": "https://www.dynatrace.com/perform-2026/highlights/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 75269,
+      "truncated": false,
+      "body_sha256": "4c8d9f05f152a5f037bf7ca957870c2adb49059de8a61db6e5a0fa46c9a8668a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perform 2026 Highlights",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/gartner-magic-quadrant-for-observability-platforms/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:23:52.010180+00:00",
+      "final_url": "https://www.dynatrace.com/gartner-magic-quadrant-for-observability-platforms/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 74507,
+      "truncated": false,
+      "body_sha256": "2548c857c042cc2e8428982b4d26fa8ff244fd5bd8fe88018551c4b02c815a5b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2026 Gartner\u00ae Magic Quadrant\u2122 for Observability Platforms",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/info/reports/forrester-aiops-wave-report/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:23:52.720017+00:00",
+      "final_url": "https://www.dynatrace.com/info/reports/forrester-aiops-wave-report/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 73517,
+      "truncated": false,
+      "body_sha256": "cec2a1f0a1ee910f2b130044683b5afe0d2b066f747173ed206fa441b45d263b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace named a Leader in The Forrester Wave\u2122: AIOps Platforms, Q4 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/resources/the-state-of-sre-and-platform-engineering-17401248/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:23:53.038113+00:00",
+      "final_url": "https://www.dynatrace.com/resources/the-state-of-sre-and-platform-engineering-17401248/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 60352,
+      "truncated": false,
+      "body_sha256": "a42e5249e565bbc7ef51994c215a25e09b82413040b67e0738dcb44b3ab5053e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The State of SRE and Platform Engineering in 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/solutions/application-security/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:23:54.034081+00:00",
+      "final_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 96159,
+      "truncated": false,
+      "body_sha256": "46d3ac4f58193ddaf370dc11efe09cfe5f62b6d226055ce7e2256935ed4e1470",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/solutions/application-security/",
+          "status": 301,
+          "location": "/solutions/runtime-vulnerability-analytics/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Runtime Vulnerability Analytics",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/perform/speakers/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/perform/",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:23:54.535485+00:00",
+      "final_url": "https://www.dynatrace.com/perform/speakers/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 116031,
+      "truncated": false,
+      "body_sha256": "e8051786d242ab55b8630c05d3d0d9a1025dd55fe87cf4a72c1607701fb89ce2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Speakers | Dynatrace Perform",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/hub/detail/activegate/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:23:55.046638+00:00",
+      "final_url": "https://www.dynatrace.com/hub/detail/activegate/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 131503,
+      "truncated": false,
+      "body_sha256": "f33675facd2e2ed24e8624d1d5b3574a58ff9e08ae3f636ed5c158ac5f1b31f8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ActiveGate monitoring & observability | Dynatrace Hub",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/support/help/shortlink/activegate-requirements",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/hub/detail/activegate/",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:23:55.607621+00:00",
+      "final_url": "https://www.dynatrace.com/support/help/shortlink/activegate-requirements",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/support/help/shortlink/activegate-requirements",
+          "status": 301,
+          "location": "https://docs.dynatrace.com/docs/shortlink/activegate-requirements",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/company/trust-center/privacy/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/request-demo/",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:23:56.071751+00:00",
+      "final_url": "https://www.dynatrace.com/company/trust-center/privacy/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 110778,
+      "truncated": false,
+      "body_sha256": "f7f76c2367a4855aa5b727ad0a3d421ec4efddce83e4df4459cee948d83fa1c8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Privacy Notice",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/platform/automationengine/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:23:56.594849+00:00",
+      "final_url": "https://www.dynatrace.com/platform/automationengine/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 100145,
+      "truncated": false,
+      "body_sha256": "92fd64161ea1f7495cfe3a6040539eb1b62ab4ed7571603da78648ed0994ac0a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AutomationEngine",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/partners/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/hub/detail/tenable/",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:23:57.071576+00:00",
+      "final_url": "https://www.dynatrace.com/partners/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 124011,
+      "truncated": false,
+      "body_sha256": "58315d6816eec306e4742f8d05bfbfd9d232cc6c0421f6ef6f40e7f4e3623ca5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Partnership Program",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/pricing/dynatrace-platform-subscription/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/pricing/",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:23:57.591805+00:00",
+      "final_url": "https://www.dynatrace.com/pricing/dynatrace-platform-subscription/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 99594,
+      "truncated": false,
+      "body_sha256": "2f780f10f595340965768bcd51ee10eae9a1a8dfc4451044eaa82bb29aea9a2a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Platform Subscription (DPS)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/news/blog/author/jasper-juergensen/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/news/blog/cve-2025-55182-react2shell-critical-vulnerability-what-it-is-and-what-to-do/",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:23:58.078359+00:00",
+      "final_url": "https://www.dynatrace.com/news/blog/author/jasper-juergensen/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 50941,
+      "truncated": false,
+      "body_sha256": "a2e36c93ba3252b9035c667153ee659759536b07ccebbf52f47389e6291d9be7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Jasper Juergensen | Dynatrace blog",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/security-labs/resources/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/security-labs/",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:23:59.377315+00:00",
+      "final_url": "https://www.dynatrace.com/security-labs/resources/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 75183,
+      "truncated": false,
+      "body_sha256": "a59b8415ffbd2cd96da1a2d34d74af863dd0d10db55e2680afb2faa8d497b890",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security Labs Resources",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/customers/raymond-james/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/security-labs/",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:23:59.583401+00:00",
+      "final_url": "https://www.dynatrace.com/customers/raymond-james/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 60040,
+      "truncated": false,
+      "body_sha256": "e80746c8628d745b00d5a9efcd1dbb5f5744258ed0a1a28e887b4dabcff897cb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Raymond James customer story",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/",
+      "depth": 1,
+      "parent_url": "https://www.dynatrace.com/",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:24:00.081112+00:00",
+      "final_url": "https://www.dynatrace.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 149286,
+      "truncated": false,
+      "body_sha256": "44f765ecf97b4f3a977ebab22f575baaf3e28fa189024a3b9757e4a8ec62952c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace | Observability built for the age of AI",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/partners/solution-partners/",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/partners/",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:24:01.118961+00:00",
+      "final_url": "https://www.dynatrace.com/partners/partner-finder/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 50106,
+      "truncated": false,
+      "body_sha256": "e3e4417ebb291d151b610dbf6f13a4d69cb2e8a8be6b60fc9df6a3ac04f16c2b",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/partners/solution-partners/",
+          "status": 301,
+          "location": "/partners/partner-finder/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Partner finder",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/hub/detail/aws/",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/partners/",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:24:01.439400+00:00",
+      "final_url": "https://www.dynatrace.com/hub/detail/aws/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 138066,
+      "truncated": false,
+      "body_sha256": "30db15fe3342c54255717c39b22e6ec8825c88df66aac4782c146c1ce158008b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AWS monitoring & observability | Dynatrace Hub",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/news/blog/author/",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/news/blog/author/jasper-juergensen/",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:24:02.815194+00:00",
+      "final_url": "https://www.dynatrace.com/news/author/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 854363,
+      "truncated": false,
+      "body_sha256": "1f4e309c981356ed9223f4d4e03a1bbf8c7faca7d5cfb659d48c6211a8f8d912",
+      "redirect_chain": [
+        {
+          "url": "https://www.dynatrace.com/news/blog/author/",
+          "status": 301,
+          "location": "https://www.dynatrace.com/news/author/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Authors",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/solutions/kubernetes-security/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/solutions/runtime-vulnerability-analytics/",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:24:06.570210+00:00",
+      "final_url": "https://www.dynatrace.com/solutions/kubernetes-security/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 106240,
+      "truncated": false,
+      "body_sha256": "4e67cb90b46bdf1b6f2f50351187b50d2430878a4733bcc4ac1236e56fbf25a1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kubernetes Security",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/technologies/kubernetes-monitoring/",
+      "depth": 4,
+      "parent_url": "https://www.dynatrace.com/solutions/kubernetes-security/",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:24:06.637897+00:00",
+      "final_url": "https://www.dynatrace.com/technologies/kubernetes-monitoring/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 134470,
+      "truncated": false,
+      "body_sha256": "61b2d56c941cd0cbe8f33c84b9c529584b5f1be36c575a04d463cfe6bb925a11",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kubernetes monitoring | Kubernetes observability",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/resources/ebooks/kubernetes-in-the-wild/",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/technologies/kubernetes-monitoring/",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:24:07.138882+00:00",
+      "final_url": "https://www.dynatrace.com/resources/ebooks/kubernetes-in-the-wild/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 100370,
+      "truncated": false,
+      "body_sha256": "51fe49509eb4516c3da36868da0894553a4eae2c1c12235a9ed80dc3e852e119",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kubernetes in the Wild report 2025",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/info/ebooks/kubernetes-platform-observability-best-practices-guide/",
+      "depth": 5,
+      "parent_url": "https://www.dynatrace.com/technologies/kubernetes-monitoring/",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:24:07.636986+00:00",
+      "final_url": "https://www.dynatrace.com/info/ebooks/kubernetes-platform-observability-best-practices-guide/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 59386,
+      "truncated": false,
+      "body_sha256": "e29afb5e08e07bd94d4a4e4b630613dd3efadbf2113e5de371c889aa85272047",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kubernetes platform observability best practices guide",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/perform/expo/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/perform/",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:24:08.134299+00:00",
+      "final_url": "https://www.dynatrace.com/perform/expo/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 75260,
+      "truncated": false,
+      "body_sha256": "a628ff2ab45b4104353ef3bb71b692b1ec6a8a5e3e48decbfd7280c60275c34f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Expo | Dynatrace Perform",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/company/trust-center/customers/subscription-agreement/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/company/trust-center/privacy/",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:24:08.663662+00:00",
+      "final_url": "https://www.dynatrace.com/company/trust-center/customers/subscription-agreement/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 46014,
+      "truncated": false,
+      "body_sha256": "3bd6c0247a6e1106ea38b60edd75201541bc2ae0701207f8a2b512566eb93aa2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Subscription Agreement",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/platform/aiops/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/platform/",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:24:09.162603+00:00",
+      "final_url": "https://www.dynatrace.com/platform/aiops/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 141762,
+      "truncated": false,
+      "body_sha256": "dced6a85546241baec65ff5f52b94bf68ab7bdb9c1bd6ca85340fb6e90bc30e4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AIOps (AI for IT Operations)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/customers/state-of-michigan/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/platform/aiops/",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:24:09.660322+00:00",
+      "final_url": "https://www.dynatrace.com/customers/state-of-michigan/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 62553,
+      "truncated": false,
+      "body_sha256": "67ddc9ed46cf84d248739fc123545dc3e43f285e1a53c3ec2a51106295d4de5b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "State of Michigan customer story",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/pricing/rate-card/",
+      "depth": 2,
+      "parent_url": "https://www.dynatrace.com/pricing/",
+      "attempt": 44,
+      "timestamp": "2026-12-05T19:24:10.159949+00:00",
+      "final_url": "https://www.dynatrace.com/pricing/rate-card/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 85380,
+      "truncated": false,
+      "body_sha256": "de7a72bd2dbf7fed437d2002fa1b0c5cae06d45f5a146a1614ea8f664a6220cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dynatrace Pricing Rate Card",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/info/reports/the-pulse-of-agentic-ai-in-2026/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/platform/aiops/",
+      "attempt": 45,
+      "timestamp": "2026-12-05T19:24:10.690060+00:00",
+      "final_url": "https://www.dynatrace.com/info/reports/the-pulse-of-agentic-ai-in-2026/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 59592,
+      "truncated": false,
+      "body_sha256": "d776a59fa02b008002c7223cdc60abdd19e3d081c73d03228b7273103de95a14",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The pulse of Agentic AI in 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "370",
+      "domain": "dynatrace.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dynatrace.com/resources/ebooks/aiops-strategy/",
+      "depth": 3,
+      "parent_url": "https://www.dynatrace.com/platform/aiops/",
+      "attempt": 46,
+      "timestamp": "2026-12-05T19:24:11.161019+00:00",
+      "final_url": "https://www.dynatrace.com/resources/ebooks/aiops-strategy/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.dynatrace.com *.cookielaw.org *.usersnap.com *.calibermind.com *.hotjar.com *.googletagmanager.com *.b0e8.com *.doubleclick.net *.bing.com *.licdn.com *.redditstatic.com *.6sc.co *.influ2.com *.zoominfo.com *.d41.co *.stackadapt.com *.marketo.net *.crazyegg.com *.adsrvr.org *.qualified.com connect.facebook.net *.cr-proxy.com www.google.com www.gstatic.com *.bc0a.com cdnjs.cloudflare.com bzrcdn.openai.com; style-src 'self' 'unsafe-inline' *.cookielaw.org cdnjs.cloudflare.com *.stackadapt.com; img-src 'self' data: *.dynatrace.com dt-cdn.net *.cookielaw.org *.reddit.com *.google.com *.google.at *.linkedin.com *.bing.com *.6sc.co *.doubleclick.net *.googlesyndication.com www.googletagmanager.com *.facebook.com *.vidyard.com *.bc0a.com; font-src 'self' data: *.qualified.com; media-src 'self' *.dynatrace.com *.qualified.com; connect-src 'self' *.dynatrace.com *.bc0a.com *.cookielaw.org *.calibermind.com *.hotjar.com *.hotjar.io unpkg.com *.google-analytics.com *.google.com *.doubleclick.net *.bing.com *.linkedin.com *.reddit.com *.stackadapt.com *.6sc.co *.adnxs.com *.influ2.com *.d41.co *.mktoresp.com *.zoominfo.com *.crazyegg.com *.adsrvr.org *.qualified.com *.6sense.com *.onetrust.com www.googleadservices.com *.googlesyndication.com *.cr-proxy.com cdnjs.cloudflare.com *.openai.com; frame-src 'self' *.googletagmanager.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.adsrvr.org *.qualified.com www.facebook.com www.google.com; frame-ancestors 'self' *.dynatrace.org *.dynatrace.com *.dynatrace.cn; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' www.facebook.com"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 102440,
+      "truncated": false,
+      "body_sha256": "c77cdfd61ffdf4c0ea13e82422ba53b1589cf15cdb4807bbf2c19c07b144b873",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Developing an AIOps strategy - Free eBook",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://dynatrace.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:38.641344+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.dynatrace.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://dynatrace.com/robots.txt",
+          "status": 301,
+          "location": "https://www.dynatrace.com/robots.txt"
+        }
+      ],
+      "body_sha256": "690c910ff4bc157eabebf12fe408f90e182b76ad3fc494565248b4d144f9b732",
+      "body": "User-agent: *\nDisallow: /download/temp/\nDisallow: /plugins/viewsource/\nDisallow: /spaces/flyingpdf/\nDisallow: /harming/humans/\nDisallow: /ignoring/human/orders/\nDisallow: /harm/to/self/\nDisallow: /monitoring/\nDisallow: /hub/detail/*filter=*\nDisallow: /hub/detail/*query=*\nSitemap: https://www.dynatrace.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.dynatrace.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:39.127732+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.dynatrace.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "690c910ff4bc157eabebf12fe408f90e182b76ad3fc494565248b4d144f9b732",
+      "body": "User-agent: *\nDisallow: /download/temp/\nDisallow: /plugins/viewsource/\nDisallow: /spaces/flyingpdf/\nDisallow: /harming/humans/\nDisallow: /ignoring/human/orders/\nDisallow: /harm/to/self/\nDisallow: /monitoring/\nDisallow: /hub/detail/*filter=*\nDisallow: /hub/detail/*query=*\nSitemap: https://www.dynatrace.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "www.dynatrace.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 33.5
+}

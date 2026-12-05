@@ -57,6 +57,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+class SiteBudgetExceeded(Exception):
+    """Stop rather than shorten a robots delay to fit a site's time budget."""
+
+
 class Links(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -115,12 +119,16 @@ class Client:
         self.robots_text = {}
         self.last = {}
         self.events = []
+        self.deadline = None
 
     def request(self, url, delay=None):
         host = urlsplit(url).hostname
         public_host(host)
         interval = max(self.args.delay, delay or 0)
-        time.sleep(max(0, interval - (time.monotonic() - self.last.get(host, 0))))
+        wait = max(0, interval - (time.monotonic() - self.last.get(host, 0)))
+        if self.deadline is not None and time.monotonic() + wait >= self.deadline:
+            raise SiteBudgetExceeded('required request delay exceeds remaining site budget')
+        time.sleep(wait)
         self.last[host] = time.monotonic()
         req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml;q=0.9,*/*;q=0.1', 'Accept-Encoding': 'identity'})
         try:
@@ -166,6 +174,8 @@ class Client:
                 self.events.append({'url': robots_url, 'timestamp': now(), 'status': status,
                                     'decision': reason, 'final_url': current, 'redirect_chain': redirects, 'body_sha256': hashlib.sha256(body).hexdigest(),
                                     'body': body[:self.args.max_bytes].decode('utf-8', 'replace')})
+            except SiteBudgetExceeded:
+                raise
             except Exception as e:
                 self.robots[key] = False
                 self.events.append({'url': robots_url, 'timestamp': now(), 'decision': 'conservative_block_error', 'error': str(e)})
@@ -214,6 +224,8 @@ def crawl_site(site, args):
     locked = None
     successes = 0
     start = time.monotonic()
+    client.deadline = start + args.site_seconds
+    explicit_stop = None
     while pending and successes < args.pages and len(rows) < args.max_attempts:
         if time.monotonic() - start > args.site_seconds:
             break
@@ -250,14 +262,21 @@ def crawl_site(site, args):
                             pending.append((target, depth + 1, row['final_url'], len(pending) + len(rows) * 2000))
             if row.get('status') == 429:
                 row['stop_reason'] = 'rate_limited'
+                explicit_stop = 'rate_limited'
                 rows.append(row)
                 break
+        except SiteBudgetExceeded as e:
+            row.update(error=f'SiteBudgetExceeded: {e}', eligible=False)
+            rows.append(row)
+            explicit_stop = 'time_budget'
+            break
         except Exception as e:
             row.update(error=f'{type(e).__name__}: {e}', eligible=False)
         rows.append(row)
         if len(rows) == 1 and not row.get('eligible'):
             break
     reason = 'page_budget' if successes >= args.pages else 'attempt_budget' if len(rows) >= args.max_attempts else 'time_budget' if pending and time.monotonic()-start > args.site_seconds else 'frontier_exhausted'
+    reason = explicit_stop or reason
     return {'site': site, 'rows': rows, 'robots': client.events, 'eligible_pages': successes,
             'canonical_origin': list(locked) if locked else None, 'stop_reason': reason,
             'elapsed_seconds': round(time.monotonic() - start, 2)}
@@ -291,9 +310,16 @@ def main():
         if previous['config'] != config or previous['sample_sha256'] != hashlib.sha256(a.sample.read_bytes()).hexdigest():
             p.error('existing run has different configuration or sample; use a new output directory')
     else:
+        source_dir = a.output / 'source'
+        source_dir.mkdir(exist_ok=True)
+        for source in Path(__file__).parent.glob('*.py'):
+            (source_dir / source.name).write_bytes(source.read_bytes())
+        snapshot = source_dir / 'collect.py'
         metadata.write_text(json.dumps({'started_at': now(), 'user_agent': UA,
             'sample_sha256': hashlib.sha256(a.sample.read_bytes()).hexdigest(),
             'python_version': sys.version,
+            'collector_source_snapshot': str(snapshot),
+            'collector_source_snapshot_sha256': hashlib.sha256(snapshot.read_bytes()).hexdigest(),
             'source_sha256': {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in Path(__file__).parent.glob('*.py')},
             'config': {k: str(v) if isinstance(v, Path) else v for k, v in vars(a).items()}}, indent=2) + '\n')
     todo = [s for s in sites if not (a.output / (s['domain'] + '.json')).exists()]

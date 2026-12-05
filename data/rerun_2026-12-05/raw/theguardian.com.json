@@ -1,0 +1,1510 @@
+{
+  "site": {
+    "rank": "203",
+    "domain": "theguardian.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://theguardian.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-05T19:23:32.032696+00:00",
+      "final_url": "https://www.theguardian.com/us",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1518340,
+      "truncated": false,
+      "body_sha256": "580eba85fd365e967b587a9f3c92ede061ab56ec119478c3dcf5019ca7386696",
+      "redirect_chain": [
+        {
+          "url": "https://theguardian.com/",
+          "status": 301,
+          "location": "https://www.theguardian.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        },
+        {
+          "url": "https://www.theguardian.com/",
+          "status": 302,
+          "location": "/us",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Latest news, sport and opinion from the Guardiandouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markGuardian Labsdouble quotation markdouble quotation markdouble quotation markdouble q",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/us",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 2,
+      "timestamp": "2026-12-05T19:23:32.929973+00:00",
+      "final_url": "https://www.theguardian.com/us",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1518340,
+      "truncated": false,
+      "body_sha256": "580eba85fd365e967b587a9f3c92ede061ab56ec119478c3dcf5019ca7386696",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Latest news, sport and opinion from the Guardiandouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markGuardian Labsdouble quotation markdouble quotation markdouble quotation markdouble q",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/email-newsletters",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 3,
+      "timestamp": "2026-12-05T19:23:33.181204+00:00",
+      "final_url": "https://www.theguardian.com/email-newsletters",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 407132,
+      "truncated": false,
+      "body_sha256": "982279381e4a06fa1fd3ab6e0e7e8f35395e97504c9c9bd0ca00a685717e1da6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Guardian newsletters: Sign up for our free newsletters",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/help/privacy-policy",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/email-newsletters",
+      "attempt": 4,
+      "timestamp": "2026-12-05T19:23:33.944870+00:00",
+      "final_url": "https://www.theguardian.com/help/privacy-policy",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 320481,
+      "truncated": false,
+      "body_sha256": "d3ff59546fd5dc4831d4dcfb3dffe3cd296ad680623772f4a454856b58dd64f2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy policy | Privacy | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/info/2024/nov/29/contributor-licensing-customers-privacy-policy",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/help/privacy-policy",
+      "attempt": 5,
+      "timestamp": "2026-12-05T19:23:34.430651+00:00",
+      "final_url": "https://www.theguardian.com/info/2024/nov/29/contributor-licensing-customers-privacy-policy",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 296093,
+      "truncated": false,
+      "body_sha256": "1924aa70d31ce74efe08ed9edcd37139afc07ed00e0a5318bf984392c2794c39",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contributor & Licensing Customers Privacy Policy | Information | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/help/privacy-policy",
+      "attempt": 6,
+      "timestamp": "2026-12-05T19:23:34.957585+00:00",
+      "final_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 299848,
+      "truncated": false,
+      "body_sha256": "33acaffed96879c8c010917e8d03f5969ab33932018edffcaff47fdce84e4dd1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Living our Values: 5 facts about the Guardian |  | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/sustainability/blog",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "attempt": 7,
+      "timestamp": "2026-12-05T19:23:35.426174+00:00",
+      "final_url": "https://www.theguardian.com/sustainability/blog",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 381121,
+      "truncated": false,
+      "body_sha256": "9429c19f8a73d7d9fc8566205cd12be2fb44068992a7a8318cf64f1f7161a966",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sustainability blog | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/commentisfree/2015/apr/01/guardian-media-group-divesting-fossil-fuels",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/sustainability/blog",
+      "attempt": 8,
+      "timestamp": "2026-12-05T19:23:36.005647+00:00",
+      "final_url": "https://www.theguardian.com/commentisfree/2015/apr/01/guardian-media-group-divesting-fossil-fuels",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 290767,
+      "truncated": false,
+      "body_sha256": "802ec6f2eb2009256c8301a699c145f139a4a58870e58eaf233139e2e08f493e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Why the Guardian Media Group is getting out of fossil fuels | Neil Berkett | The Guardiandouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/profile/christopher-hodgson",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "attempt": 9,
+      "timestamp": "2026-12-05T19:23:36.448967+00:00",
+      "final_url": "https://www.theguardian.com/profile/christopher-hodgson",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 347416,
+      "truncated": false,
+      "body_sha256": "8206417dfdd32bb96b366d97312ecccca7dc177e5b7c9ab96f86d9929788a953",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Christopher Hodgson | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/environment/fossil-fuel-divestment",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/sustainability/blog",
+      "attempt": 10,
+      "timestamp": "2026-12-05T19:23:37.084408+00:00",
+      "final_url": "https://www.theguardian.com/environment/fossil-fuel-divestment",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 399691,
+      "truncated": false,
+      "body_sha256": "faf93f8b991565ad72a453bf3352435e899b2d098aed4076152d9807baffbd01",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Fossil fuel divestment | The Guardiandouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 11,
+      "timestamp": "2026-12-05T19:23:37.641369+00:00",
+      "final_url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1487896,
+      "truncated": false,
+      "body_sha256": "1e5130bcca0204d12cd8e79b50020fa71736875349e81675e179a7e4f3e57c2c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Manchester United beat Coventry 3-1 after protest delay; Nottingham Forest 0-0 Brighton: football - live | Premier League | The Guardiandouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/tone/help",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/help/privacy-policy",
+      "attempt": 12,
+      "timestamp": "2026-12-05T19:23:38.200012+00:00",
+      "final_url": "https://www.theguardian.com/tone/help",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 284833,
+      "truncated": false,
+      "body_sha256": "1065c70ff8a906ffa7b62f4af1c0c54a995fb545e562e4c6a922a0284ba0b057",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/the-scott-trust",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "attempt": 13,
+      "timestamp": "2026-12-05T19:23:38.652406+00:00",
+      "final_url": "https://www.theguardian.com/the-scott-trust",
+      "status": 410,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 710732,
+      "truncated": false,
+      "body_sha256": "9cbbb90e6a46bddf1b618d5e4ec6b33054237467343a2a7a5715e004109681b4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/news/2013/dec/02/what-is-the-guardian-doing-about-its-future-sustainability",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/profile/christopher-hodgson",
+      "attempt": 14,
+      "timestamp": "2026-12-05T19:23:39.310908+00:00",
+      "final_url": "https://www.theguardian.com/news/2013/dec/02/what-is-the-guardian-doing-about-its-future-sustainability",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 301411,
+      "truncated": false,
+      "body_sha256": "7bc134a26dad7ffe9594d2305f492eb2bbd5e0117c4602d407bfd4bb4cc9b51e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What is the Guardian doing about its future? | Sustainable development | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 15,
+      "timestamp": "2026-12-05T19:23:39.676863+00:00",
+      "final_url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 401763,
+      "truncated": false,
+      "body_sha256": "a02712cf1d0f04eaf8cc946e79df838a7a6f3fc1ef2606feff8074aa4317ce18",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2018I\u2019m greying. My muscles aren\u2019t as bulgy as they once were\u2019: Idris Elba on ageing, ambition and his \u2018old mate\u2019 King Charles | Idris Elba | The Guardiandouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "attempt": 16,
+      "timestamp": "2026-12-05T19:23:40.226587+00:00",
+      "final_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 458704,
+      "truncated": false,
+      "body_sha256": "c163ed1326a0840a74601bfeb516da7b3c4f00d755a63eb8ffde99ee9b65f095",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Idris Elba knighted in new year honours list also featuring Torvill and Dean  | New year honours list | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/film/2026/jun/08/idris-elba-audiences-would-not-accept-black-actor-james-bond",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "attempt": 17,
+      "timestamp": "2026-12-05T19:23:40.903474+00:00",
+      "final_url": "https://www.theguardian.com/film/2026/jun/08/idris-elba-audiences-would-not-accept-black-actor-james-bond",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 290425,
+      "truncated": false,
+      "body_sha256": "de4c169063f7bf199bb3d75ea6318bebfa61ab057ac73883c92a205fed1f4b72",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Idris Elba says audiences would never accept a black actor playing James Bond: \u2018That\u2019s not what they like in their culture\u2019 | Movies | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/tv-and-radio/luther",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "attempt": 18,
+      "timestamp": "2026-12-05T19:23:41.412692+00:00",
+      "final_url": "https://www.theguardian.com/tv-and-radio/luther",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 403807,
+      "truncated": false,
+      "body_sha256": "74552fe607d59fdbbace506fceed11844d0da7d79deee64e71ccdfde0a562ce6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Luther | The Guardiandouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/politics",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "attempt": 19,
+      "timestamp": "2026-12-05T19:23:41.975150+00:00",
+      "final_url": "https://www.theguardian.com/politics",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 646109,
+      "truncated": false,
+      "body_sha256": "7b857cad38956d4ca19cbec0166bed4e3ab64e5fb6fe3c17ed27e87ab3049be0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Politics | The Guardiandouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/society/female-genital-mutilation",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/global/blog/2015/sep/22/living-our-values-facts-guardian",
+      "attempt": 20,
+      "timestamp": "2026-12-05T19:23:42.537465+00:00",
+      "final_url": "https://www.theguardian.com/society/female-genital-mutilation",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 413285,
+      "truncated": false,
+      "body_sha256": "c744b1aef4125acd9c20b3e288265f350774bb3716a4c0199ad9e7db72374cd1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Female genital mutilation (FGM) | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/global-development/2026/sep/11/15m-fund-launched-to-create-unstoppable-momentum-to-end-fgm-worldwide",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/society/female-genital-mutilation",
+      "attempt": 21,
+      "timestamp": "2026-12-05T19:23:43.894585+00:00",
+      "final_url": "https://www.theguardian.com/global-development/2026/sep/11/15m-fund-launched-to-create-unstoppable-momentum-to-end-fgm-worldwide",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 332772,
+      "truncated": false,
+      "body_sha256": "2416aacaacfe5aaafe76c8d746171a89aa01148bd02315921830636c94b16b7e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "$15m fund launched to create \u2018unstoppable momentum\u2019 to end FGM worldwide | Women's rights and gender equality | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 22,
+      "timestamp": "2026-12-05T19:23:44.435751+00:00",
+      "final_url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 342852,
+      "truncated": false,
+      "body_sha256": "560c9a1a11899d328ed94250bad40f79f1c8d9e3883e6f37683a127ab15b4b6f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Elina Svitolina\u2019s car-crash interview laid bare the strain of playing through war | Tennis | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/world/russia",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "attempt": 23,
+      "timestamp": "2026-12-05T19:23:44.848660+00:00",
+      "final_url": "https://www.theguardian.com/world/russia",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 403080,
+      "truncated": false,
+      "body_sha256": "c0788ef705dd75819608d88d28dbd8c76aff7e4c87e7e18824003b6f51fca1f3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Russia | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/education",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "attempt": 24,
+      "timestamp": "2026-12-05T19:23:45.573032+00:00",
+      "final_url": "https://www.theguardian.com/education",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 600301,
+      "truncated": false,
+      "body_sha256": "d36ccd77bf6b4595f211d00f621155903629b90ed451a85a594ebf4af0d27dd2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Education news, opinion and guides | The Guardiandouble quotation markdouble quotation markdouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/technology/web-browsers",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/tone/help",
+      "attempt": 25,
+      "timestamp": "2026-12-05T19:23:45.973497+00:00",
+      "final_url": "https://www.theguardian.com/technology/web-browsers",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 403894,
+      "truncated": false,
+      "body_sha256": "6381ac8e3684700f05e675f8ec52b08dcc052d4e6b918eb4e5662ec9a7594bc9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web browsers | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/fashion/2022/aug/28/celebrities-tap-into-secondhand-clothes-trend-by-selling-on-pre-loved-sites",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/technology/web-browsers",
+      "attempt": 26,
+      "timestamp": "2026-12-05T19:23:46.659089+00:00",
+      "final_url": "https://www.theguardian.com/fashion/2022/aug/28/celebrities-tap-into-secondhand-clothes-trend-by-selling-on-pre-loved-sites",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 515403,
+      "truncated": false,
+      "body_sha256": "cc84addab5980dacb5e7c9c359635aae0a5a6d4d7678749acaeb06e1001ce910",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Celebrities tap into secondhand clothes trend by selling on pre-loved sites | Vintage fashion | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 27,
+      "timestamp": "2026-12-05T19:23:47.162128+00:00",
+      "final_url": "https://www.theguardian.com/artanddesign/2026/dec/05/shannon-virgil-abloh-interview",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 349852,
+      "truncated": false,
+      "body_sha256": "5fec2d731976c8e08efc7673548dd8f88d7412a3a7db7285a02608e468326715",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2018My world flipped upside down\u2019: Shannon Abloh on husband Virgil\u2019s legacy and life without him | Art | The Guardiandouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/media",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "attempt": 28,
+      "timestamp": "2026-12-05T19:23:48.001746+00:00",
+      "final_url": "https://www.theguardian.com/us/media",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 410848,
+      "truncated": false,
+      "body_sha256": "5529a56239bf8ce4c72206aa00d64ec90c16aa51b629067fba5e43b0ad803fb6",
+      "redirect_chain": [
+        {
+          "url": "https://www.theguardian.com/media",
+          "status": 302,
+          "location": "https://www.theguardian.com/us/media",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Media | The Guardiandouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/business",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/politics",
+      "attempt": 29,
+      "timestamp": "2026-12-05T19:23:49.021853+00:00",
+      "final_url": "https://www.theguardian.com/us/business",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 546290,
+      "truncated": false,
+      "body_sha256": "bd67a3cfbe9bcc77ebe13b23e8009be781b096d9324bf14e74eb276407262e52",
+      "redirect_chain": [
+        {
+          "url": "https://www.theguardian.com/business",
+          "status": 302,
+          "location": "https://www.theguardian.com/us/business",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business and finance news from Guardian US | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/business-to-business",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/us/business",
+      "attempt": 30,
+      "timestamp": "2026-12-05T19:23:50.070557+00:00",
+      "final_url": "https://www.theguardian.com/us/business-to-business",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 340080,
+      "truncated": false,
+      "body_sha256": "027b345eafcebb03d3337fdbef5fd97814a1365941f7f958a779fc1a669bea6e",
+      "redirect_chain": [
+        {
+          "url": "https://www.theguardian.com/business-to-business",
+          "status": 302,
+          "location": "https://www.theguardian.com/us/business-to-business",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business to business | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/06/bondi-massacre-sydney-jewish-community-sorrow-resilience-ntwnfb",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 31,
+      "timestamp": "2026-12-05T19:23:50.735379+00:00",
+      "final_url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/06/bondi-massacre-sydney-jewish-community-sorrow-resilience-ntwnfb",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 385030,
+      "truncated": false,
+      "body_sha256": "65d4085617f4c247ed62c28c86b6469e32cffd19c9b77f76f1679c59bfd813cc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2018We can\u2019t live in perpetual fear\u2019: sorrow and resilience in Sydney\u2019s Jewish community a year on from the Bondi massacre | Sydney | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/law",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "attempt": 32,
+      "timestamp": "2026-12-05T19:23:50.924776+00:00",
+      "final_url": "https://www.theguardian.com/law",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 389547,
+      "truncated": false,
+      "body_sha256": "c6a87f5f8ea1c308d17951f4e7ef173b564e77266cc1ee281076f52e9570e263",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Law | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/obituaries",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/politics",
+      "attempt": 33,
+      "timestamp": "2026-12-05T19:23:51.990618+00:00",
+      "final_url": "https://www.theguardian.com/tone/obituaries",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 550903,
+      "truncated": false,
+      "body_sha256": "ee95134efd2a655dfbbdc1dd37bbf23fa1a851001aeb6966c36ecd3c6209d7f1",
+      "redirect_chain": [
+        {
+          "url": "https://www.theguardian.com/obituaries",
+          "status": 301,
+          "location": "https://www.theguardian.com/tone/obituaries",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Obituaries | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/us/business",
+      "attempt": 34,
+      "timestamp": "2026-12-05T19:23:52.803479+00:00",
+      "final_url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 299520,
+      "truncated": false,
+      "body_sha256": "78f1ae9a5401ec205cb4ba1bd1054b542872210a0f100f9fb6033f7903df3019",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nearly half of US states failing at child labor protections, report finds | Child labor | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/preference/edition/us",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 35,
+      "timestamp": "2026-12-05T19:23:53.249877+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.theguardian.com/preference/edition/us",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/uk/scotland",
+      "depth": 3,
+      "parent_url": "https://www.theguardian.com/uk-news/2025/dec/29/idris-elba-knighted-in-new-year-honours-list-also-featuring-torvill-and-dean",
+      "attempt": 36,
+      "timestamp": "2026-12-05T19:23:53.252529+00:00",
+      "final_url": "https://www.theguardian.com/uk/scotland",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 432177,
+      "truncated": false,
+      "body_sha256": "ca2ca0e0bda6e2b698254cd5965ebdc0fbdbc6230e92f5be59c00d285942cd6d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Scotland | The Guardiandouble quotation markdouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+      "depth": 4,
+      "parent_url": "https://www.theguardian.com/politics",
+      "attempt": 37,
+      "timestamp": "2026-12-05T19:23:53.821891+00:00",
+      "final_url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 315999,
+      "truncated": false,
+      "body_sha256": "a832567843904e34aecd35636a90ad637b89e346ac03f7d50791cb6b72dfd538",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The chancellor wants us all to fix our energy bills. But what\u2019s the best deal for you? | Energy bills | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/music/2026/dec/03/paul-mcguinness-obituary",
+      "depth": 5,
+      "parent_url": "https://www.theguardian.com/tone/obituaries",
+      "attempt": 38,
+      "timestamp": "2026-12-05T19:23:54.362078+00:00",
+      "final_url": "https://www.theguardian.com/music/2026/dec/03/paul-mcguinness-obituary",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 304255,
+      "truncated": false,
+      "body_sha256": "69b0a30c0f46b1f50c2203e1c05cbc97309cb954b907f3da8bb7a7d801b9f59a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Paul McGuinness obituary | U2 | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/lifeandstyle",
+      "depth": 1,
+      "parent_url": "https://www.theguardian.com/us",
+      "attempt": 39,
+      "timestamp": "2026-12-05T19:23:55.064345+00:00",
+      "final_url": "https://www.theguardian.com/us/lifeandstyle",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 809549,
+      "truncated": false,
+      "body_sha256": "f5398943a8f7fdccc4924baea2c569dd7ac5f69ec5e97b0d9e3aefda829bca09",
+      "redirect_chain": [
+        {
+          "url": "https://www.theguardian.com/lifeandstyle",
+          "status": 302,
+          "location": "https://www.theguardian.com/us/lifeandstyle",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Lifestyle | The Guardiandouble quotation mark",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/stage/2026/dec/06/denise-scott-interview-comedian-cancer-treatment",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/us/lifeandstyle",
+      "attempt": 40,
+      "timestamp": "2026-12-05T19:23:55.968791+00:00",
+      "final_url": "https://www.theguardian.com/stage/2026/dec/06/denise-scott-interview-comedian-cancer-treatment",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 329604,
+      "truncated": false,
+      "body_sha256": "5877fde1d547ccce092d48d4df8b5f9eaa2b7d0949ba6cee7ffb7c1750f6f7b5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Denise Scott: \u2018I hate fake faces. I can\u2019t believe that we\u2019re so stupid\u2019 | Comedy | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/us/lifeandstyle",
+      "attempt": 41,
+      "timestamp": "2026-12-05T19:23:56.497960+00:00",
+      "final_url": "https://www.theguardian.com/wellness/2026/dec/04/women-autoimmune-conditions-misdiagnoses",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 316657,
+      "truncated": false,
+      "body_sha256": "e74efa51e10a57afcae33eeee69b9f388ce3ecd107604b6b43d4f72ecc9bad34",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2018The doctor basically told me I was lying\u2019: 10 women with autoimmune conditions on being misdiagnosed | Well actually | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/thefilter-us/best-blenders",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/us/lifeandstyle",
+      "attempt": 42,
+      "timestamp": "2026-12-05T19:23:56.911366+00:00",
+      "final_url": "https://www.theguardian.com/thefilter-us/best-blenders",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 464122,
+      "truncated": false,
+      "body_sha256": "c1eca64f17b325cd17d95ce9d8c5c34611fa53bf2e7a4e312c7350383f98a46f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The best blenders in the US: for smoothies, frozen drinks and more | Kitchen essentials | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "203",
+      "domain": "theguardian.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.theguardian.com/tracking/commissioningdesk/filter-us",
+      "depth": 2,
+      "parent_url": "https://www.theguardian.com/us/lifeandstyle",
+      "attempt": 43,
+      "timestamp": "2026-12-05T19:23:57.528451+00:00",
+      "final_url": "https://www.theguardian.com/tracking/commissioningdesk/filter-us",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src https:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; style-src https: 'unsafe-inline'; img-src https: data: blob:; media-src https: data: blob:; font-src 'self' https://assets.guim.co.uk https://pasteup.guim.co.uk https://interactive.guim.co.uk https://dashboard.ophan.co.uk https://cdn.braze.eu data:; connect-src https: wss: blob:; child-src https: blob:; object-src 'none'; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 318605,
+      "truncated": false,
+      "body_sha256": "ca2a956080452aecba5c45495b12123837a8227192500c1b5ec2ff8f954db96a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Filter US | The Guardian",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://theguardian.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:30.980690+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.theguardian.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://theguardian.com/robots.txt",
+          "status": 301,
+          "location": "https://www.theguardian.com/robots.txt"
+        }
+      ],
+      "body_sha256": "3387cd8d393a0c257e687ce63fcf30558ada1eb1fc167bfc51cb216e29005db2",
+      "body": "# This is the robots.txt file for theguardian.com\n\n# Guardian content is made available under our terms and conditions of use.\n# Any other uses are not permitted, incl. but not limited to: for large language\n# models (LLMs), machine learning and/or artificial intelligence-related\n# purposes; with any of the aforementioned technologies; and/or for any\n# commercial purposes. Contact licensing@theguardian.com for assistance\n\nUser-agent: *\nDisallow: /sendarticle/\nDisallow: /Users/\nDisallow: /users/\nDisallow: /*/print$\nDisallow: /email/\nDisallow: /contactus/\nDisallow: /share/\nDisallow: /websearch\nDisallow: /*?commentpage=\nDisallow: /whsmiths/\nDisallow: /external/overture/\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/report-abuse-ajax/*\nDisallow: /discussion/comment-permalink/*\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/user-report-abuse/*\nDisallow: /discussion/handlers/*\nDisallow: /discussion/your-profile\nDisallow: /discussion/your-comments\nDisallow: /discussion/edit-profile\nDisallow: /discussion/search/comments\nDisallow: /discussion/*\nDisallow: /search\nDisallow: /music/artist/*\nDisallow: /music/album/*\nDisallow: /books/data/*\nDisallow: /settings/\nDisallow: /embed/\nDisallow: /*styles/js-on.css$\nDisallow: /sport/olympics/2008/events/*\nDisallow: /sport/olympics/2008/medals/*\nDisallow: /f/healthcheck\nDisallow: /sections\nDisallow: /top-stories\nDisallow: /most-read/sport\nDisallow: /articles\nDisallow: /global$\nDisallow: /*/feedarticle/*\nDisallow: /travel/2013/aug/22/been-there-readers-competition?*\nDisallow: /preference/*\nDisallow: /59666047/\nDisallow: /print/\nDisallow: /info/tech-feedback\nDisallow: /production-monitoring/\nDisallow: *.emailjson\nDisallow: *.emailtxt\nDisallow: /headline.txt\nDisallow: *?*dcr=apps*\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nSitemap: http://www.theguardian.com/sitemaps/news.xml\nSitemap: http://www.theguardian.com/sitemaps/video.xml\n\nUser-agent: NewsNow\nUser-agent: CCBot\nUser-agent: TurnitinBot\nUser-agent: PetalBot\nUser-agent: MoodleBot\nUser-agent: FacebookBot\nUser-agent: Bytespider\nUser-agent: Mojeek\nUser-agent: JenkersBot\nUser-agent: Seekr\nUser-agent: YouBot\nUser-agent: Arquivo-web-crawler\nUser-agent: coccocbot-web\nUser-agent: SeznamBot\nUser-Agent: PerplexityBot\nUser-Agent: yacy\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: SentiOne\nUser-agent: ImageSift\nUser-agent: Applebot-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: scalepostAI\nUser-agent: Buck\nUser-agent: meta-externalagent\nUser-agent: Amazonbot\nUser-agent: amazon-QBusiness\nUser-agent: DuckAssistBot\nUser-agent: Google-CloudVertexBot\nUser-agent: Amzn-SearchBot\nUser-agent: AhrefsBot\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nLicense: https://theguardian.com/license.xml\n"
+    },
+    {
+      "url": "https://www.theguardian.com/robots.txt",
+      "timestamp": "2026-12-05T19:23:31.507752+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.theguardian.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "3387cd8d393a0c257e687ce63fcf30558ada1eb1fc167bfc51cb216e29005db2",
+      "body": "# This is the robots.txt file for theguardian.com\n\n# Guardian content is made available under our terms and conditions of use.\n# Any other uses are not permitted, incl. but not limited to: for large language\n# models (LLMs), machine learning and/or artificial intelligence-related\n# purposes; with any of the aforementioned technologies; and/or for any\n# commercial purposes. Contact licensing@theguardian.com for assistance\n\nUser-agent: *\nDisallow: /sendarticle/\nDisallow: /Users/\nDisallow: /users/\nDisallow: /*/print$\nDisallow: /email/\nDisallow: /contactus/\nDisallow: /share/\nDisallow: /websearch\nDisallow: /*?commentpage=\nDisallow: /whsmiths/\nDisallow: /external/overture/\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/report-abuse-ajax/*\nDisallow: /discussion/comment-permalink/*\nDisallow: /discussion/report-abuse/*\nDisallow: /discussion/user-report-abuse/*\nDisallow: /discussion/handlers/*\nDisallow: /discussion/your-profile\nDisallow: /discussion/your-comments\nDisallow: /discussion/edit-profile\nDisallow: /discussion/search/comments\nDisallow: /discussion/*\nDisallow: /search\nDisallow: /music/artist/*\nDisallow: /music/album/*\nDisallow: /books/data/*\nDisallow: /settings/\nDisallow: /embed/\nDisallow: /*styles/js-on.css$\nDisallow: /sport/olympics/2008/events/*\nDisallow: /sport/olympics/2008/medals/*\nDisallow: /f/healthcheck\nDisallow: /sections\nDisallow: /top-stories\nDisallow: /most-read/sport\nDisallow: /articles\nDisallow: /global$\nDisallow: /*/feedarticle/*\nDisallow: /travel/2013/aug/22/been-there-readers-competition?*\nDisallow: /preference/*\nDisallow: /59666047/\nDisallow: /print/\nDisallow: /info/tech-feedback\nDisallow: /production-monitoring/\nDisallow: *.emailjson\nDisallow: *.emailtxt\nDisallow: /headline.txt\nDisallow: *?*dcr=apps*\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nSitemap: http://www.theguardian.com/sitemaps/news.xml\nSitemap: http://www.theguardian.com/sitemaps/video.xml\n\nUser-agent: NewsNow\nUser-agent: CCBot\nUser-agent: TurnitinBot\nUser-agent: PetalBot\nUser-agent: MoodleBot\nUser-agent: FacebookBot\nUser-agent: Bytespider\nUser-agent: Mojeek\nUser-agent: JenkersBot\nUser-agent: Seekr\nUser-agent: YouBot\nUser-agent: Arquivo-web-crawler\nUser-agent: coccocbot-web\nUser-agent: SeznamBot\nUser-Agent: PerplexityBot\nUser-Agent: yacy\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: SentiOne\nUser-agent: ImageSift\nUser-agent: Applebot-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: scalepostAI\nUser-agent: Buck\nUser-agent: meta-externalagent\nUser-agent: Amazonbot\nUser-agent: amazon-QBusiness\nUser-agent: DuckAssistBot\nUser-agent: Google-CloudVertexBot\nUser-agent: Amzn-SearchBot\nUser-agent: AhrefsBot\nUser-agent: AhrefsSiteAudit\nDisallow: /\n\nLicense: https://theguardian.com/license.xml\n"
+    }
+  ],
+  "eligible_pages": 40,
+  "canonical_origin": [
+    "https",
+    "www.theguardian.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 27.53
+}

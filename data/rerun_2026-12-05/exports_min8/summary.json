@@ -1,0 +1,114 @@
+{
+  "measured_domains": 47,
+  "attempted_pages": 2045,
+  "eligible_pages": 1805,
+  "domains_with_eligible_homepage": 47,
+  "review_excluded_pages": 3,
+  "comparable_domains": 47,
+  "domains_with_40_pages": 40,
+  "errors": {
+    "robots_denied": 35,
+    "redirect_out_of_scope": 42,
+    "redirect_limit": 1,
+    "SiteBudgetExceeded": 2,
+    "timeout": 2
+  },
+  "http_statuses": {
+    "200": 1937,
+    "": 40,
+    "404": 17,
+    "302": 10,
+    "301": 22,
+    "303": 1,
+    "308": 8,
+    "410": 3,
+    "403": 6,
+    "307": 1
+  },
+  "strata": {
+    "1-100": {
+      "sampled": 10,
+      "eligible_homepage": 10,
+      "comparable": 10,
+      "eligible_pages": 400
+    },
+    "1001-10000": {
+      "sampled": 15,
+      "eligible_homepage": 15,
+      "comparable": 15,
+      "eligible_pages": 586
+    },
+    "101-1000": {
+      "sampled": 22,
+      "eligible_homepage": 22,
+      "comparable": 22,
+      "eligible_pages": 819
+    }
+  },
+  "headers": {
+    "csp": {
+      "eligible_page_denominator": 1805,
+      "pages_present": 878,
+      "eligible_homepage_denominator": 47,
+      "homepages_present": 23,
+      "comparable_domain_denominator": 47,
+      "presence_mismatch": 5,
+      "raw_mismatch": 10,
+      "normalized_mismatch": 10,
+      "home_present_interior_absent": 5,
+      "home_absent_interior_present": 0
+    },
+    "csp_report_only": {
+      "eligible_page_denominator": 1805,
+      "pages_present": 267,
+      "eligible_homepage_denominator": 47,
+      "homepages_present": 7,
+      "comparable_domain_denominator": 47,
+      "presence_mismatch": 3,
+      "raw_mismatch": 5,
+      "normalized_mismatch": 5,
+      "home_present_interior_absent": 1,
+      "home_absent_interior_present": 2
+    },
+    "hsts": {
+      "eligible_page_denominator": 1805,
+      "pages_present": 1318,
+      "eligible_homepage_denominator": 47,
+      "homepages_present": 33,
+      "comparable_domain_denominator": 47,
+      "presence_mismatch": 4,
+      "raw_mismatch": 7,
+      "normalized_mismatch": 6,
+      "home_present_interior_absent": 1,
+      "home_absent_interior_present": 3
+    }
+  },
+  "original_sampled_domains": 150,
+  "retained_domains": 47,
+  "excluded_domains": 103,
+  "minimum_eligible_pages": 8,
+  "homepage_required": true,
+  "minimum_includes_homepage": true,
+  "exported_page_rows": 1805,
+  "minimum_observed_pages": 12,
+  "maximum_observed_pages": 40,
+  "mean_eligible_pages_per_retained_site": 38.40425531914894,
+  "selection_strata": {
+    "1-100": {
+      "sampled": 50,
+      "retained": 10
+    },
+    "1001-10000": {
+      "sampled": 50,
+      "retained": 15
+    },
+    "101-1000": {
+      "sampled": 50,
+      "retained": 22
+    }
+  },
+  "run_directory": "data/rerun_2026-12-05/raw",
+  "collected_from": "2026-12-05T19:23:05.091369+00:00",
+  "collected_to": "2026-12-05T19:28:51.670269+00:00",
+  "selection_audit": "data/rerun_2026-12-05/selection.csv"
+}
