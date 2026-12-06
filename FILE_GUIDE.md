@@ -17,6 +17,7 @@
 | --- | --- |
 | [README.md](README.md) | Where do I start? |
 | [paper/README.md](paper/README.md) | What is in the paper folder? |
+| [paper/PRIOR_WORK_COMPARISON.md](paper/PRIOR_WORK_COMPARISON.md) | How do our methods and findings compare with the paper in our proposal? |
 | [Network Security Proposal.md](Network%20Security%20Proposal.md) | What did we propose? |
 | [feedback.md](feedback.md) | What did the professor ask us to improve? |
 | [project_scope.md](project_scope.md) | What is the assignment's project scope? |
@@ -66,6 +67,7 @@ Captions are in [FIGURES.md](paper/FIGURES.md). [contact_sheet.png](paper/figure
 | 5. Page-count comparisons | [CSV](paper/tables/t5_page_budget.csv) | [TEX](paper/tables/t5_page_budget.tex) |
 | 6. Rank bands | [CSV](paper/tables/t6_rank.csv) | [TEX](paper/tables/t6_rank.tex) |
 | 7. Page coverage | [CSV](paper/tables/t7_coverage.csv) | [TEX](paper/tables/t7_coverage.tex) |
+| 8. Prior-work comparison | [CSV](paper/tables/t8_prior_work.csv) | [TEX](paper/tables/t8_prior_work.tex) |
 
 - [paper/tables.html](paper/tables.html): download and open in a browser to copy formatted tables.
 - [paper/references.bib](paper/references.bib): bibliography for LaTeX.

@@ -138,20 +138,40 @@ table('t6_rank', 'Table 6. Rank allocation and retained coverage', ['Tranco rank
 table('t7_coverage', 'Table 7. Eligible pages per retained site', ['Eligible pages', 'Sites'], [[n, coverage[n]] for n in range(12, 21)],
       'Eligible page counts for the final 200 sites, including one homepage per site. There are 3,943 pages in total, with mean 19.715 and median 20. A distinct final URL defines a page; distinct content is not guaranteed.')
 
-md = ['# Tables for the report', '', 'Recommended main-paper tables: 2, 3, and 4. Use Figure 1 for selection and Figure 3 for page-budget results. Tables 1, 5, 6, and 7 provide optional alternatives or supporting detail. Renumber whichever items you choose.', '']
+# Published counts transcribed from Calzavara et al., NDSS 2021, Tables III–V,
+# printed pages 7–8: https://www.dais.unive.it/~calzavara/papers/ndss21.pdf
+# These are literature results, not observations or aligned metrics from our crawl.
+table('t8_prior_work', 'Table 8. Prior findings and this study: different metrics',
+      ['Topic', 'Calzavara et al. [R1]', 'This study', 'Comparison limit'], [
+    ['CSP', pct(200, 433) + ' origins with at least one safe CSP have inconsistent safe-CSP use (Table III)',
+     pct(counts['csp']['presence_mismatch'], 200) + ' sites: presence mismatch; ' + pct(counts['csp']['normalized_mismatch'], 200) + ' sites: normalized mismatch',
+     'We do not classify safe CSP; our denominator includes sites without CSP.'],
+    ['HSTS within an origin', pct(2323, 14112) + ' HSTS-activating origins have inconsistent activation (Table IV; positive max-age versus otherwise)',
+     pct(counts['hsts']['presence_mismatch'], 200) + ' sites: presence mismatch; ' + pct(counts['hsts']['normalized_mismatch'], 200) + ' sites: normalized mismatch',
+     'We compare delivery and text across all retained sites, not activation states among adopters.'],
+    ['HSTS across a site', pct(4351, 5352) + ' HSTS-using sites are site-inconsistent (Table V; root/subdomain policy)',
+     'Not measured', 'One canonical origin per sampled domain; no cross-subdomain or preload evaluation.']],
+    'Contextual comparison with Calzavara et al. (NDSS 2021), Tables III–V [R1], and our final 200-site dataset [D1]. Percentages are calculated from the displayed counts and rounded to one decimal. Definitions and denominators differ: columns are not an improvement/degradation comparison. Our mismatch means at least one eligible interior page differs from the homepage. See PRIOR_WORK_COMPARISON.md for methods, source links, and interpretation.')
+
+md = ['# Tables for the report', '', 'Recommended main-paper tables: 2, 3, and 4. Use Figure 1 for selection and Figure 3 for page-budget results. Table 8 supports the promised prior-work comparison; read [the comparison guide](PRIOR_WORK_COMPARISON.md) before using it. Tables 1, 5, 6, and 7 provide optional alternatives or supporting detail. Renumber whichever items you choose.', '']
 html_parts = ['<!doctype html><html><head><meta charset="utf-8"><title>Report tables</title><style>body{font:16px Georgia;max-width:1050px;margin:35px auto;color:#172b3a}table{border-collapse:collapse;width:100%;margin:18px 0}th,td{padding:9px 12px;text-align:right;border-bottom:1px solid #d5dce2}th:first-child,td:first-child{text-align:left}th{background:#edf2f5}p{line-height:1.45}section{margin-bottom:40px}</style></head><body><h1>Report tables</h1>']
 def tex(s):
     return str(s).replace('&', r'\&').replace('%', r'\%').replace('_', r'\_').replace('–', '--')
 for stem, title, fields, rows, caption in tables:
-    md += [f'## {title}', '', '| ' + ' | '.join(fields) + ' |', '| ' + ' | '.join(['---'] + ['---:']*(len(fields)-1)) + ' |']
+    wide = stem == 't8_prior_work'
+    alignment = ['---'] * len(fields) if wide else ['---'] + ['---:']*(len(fields)-1)
+    md += [f'## {title}', '', '| ' + ' | '.join(fields) + ' |', '| ' + ' | '.join(alignment) + ' |']
     md += ['| ' + ' | '.join(map(str, r)) + ' |' for r in rows]
     md += ['', '**Caption:** ' + caption, '', f'[CSV](tables/{stem}.csv) · [LaTeX](tables/{stem}.tex)', '']
-    latex = ['% Requires \\usepackage{booktabs}; use table* for wide tables in two-column formats.', '\\begin{table}[t]', '\\centering', '\\small', '\\caption{' + tex(caption) + '}', '\\label{tab:' + stem + '}', '\\begin{tabular}{l' + 'r'*(len(fields)-1) + '}', '\\toprule', ' & '.join(map(tex, fields)) + r' \\', '\\midrule']
+    environment = 'table*' if wide else 'table'
+    columns = r'p{.12\textwidth}p{.25\textwidth}p{.25\textwidth}p{.25\textwidth}' if wide else 'l' + 'r'*(len(fields)-1)
+    latex = ['% Requires \\usepackage{booktabs}; use table* for wide tables in two-column formats.', '\\begin{' + environment + '}[t]', '\\centering', '\\small', '\\caption{' + tex(caption) + '}', '\\label{tab:' + stem + '}', '\\begin{tabular}{' + columns + '}', '\\toprule', ' & '.join(map(tex, fields)) + r' \\', '\\midrule']
     latex += [' & '.join(map(tex, row)) + r' \\' for row in rows]
-    latex += ['\\bottomrule', '\\end{tabular}', '\\end{table}', '']
+    latex += ['\\bottomrule', '\\end{tabular}', '\\end{' + environment + '}', '']
     (OUT / 'tables' / f'{stem}.tex').write_text('\n'.join(latex))
-    html_parts += ['<section><h2>' + title + '</h2><table><tr>' + ''.join('<th>'+html.escape(f)+'</th>' for f in fields) + '</tr>']
-    html_parts += ['<tr>' + ''.join('<td>'+html.escape(str(v))+'</td>' for v in row) + '</tr>' for row in rows]
+    cell_style = ' style="text-align:left;vertical-align:top"' if wide else ''
+    html_parts += ['<section><h2>' + title + '</h2><table><tr>' + ''.join('<th'+cell_style+'>'+html.escape(f)+'</th>' for f in fields) + '</tr>']
+    html_parts += ['<tr>' + ''.join('<td'+cell_style+'>'+html.escape(str(v))+'</td>' for v in row) + '</tr>' for row in rows]
     html_parts += ['</table><p><b>Caption:</b> ' + html.escape(caption) + '</p></section>']
 (OUT / 'TABLES.md').write_text('\n'.join(md))
 (OUT / 'tables.html').write_text('\n'.join(html_parts) + '</body></html>')

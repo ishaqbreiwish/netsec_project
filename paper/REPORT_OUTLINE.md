@@ -175,6 +175,7 @@ Suggested structure: two compact background paragraphs followed by two related-w
 - Contrast the project’s scope precisely: 200 retained sites, one canonical origin per sampled domain, 12–20 eligible pages, CSP/HSTS response delivery, and conservative textual comparisons.
 - Explain that the two studies differ in sampling, page coverage, browser execution, policy definitions, and collection period.
 - Do not introduce the prior study’s vulnerability or inconsistency percentages as a directly comparable baseline.
+- Use the methods table in [PRIOR_WORK_COMPARISON.md](PRIOR_WORK_COMPARISON.md); connect this context to the explicit findings comparison in F8 rather than stopping at a citation.
 
 **Closing point:** “The prior work motivates our questions, while the methodological differences prevent a direct historical comparison of rates.”
 
@@ -327,7 +328,9 @@ Do not call the implementation pure breadth-first or depth-first search. The pri
 
 **Closing point:** “This comparison isolates the effect of inspecting longer observed prefixes on a fixed set of sites, without estimating coverage beyond twenty pages.”
 
-### M9 — Ethics and immediate methodological limitations
+### M9 — Brief collection-impact paragraph and immediate limitations
+
+Use one short paragraph within Approach, approximately 70–100 words; a separate top-level Ethics section is not needed. The assignment explicitly asks for relevant ethical considerations, and automated requests create request load and retain some public metadata. Summarize the actual safeguards below without claiming zero impact, institutional approval, or that public access alone settles every ethical concern.
 
 **Opening idea:** “The collection was designed to limit interaction and request load while preserving an auditable measurement.”
 
@@ -456,6 +459,22 @@ Answer RQ1, RQ2, and RQ3 in that order. Each results paragraph should contain an
 **Closing point:** “The examples establish differences in observed responses; explaining their cause or exploitability would require additional investigation.”
 
 This paragraph is optional. Cut it before cutting metric definitions, denominators, or limitations.
+
+### F8 — Comparison with published findings
+
+**Opening idea:** “Our observations support the relevance of multi-page measurement, while the differences between study designs prevent a historical comparison of rates.”
+
+**Develop with:**
+
+- Use [Table 8](TABLES.md#table-8-prior-findings-and-this-study-different-metrics) and [the comparison guide](PRIOR_WORK_COMPARISON.md). The table supplies published counts, source locations, our corresponding observations, and the limits of each comparison.
+- Name both definitions and denominators before discussing the CSP and within-origin HSTS rows. Our presence and normalized-text flags are not measurements of effective protection.
+- Explain the qualitative agreement: header delivery on a sampled homepage can fail to describe internal pages. Avoid calculating a percentage-point change between the studies.
+- State the unmeasured cross-origin scope using the third row rather than treating it as a zero result.
+- Identify our strongest additional analysis: on 181 fixed sites, six-to-twenty-page expansion found 18 more normalized CSP cases and seven more normalized HSTS cases.
+
+**Closing point:** “The comparison places our delivery measurements in the existing literature without treating differences in method as evidence of changes in security.”
+
+**Evidence:** Table 8 with [R1] and [D1]. Aim for one compact paragraph plus the table, or two compact paragraphs without it. Keep the existing Results page budget by dropping optional F7 and avoiding repeated counts from F3/F6. This completes the proposal's literature comparison; it is not a replication or reanalysis of the prior dataset.
 
 ## 7. Discussion
 

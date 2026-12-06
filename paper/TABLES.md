@@ -1,6 +1,6 @@
 # Tables for the report
 
-Recommended main-paper tables: 2, 3, and 4. Use Figure 1 for selection and Figure 3 for page-budget results. Tables 1, 5, 6, and 7 provide optional alternatives or supporting detail. Renumber whichever items you choose.
+Recommended main-paper tables: 2, 3, and 4. Use Figure 1 for selection and Figure 3 for page-budget results. Table 8 supports the promised prior-work comparison; read [the comparison guide](PRIOR_WORK_COMPARISON.md) before using it. Tables 1, 5, 6, and 7 provide optional alternatives or supporting detail. Renumber whichever items you choose.
 
 ## Table 1. Cohort construction
 
@@ -98,3 +98,15 @@ Recommended main-paper tables: 2, 3, and 4. Use Figure 1 for selection and Figur
 **Caption:** Eligible page counts for the final 200 sites, including one homepage per site. There are 3,943 pages in total, with mean 19.715 and median 20. A distinct final URL defines a page; distinct content is not guaranteed.
 
 [CSV](tables/t7_coverage.csv) · [LaTeX](tables/t7_coverage.tex)
+
+## Table 8. Prior findings and this study: different metrics
+
+| Topic | Calzavara et al. [R1] | This study | Comparison limit |
+| --- | --- | --- | --- |
+| CSP | 200/433 (46.2%) origins with at least one safe CSP have inconsistent safe-CSP use (Table III) | 27/200 (13.5%) sites: presence mismatch; 45/200 (22.5%) sites: normalized mismatch | We do not classify safe CSP; our denominator includes sites without CSP. |
+| HSTS within an origin | 2,323/14,112 (16.5%) HSTS-activating origins have inconsistent activation (Table IV; positive max-age versus otherwise) | 16/200 (8.0%) sites: presence mismatch; 25/200 (12.5%) sites: normalized mismatch | We compare delivery and text across all retained sites, not activation states among adopters. |
+| HSTS across a site | 4,351/5,352 (81.3%) HSTS-using sites are site-inconsistent (Table V; root/subdomain policy) | Not measured | One canonical origin per sampled domain; no cross-subdomain or preload evaluation. |
+
+**Caption:** Contextual comparison with Calzavara et al. (NDSS 2021), Tables III–V [R1], and our final 200-site dataset [D1]. Percentages are calculated from the displayed counts and rounded to one decimal. Definitions and denominators differ: columns are not an improvement/degradation comparison. Our mismatch means at least one eligible interior page differs from the homepage. See PRIOR_WORK_COMPARISON.md for methods, source links, and interpretation.
+
+[CSV](tables/t8_prior_work.csv) · [LaTeX](tables/t8_prior_work.tex)

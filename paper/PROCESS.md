@@ -69,6 +69,14 @@ The bundled Python runtime did not contain Matplotlib, so Matplotlib and Pillow 
 
 ## Delivery status
 
+### Prior-work comparison and ethics guidance
+
+At the team's request, added `PRIOR_WORK_COMPARISON.md`, Table 8 in Markdown/HTML/CSV/LaTeX, and Results paragraph F8 in the outline. Revisited the author-hosted primary paper at https://www.dais.unive.it/~calzavara/papers/ndss21.pdf: Section IV.A for methods, Section III.B for definitions, and Tables III–V on printed pages 7–8 for published counts. The web tool's PDF screenshot requests failed; the comparisons use the parsed table text, checked against the surrounding Results paragraphs. No additional measurement sites were visited.
+
+Published counts are explicitly separate from our observations in `build_assets.py`. Rates in Table 8 are computed from the published numerators and denominators with one-decimal rounding. Our side is drawn from the existing independently checked aggregates. The comparison does not rerun the prior authors' code, access their original dataset, classify safe CSP, or estimate change over time. Qualitative agreement is our interpretation, with differing metrics and cohort selection stated next to the numbers.
+
+The assigned rubric places relevant ethical considerations within Approach. M9 now recommends a short collection-impact paragraph, not an additional top-level section. It covers actual request limits, robots handling, limited interaction, metadata retention, and residual limitations. No institutional approval or zero-impact claim was added. The report remains a writing outline for the team, not completed prose.
+
 The figure styling was subsequently simplified at the team's request: ordinary blue/red/yellow series, plain axes and labels, and a gray/white selection diagram. All four PNG/SVG pairs were regenerated with Python/Matplotlib under their original filenames. Numeric plotting CSVs were added in `figures/data/`. Aggregate results and measurement input hashes were checked against the published version and did not change. Each rendered figure was visually reviewed before the updated paper ZIP was packaged.
 
 The outline and assets live under `paper/`, with downloadable ZIPs under `artifacts/`. They are writing support, not a completed report. The repository publication includes the final 200-site exports and separately labeled full collection audit. Cite the commit containing these files in the submitted paper. The cleanup preserves older records in place, moves previous root documentation into `docs/history/`, and excludes the abandoned 60-page expansion from publication.

@@ -7,6 +7,7 @@ Use the bracketed identifiers below while drafting, then let your citation manag
 **[R1]** Stefano Calzavara, Tobias Urban, Dennis Tatang, Marius Steffens, and Ben Stock. 2021. *Reining in the Web’s Inconsistencies with Site Policy*. Network and Distributed System Security Symposium (NDSS). DOI: [10.14722/ndss.2021.23091](https://doi.org/10.14722/ndss.2021.23091). [Author-hosted paper](https://www.dais.unive.it/~calzavara/papers/ndss21.pdf).
 
 - Read Sections III and IV.A, especially printed pages 5–6.
+- For the findings comparison, use Tables III–V on printed pages 7–8 and definitions in Section III.B. [Comparison guide](PRIOR_WORK_COMPARISON.md) and [Table 8](TABLES.md#table-8-prior-findings-and-this-study-different-metrics) provide the writing material.
 - Relevant contribution: a formal treatment and measurement of security-policy inconsistencies, followed by the Site Policy proposal.
 - Method comparison: OpenWPM; 15,000 selected sites; up to 300 first-party links per identified origin; multiple origins and policy types. Their policy definitions differ from our textual delivery metrics.
 - Use it to position the project as a smaller, focused measurement. Do not claim our percentages establish a change since their study.

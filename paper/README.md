@@ -5,6 +5,7 @@
 | I want to… | Open this |
 | --- | --- |
 | Write a section | [Report outline](REPORT_OUTLINE.md) |
+| Compare with prior work | [Comparison guide](PRIOR_WORK_COMPARISON.md) and [Table 8](TABLES.md#table-8-prior-findings-and-this-study-different-metrics) |
 | Paste a graph | [Figures and captions](FIGURES.md) — download PNG |
 | Paste a table | [Tables and captions](TABLES.md) |
 | Copy a formatted table into Word/Docs | Download [tables.html](tables.html), open it in your browser, and copy the table |

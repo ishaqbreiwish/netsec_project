@@ -7,6 +7,7 @@
 Open **[THE REPORT OUTLINE](paper/REPORT_OUTLINE.md)**. It tells you what to write in every section, with the numbers and citations to use.
 
 - **[References to cite](paper/REFERENCES.md)**
+- **[Comparison with prior work](paper/PRIOR_WORK_COMPARISON.md)** — methods, findings, and what we can conclude.
 - [Our proposal](Network%20Security%20Proposal.md) · [Professor’s feedback](feedback.md) · [Assignment scope](project_scope.md)
 
 ## 2. Need something to paste into the paper?
