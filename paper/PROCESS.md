@@ -69,4 +69,6 @@ The bundled Python runtime did not contain Matplotlib, so Matplotlib and Pillow 
 
 ## Delivery status
 
+The figure styling was subsequently simplified at the team's request: ordinary blue/red/yellow series, plain axes and labels, and a gray/white selection diagram. All four PNG/SVG pairs were regenerated with Python/Matplotlib under their original filenames. Numeric plotting CSVs were added in `figures/data/`. Aggregate results and measurement input hashes were checked against the published version and did not change. Each rendered figure was visually reviewed before the updated paper ZIP was packaged.
+
 The outline and assets live under `paper/`, with downloadable ZIPs under `artifacts/`. They are writing support, not a completed report. The repository publication includes the final 200-site exports and separately labeled full collection audit. Cite the commit containing these files in the submitted paper. The cleanup preserves older records in place, moves previous root documentation into `docs/history/`, and excludes the abandoned 60-page expansion from publication.

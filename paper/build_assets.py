@@ -156,57 +156,80 @@ for stem, title, fields, rows, caption in tables:
 (OUT / 'TABLES.md').write_text('\n'.join(md))
 (OUT / 'tables.html').write_text('\n'.join(html_parts) + '</body></html>')
 
-plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 10, 'axes.spines.top': False,
-    'axes.spines.right': False, 'svg.fonttype': 'none', 'savefig.facecolor': 'white'})
-BLUE, TEAL, ORANGE = '#245779', '#377f78', '#a15c24'
+# Plain spreadsheet-style plots, rendered directly from the verified counts.
+# Fixed SVG IDs and no export date make the vector output easier to reproduce.
+plt.rcParams.update({'font.family': ['Arial', 'DejaVu Sans'], 'font.size': 10,
+    'axes.spines.top': False, 'axes.spines.right': False, 'axes.edgecolor': '#777777',
+    'axes.linewidth': .7, 'axes.labelcolor': '#333333', 'text.color': '#333333',
+    'xtick.color': '#555555', 'ytick.color': '#555555', 'svg.fonttype': 'none',
+    'svg.hashsalt': 'netsec-200-site-study', 'savefig.facecolor': 'white'})
+BLUE, RED, YELLOW = '#4285F4', '#DB4437', '#F4B400'
+plot_data = OUT / 'figures/data'
+plot_data.mkdir(exist_ok=True)
+def plot_csv(name, fields, rows):
+    with (plot_data / name).open('w', newline='') as f:
+        writer = csv.writer(f, lineterminator='\n')
+        writer.writerow(fields)
+        writer.writerows(rows)
+plot_csv('cohort_flow.csv', ['stage', 'domains'], tables[0][3])
+plot_csv('header_differences.csv', ['header', 'presence', 'normalized', 'raw', 'site_denominator'],
+         [[label, counts[h]['presence_mismatch'], counts[h]['normalized_mismatch'], counts[h]['raw_mismatch'], 200]
+          for h, label in headers.items()])
+plot_csv('page_budget.csv', ['pages_per_site', 'csp_presence', 'csp_normalized', 'hsts_presence', 'hsts_normalized', 'site_denominator'],
+         [[k] + [budget_counts[h, k, m + '_difference_detected'] for h in ('csp', 'hsts') for m in ('presence', 'normalized')] + [181]
+          for k in (1, 5, 6, 10, 12, 20)])
+plot_csv('page_coverage.csv', ['eligible_pages_per_site', 'sites', 'site_denominator'],
+         [[k, coverage[k], 200] for k in range(12, 21)])
 def save(fig, stem):
-    fig.savefig(OUT / 'figures' / f'{stem}.png', dpi=350, bbox_inches='tight')
-    fig.savefig(OUT / 'figures' / f'{stem}.svg', bbox_inches='tight')
+    fig.savefig(OUT / 'figures' / f'{stem}.png', dpi=350, bbox_inches='tight',
+                metadata={'Software': 'Python / Matplotlib; paper/build_assets.py'})
+    fig.savefig(OUT / 'figures' / f'{stem}.svg', bbox_inches='tight',
+                metadata={'Creator': 'Python / Matplotlib; paper/build_assets.py', 'Date': None})
     plt.close(fig)
 
 fig, ax = plt.subplots(figsize=(8.4, 4.1))
 ax.set(xlim=(0, 10), ylim=(0, 6)); ax.axis('off')
-def box(x, y, text, width=4, fill='#edf3f7'):
-    ax.add_patch(FancyBboxPatch((x, y), width, .8, boxstyle='round,pad=0.08', linewidth=1, edgecolor=BLUE, facecolor=fill))
+def box(x, y, text, width=4, fill='white'):
+    ax.add_patch(FancyBboxPatch((x, y), width, .8, boxstyle='square,pad=0.06', linewidth=.8, edgecolor='#777777', facecolor=fill))
     ax.text(x+width/2, y+.4, text, ha='center', va='center', fontsize=10)
 def arrow(x1, y1, x2, y2):
-    ax.annotate('', (x2,y2), (x1,y1), arrowprops={'arrowstyle':'->','color':'#4e6574','lw':1.3})
+    ax.annotate('', (x2,y2), (x1,y1), arrowprops={'arrowstyle':'->','color':'#666666','lw':1})
 box(.3, 5, '1,000 domains in frozen sample')
 box(.3, 3.45, '855 completed domain records')
 box(.3, 1.9, '247 qualify: ≥12 eligible pages\nincluding an eligible homepage')
-box(.3, .35, '200 selected sites\n3,943 pages; 12–20 per site', fill='#dcefe9')
+box(.3, .35, '200 selected sites\n3,943 pages; 12–20 per site', fill='#F2F2F2')
 box(5.6, 4.2, '145 without a completed record')
 box(5.6, 2.65, '608 completed, do not qualify')
 box(5.6, 1.1, '47 qualifying sites omitted by cap')
 for y in (5,3.45,1.9): arrow(2.3,y,2.3,y-.75)
 for y in (5,3.45,1.9): arrow(4.3,y+.15,5.5,y-.4)
-ax.text(5.6,.25,'Cap: seeded sample of qualifying domains\nCollection ended before all domains completed',fontsize=9,va='center',color='#405562')
+ax.text(5.6,.25,'Cap: seeded sample of qualifying domains\nCollection ended before all domains completed',fontsize=9,va='center',color='#555555')
 save(fig,'f1_cohort_flow')
 
 fig, ax = plt.subplots(figsize=(7.3,3.8))
-y = list(range(3))
-for offset, key, label, color in [(-.24,'presence_mismatch','Presence',BLUE),(0,'normalized_mismatch','Normalized',TEAL),(.24,'raw_mismatch','Raw',ORANGE)]:
+x = list(range(3))
+for offset, key, label, color in [(-.23,'presence_mismatch','Presence',BLUE),(0,'normalized_mismatch','Normalized',RED),(.23,'raw_mismatch','Raw',YELLOW)]:
     values = [counts[h][key] for h in headers]
-    bars = ax.barh([i+offset for i in y], values, height=.21, label=label, color=color)
-    ax.bar_label(bars, labels=[f'{v}/200 ({v/2:.1f}%)' for v in values], padding=4, fontsize=9)
-ax.set_yticks(y, headers.values()); ax.invert_yaxis()
-ax.set_xlim(0,65); ax.set_xlabel('Sites with a homepage-relative difference (N = 200)')
-ax.set_xticks(range(0,61,10)); ax.grid(axis='x', color='#e7ebef'); ax.set_axisbelow(True)
+    bars = ax.bar([i+offset for i in x], values, width=.21, label=label, color=color)
+    ax.bar_label(bars, padding=3, fontsize=9)
+ax.set_xticks(x, headers.values())
+ax.set_ylim(0,55); ax.set_ylabel('Sites with a difference (N = 200)')
+ax.set_yticks(range(0,51,10)); ax.grid(axis='y', color='#EEEEEE', linewidth=.7); ax.set_axisbelow(True)
 ax.legend(ncols=3,loc='lower center',bbox_to_anchor=(.5,1),frameon=False)
 fig.tight_layout(); save(fig,'f2_header_differences')
 
 fig, axes = plt.subplots(1,2,figsize=(8.4,3.7),sharey=True)
 ks = [1,5,6,10,12,20]
 for ax, h, title in zip(axes, ['csp','hsts'], ['Enforced CSP','HSTS']):
-    for metric, label, color, style, marker in [('normalized','Normalized',TEAL,'-','o'),('presence','Presence',BLUE,'--','s')]:
+    for metric, label, color, style, marker in [('normalized','Normalized',RED,'-','o'),('presence','Presence',BLUE,'--','s')]:
         values = [budget_counts[h,k,metric+'_difference_detected'] for k in ks]
         ax.plot(ks,values,label=label,color=color,linestyle=style,marker=marker,lw=1.8,ms=4)
         for k,v in zip(ks,values):
             if k in (6,12,20):
                 ax.annotate(str(v),(k,v),xytext=(0,7 if metric=='normalized' else -13),textcoords='offset points',ha='center',fontsize=9,color=color)
-    ax.set_title(title); ax.set_xlim(.5,21); ax.set_ylim(-2,48)
+    ax.set_title(title, fontsize=11, fontweight='normal'); ax.set_xlim(.5,21); ax.set_ylim(0,50)
     ax.set_xticks([1,6,12,20]); ax.set_xlabel('Eligible pages per site (includes home)')
-    ax.grid(axis='y',color='#e7ebef'); ax.set_axisbelow(True)
+    ax.grid(axis='y',color='#EEEEEE',linewidth=.7); ax.set_axisbelow(True)
 axes[0].set_ylabel('Sites with a difference (fixed N = 181)')
 axes[1].legend(loc='upper left',frameon=False)
 fig.tight_layout(); save(fig,'f3_page_budget')
@@ -215,7 +238,7 @@ fig, ax = plt.subplots(figsize=(6.5,3.3))
 bars = ax.bar(range(12,21),[coverage[k] for k in range(12,21)],color=BLUE,width=.7)
 ax.bar_label(bars,padding=3)
 ax.set(xticks=list(range(12,21)),ylim=(0,205),xlabel='Eligible pages per site (includes home)',ylabel='Sites (N = 200)')
-ax.grid(axis='y',color='#e7ebef'); ax.set_axisbelow(True)
+ax.grid(axis='y',color='#EEEEEE',linewidth=.7); ax.set_axisbelow(True)
 fig.tight_layout(); save(fig,'f4_page_coverage')
 
 stats = {'cohort_sites':len(sites),'eligible_pages':len(pages),'mean_pages':statistics.mean(map(len,groups.values())),

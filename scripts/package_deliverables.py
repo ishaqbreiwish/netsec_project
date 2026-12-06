@@ -1,4 +1,5 @@
 """Build the final data-only and paper ZIPs without collecting or changing data."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -8,6 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/scaled_2026-12-05'
 OUT = ROOT / 'artifacts'
 OUT.mkdir(exist_ok=True)
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--paper-only', action='store_true', help='Refresh paper materials without rewriting the measurement ZIP')
+args = parser.parse_args()
 
 
 def package(name, members):
@@ -58,7 +62,8 @@ Data documentation: https://github.com/ishaqbreiwish/netsec_project/tree/main/da
 Column definitions: DATA_DICTIONARY.md (repository-relative links there refer to the full repository).
 '''
 assert len([k for k in data_members if k.startswith('raw/') and k.endswith('.json') and k != 'raw/metadata.json']) == 200
-package('netsec-200-sites.zip', data_members)
+if not args.paper_only:
+    package('netsec-200-sites.zip', data_members)
 
 paper_members = {str(path.relative_to(ROOT)): path.read_bytes() for path in sorted((ROOT / 'paper').rglob('*'))
                  if path.is_file() and '__pycache__' not in path.parts and path.name != '.DS_Store'}

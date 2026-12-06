@@ -1,5 +1,7 @@
 # Figures and captions
 
+These figures are rendered from the recorded data with [Python/Matplotlib](build_assets.py). [Numeric plotting data](figures/data/README.md) and [rebuild instructions](../netsec/README.md#rebuild-graphs-tables-and-zips) are included. The PNG/SVG files below use plain spreadsheet-style colors, axes, and labels.
+
 Use PNG for straightforward insertion into Word or Google Docs. Each PNG is exported at 350 dpi. SVG provides vector output with editable text. Keep labels readable at the final printed size; use full-width placement for Figures 1 and 3 in a two-column template. The file names are stable; renumber figures in the order you use them.
 
 ## Figure 1. Cohort selection
