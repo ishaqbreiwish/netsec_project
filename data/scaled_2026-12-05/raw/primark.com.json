@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "7324",
+    "domain": "primark.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7324",
+      "domain": "primark.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://primark.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:33.494493+00:00",
+      "final_url": "https://primark.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 3992,
+      "truncated": false,
+      "body_sha256": "d32f16f3a00476646afe29d7e3c27ce48900e263db4e5de90e16c76d37f64d54",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://primark.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:33.493274+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.primark.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://primark.com/robots.txt",
+          "status": 301,
+          "location": "https://www.primark.com/robots.txt"
+        }
+      ],
+      "body_sha256": "363e390152ade6b50c4c4749e3befa224a4d3fd20b8df65c404c5135c921bbbc",
+      "body": "# For Snapchat bots only\n\nUser-agent: SnapchatAdsBot\n\nDisallow: /_next/static/\n\nDisallow: /metrics/\n\n\n# For all bots\n\nUser-agent: *\n\nUser-agent: AdsBot-Google\n\nUser-agent: AdsBot-Google-Mobile\n\nUser-agent: Storebot-Google\n\n\n\nDisallow: /*/shopping-list\n\nDisallow: /*/shopping-bag\n\nDisallow: /*/auth/login\n\nDisallow: /*/auth/logout\n\nDisallow: /*/order-confirmation\n\nDisallow: /*/profile\n\nDisallow: /*/sign-in\n\nDisallow: /*/sign-up\n\nDisallow: /*/ByEmail/Primark/ChooseProduct\n\nDisallow: /checkout\n\nDisallow: /api/\n\nDisallow: /metrics/\n\nDisallow: /tag_path/\n\nDisallow: /graphql\n\nDisallow: /*?fi=\n\nDisallow: /*?y_source=\n\n\n# Sitemap Files\n\nSitemap: https://www.primark.com/en-gb/sitemap/sitemap-index.xml\nSitemap: https://www.primark.com/de-at/sitemap/sitemap.xml\nSitemap: https://www.primark.com/fr-be/sitemap/sitemap.xml\nSitemap: https://www.primark.com/nl-be/sitemap/sitemap.xml\nSitemap: https://www.primark.com/cs-cz/sitemap/sitemap.xml\nSitemap: https://www.primark.com/de-de/sitemap/sitemap.xml\nSitemap: https://www.primark.com/es-es/sitemap/sitemap.xml\nSitemap: https://www.primark.com/fr-fr/sitemap/sitemap.xml\nSitemap: https://www.primark.com/en-ie/sitemap/sitemap.xml\nSitemap: https://www.primark.com/it-it/sitemap/sitemap.xml\nSitemap: https://www.primark.com/nl-nl/sitemap/sitemap.xml\nSitemap: https://www.primark.com/pl-pl/sitemap/sitemap.xml\nSitemap: https://www.primark.com/pt-pt/sitemap/sitemap.xml\nSitemap: https://www.primark.com/ro-ro/sitemap/sitemap.xml\nSitemap: https://www.primark.com/sl-si/sitemap/sitemap.xml\nSitemap: https://www.primark.com/en-gb/sitemap/sitemap.xml\nSitemap: https://www.primark.com/en-us/sitemap/sitemap.xml\nSitemap: https://www.primark.com/sk-sk/sitemap/sitemap.xml\nSitemap: https://www.primark.com/hu-hu/sitemap/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "primark.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.68
+}

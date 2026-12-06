@@ -1,0 +1,1773 @@
+{
+  "site": {
+    "rank": "537",
+    "domain": "firefox.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://firefox.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:29.345365+00:00",
+      "final_url": "https://www.firefox.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.firefox.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 47530,
+      "truncated": false,
+      "body_sha256": "36b7693a85fcf3f786ef731db31dc9f54e75f0ae43df3a916d3e1caf6498f961",
+      "redirect_chain": [
+        {
+          "url": "https://firefox.com/",
+          "status": 301,
+          "location": "https://www.firefox.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=60; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get Firefox for desktop and mobile \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/en-US/privacy/websites/cookie-settings/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:29.824871+00:00",
+      "final_url": "https://www.firefox.com/en-US/privacy/websites/cookie-settings/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; object-src 'none'; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; font-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; base-uri 'none'; upgrade-insecure-requests; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 67877,
+      "truncated": false,
+      "body_sha256": "63e5f67a65b9c4043aaf0f0356dc92fc1b32f73b05417bafa3840318d5b8224d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cookie settings \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/locales/",
+      "depth": 2,
+      "parent_url": "https://www.firefox.com/en-US/privacy/websites/cookie-settings/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:30.841157+00:00",
+      "final_url": "https://www.firefox.com/locales/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.firefox.com; object-src 'none'; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 43137,
+      "truncated": false,
+      "body_sha256": "957f51374cc086775d783cc409460cb5d2b905ac94e30f8a068cae0e4b0abf85",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Choose your language or locale to browse Firefox.com \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/azz/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:31.737478+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "style-src 'self' www.firefox.com; object-src 'none'; upgrade-insecure-requests; font-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/azz/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; upgrade-insecure-requests; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/landing/vpn/",
+      "depth": 4,
+      "parent_url": "https://www.firefox.com/en-US/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:32.785635+00:00",
+      "final_url": "https://www.firefox.com/en-US/landing/vpn/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113547,
+      "truncated": false,
+      "body_sha256": "036c55a365754464c8c1d69c51924bf82c8d6c1d429dc5e5d82ac54929a332cd",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/landing/vpn/",
+          "status": 302,
+          "location": "/en-US/landing/vpn/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Free Built-In VPN | Firefox Browser \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/thanks/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:33.994493+00:00",
+      "final_url": "https://www.firefox.com/en-US/thanks/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; font-src 'self' www.firefox.com; base-uri 'none'; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 116323,
+      "truncated": false,
+      "body_sha256": "df71d3b4f1ced4a8843d053f98289c032d77f188f807ad5ec4d03691fa0e14df",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/thanks/",
+          "status": 302,
+          "location": "/en-US/thanks/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Thanks \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/gu-IN/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:35.478124+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/gu-IN/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "object-src 'none'; font-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; frame-ancestors 'none'; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; upgrade-insecure-requests"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ach/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:36.453848+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ach/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; font-src 'self' www.firefox.com; base-uri 'none'; object-src 'none'; default-src 'self' www.firefox.com; style-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/kn/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:37.505851+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/kn/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; frame-ancestors 'none'; upgrade-insecure-requests; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/af/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:38.551948+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/af/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; object-src 'none'; font-src 'self' www.firefox.com; upgrade-insecure-requests; style-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/mr/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:40.221748+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "style-src 'self' www.firefox.com; object-src 'none'; upgrade-insecure-requests; font-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/mr/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; upgrade-insecure-requests; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ar/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:40.718728+00:00",
+      "final_url": "https://www.firefox.com/ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; base-uri 'none'; upgrade-insecure-requests; style-src 'self' www.firefox.com; object-src 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 54849,
+      "truncated": false,
+      "body_sha256": "e83ebf545c1e058a4082de81d731ba956533912bf930c3f945a9801348646f5e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u062d\u0645\u0651\u0650\u0644 Firefox \u0644\u0650\u0633\u0637\u062d \u0627\u0644\u0645\u0643\u062a\u0628 \u2014 \u0645\u0646 Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ne-NP/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:42.062253+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ne-NP/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "object-src 'none'; font-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; frame-ancestors 'none'; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; upgrade-insecure-requests"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ast/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:42.981501+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ast/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; upgrade-insecure-requests; base-uri 'none'; object-src 'none'; font-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ta/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:44.136804+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ta/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/az/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:44.446587+00:00",
+      "final_url": "https://www.firefox.com/az/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' www.firefox.com; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; frame-ancestors 'none'; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 52748,
+      "truncated": false,
+      "body_sha256": "d645303b9f72e8cc7da19a41d0121cafa685a0de07a52e52c45d2237e1a48d76",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Masa\u00fcst\u00fc \u00fc\u00e7\u00fcn Firefox Endir \u2014 Mozilla t\u0259r\u0259find\u0259n",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/te/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:45.887624+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; frame-ancestors 'none'; font-src 'self' www.firefox.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/te/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "font-src 'self' www.firefox.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/be/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:47.046162+00:00",
+      "final_url": "https://www.firefox.com/be/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; base-uri 'none'; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 74208,
+      "truncated": false,
+      "body_sha256": "6dc53bd4aa4bb24bd95dc020bc643a2b06d810f43bd913cbd25f195615d69a3f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0421\u0446\u044f\u0433\u043d\u0443\u0446\u044c Firefox \u0434\u043b\u044f \u043a\u0430\u043c\u043f'\u044e\u0442\u0430\u0440\u0430 \u2014 \u0430\u0434 Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ur/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:47.998944+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ur/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; base-uri 'none'; font-src 'self' www.firefox.com; object-src 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/bg/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:49.033804+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; base-uri 'none'; font-src 'self' www.firefox.com; object-src 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/bg/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; font-src 'self' www.firefox.com; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; frame-ancestors 'none'; object-src 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/an/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:49.357198+00:00",
+      "final_url": "https://www.firefox.com/an/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' www.firefox.com; base-uri 'none'; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; upgrade-insecure-requests; font-src 'self' www.firefox.com; style-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 69248,
+      "truncated": false,
+      "body_sha256": "22df4f5041e178bf82eaca987451189d9459b6800881cdb9609f288e9dcd5f10",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Descarga Firefox Browser \u2014 Rapido, Privau y Libre \u2014 de Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/bn/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:01:50.752056+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/bn/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; font-src 'self' www.firefox.com; base-uri 'none'; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/et/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:01:51.657994+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/et/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; base-uri 'none'; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/br/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:01:52.706558+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/br/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; base-uri 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; font-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; upgrade-insecure-requests; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'; default-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/eu/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:01:53.754452+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/eu/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' www.firefox.com; frame-ancestors 'none'; base-uri 'none'; font-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; object-src 'none'; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/bs/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:01:53.923971+00:00",
+      "final_url": "https://www.firefox.com/bs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; font-src 'self' www.firefox.com; base-uri 'none'; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 51686,
+      "truncated": false,
+      "body_sha256": "bfba2f9dc743394236d5dd476e26ed440006c26ae4b93e95a852a85aa8eb8434",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Preuzmite Firefox za desktop \u2014 od Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ga-IE/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:01:56.681826+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ga-IE/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "style-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; object-src 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; font-src 'self' www.firefox.com; frame-ancestors 'none'; base-uri 'none'; upgrade-insecure-requests"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ca/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:01:56.962081+00:00",
+      "final_url": "https://www.firefox.com/ca/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 69398,
+      "truncated": false,
+      "body_sha256": "c7792f5922c20f8e34625f7bfa4a875f2db431fdbe80163a050b257cbcfc08fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Baixeu el Firefox per a l'escriptori \u2014 de Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/lt/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:01:58.495187+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/lt/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; style-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; frame-ancestors 'none'; font-src 'self' www.firefox.com; upgrade-insecure-requests; base-uri 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/cak/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:01:58.769703+00:00",
+      "final_url": "https://www.firefox.com/cak/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-ancestors 'none'; object-src 'none'; font-src 'self' www.firefox.com; upgrade-insecure-requests; style-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 77779,
+      "truncated": false,
+      "body_sha256": "4397a74fad486af6a5dba2e674bdc7f82514574f38857b1667a99bd767f9fae1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Tiqas\u00e4x Firefox Browser \u2014 Anin, Ichinan & Sipan \u2014 richin Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ltg/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:01:59.877495+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ltg/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; style-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; font-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/cs/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 32,
+      "timestamp": "2026-12-06T02:02:00.639597+00:00",
+      "final_url": "https://www.firefox.com/cs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.firefox.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 52270,
+      "truncated": false,
+      "body_sha256": "7b7480aec0bb4d4e59511b20683ef9bdd7ec2eb985f13aaf1de0eeb4aebae0c8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sta\u017een\u00ed Firefoxu pro po\u010d\u00edta\u010d \u2014 od Mozilly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/oc/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 33,
+      "timestamp": "2026-12-06T02:02:01.647666+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/oc/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; style-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; font-src 'self' www.firefox.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/cy/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 34,
+      "timestamp": "2026-12-06T02:02:01.953473+00:00",
+      "final_url": "https://www.firefox.com/cy/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; base-uri 'none'; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; upgrade-insecure-requests; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; style-src 'self' www.firefox.com; object-src 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 114549,
+      "truncated": false,
+      "body_sha256": "6149cd5a665b2a08a1ec50fb3b2d12da5dd0805de80e979d21192c4310d3846e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/ff/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 35,
+      "timestamp": "2026-12-06T02:02:03.733237+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; object-src 'none'; frame-ancestors 'none'; font-src 'self' www.firefox.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/ff/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/da/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 36,
+      "timestamp": "2026-12-06T02:02:04.030251+00:00",
+      "final_url": "https://www.firefox.com/da/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 68770,
+      "truncated": false,
+      "body_sha256": "be6e9f6ef4b54624ca1160941db0153bfd1427795613dcd465f4539a08ed7864",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hent Firefox til computer \u2014 fra Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/son/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 37,
+      "timestamp": "2026-12-06T02:02:05.289372+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; default-src 'self' www.firefox.com; base-uri 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/son/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; upgrade-insecure-requests; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; font-src 'self' www.firefox.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; base-uri 'none'; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/de/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 38,
+      "timestamp": "2026-12-06T02:02:05.551147+00:00",
+      "final_url": "https://www.firefox.com/de/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; style-src 'self' www.firefox.com; default-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; object-src 'none'; font-src 'self' www.firefox.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 148598,
+      "truncated": false,
+      "body_sha256": "036b416bfce8c4433c235095eb178ad2687464bc338685e9a4fd0f434995ed72",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: Der schnelle, private Browser, der dich sch\u00fctzt \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/xh/",
+      "depth": 3,
+      "parent_url": "https://www.firefox.com/locales/",
+      "attempt": 39,
+      "timestamp": "2026-12-06T02:02:07.385113+00:00",
+      "final_url": "https://www.firefox.com/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.firefox.com; style-src 'self' www.firefox.com; object-src 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; upgrade-insecure-requests; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 147407,
+      "truncated": false,
+      "body_sha256": "02eeb758e30c3df6e3a6f667191a394a53718d16dfdff7efc5a3865bd7963173",
+      "redirect_chain": [
+        {
+          "url": "https://www.firefox.com/xh/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "font-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; default-src 'self' www.firefox.com; upgrade-insecure-requests; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' www.firefox.com; frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/dsb/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 40,
+      "timestamp": "2026-12-06T02:02:08.450107+00:00",
+      "final_url": "https://www.firefox.com/dsb/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; default-src 'self' www.firefox.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; font-src 'self' www.firefox.com; style-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; base-uri 'none'; object-src 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 60989,
+      "truncated": false,
+      "body_sha256": "fb65e023c592bbb9fd46dfba4414a58331a009fdcdbc526966bb645bb06eac7e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ze\u015b\u011bgni\u015bo Firefox za dektop \u2013 w\u00f3t Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/el/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 41,
+      "timestamp": "2026-12-06T02:02:08.996804+00:00",
+      "final_url": "https://www.firefox.com/el/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; default-src 'self' www.firefox.com; style-src 'self' www.firefox.com; font-src 'self' www.firefox.com; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 58055,
+      "truncated": false,
+      "body_sha256": "21a0a5ccbe500430f58e9c3ae149a8a4dbc683ee3812a7c7dafcb94839b84b47",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u039b\u03ae\u03c8\u03b7 \u03c4\u03bf\u03c5 Firefox \u03b3\u03b9\u03b1 \u03c5\u03c0\u03bf\u03bb\u03bf\u03b3\u03b9\u03c3\u03c4\u03ad\u03c2 \u2014 \u03b1\u03c0\u03cc \u03c4\u03b7 Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "537",
+      "domain": "firefox.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.firefox.com/en-CA/",
+      "depth": 1,
+      "parent_url": "https://www.firefox.com/",
+      "attempt": 42,
+      "timestamp": "2026-12-06T02:02:10.255175+00:00",
+      "final_url": "https://www.firefox.com/en-CA/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com basket.mozilla.org google-analytics.com googletagmanager.com gtm.firefox.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.firefox.com o1069899.ingest.sentry.io o1069899.ingest.us.sentry.io o1069899.sentry.io pa.firefox.com www.firefox.com; base-uri 'none'; form-action 'self' https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' www.firefox.com; upgrade-insecure-requests; style-src 'self' www.firefox.com; object-src 'none'; frame-src 'self' accounts.firefox.com https://gtm.firefox.com www.google-analytics.com www.googletagmanager.com www.youtube-nocookie.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.firefox.com pa.firefox.com s.ytimg.com tagmanager.google.com www.firefox.com www.youtube.com; font-src 'self' www.firefox.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.firefox.com www.mozilla.org; img-src 'self' *.google-analytics.com *.googletagmanager.com data: google-analytics.com googletagmanager.com https://gtm.firefox.com www.firefox.com www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 146783,
+      "truncated": false,
+      "body_sha256": "530756c770f59af4a536b6c496b754b8acf5b353833217ad7cc109bfa172bbae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Firefox: The fast, private browser that keeps you safe \u2014 Firefox.com",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://firefox.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:28.887063+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.firefox.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://firefox.com/robots.txt",
+          "status": 301,
+          "location": "https://www.firefox.com/robots.txt"
+        }
+      ],
+      "body_sha256": "edac9086299b02b0022f72001e619ef8c1b53dc5e3d900e1a24dcccfb76a2054",
+      "body": "user-agent: *\ndisallow: /*/etc/\n\nSitemap: https://www.firefox.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.firefox.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:29.345338+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.firefox.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "edac9086299b02b0022f72001e619ef8c1b53dc5e3d900e1a24dcccfb76a2054",
+      "body": "user-agent: *\ndisallow: /*/etc/\n\nSitemap: https://www.firefox.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.firefox.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 42.94
+}

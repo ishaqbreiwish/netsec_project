@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "159",
+    "domain": "cnn.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "159",
+      "domain": "cnn.com",
+      "stratum": "101-1000",
+      "requested_url": "https://cnn.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:30.461997+00:00",
+      "final_url": "https://www.cnn.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: https://*.cnn.com:* http://*.cnn.com:* *.cnn.io:* *.cnn.net:* *.turner.com:* *.turner.io:* *.ugdturner.com:* courageousstudio.com *.vgtf.net:*; script-src 'unsafe-eval' 'unsafe-inline' 'self' *; style-src 'unsafe-inline' 'self' blob: *; child-src 'self' blob: *; frame-src 'self' *; object-src 'self' *; img-src 'self' data: blob: *; media-src 'self' data: blob: *; font-src 'self' data: *; connect-src 'self' data: *; frame-ancestors 'self' https://*.cnn.com:* http://*.cnn.com https://*.cnn.io:* http://*.cnn.io:* *.turner.com:* courageousstudio.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "0363e28085233a8ea7ba4f0684a8c16918f382b9444b71488012a201afc73dda",
+      "redirect_chain": [
+        {
+          "url": "https://cnn.com/",
+          "status": 301,
+          "location": "https://www.cnn.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cnn.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:29.869341+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cnn.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cnn.com/robots.txt",
+          "status": 301,
+          "location": "https://www.cnn.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b6cf25ecc82c7881ee486c77f58af3c085f7aa7169e962c14d0cbaec2580bd85",
+      "body": "Sitemap: https://www.cnn.com/sitemap/news.xml\nSitemap: https://www.cnn.com/sitemap/article/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/politics.xml\nSitemap: https://www.cnn.com/sitemap/article/opinions.xml\nSitemap: https://www.cnn.com/sitemap/article.xml\nSitemap: https://www.cnn.com/sitemap/section.xml\nSitemap: https://www.cnn.com/sitemap/video.xml\nSitemap: https://www.cnn.com/sitemap/gallery.xml\nSitemap: https://www.cnn.com/sitemap/markets/stocks.xml\nSitemap: https://www.cnn.com/sitemap/live-story.xml\nSitemap: https://www.cnn.com/sitemap/election-center/politics.xml\nSitemap: https://www.cnn.com/sitemap/tve.xml\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: AliyunSecBot\nUser-agent: Amazonbot\nUser-agent: amzn-searchbot\nUser-agent: amzn-user\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Archive.org_bot\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Crawlspace\nUser-agent: DataForSeoBot\nUser-agent: Diffbot\nUser-agent: Diffbot-User\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: Exabot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: FacebookBot\nUser-agent: Firecrawl\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: GPTBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-Agent: IAB-Tech-Lab\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: ImagesiftBot\nUser-agent: Kangaroo Bot\nUser-agent: magpie-crawler\nUser-agent: MistralAI-user\nUser-agent: MyCentralAIScraperBot\nUser-agent: NewsNow\nUser-agent: news-please\nUser-agent: NimbleCrawler\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Panscient\nUser-agent: PiplBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: PetalBot\nUser-agent: Poseidon Research Crawler\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: Quora-Bot\nUser-agent: SBIntuitionsBot\nUser-agent: Scrapy\nUser-agent: SeekrBot\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SWA\nUser-agent: SeznamHomepageCrawler\nUser-agent: ShapBot\nUser-agent: Shap-User\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligence Bot\nUser-agent: TavilyBot\nUser-agent: Timpibot\nUser-agent: TurnitinBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: ViennaTinyBot\nUser-agent: Webzio-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: YouBot\nDisallow: /\nUser-agent: *\nAllow: /partners/ipad/live-video.json\nDisallow: /*.jsx$\nDisallow: *.jsx$\nDisallow: /*.jsx/\nDisallow: *.jsx?\nDisallow: /ads/\nDisallow: /aol/\nDisallow: /api/\nDisallow: /beta/\nDisallow: /browsers/\nDisallow: /cl/\nDisallow: /cnews/\nDisallow: /cnn_adspaces\nDisallow: /cnnbeta/\nDisallow: /cnnintl_adspaces\nDisallow: /development\nDisallow: /editionssi\nDisallow: /help/cnnx.html\nDisallow: /media/sites/cnn/icons\nDisallow: /media/sites/js/bundles\nDisallow: /NewsPass\nDisallow: /NOKIA\nDisallow: /partners/\nDisallow: /pipeline/\nDisallow: /pointroll/\nDisallow: /POLLSERVER/\nDisallow: /pr/\nDisallow: /PV/\nDisallow: /Quickcast/\nDisallow: /quickcast/\nDisallow: /QUICKNEWS/\nDisallow: /search\nDisallow: /subscriptions/video-docs\nDisallow: /terms\nDisallow: /test/\nDisallow: /virtual/\nDisallow: /WEB-INF/\nDisallow: /web.projects/\nDisallow: /webview/\nUser-agent: Googlebot-News\nDisallow: /sponsor\n"
+    },
+    {
+      "url": "https://www.cnn.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:30.461213+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cnn.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b6cf25ecc82c7881ee486c77f58af3c085f7aa7169e962c14d0cbaec2580bd85",
+      "body": "Sitemap: https://www.cnn.com/sitemap/news.xml\nSitemap: https://www.cnn.com/sitemap/article/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/cnn-underscored.xml\nSitemap: https://www.cnn.com/sitemap/section/politics.xml\nSitemap: https://www.cnn.com/sitemap/article/opinions.xml\nSitemap: https://www.cnn.com/sitemap/article.xml\nSitemap: https://www.cnn.com/sitemap/section.xml\nSitemap: https://www.cnn.com/sitemap/video.xml\nSitemap: https://www.cnn.com/sitemap/gallery.xml\nSitemap: https://www.cnn.com/sitemap/markets/stocks.xml\nSitemap: https://www.cnn.com/sitemap/live-story.xml\nSitemap: https://www.cnn.com/sitemap/election-center/politics.xml\nSitemap: https://www.cnn.com/sitemap/tve.xml\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: AliyunSecBot\nUser-agent: Amazonbot\nUser-agent: amzn-searchbot\nUser-agent: amzn-user\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Archive.org_bot\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGPT-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Crawlspace\nUser-agent: DataForSeoBot\nUser-agent: Diffbot\nUser-agent: Diffbot-User\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: Exabot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: FacebookBot\nUser-agent: Firecrawl\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: GPTBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-Agent: IAB-Tech-Lab\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: ImagesiftBot\nUser-agent: Kangaroo Bot\nUser-agent: magpie-crawler\nUser-agent: MistralAI-user\nUser-agent: MyCentralAIScraperBot\nUser-agent: NewsNow\nUser-agent: news-please\nUser-agent: NimbleCrawler\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Panscient\nUser-agent: PiplBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: PetalBot\nUser-agent: Poseidon Research Crawler\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: Quora-Bot\nUser-agent: SBIntuitionsBot\nUser-agent: Scrapy\nUser-agent: SeekrBot\nUser-agent: SemrushBot-OCOB\nUser-agent: SemrushBot-SWA\nUser-agent: SeznamHomepageCrawler\nUser-agent: ShapBot\nUser-agent: Shap-User\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligence Bot\nUser-agent: TavilyBot\nUser-agent: Timpibot\nUser-agent: TurnitinBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: ViennaTinyBot\nUser-agent: Webzio-Extended\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: YouBot\nDisallow: /\nUser-agent: *\nAllow: /partners/ipad/live-video.json\nDisallow: /*.jsx$\nDisallow: *.jsx$\nDisallow: /*.jsx/\nDisallow: *.jsx?\nDisallow: /ads/\nDisallow: /aol/\nDisallow: /api/\nDisallow: /beta/\nDisallow: /browsers/\nDisallow: /cl/\nDisallow: /cnews/\nDisallow: /cnn_adspaces\nDisallow: /cnnbeta/\nDisallow: /cnnintl_adspaces\nDisallow: /development\nDisallow: /editionssi\nDisallow: /help/cnnx.html\nDisallow: /media/sites/cnn/icons\nDisallow: /media/sites/js/bundles\nDisallow: /NewsPass\nDisallow: /NOKIA\nDisallow: /partners/\nDisallow: /pipeline/\nDisallow: /pointroll/\nDisallow: /POLLSERVER/\nDisallow: /pr/\nDisallow: /PV/\nDisallow: /Quickcast/\nDisallow: /quickcast/\nDisallow: /QUICKNEWS/\nDisallow: /search\nDisallow: /subscriptions/video-docs\nDisallow: /terms\nDisallow: /test/\nDisallow: /virtual/\nDisallow: /WEB-INF/\nDisallow: /web.projects/\nDisallow: /webview/\nUser-agent: Googlebot-News\nDisallow: /sponsor\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.cnn.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.74
+}

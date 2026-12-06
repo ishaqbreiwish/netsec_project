@@ -1,0 +1,902 @@
+{
+  "site": {
+    "rank": "771",
+    "domain": "independent.co.uk",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://independent.co.uk/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:38.663491+00:00",
+      "final_url": "https://www.independent.co.uk/us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 390277,
+      "truncated": false,
+      "body_sha256": "7691b762f40bf3a0a34c3cd9dde43b8354c8c0ae8fb691d5f0b9c8d266f41a98",
+      "redirect_chain": [
+        {
+          "url": "https://independent.co.uk/",
+          "status": 301,
+          "location": "https://www.independent.co.uk/",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.independent.co.uk/",
+          "status": 307,
+          "location": "/us",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Independent | Latest news and features from US, UK and worldwide",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/us",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:39.465976+00:00",
+      "final_url": "https://www.independent.co.uk/us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 390277,
+      "truncated": false,
+      "body_sha256": "1a9544932b80c042b269dd84fde0d23e92c024e271c1332a5047fb460d9e58f1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Independent | Latest news and features from US, UK and worldwide",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/sport",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:40.046096+00:00",
+      "final_url": "https://www.independent.co.uk/sport",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 428781,
+      "truncated": false,
+      "body_sha256": "ad798f6a7ba950a5fff99b1f7022c9815f7e8617f2735e4090621d149e838db9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sport latest news, live results, updates and comment | Sport",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/author/miguel-delaney",
+      "depth": 2,
+      "parent_url": "https://www.independent.co.uk/sport",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:40.555004+00:00",
+      "final_url": "https://www.independent.co.uk/author/miguel-delaney",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 294477,
+      "truncated": false,
+      "body_sha256": "7581fbfa04a2e076de7888d43d337aabd91a02ae25a0cbb206c2cadf7592a03d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Miguel Delaney | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/tv/copa-independent/manchester-united-jason-wilcox-pochettino-b3095987.html",
+      "depth": 3,
+      "parent_url": "https://www.independent.co.uk/author/miguel-delaney",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:41.045760+00:00",
+      "final_url": "https://www.independent.co.uk/tv/copa-independent/manchester-united-jason-wilcox-pochettino-b3095987.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 1171375,
+      "truncated": false,
+      "body_sha256": "71a4339d807b1205808ca38bb0a8612bd9b37b41da42a99416aca40e8fb7aeb2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Copa Independent | How do you build a club? Not the Man United way | Copa Independent | Independent TV",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/donations",
+      "depth": 4,
+      "parent_url": "https://www.independent.co.uk/tv/copa-independent/manchester-united-jason-wilcox-pochettino-b3095987.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:42.049714+00:00",
+      "final_url": "https://www.independent.co.uk/donate",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 128451,
+      "truncated": false,
+      "body_sha256": "5a4aea29423434fe4a978fb95e0d6533858f28d3de7d9a9883de7b2c7baa1823",
+      "redirect_chain": [
+        {
+          "url": "https://www.independent.co.uk/donations",
+          "status": 301,
+          "location": "https://www.independent.co.uk/donate",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Donations | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/f1",
+      "depth": 2,
+      "parent_url": "https://www.independent.co.uk/sport",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:42.919624+00:00",
+      "final_url": "https://www.independent.co.uk/f1",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 298144,
+      "truncated": false,
+      "body_sha256": "37546128ad84017e97c5c3bbda6db43003719d7c2893fa4f236ebb12ca140209",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "F1 news 2024: Schedule, results, standings",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/bulletin/sport",
+      "depth": 3,
+      "parent_url": "https://www.independent.co.uk/author/miguel-delaney",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:43.384779+00:00",
+      "final_url": "https://www.independent.co.uk/bulletin/sport",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 368052,
+      "truncated": false,
+      "body_sha256": "383a7a1384023f500f111c55272040d2832a579f42491581bdeb69449ab5c6fc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sport | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/commercial/about-commercial-content-a7108746.html",
+      "depth": 4,
+      "parent_url": "https://www.independent.co.uk/tv/copa-independent/manchester-united-jason-wilcox-pochettino-b3095987.html",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:44.015320+00:00",
+      "final_url": "https://www.independent.co.uk/commercial/about-commercial-content-a7108746.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 185770,
+      "truncated": false,
+      "body_sha256": "4588dd595936838fb6e03a68bfc684545146f1226804d516faf08a181af06bc0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About commercial content | The Independent | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/arts-entertainment",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:44.360022+00:00",
+      "final_url": "https://www.independent.co.uk/arts-entertainment",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.independent.co.uk/arts-entertainment",
+          "status": 302,
+          "location": "https://www.the-independent.com/arts-entertainment",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/service/privacy-policy-a6184181.html",
+      "depth": 2,
+      "parent_url": "https://www.independent.co.uk/sport",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:44.710338+00:00",
+      "final_url": "https://www.independent.co.uk/service/privacy-policy-a6184181.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 245918,
+      "truncated": false,
+      "body_sha256": "ad15a6944b809c57e1052bb71cd3ec8639dee7997342077b82b30434d95798b7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy policy | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/news/world/middle-east",
+      "depth": 3,
+      "parent_url": "https://www.independent.co.uk/f1",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:45.496859+00:00",
+      "final_url": "https://www.independent.co.uk/news/world/middle-east",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 307476,
+      "truncated": false,
+      "body_sha256": "c542bec8277b29d7556e24f52f7b8b46a0fdeaffcfb01388555eaad4732cf6db",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Middle East | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/bulletin-app",
+      "depth": 4,
+      "parent_url": "https://www.independent.co.uk/bulletin/sport",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:46.018340+00:00",
+      "final_url": "https://www.independent.co.uk/bulletin-app",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 119120,
+      "truncated": false,
+      "body_sha256": "bdf6b3908cb34f286bdbd01c22231deddef6bfe6c6fd762af309fd57e7366fce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Bulletin App | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/life-style",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:46.306020+00:00",
+      "final_url": "https://www.independent.co.uk/life-style",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.independent.co.uk/life-style",
+          "status": 302,
+          "location": "https://www.the-independent.com/life-style",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/deals/adidas-discount-code-b2706123.html",
+      "depth": 2,
+      "parent_url": "https://www.independent.co.uk/sport",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:47.154975+00:00",
+      "final_url": "https://www.independent.co.uk/deals",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 400497,
+      "truncated": false,
+      "body_sha256": "e05184bccd5bab002a902f87cd93b413f33b3154ce7c1a0561b5d3a41bca09c4",
+      "redirect_chain": [
+        {
+          "url": "https://www.independent.co.uk/deals/adidas-discount-code-b2706123.html",
+          "status": 301,
+          "location": "/deals",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000;  preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Deals | Discount Codes & Vouchers for 2025 | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/topic/user-policies",
+      "depth": 3,
+      "parent_url": "https://www.independent.co.uk/service/privacy-policy-a6184181.html",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:47.942249+00:00",
+      "final_url": "https://www.independent.co.uk/topic/user-policies",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 228713,
+      "truncated": false,
+      "body_sha256": "2ce35741c3175c9cb126e0a27b0c3550e43d2d9b2a194f256011c624bc23e576",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "user policies - latest news, breaking stories and comment - The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/climate-change",
+      "depth": 4,
+      "parent_url": "https://www.independent.co.uk/news/world/middle-east",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:48.378998+00:00",
+      "final_url": "https://www.independent.co.uk/climate-change",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 329318,
+      "truncated": false,
+      "body_sha256": "fac570b3ddccf3354467de7cfc4cddc32ad0dd985004446a2a71e6907477eab8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Climate Change",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/asia/india",
+      "depth": 5,
+      "parent_url": "https://www.independent.co.uk/climate-change",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:48.952526+00:00",
+      "final_url": "https://www.independent.co.uk/asia/india",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 310307,
+      "truncated": false,
+      "body_sha256": "36f3fae8e56b2c6948a12a0012f7a3432048451cbaa0135137d305d324404fa2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "India | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/extras/indybest/house-garden/bedroom/best-bamboo-bedding-sheet-set-b1828056.html",
+      "depth": 5,
+      "parent_url": "https://www.independent.co.uk/climate-change",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:49.644830+00:00",
+      "final_url": "https://www.independent.co.uk/extras/indybest/house-garden/bedroom/best-bamboo-bedding-sheet-set-b1828056.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 486150,
+      "truncated": false,
+      "body_sha256": "0acb2f9caf877038f6260a91fa8bc1c493fc3172716b330d45ecc9824dd3297e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best bamboo sheets 2026 for cool, comfortable sleep | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/tech/ai-human-extinction-warning-anthropic-b3097247.html",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:50.051613+00:00",
+      "final_url": "https://www.independent.co.uk/tech/ai-human-extinction-warning-anthropic-b3097247.html",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.independent.co.uk/tech/ai-human-extinction-warning-anthropic-b3097247.html",
+          "status": 302,
+          "location": "https://www.the-independent.com/tech/ai-human-extinction-warning-anthropic-b3097247.html",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/travel/north-america/usa/super-bowl-tour-nfl-heroes-b2436578.html",
+      "depth": 2,
+      "parent_url": "https://www.independent.co.uk/sport",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:50.262395+00:00",
+      "final_url": "https://www.independent.co.uk/travel/north-america/usa/super-bowl-tour-nfl-heroes-b2436578.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 186364,
+      "truncated": false,
+      "body_sha256": "1234fd3c7d0d727fe3db6ed6ab6285b61c78e05ce457a2165d71575c903e234a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Super Bowl tour: get to know the hometown heroes of the seven most recent NFL champions | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/money/moneyfacts-financial-conduct-authority-money-government-brits-b2673191.html",
+      "depth": 3,
+      "parent_url": "https://www.independent.co.uk/deals",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:02:50.975667+00:00",
+      "final_url": "https://www.independent.co.uk/money/moneyfacts-financial-conduct-authority-money-government-brits-b2673191.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 265654,
+      "truncated": false,
+      "body_sha256": "4b9d9f8eac05dea1d8ba4dbe134945cd674810e69bcb694d7af13233bf69f8dc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "A savings expert explains 5 key steps to making your money work harder in 2025 | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/archive",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:02:51.668424+00:00",
+      "final_url": "https://www.independent.co.uk/archive",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 1423931,
+      "truncated": false,
+      "body_sha256": "bd97879fd2c221bc9d072390138481990a7f92fbd6b54b75f9af11a5367380e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Archive | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "771",
+      "domain": "independent.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.independent.co.uk/topics-list",
+      "depth": 1,
+      "parent_url": "https://www.independent.co.uk/us",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:02:52.508482+00:00",
+      "final_url": "https://www.independent.co.uk/topics-list",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: 'unsafe-inline' data: blob:; frame-src https: data:; script-src https: 'unsafe-inline' 'unsafe-eval' blob: 'unsafe-inline'; media-src https: 'unsafe-inline' data: blob:; img-src https: http: data: blob:; frame-ancestors https:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000;  preload"
+        ]
+      },
+      "body_bytes": 494617,
+      "truncated": false,
+      "body_sha256": "247f7f990fff91011a6ee9f10c6798ccd59b3e7606b60730ba63e14dea7d63d1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Topics | The Independent",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://independent.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:02:37.659490+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.independent.co.uk/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://independent.co.uk/robots.txt",
+          "status": 301,
+          "location": "https://www.independent.co.uk/robots.txt"
+        }
+      ],
+      "body_sha256": "eac6e656a41e83ccd4ca0ecb1e0307df8ee4e5d2ad1ab84a5c887f6aaa889881",
+      "body": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\ufffdTQk\ufffd0\u0010~\ufffd\ufffd\u0010\ufffde\u000b\ufffdbl\ufffd%\u0010JH\ufffd\ufffd\ufffde%i\ufffd\ufffdj_dQYR$9n\ufffd\ufffd.\ufffd\ufffdd9\u0019\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdN\ufffdIJ\ufffdd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdS2I\ufffd\u000f\u4ed0\ufffd\ufffd{\u1614\ufffd\ufffd\u0012\ufffd\ufffd1_\ufffd\ufffd\u016fU\ufffd_}H\ufffdV\ufffd\ufffd\ufffd&\u011e\ufffd.-\ufffd4\ufffd\ufffd\ufffd\ufffdq^\u0014Y\ufffd\ufffd\u000e2\ufffd\ufffdI\ufffd\ufffdA\"%<\u012cP\ufffd\ufffdw\ufffdA\ufffd\u0014E\u0017\ufffdb\ufffd\ufffd.c\ufffd\ufffd<_?\ufffd\ufffdlc\ufffd5\u0015\u00ea\ufffd\ufffd\ufffda\ufffd\ufffd\u07cft^\u001biM\u0019\u0007\ufffd\ufffdS#Y\t\ufffd\ufffd\u0015\u060c\ufffd=:\ufffd\ufffd|\ufffd\ufffd\ufffdR\u0002Sd\ufffd)\u07270\ufffdU\ufffdPt\ufffdn\u001a\ufffd\u000f\ufffd`\ufffd\u06c0\ufffd\u000b\ufffd\ufffdR/\ufffd\u001b\ufffdJW\ufffdB\ufffd\u0000t\ufffdlY\u000f\ufffd\u0016\ufffd\ufffd\ufffd\\\ufffd\ufffd\u03081\u0339N\ufffdj\ufffdH\u0363&{X\ufffd\ufffd\u000e\ufffd\ufffd\u048a\u0254\u0019A\ufffd.^ire\ufffdw\ufffd\ufffd\ufffd\u0002\u0004\ufffd\ufffd\ufffd\ufffd5#\ufffd\ufffd\ufffd\u0005\ufffd\u0017\ufffd@\ufffd\ufffd\ufffd{\ufffd]=9\ufffd%`bkL\u02cd\ufffd\u0003\ufffd(*\ufffd\u0016\u000e-\ufffd\ufffd\ufffd:\ufffd\u0017\ufffd\u05fe\ufffd#\ufffd\\+\u0004o>\u007f\ufffdzs{\ufffdm\ufffd\ufffd\ufffdO'=\ufffd\nk\u0011)\ufffd\ufffd\ufffd\ufffd\u0011\u00f0y\ufffdV\ufffd\ufffd\ufffd\ufffdN\u0018 \u07b2\ufffdE(\u001e\ufffdO\ufffdo\ufffd\u029a)\u0005rvJ8B\ufffd\u07a1\u000e\u0302\u0002\u0016\ufffd\u0016\\}\u001eu\ufffd\ufffd$/\u0016\ufffd\u001frx\u0011\ufffd[_\ufffdah\ufffd\ufffd\u000b\ufffdafJj\uf35bR\ufffdu]&T\u0005\u0006\ufffd|V\ufffd}\ufffd\ufffd=\ufffdQ\ufffd5\ufffd\ufffd\ufffds\ufffd\ufffd\ufffd\ufffdIN\ufffd\ufffd\ufffd\ufffdk[\u0019\u0005\u0000\u0000"
+    },
+    {
+      "url": "https://www.independent.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:02:38.179071+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.independent.co.uk/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "eac6e656a41e83ccd4ca0ecb1e0307df8ee4e5d2ad1ab84a5c887f6aaa889881",
+      "body": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\ufffdTQk\ufffd0\u0010~\ufffd\ufffd\u0010\ufffde\u000b\ufffdbl\ufffd%\u0010JH\ufffd\ufffd\ufffde%i\ufffd\ufffdj_dQYR$9n\ufffd\ufffd.\ufffd\ufffdd9\u0019\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdN\ufffdIJ\ufffdd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdS2I\ufffd\u000f\u4ed0\ufffd\ufffd{\u1614\ufffd\ufffd\u0012\ufffd\ufffd1_\ufffd\ufffd\u016fU\ufffd_}H\ufffdV\ufffd\ufffd\ufffd&\u011e\ufffd.-\ufffd4\ufffd\ufffd\ufffd\ufffdq^\u0014Y\ufffd\ufffd\u000e2\ufffd\ufffdI\ufffd\ufffdA\"%<\u012cP\ufffd\ufffdw\ufffdA\ufffd\u0014E\u0017\ufffdb\ufffd\ufffd.c\ufffd\ufffd<_?\ufffd\ufffdlc\ufffd5\u0015\u00ea\ufffd\ufffd\ufffda\ufffd\ufffd\u07cft^\u001biM\u0019\u0007\ufffd\ufffdS#Y\t\ufffd\ufffd\u0015\u060c\ufffd=:\ufffd\ufffd|\ufffd\ufffd\ufffdR\u0002Sd\ufffd)\u07270\ufffdU\ufffdPt\ufffdn\u001a\ufffd\u000f\ufffd`\ufffd\u06c0\ufffd\u000b\ufffd\ufffdR/\ufffd\u001b\ufffdJW\ufffdB\ufffd\u0000t\ufffdlY\u000f\ufffd\u0016\ufffd\ufffd\ufffd\\\ufffd\ufffd\u03081\u0339N\ufffdj\ufffdH\u0363&{X\ufffd\ufffd\u000e\ufffd\ufffd\u048a\u0254\u0019A\ufffd.^ire\ufffdw\ufffd\ufffd\ufffd\u0002\u0004\ufffd\ufffd\ufffd\ufffd5#\ufffd\ufffd\ufffd\u0005\ufffd\u0017\ufffd@\ufffd\ufffd\ufffd{\ufffd]=9\ufffd%`bkL\u02cd\ufffd\u0003\ufffd(*\ufffd\u0016\u000e-\ufffd\ufffd\ufffd:\ufffd\u0017\ufffd\u05fe\ufffd#\ufffd\\+\u0004o>\u007f\ufffdzs{\ufffdm\ufffd\ufffd\ufffdO'=\ufffd\nk\u0011)\ufffd\ufffd\ufffd\ufffd\u0011\u00f0y\ufffdV\ufffd\ufffd\ufffd\ufffdN\u0018 \u07b2\ufffdE(\u001e\ufffdO\ufffdo\ufffd\u029a)\u0005rvJ8B\ufffd\u07a1\u000e\u0302\u0002\u0016\ufffd\u0016\\}\u001eu\ufffd\ufffd$/\u0016\ufffd\u001frx\u0011\ufffd[_\ufffdah\ufffd\ufffd\u000b\ufffdafJj\uf35bR\ufffdu]&T\u0005\u0006\ufffd|V\ufffd}\ufffd\ufffd=\ufffdQ\ufffd5\ufffd\ufffd\ufffds\ufffd\ufffd\ufffd\ufffdIN\ufffd\ufffd\ufffd\ufffdk[\u0019\u0005\u0000\u0000"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.independent.co.uk",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 15.71
+}

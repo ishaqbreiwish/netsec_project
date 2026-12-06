@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "54",
+    "domain": "cloudflare.net",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "54",
+      "domain": "cloudflare.net",
+      "stratum": "1-100",
+      "requested_url": "https://cloudflare.net/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:15.985955+00:00",
+      "final_url": "https://cloudflare.net/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-dcmnoog2v0eNYyClgev8md' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5547,
+      "truncated": false,
+      "body_sha256": "9f43df620615458ad47d23ffdf660262ddabe6e1a7b94a8a60db14722fa0960f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cloudflare.net/robots.txt",
+      "timestamp": "2026-12-06T02:00:15.985899+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://cloudflare.net/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0dd5bb0389468e767580bbb0744832b83a2049f3335c998d9489286870fe439f",
+      "body": "User-agent: *\r\nCrawl-delay: 10\r\nAllow: /\r\n\r\nUser-agent: Eluta.ca\r\nCrawl-delay: 60\r\nAllow: /\r\n\r\nUser-agent: MS Search 6.0 Robot\r\nCrawl-delay: 60\r\nAllow: /\r\n\r\nUser-agent: gsa-crawler\r\nCrawl-delay: 60\r\nAllow: /\r\n\r\nSitemap: https://cloudflare.net/Sitemap.ashx\r\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "cloudflare.net",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 60.28
+}

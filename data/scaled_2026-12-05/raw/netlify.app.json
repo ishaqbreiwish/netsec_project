@@ -1,0 +1,69 @@
+{
+  "site": {
+    "rank": "770",
+    "domain": "netlify.app",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "770",
+      "domain": "netlify.app",
+      "stratum": "101-1000",
+      "requested_url": "https://netlify.app/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:37.535469+00:00",
+      "final_url": "https://netlify.app/",
+      "status": 301,
+      "content_type": "text/plain",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://netlify.app/",
+          "status": 301,
+          "location": "https://www.netlify.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://netlify.app/robots.txt",
+      "timestamp": "2026-12-06T02:02:37.535429+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://netlify.app/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "80b19fcba5702d0cb4ea92b9f4542a9eeb52fd1e74c93ad1c006dd8e6c258535",
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://www.netlify.com/sitemap.xml\nSitemap: https://www.netlify.com/guide-to-composable-architecture/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.68
+}

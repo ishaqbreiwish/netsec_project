@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "840",
+    "domain": "fiverr.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "840",
+      "domain": "fiverr.com",
+      "stratum": "101-1000",
+      "requested_url": "https://fiverr.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:51.075140+00:00",
+      "final_url": "https://www.fiverr.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "760560af64e772e4395203059e1d1c5f54ab624cf5d5d7fa5409c0746dadc62e",
+      "redirect_chain": [
+        {
+          "url": "https://fiverr.com/",
+          "status": 301,
+          "location": "https://www.fiverr.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://fiverr.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:50.556040+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.fiverr.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://fiverr.com/robots.txt",
+          "status": 301,
+          "location": "https://www.fiverr.com/robots.txt"
+        }
+      ],
+      "body_sha256": "9de3b91c6c0ce3f65dae60beeeb8a4f0e4f9927b98f89e1f89110f5a54984571",
+      "body": "# See https://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\nUser-Agent: *\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search/\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\n\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\nSitemap: https://www.fiverr.com/sitemap_gigs.xml.gz\nSitemap: https://www.fiverr.com/sitemap_users.xml.gz\nSitemap: https://www.fiverr.com/sitemap_categories.xml.gz\nSitemap: https://www.fiverr.com/sitemap_tags.xml.gz\nSitemap: https://www.fiverr.com/sitemap_logomaker_tags.xml.gz\n# Blocking AdsBots\nUser-agent: AdsBot-Google\nDisallow: /api/v1/activities\nDisallow: /recommendations/\n\n# ---------- START AI-CRAWLERS ----------\n# Purpose: name AI crawlers explicitly, so their access is a decision and not inherited from *.\n# A named group replaces the * group, so the full * rules are repeated below.\n# Group 1: AI search crawlers and control tokens.\n# Same access as *. /search/ stays blocked so result pages do not enter AI indexes.\nUser-agent: Google-Extended\nUser-agent: OAI-SearchBot\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: MistralAI-Index\nUser-agent: Applebot-Extended\nUser-agent: YouBot\nAllow: /\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search/\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\n\n# Group 2: AI agents that act on a user's request.\n# Same as *, except /search/ is open so an agent can search the site for its user.\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Perplexity-User\nUser-agent: MistralAI-User\nUser-agent: DuckAssistBot\nAllow: /\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\n# ---------- END AI-CRAWLERS ----------\n\n# ---------- START LLMS-TXT ----------\n# Purpose: point AI systems to the site summary. Informational only, robots.txt has no directive for it.\n# https://www.fiverr.com/llms.txt\n# ---------- END LLMS-TXT ----------\n\n"
+    },
+    {
+      "url": "https://www.fiverr.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:51.073759+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.fiverr.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9de3b91c6c0ce3f65dae60beeeb8a4f0e4f9927b98f89e1f89110f5a54984571",
+      "body": "# See https://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\nUser-Agent: *\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search/\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\n\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\nSitemap: https://www.fiverr.com/sitemap_gigs.xml.gz\nSitemap: https://www.fiverr.com/sitemap_users.xml.gz\nSitemap: https://www.fiverr.com/sitemap_categories.xml.gz\nSitemap: https://www.fiverr.com/sitemap_tags.xml.gz\nSitemap: https://www.fiverr.com/sitemap_logomaker_tags.xml.gz\n# Blocking AdsBots\nUser-agent: AdsBot-Google\nDisallow: /api/v1/activities\nDisallow: /recommendations/\n\n# ---------- START AI-CRAWLERS ----------\n# Purpose: name AI crawlers explicitly, so their access is a decision and not inherited from *.\n# A named group replaces the * group, so the full * rules are repeated below.\n# Group 1: AI search crawlers and control tokens.\n# Same access as *. /search/ stays blocked so result pages do not enter AI indexes.\nUser-agent: Google-Extended\nUser-agent: OAI-SearchBot\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: MistralAI-Index\nUser-agent: Applebot-Extended\nUser-agent: YouBot\nAllow: /\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search/\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\n\n# Group 2: AI agents that act on a user's request.\n# Same as *, except /search/ is open so an agent can search the site for its user.\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Perplexity-User\nUser-agent: MistralAI-User\nUser-agent: DuckAssistBot\nAllow: /\nDisallow: /orders/timeline/*\nDisallow: */pinned_flashes/*\nDisallow: /gigs/*/share/\nDisallow: /gigs/*/share?*\nDisallow: /specials/*\nDisallow: /packages/*\nDisallow: /categories/silly\nDisallow: /categories/fifa\nDisallow: /categories/Halloween\nDisallow: /categories/Postcards\nDisallow: /purchases\nDisallow: /user_sessions\nDisallow: /users/\nDisallow: /counter/*?\nDisallow: /collaborate/*\nDisallow: /search_results/gigs/*\nDisallow: /match/website/*\nDisallow: /pages/website-developer-match\nDisallow: /v4/*\nDisallow: /pro/*\nDisallow: /about-pro\nDisallow: /pro-resources\nDisallow: /pro-solutions\nDisallow: /gigs/search\nDisallow: /recommendations/\nDisallow: /contact_me/\nDisallow: /conversations/\nDisallow: /bookmarks/\nDisallow: /inbox/\nDisallow: /inbox$\nDisallow: /seller_onboarding/\nDisallow: /checkout/package/\nDisallow: /match/\nDisallow: /pages/website-developer-match\nDisallow: /cdn-proxy/px/*\nDisallow: /cdn-proxy/pim/*\nDisallow: /search_results/\nDisallow: /custom_orders/\nDisallow: /studios/\nDisallow: /v1/stats\nDisallow: /v1/browser-performance\nDisallow: /assets/shared/*\nDisallow: /content_reporting/\nAllow: /pro/about\n# Blocking Pagination\nDisallow: *page=\nAllow: *page=2$\n# Blocking Gig 2 Gig duplications\nDisallow: /*context_referrer=gig_page\n# Blocking Seller 2 Gig duplications\nDisallow: /*?*source=user_page*\nDisallow: /*context_referrer=user_page\n# Blocking activity api\nDisallow: /api/v1/activities\nDisallow: /logo-maker/brief/\nDisallow: /logo-maker/choose-variation/\nDisallow: /logo-maker/wordpress\nDisallow: /logo-maker/woo\n# ---------- END AI-CRAWLERS ----------\n\n# ---------- START LLMS-TXT ----------\n# Purpose: point AI systems to the site summary. Informational only, robots.txt has no directive for it.\n# https://www.fiverr.com/llms.txt\n# ---------- END LLMS-TXT ----------\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.fiverr.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.75
+}

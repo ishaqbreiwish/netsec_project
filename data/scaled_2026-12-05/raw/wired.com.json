@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "576",
+    "domain": "wired.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "576",
+      "domain": "wired.com",
+      "stratum": "101-1000",
+      "requested_url": "https://wired.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:38.335045+00:00",
+      "final_url": "https://www.wired.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://copilot-app.condenast.io https://stg-copilot-app.condenast.io"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "3085d186731d0a6b100c8ad03d20a86008b7e9fede5eaecdb942be986e6a9b6b",
+      "redirect_chain": [
+        {
+          "url": "https://wired.com/",
+          "status": 301,
+          "location": "https://www.wired.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://wired.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:37.832315+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.wired.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://wired.com/robots.txt",
+          "status": 301,
+          "location": "https://www.wired.com/robots.txt"
+        }
+      ],
+      "body_sha256": "42c1e1a6a1282cc285de37fbfbfbb88693c7aa60cbc86c8219d27050d24fc20c",
+      "body": "Sitemap: https://www.wired.com/sitemap.xml\nSitemap: https://www.wired.com/tagpages-sitemap.xml\nSitemap: https://www.wired.com/contributors-sitemap.xml\nSitemap: https://www.wired.com/bundles-sitemap.xml\nSitemap: https://www.wired.com/branded-sitemap.xml\nSitemap: https://www.wired.com/feed/google-latest-news/sitemap-google-news\nSitemap: https://www.wired.com/feed/rss\n\nUser-agent: *\nDisallow: /*?\nAllow: /*?page\nAllow: /*.xml?\nAllow: /*.js\nAllow: /*.css\nAllow: /*.ico\nAllow: /verso/static\nAllow: /*.svg\nAllow: /*.png\nAllow: /*.jpg\nAllow: /*.jpeg\nAllow: /*rss?\nAllow: /*?id=\nDisallow: /auth/\nDisallow: /account/\nDisallow: /user/\nDisallow: /user-context\nDisallow: /preview/\nDisallow: /search\nDisallow: /product/\nDisallow: /cdn-cgi/\nDisallow: /services.min.js\nDisallow: /com.condenast/yv8\nDisallow: /reject-all\nDisallow: */c_limit/\nDisallow: /uk\n\n###\nAllow: /v2/offers/wira\nAllow: /*?*utm_medium=social\nAllow: /*?*utm_medium=syndication\nAllow: /*?ref=\nAllow: /story/madison-square-garden-jim-dolan-surveillance-machine/?src\nDisallow: */testing-products-\nDisallow: /uk/\n###\n\nUser-agent: AmazonAdBot\nUser-agent: FacebookExternalHit\nUser-agent: Google-InspectionTool\nUser-agent: LinkedInBot\nUser-agent: Pinterestbot\nUser-agent: Storebot-Google\nUser-agent: TikTokSpider\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Bravebot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: heritrix\nUser-agent: ia_archiver\nUser-agent: ia_archiver-web.archive.org\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: Scrapy\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: Timpibot\nUser-agent: Yisouspider\nUser-agent: YouBot\nUser-agent: Webzio\nUser-agent: Webzio-Extended\nDisallow: /"
+    },
+    {
+      "url": "https://www.wired.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:38.334892+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.wired.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "42c1e1a6a1282cc285de37fbfbfbb88693c7aa60cbc86c8219d27050d24fc20c",
+      "body": "Sitemap: https://www.wired.com/sitemap.xml\nSitemap: https://www.wired.com/tagpages-sitemap.xml\nSitemap: https://www.wired.com/contributors-sitemap.xml\nSitemap: https://www.wired.com/bundles-sitemap.xml\nSitemap: https://www.wired.com/branded-sitemap.xml\nSitemap: https://www.wired.com/feed/google-latest-news/sitemap-google-news\nSitemap: https://www.wired.com/feed/rss\n\nUser-agent: *\nDisallow: /*?\nAllow: /*?page\nAllow: /*.xml?\nAllow: /*.js\nAllow: /*.css\nAllow: /*.ico\nAllow: /verso/static\nAllow: /*.svg\nAllow: /*.png\nAllow: /*.jpg\nAllow: /*.jpeg\nAllow: /*rss?\nAllow: /*?id=\nDisallow: /auth/\nDisallow: /account/\nDisallow: /user/\nDisallow: /user-context\nDisallow: /preview/\nDisallow: /search\nDisallow: /product/\nDisallow: /cdn-cgi/\nDisallow: /services.min.js\nDisallow: /com.condenast/yv8\nDisallow: /reject-all\nDisallow: */c_limit/\nDisallow: /uk\n\n###\nAllow: /v2/offers/wira\nAllow: /*?*utm_medium=social\nAllow: /*?*utm_medium=syndication\nAllow: /*?ref=\nAllow: /story/madison-square-garden-jim-dolan-surveillance-machine/?src\nDisallow: */testing-products-\nDisallow: /uk/\n###\n\nUser-agent: AmazonAdBot\nUser-agent: FacebookExternalHit\nUser-agent: Google-InspectionTool\nUser-agent: LinkedInBot\nUser-agent: Pinterestbot\nUser-agent: Storebot-Google\nUser-agent: TikTokSpider\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: archive.org_bot\nUser-agent: Bravebot\nUser-agent: Brightbot 1.0\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: Diffbot\nUser-agent: DuckAssistBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: ExaUser\nUser-agent: factset_spyderbot\nUser-agent: FirecrawlAgent\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther\nUser-agent: heritrix\nUser-agent: ia_archiver\nUser-agent: ia_archiver-web.archive.org\nUser-agent: meta-externalagent\nUser-agent: meta-externalfetcher\nUser-agent: meta-webindexer\nUser-agent: MistralAI-User\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: Scrapy\nUser-agent: Shap-User\nUser-agent: ShapBot\nUser-agent: Timpibot\nUser-agent: Yisouspider\nUser-agent: YouBot\nUser-agent: Webzio\nUser-agent: Webzio-Extended\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.wired.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.53
+}

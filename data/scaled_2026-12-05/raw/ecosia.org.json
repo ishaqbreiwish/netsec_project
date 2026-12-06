@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "993",
+    "domain": "ecosia.org",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "993",
+      "domain": "ecosia.org",
+      "stratum": "101-1000",
+      "requested_url": "https://ecosia.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:47.420332+00:00",
+      "final_url": "https://www.ecosia.org/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4392,
+      "truncated": false,
+      "body_sha256": "7cef332c8162302dbc5739cf69a37c786bdb253c2a4f3751a28c9dfadbf09fe0",
+      "redirect_chain": [
+        {
+          "url": "https://ecosia.org/",
+          "status": 301,
+          "location": "https://www.ecosia.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ecosia.org/robots.txt",
+      "timestamp": "2026-12-06T02:03:38.252892+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ecosia.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ecosia.org/robots.txt",
+          "status": 301,
+          "location": "https://www.ecosia.org/robots.txt"
+        }
+      ],
+      "body_sha256": "99caab3493b58dffaca32a051828fb90cc804590979803f7883d6a408b1f56ac",
+      "body": "User-agent: *\nDisallow: /search\nDisallow: /videos\nDisallow: /images\nDisallow: /install\nDisallow: /news\nDisallow: /map\nDisallow: /maps\nDisallow: /google\nDisallow: /settings\nDisallow: /firstrun\nDisallow: /uninstall\nDisallow: /account/*\nDisallow: /accounts\nDisallow: /accounts/*\nDisallow: /shopping\nDisallow: /chat\nDisallow: /browser/confirmation\nDisallow: /browser/error\nDisallow: /switch-to-ecosia\nCrawl-delay: 10\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: Twitterbot\nAllow: /search?*&cpr=*\nAllow: /search?cpr=*\n"
+    },
+    {
+      "url": "https://www.ecosia.org/robots.txt",
+      "timestamp": "2026-12-06T02:03:47.419987+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ecosia.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "99caab3493b58dffaca32a051828fb90cc804590979803f7883d6a408b1f56ac",
+      "body": "User-agent: *\nDisallow: /search\nDisallow: /videos\nDisallow: /images\nDisallow: /install\nDisallow: /news\nDisallow: /map\nDisallow: /maps\nDisallow: /google\nDisallow: /settings\nDisallow: /firstrun\nDisallow: /uninstall\nDisallow: /account/*\nDisallow: /accounts\nDisallow: /accounts/*\nDisallow: /shopping\nDisallow: /chat\nDisallow: /browser/confirmation\nDisallow: /browser/error\nDisallow: /switch-to-ecosia\nCrawl-delay: 10\n\nUser-agent: ia_archiver\nDisallow: /\n\nUser-agent: Twitterbot\nAllow: /search?*&cpr=*\nAllow: /search?cpr=*\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.ecosia.org",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 20.29
+}

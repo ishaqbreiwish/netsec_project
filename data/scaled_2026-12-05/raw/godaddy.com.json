@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "209",
+    "domain": "godaddy.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "209",
+      "domain": "godaddy.com",
+      "stratum": "101-1000",
+      "requested_url": "https://godaddy.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:34.623790+00:00",
+      "final_url": "https://www.godaddy.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 369,
+      "truncated": false,
+      "body_sha256": "f65ff721c6ca4a5a008b3d79052925241bb6b9548950f188458a7d72b635e101",
+      "redirect_chain": [
+        {
+          "url": "https://godaddy.com/",
+          "status": 301,
+          "location": "https://www.godaddy.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://godaddy.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:34.161282+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.godaddy.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://godaddy.com/robots.txt",
+          "status": 301,
+          "location": "https://www.godaddy.com/robots.txt"
+        }
+      ],
+      "body_sha256": "3071ce2bf984d3b621c692621324c1db3589bbc48689f8b66e09a9da053d209f",
+      "body": "#\n# robots.txt\n#\n\nUser-agent: ChatGPT-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Claude-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Claude-SearchBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: ClaudeBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: PerplexityBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Perplexity-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\n\nUser-agent: OAI-SearchBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/\n\nUser-agent: GPTBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/\n\n\nUser-agent: *\nAllow: *.js\nAllow: *.css\nAllow: */products/domain-auctions/\nAllow: /help/api/v1/related-links?*\nDisallow: */api/dpp/*\nDisallow: */api/package/*\nDisallow: */configure$\nDisallow: */domain-auctions/\nDisallow: */domainfind/v1/\nDisallow: */domainsearch/find*\nDisallow: */domain-value-appraisal/appraisal/*\nDisallow: */dpp/find?\nDisallow: */domainsapi/\nDisallow: */login?*\nDisallow: */homepages/*\nDisallow: */Homepages/*\nDisallow: /help/api/\nDisallow: /help/website-templates/\nDisallow: /getstarted/*\nDisallow: */offers/*\nDisallow: */market-demo/\nDisallow: */pro-connect/b/*\nDisallow: */popups/*\nDisallow: */results.aspx?*\nDisallow: */retrieve?*\nDisallow: /role/\nDisallow: */searchresults.aspx*\nDisallow: */search.aspx?*\nDisallow: */search?q=*\nDisallow: */shared/jsoncontent/*\nDisallow: /Shop/\nDisallow: /garage/advert/\nDisallow: /garage/wp-admin/\nDisallow: /garage/wp-content/plugins/\nDisallow: /garage/wp-includes/\nDisallow: /garage/readme.html\nDisallow: /blog/advert/\nDisallow: /blog/wp-admin/\nDisallow: /blog/wp-content/plugins/\nDisallow: /blog/wp-includes/\nDisallow: /blog/readme.html\nDisallow: /resources/advert/\nDisallow: /resources/wp-admin/\nDisallow: /resources/wp-content/plugins/\nDisallow: /resources/wp-includes/\nDisallow: /resources/readme.html\nDisallow: /help/redirect-my-website-to-https-using-cpanel-27870*.*\nDisallow: /forsale/\nDisallow: *WAM_BANNER\nDisallow: *omsId=baseline*\nDisallow: */wordpress-themes/*-1*\nDisallow: */wordpress-themes/*-2*\nDisallow: */wordpress-themes/*-3*\nDisallow: */wordpress-themes/*-4*\nDisallow: */wordpress-themes/*-5*\nDisallow: */wordpress-themes/*-6*\nDisallow: */wordpress-themes/*-7*\nDisallow: */wordpress-themes/*-8*\nDisallow: */wordpress-themes/*-9*\nDisallow: *?AID=*\nDisallow: *&AID=*\nDisallow: *?app=*\nDisallow: *checkAvail=\nDisallow: *cvosrc=affiliate.cj*\nDisallow: /*?isc=OPFpowby\nDisallow: /*?isc=wscfwst304\nDisallow: /*?lang=en\nDisallow: *?like=\nDisallow: *?preview=true\nDisallow: *?realm=\nDisallow: */refer$\nDisallow: *?regionsite=*\nDisallow: /*?origin=uniregistry\r\nDisallow: /domain-value-appraisal/appraisal/*\r\nDisallow: /places\r\nDisallow: /plans$\r\nDisallow: /plans/\r\nDisallow: /payments/terminal/specs$\r\nDisallow: /payments/card-reader/specs$\r\nDisallow: /*?isc=pwugc\r\nDisallow: /*?cvosrc=assets.wsb_badge.wsb_badge\r\nDisallow: /weiterempfehlen\nDisallow: */business-card\nDisallow: /en/help/*\n\n\n\n\n\n\n\nSitemap: https://www.godaddy.com/llms.txt\nSitemap: https://www.godaddy.com/sitemap.xml\nSitemap: https://www.godaddy.com/help/sitemaps/sitemap-index.xml\nSitemap: https://www.godaddy.com/resources/article-index.xml\nSitemap: https://www.godaddy.com/el-gr/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-pk/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-my/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-za/custom-sitemap.xml\nSitemap: https://www.godaddy.com/resources/sitemap_index.xml\nSitemap: https://www.godaddy.com/resources/hreflang-sitemap-en-us.xml\nSitemap: https://www.godaddy.com/en-in/sitemap.xml\nSitemap: https://www.godaddy.com/hi-in/sitemap.xml\nSitemap: https://www.godaddy.com/id-id/sitemap.xml\nSitemap: https://www.godaddy.com/en-sg/sitemap.xml\nSitemap: https://www.godaddy.com/zh-sg/sitemap.xml\nSitemap: https://www.godaddy.com/th-th/sitemap.xml\nSitemap: https://www.godaddy.com/vi-vn/sitemap.xml\n\nSitemap: https://www.godaddy.com/de-ch/sitemap-index.xml\nSitemap: https://www.godaddy.com/fr-fr/sitemap.xml\nSitemap: https://www.godaddy.com/en-ph/sitemap.xml\nSitemap: https://www.godaddy.com/es-es/sitemap.xml\nSitemap: https://www.godaddy.com/pt-br/sitemap.xml\nSitemap: https://www.godaddy.com/de-at/sitemap.xml\n\nSitemap: https://www.godaddy.com/de-de/sitemap.xml\nSitemap: https://www.godaddy.com/en-au/sitemap.xml\nSitemap: https://www.godaddy.com/en-ca/sitemap.xml\nSitemap: https://www.godaddy.com/en-ie/sitemap.xml\nSitemap: https://www.godaddy.com/en-il/sitemap.xml\nSitemap: https://www.godaddy.com/en-my/sitemap.xml\nSitemap: https://www.godaddy.com/en-nz/sitemap.xml\nSitemap: https://www.godaddy.com/en-pk/sitemap.xml\nSitemap: https://www.godaddy.com/en-uk/sitemap.xml\nSitemap: https://www.godaddy.com/en-za/sitemap.xml\nSitemap: https://www.godaddy.com/fr-be/sitemap.xml\nSitemap: https://www.godaddy.com/fr-ca/sitemap.xml\nSitemap: https://www.godaddy.com/fr-ch/sitemap.xml\nSitemap: https://www.godaddy.com/it-ch/sitemap.xml\nSitemap: https://www.godaddy.com/it-it/sitemap.xml\nSitemap: https://www.godaddy.com/nl-be/sitemap.xml\nSitemap: https://www.godaddy.com/nl-nl/sitemap.xml\nSitemap: https://www.godaddy.com/el-gr/sitemap.xml\nSitemap: https://www.godaddy.com/pl-pl/sitemap.xml\nSitemap: https://www.godaddy.com/pt-pt/sitemap.xml\nSitemap: https://www.godaddy.com/tr-tr/sitemap.xml\nSitemap: https://www.godaddy.com/uk-ua/sitemap.xml\n\n\n\n\n\n\n\n\n\nSitemap: https://www.godaddy.com/garage/hreflang-sitemap-en-us.xml\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "url": "https://www.godaddy.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:34.621838+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.godaddy.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "3071ce2bf984d3b621c692621324c1db3589bbc48689f8b66e09a9da053d209f",
+      "body": "#\n# robots.txt\n#\n\nUser-agent: ChatGPT-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Claude-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Claude-SearchBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: ClaudeBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: PerplexityBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\nUser-agent: Perplexity-User\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/*\n\n\nUser-agent: OAI-SearchBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/\n\nUser-agent: GPTBot\nAllow: */domain-auctions/\nAllow: */domainsearch/\nAllow: /v1/search/\nDisallow: */domain-auctions/api/\n\n\nUser-agent: *\nAllow: *.js\nAllow: *.css\nAllow: */products/domain-auctions/\nAllow: /help/api/v1/related-links?*\nDisallow: */api/dpp/*\nDisallow: */api/package/*\nDisallow: */configure$\nDisallow: */domain-auctions/\nDisallow: */domainfind/v1/\nDisallow: */domainsearch/find*\nDisallow: */domain-value-appraisal/appraisal/*\nDisallow: */dpp/find?\nDisallow: */domainsapi/\nDisallow: */login?*\nDisallow: */homepages/*\nDisallow: */Homepages/*\nDisallow: /help/api/\nDisallow: /help/website-templates/\nDisallow: /getstarted/*\nDisallow: */offers/*\nDisallow: */market-demo/\nDisallow: */pro-connect/b/*\nDisallow: */popups/*\nDisallow: */results.aspx?*\nDisallow: */retrieve?*\nDisallow: /role/\nDisallow: */searchresults.aspx*\nDisallow: */search.aspx?*\nDisallow: */search?q=*\nDisallow: */shared/jsoncontent/*\nDisallow: /Shop/\nDisallow: /garage/advert/\nDisallow: /garage/wp-admin/\nDisallow: /garage/wp-content/plugins/\nDisallow: /garage/wp-includes/\nDisallow: /garage/readme.html\nDisallow: /blog/advert/\nDisallow: /blog/wp-admin/\nDisallow: /blog/wp-content/plugins/\nDisallow: /blog/wp-includes/\nDisallow: /blog/readme.html\nDisallow: /resources/advert/\nDisallow: /resources/wp-admin/\nDisallow: /resources/wp-content/plugins/\nDisallow: /resources/wp-includes/\nDisallow: /resources/readme.html\nDisallow: /help/redirect-my-website-to-https-using-cpanel-27870*.*\nDisallow: /forsale/\nDisallow: *WAM_BANNER\nDisallow: *omsId=baseline*\nDisallow: */wordpress-themes/*-1*\nDisallow: */wordpress-themes/*-2*\nDisallow: */wordpress-themes/*-3*\nDisallow: */wordpress-themes/*-4*\nDisallow: */wordpress-themes/*-5*\nDisallow: */wordpress-themes/*-6*\nDisallow: */wordpress-themes/*-7*\nDisallow: */wordpress-themes/*-8*\nDisallow: */wordpress-themes/*-9*\nDisallow: *?AID=*\nDisallow: *&AID=*\nDisallow: *?app=*\nDisallow: *checkAvail=\nDisallow: *cvosrc=affiliate.cj*\nDisallow: /*?isc=OPFpowby\nDisallow: /*?isc=wscfwst304\nDisallow: /*?lang=en\nDisallow: *?like=\nDisallow: *?preview=true\nDisallow: *?realm=\nDisallow: */refer$\nDisallow: *?regionsite=*\nDisallow: /*?origin=uniregistry\r\nDisallow: /domain-value-appraisal/appraisal/*\r\nDisallow: /places\r\nDisallow: /plans$\r\nDisallow: /plans/\r\nDisallow: /payments/terminal/specs$\r\nDisallow: /payments/card-reader/specs$\r\nDisallow: /*?isc=pwugc\r\nDisallow: /*?cvosrc=assets.wsb_badge.wsb_badge\r\nDisallow: /weiterempfehlen\nDisallow: */business-card\nDisallow: /en/help/*\n\n\n\n\n\n\n\nSitemap: https://www.godaddy.com/llms.txt\nSitemap: https://www.godaddy.com/sitemap.xml\nSitemap: https://www.godaddy.com/help/sitemaps/sitemap-index.xml\nSitemap: https://www.godaddy.com/resources/article-index.xml\nSitemap: https://www.godaddy.com/el-gr/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-pk/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-my/custom-sitemap.xml\nSitemap: https://www.godaddy.com/en-za/custom-sitemap.xml\nSitemap: https://www.godaddy.com/resources/sitemap_index.xml\nSitemap: https://www.godaddy.com/resources/hreflang-sitemap-en-us.xml\nSitemap: https://www.godaddy.com/en-in/sitemap.xml\nSitemap: https://www.godaddy.com/hi-in/sitemap.xml\nSitemap: https://www.godaddy.com/id-id/sitemap.xml\nSitemap: https://www.godaddy.com/en-sg/sitemap.xml\nSitemap: https://www.godaddy.com/zh-sg/sitemap.xml\nSitemap: https://www.godaddy.com/th-th/sitemap.xml\nSitemap: https://www.godaddy.com/vi-vn/sitemap.xml\n\nSitemap: https://www.godaddy.com/de-ch/sitemap-index.xml\nSitemap: https://www.godaddy.com/fr-fr/sitemap.xml\nSitemap: https://www.godaddy.com/en-ph/sitemap.xml\nSitemap: https://www.godaddy.com/es-es/sitemap.xml\nSitemap: https://www.godaddy.com/pt-br/sitemap.xml\nSitemap: https://www.godaddy.com/de-at/sitemap.xml\n\nSitemap: https://www.godaddy.com/de-de/sitemap.xml\nSitemap: https://www.godaddy.com/en-au/sitemap.xml\nSitemap: https://www.godaddy.com/en-ca/sitemap.xml\nSitemap: https://www.godaddy.com/en-ie/sitemap.xml\nSitemap: https://www.godaddy.com/en-il/sitemap.xml\nSitemap: https://www.godaddy.com/en-my/sitemap.xml\nSitemap: https://www.godaddy.com/en-nz/sitemap.xml\nSitemap: https://www.godaddy.com/en-pk/sitemap.xml\nSitemap: https://www.godaddy.com/en-uk/sitemap.xml\nSitemap: https://www.godaddy.com/en-za/sitemap.xml\nSitemap: https://www.godaddy.com/fr-be/sitemap.xml\nSitemap: https://www.godaddy.com/fr-ca/sitemap.xml\nSitemap: https://www.godaddy.com/fr-ch/sitemap.xml\nSitemap: https://www.godaddy.com/it-ch/sitemap.xml\nSitemap: https://www.godaddy.com/it-it/sitemap.xml\nSitemap: https://www.godaddy.com/nl-be/sitemap.xml\nSitemap: https://www.godaddy.com/nl-nl/sitemap.xml\nSitemap: https://www.godaddy.com/el-gr/sitemap.xml\nSitemap: https://www.godaddy.com/pl-pl/sitemap.xml\nSitemap: https://www.godaddy.com/pt-pt/sitemap.xml\nSitemap: https://www.godaddy.com/tr-tr/sitemap.xml\nSitemap: https://www.godaddy.com/uk-ua/sitemap.xml\n\n\n\n\n\n\n\n\n\nSitemap: https://www.godaddy.com/garage/hreflang-sitemap-en-us.xml\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.godaddy.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.25
+}

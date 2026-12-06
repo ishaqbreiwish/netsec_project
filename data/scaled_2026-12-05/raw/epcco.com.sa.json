@@ -1,0 +1,89 @@
+{
+  "site": {
+    "rank": "7814",
+    "domain": "epcco.com.sa",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7814",
+      "domain": "epcco.com.sa",
+      "stratum": "1001-10000",
+      "requested_url": "https://epcco.com.sa/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:53.215396+00:00",
+      "final_url": "https://epcco.com.sa/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15768000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 63920,
+      "truncated": false,
+      "body_sha256": "5cac40fe6c3ed870eb64cddfd356f9edfca202fc0a49b8abdf1b7bf022e1d70d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\r\n\tEastern Cement Company\r\n",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7814",
+      "domain": "epcco.com.sa",
+      "stratum": "1001-10000",
+      "requested_url": "https://epcco.com.sa/Default.aspx",
+      "depth": 1,
+      "parent_url": "https://epcco.com.sa/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:07:54.758781+00:00",
+      "final_url": "https://epcco.com.sa/Default.aspx",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15768000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 63932,
+      "truncated": false,
+      "body_sha256": "29026926d6c526452bdee867f27de83ede75f6e5bdeb06e837547237cb307142",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\r\n\tEastern Cement Company\r\n",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://epcco.com.sa/robots.txt",
+      "timestamp": "2026-12-06T02:07:53.215385+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://epcco.com.sa/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "90b2d35cd5e08370ed20db81197dd9da1a4dbb421f71293fd5733ea49eb7b3e1",
+      "body": "The resource you are looking for has been removed, had its name changed, or is temporarily unavailable."
+    }
+  ],
+  "eligible_pages": 2,
+  "canonical_origin": [
+    "https",
+    "epcco.com.sa",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.61
+}

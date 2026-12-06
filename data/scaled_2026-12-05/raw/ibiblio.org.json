@@ -1,0 +1,57 @@
+{
+  "site": {
+    "rank": "6494",
+    "domain": "ibiblio.org",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6494",
+      "domain": "ibiblio.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://ibiblio.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:10.726729+00:00",
+      "final_url": "https://ibiblio.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 4455,
+      "truncated": false,
+      "body_sha256": "2ee3bd55b8c9a282aee400c9c1207c57174f04cb87513380005cd1b8122a28df",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Making sure you're not a bot!",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ibiblio.org/robots.txt",
+      "timestamp": "2026-12-06T02:07:10.726391+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://ibiblio.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "73da0fc63a33f74b9c1a336b2bbee540c86dcd7539a8116e499823ada826ba6f",
+      "body": "#  Robots file listing html directories NOT to search on www.ibiblio.org\n\nUser-agent: *\nCrawl-delay: 2\nDisallow: /dbarberi/wiki/\nDisallow: /designerunits/images/\nDisallow: /designerunits/image*/\nDisallow: /footy/tools/\nDisallow: /herbmed/getit.php\nDisallow: /mcmahon/emusic-l/\nDisallow: /ncdarts/bcdl/search/\nDisallow: /rtpnet/archives/\nDisallow: /schools/fpg/\nDisallow: /ser/cvs/\n\nUser-agent: ia_archiver\nDisallow: /fred/\nDisallow: /herbmed/\nDisallow: /swsbm/\nDisallow: /designerunits/\n\nUser-agent: Googlebot-Image\nDisallow: /designerunits/\n\nUser-agent: Googlebot-News\nDisallow: /designerunits/\n\nUser-agent: Mediapartners-Google\nDisallow: /designerunits/\n\nUser-agent: psbot\nDisallow: /designerunits/\n\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "ibiblio.org",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.1
+}

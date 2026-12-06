@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "2423",
+    "domain": "hoyoverse.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "2423",
+      "domain": "hoyoverse.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://hoyoverse.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:43.240120+00:00",
+      "final_url": "https://www.hoyoverse.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2466,
+      "truncated": false,
+      "body_sha256": "97a864a971f5c932818ea94a4fb3adbade1fb630a6bff102c7c2718bb234da08",
+      "redirect_chain": [
+        {
+          "url": "https://hoyoverse.com/",
+          "status": 301,
+          "location": "https://www.hoyoverse.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "HoYoverse",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://hoyoverse.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:42.245650+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.hoyoverse.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://hoyoverse.com/robots.txt",
+          "status": 301,
+          "location": "https://www.hoyoverse.com/robots.txt"
+        }
+      ],
+      "body_sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "body": "Not Found"
+    },
+    {
+      "url": "https://www.hoyoverse.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:43.240087+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.hoyoverse.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "body": "Not Found"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.hoyoverse.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.11
+}

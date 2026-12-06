@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "764",
+    "domain": "marriott.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "764",
+      "domain": "marriott.com",
+      "stratum": "101-1000",
+      "requested_url": "https://marriott.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:38.138385+00:00",
+      "final_url": "https://www.marriott.com/default.mi",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=86400 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 384,
+      "truncated": false,
+      "body_sha256": "8d3178d19314775669cbe14893fa24c2db3f6af27ba2ccece46337ac8f77ac03",
+      "redirect_chain": [
+        {
+          "url": "https://marriott.com/",
+          "status": 301,
+          "location": "https://www.marriott.com/default.mi",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=86400 ; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://marriott.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:37.796321+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.marriott.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://marriott.com/robots.txt",
+          "status": 301,
+          "location": "https://www.marriott.com/robots.txt"
+        }
+      ],
+      "body_sha256": "3fde12219521507a4bd08941b71a20c72c84f13b2d64cafbcb01adeb2c76bed8",
+      "body": "# Robots.txt file for HTTPS Marriott.com\r\n#\r\nSitemap: https://www.marriott.com/sitemap-index.xml\r\n#\r\nUser-agent: Baiduspider \r\nDisallow: /\r\n\r\n#\r\nUser-agent: *\r\nDisallow: /zh/\r\nDisallow: /einterface/\r\nDisallow: /hotels/newAdaptiveRoomTypePhotoViewer\r\nDisallow: /reservation/availabilitySearch.mi\r\nDisallow: /aries-search/\r\nDisallow: /offers/preview/\r\nDisallow: /search/\r\nDisallow: /en-gb/search/\r\nDisallow: /es/search/\r\nDisallow: /fr/search/\r\nDisallow: /pt-br/search/\r\nDisallow: /id/search/\r\nDisallow: /zh-hk/search/\r\nDisallow: /ja/search/\r\nDisallow: /ko/search/\r\nDisallow: /th/search/\r\nDisallow: /vi/search/\r\nDisallow: /ar/search/\r\nDisallow: /he/search/\r\nDisallow: /da/search/\r\nDisallow: /de/search/\r\nDisallow: /el/search/\r\nDisallow: /it/search/\r\nDisallow: /nl/search/\r\nDisallow: /no/search/\r\nDisallow: /ru/search/\r\nDisallow: /pl-pl/search/\r\nDisallow: /fi/search/\r\nDisallow: /sv/search/\r\nDisallow: /tr-tr/search/\r\nDisallow: /hi/search/\r\nAllow: /search/default.mi\r\nAllow: /en-gb/search/default.mi\r\nAllow: /es/search/default.mi\r\nAllow: /fr/search/default.mi\r\nAllow: /pt-br/search/default.mi\r\nAllow: /id/search/default.mi\r\nAllow: /zh-hk/search/default.mi\r\nAllow: /ja/search/default.mi\r\nAllow: /ko/search/default.mi\r\nAllow: /th/search/default.mi\r\nAllow: /vi/search/default.mi\r\nAllow: /ar/search/default.mi\r\nAllow: /he/search/default.mi\r\nAllow: /da/search/default.mi\r\nAllow: /de/search/default.mi\r\nAllow: /el/search/default.mi\r\nAllow: /it/search/default.mi\r\nAllow: /nl/search/default.mi\r\nAllow: /no/search/default.mi\r\nAllow: /ru/search/default.mi\r\nAllow: /pl-pl/search/default.mi\r\nAllow: /fi/search/default.mi\r\nAllow: /sv/search/default.mi\r\nAllow: /tr-tr/search/default.mi\r\nAllow: /hi/search/default.mi\r\n\r\n#\r\n#    /$$      /$$                               /$$             /$$     /$$            /$$$$$$  /$$$$$$$$  /$$$$$$ \r\n#   | $$$    /$$$                              |__/            | $$    | $$           /$$__  $$| $$_____/ /$$__  $$\r\n#   | $$$$  /$$$$  /$$$$$$   /$$$$$$   /$$$$$$  /$$  /$$$$$$  /$$$$$$ /$$$$$$        | $$  \\__/| $$      | $$  \\ $$\r\n#   | $$ $$/$$ $$ |____  $$ /$$__  $$ /$$__  $$| $$ /$$__  $$|_  $$_/|_  $$_/        |  $$$$$$ | $$$$$   | $$  | $$\r\n#   | $$  $$$| $$  /$$$$$$$| $$  \\__/| $$  \\__/| $$| $$  \\ $$  | $$    | $$           \\____  $$| $$__/   | $$  | $$\r\n#   | $$\\  $ | $$ /$$__  $$| $$      | $$      | $$| $$  | $$  | $$ /$$| $$ /$$       /$$  \\ $$| $$      | $$  | $$\r\n#   | $$ \\/  | $$|  $$$$$$$| $$      | $$      | $$|  $$$$$$/  |  $$$$/|  $$$$/      |  $$$$$$/| $$$$$$$$|  $$$$$$/\r\n#   |__/     |__/ \\_______/|__/      |__/      |__/ \\______/    \\___/   \\___/         \\______/ |________/ \\______/ \r\n#\r\n"
+    },
+    {
+      "url": "https://www.marriott.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:38.138223+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.marriott.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "3fde12219521507a4bd08941b71a20c72c84f13b2d64cafbcb01adeb2c76bed8",
+      "body": "# Robots.txt file for HTTPS Marriott.com\r\n#\r\nSitemap: https://www.marriott.com/sitemap-index.xml\r\n#\r\nUser-agent: Baiduspider \r\nDisallow: /\r\n\r\n#\r\nUser-agent: *\r\nDisallow: /zh/\r\nDisallow: /einterface/\r\nDisallow: /hotels/newAdaptiveRoomTypePhotoViewer\r\nDisallow: /reservation/availabilitySearch.mi\r\nDisallow: /aries-search/\r\nDisallow: /offers/preview/\r\nDisallow: /search/\r\nDisallow: /en-gb/search/\r\nDisallow: /es/search/\r\nDisallow: /fr/search/\r\nDisallow: /pt-br/search/\r\nDisallow: /id/search/\r\nDisallow: /zh-hk/search/\r\nDisallow: /ja/search/\r\nDisallow: /ko/search/\r\nDisallow: /th/search/\r\nDisallow: /vi/search/\r\nDisallow: /ar/search/\r\nDisallow: /he/search/\r\nDisallow: /da/search/\r\nDisallow: /de/search/\r\nDisallow: /el/search/\r\nDisallow: /it/search/\r\nDisallow: /nl/search/\r\nDisallow: /no/search/\r\nDisallow: /ru/search/\r\nDisallow: /pl-pl/search/\r\nDisallow: /fi/search/\r\nDisallow: /sv/search/\r\nDisallow: /tr-tr/search/\r\nDisallow: /hi/search/\r\nAllow: /search/default.mi\r\nAllow: /en-gb/search/default.mi\r\nAllow: /es/search/default.mi\r\nAllow: /fr/search/default.mi\r\nAllow: /pt-br/search/default.mi\r\nAllow: /id/search/default.mi\r\nAllow: /zh-hk/search/default.mi\r\nAllow: /ja/search/default.mi\r\nAllow: /ko/search/default.mi\r\nAllow: /th/search/default.mi\r\nAllow: /vi/search/default.mi\r\nAllow: /ar/search/default.mi\r\nAllow: /he/search/default.mi\r\nAllow: /da/search/default.mi\r\nAllow: /de/search/default.mi\r\nAllow: /el/search/default.mi\r\nAllow: /it/search/default.mi\r\nAllow: /nl/search/default.mi\r\nAllow: /no/search/default.mi\r\nAllow: /ru/search/default.mi\r\nAllow: /pl-pl/search/default.mi\r\nAllow: /fi/search/default.mi\r\nAllow: /sv/search/default.mi\r\nAllow: /tr-tr/search/default.mi\r\nAllow: /hi/search/default.mi\r\n\r\n#\r\n#    /$$      /$$                               /$$             /$$     /$$            /$$$$$$  /$$$$$$$$  /$$$$$$ \r\n#   | $$$    /$$$                              |__/            | $$    | $$           /$$__  $$| $$_____/ /$$__  $$\r\n#   | $$$$  /$$$$  /$$$$$$   /$$$$$$   /$$$$$$  /$$  /$$$$$$  /$$$$$$ /$$$$$$        | $$  \\__/| $$      | $$  \\ $$\r\n#   | $$ $$/$$ $$ |____  $$ /$$__  $$ /$$__  $$| $$ /$$__  $$|_  $$_/|_  $$_/        |  $$$$$$ | $$$$$   | $$  | $$\r\n#   | $$  $$$| $$  /$$$$$$$| $$  \\__/| $$  \\__/| $$| $$  \\ $$  | $$    | $$           \\____  $$| $$__/   | $$  | $$\r\n#   | $$\\  $ | $$ /$$__  $$| $$      | $$      | $$| $$  | $$  | $$ /$$| $$ /$$       /$$  \\ $$| $$      | $$  | $$\r\n#   | $$ \\/  | $$|  $$$$$$$| $$      | $$      | $$|  $$$$$$/  |  $$$$/|  $$$$/      |  $$$$$$/| $$$$$$$$|  $$$$$$/\r\n#   |__/     |__/ \\_______/|__/      |__/      |__/ \\______/    \\___/   \\___/         \\______/ |________/ \\______/ \r\n#\r\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.marriott.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.68
+}

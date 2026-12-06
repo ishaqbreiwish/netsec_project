@@ -1,0 +1,104 @@
+{
+  "site": {
+    "rank": "286",
+    "domain": "ibm.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "286",
+      "domain": "ibm.com",
+      "stratum": "101-1000",
+      "requested_url": "https://ibm.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:45.399940+00:00",
+      "final_url": "https://www.ibm.com/us-en",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 214975,
+      "truncated": false,
+      "body_sha256": "399c130fd04e98c127579e531abfd9966514a32babca1f144fe46c10ef00121b",
+      "redirect_chain": [
+        {
+          "url": "https://ibm.com/",
+          "status": 301,
+          "location": "https://www.ibm.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=3600"
+            ]
+          }
+        },
+        {
+          "url": "https://www.ibm.com/",
+          "status": 303,
+          "location": "https://www.ibm.com/us-en",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "IBM",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ibm.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:44.548868+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ibm.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ibm.com/robots.txt",
+          "status": 301,
+          "location": "https://www.ibm.com/robots.txt"
+        }
+      ],
+      "body_sha256": "baf7c72f9745976fe6d21877e45c2d5f39ebdf13b82f5c345e99299158456fe2",
+      "body": "User-agent: *\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks/*-pdf.pdf$\nDisallow: /developerworks/forums/servlet\nDisallow: /developerworks/forums/abuse\nDisallow: /developerworks/forums/post\nDisallow: /docs/api\nDisallow: /fcgi-\nDisallow: /fscripts\n# Disallow: /homepage\nDisallow: /image\nDisallow: /mashupmaker\nDisallow: /mysupport/s/forumshome\nDisallow: /mysupport/s/forumsproduct\nDisallow: /mysupport/s/forumsquestion\nDisallow: /partnerworld/portal\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /smartmarket/*/productListInitial.action?\nDisallow: /standards\nDisallow: /support/knowledgecenter/api\nDisallow: /support/knowledgecenter/v1\nDisallow: /survey\nDisallow: /testing\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\nDisallow: /*.ssi$\nDisallow: /account/myibm/InterestsEdit.do\nDisallow: /wcs\nDisallow: /wcsstore\nDisallow: /webapp\nDisallow: /web/portal/software/websphere\nDisallow: /common/austin-summit\nDisallow: /link\nDisallow: /links\nDisallow: /web/portal/commerce \nDisallow: /industries/clients\nDisallow: /standards\n# Disallow: /internal\nDisallow: /test\nDisallow: /test-kick-tires\nDisallow: /test-v1-page-template\nDisallow: /product-detail\nDisallow: /watson/assets/pdfs/reg\nDisallow: /zprod-ease\nDisallow: /zProd-ease\nDisallow: /zshowcase\nDisallow: /widgets-admin\nDisallow: /w3\nDisallow: /mintlify-assets\nDisallow: /industries/federal/fedcat/ibm-automation-services-for-government\n# Disallow: /multimedia\n\nsitemap: https://www.ibm.com/content/sitemap/href-sitemap-index.xml\nsitemap: https://www.ibm.com/content/dam/adobe-cms/IBM_Adobe_Sitemap.xml\nsitemap: https://www.ibm.com/mysupport/s/sitemap.xml\nsitemap: https://www.ibm.com/us-en.sitemap.news-sitemap.xml\nsitemap: https://www.ibm.com/docs/en/sitemap.xml\nsitemap: https://www.ibm.com/quantum/sitemap.xml\n\nUser-agent: Fast corporate crawler\nDisallow: //\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /common\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks\nDisallow: /fcgi-\nDisallow: /fscripts\nDisallow: /homepage\nDisallow: /i/\nDisallow: /image\nDisallow: /investor\nDisallow: /link\nDisallow: /mashupmaker\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /SametimeWebApp\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /survey\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\n\nUser-agent: 008\nDisallow: /smartmarket\n\n# Added for IN4173782 on 7Aug2013\nUser-agent: magpie-crawler\nDisallow: /connections/\n\n# Added for IN4177562 on 8Aug2013\nUser-agent: magpie-crawler/1.1\nDisallow: /connections/\n\n# Added for IN4177562 on 8Aug2013\nUser-agent: MagpieRSS\nDisallow: /connections/   \n\nUser-agent: psnsearch\nDisallow: /developerworks/wikis/login.action\n\n# Added to block site mirroring\nUser-agent: HTTrack\nDisallow: /\n\n\nUser-agent: Acrolinx-bot\n# Disallow: //\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks/*-pdf.pdf$\nDisallow: /developerworks/forums/servlet\nDisallow: /developerworks/forums/abuse\nDisallow: /developerworks/forums/post\nDisallow: /docs/api\nDisallow: /fcgi-\nDisallow: /fscripts\n# Disallow: /homepage\nDisallow: /image\nDisallow: /mashupmaker\nDisallow: /mysupport/s/forumshome\nDisallow: /mysupport/s/forumsproduct\nDisallow: /mysupport/s/forumsquestion\nDisallow: /partnerworld/portal\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /smartmarket/*/productListInitial.action?\nDisallow: /standards\nDisallow: /support/knowledgecenter/api\nDisallow: /support/knowledgecenter/v1\nDisallow: /survey\nDisallow: /testing\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\nDisallow: /*.ssi$\nDisallow: /account/myibm/InterestsEdit.do\nDisallow: /wcs\nDisallow: /wcsstore\nDisallow: /webapp\nDisallow: /web/portal/software/websphere\nDisallow: /common/austin-summit\nDisallow: /link\nDisallow: /links\nDisallow: /web/portal/commerce \nDisallow: /industries/clients\nDisallow: /standards\n\nUser-agent: amazon-Quick-on-behalf-of\nDisallow: /mysupport\n"
+    },
+    {
+      "url": "https://www.ibm.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:45.112684+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ibm.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "baf7c72f9745976fe6d21877e45c2d5f39ebdf13b82f5c345e99299158456fe2",
+      "body": "User-agent: *\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks/*-pdf.pdf$\nDisallow: /developerworks/forums/servlet\nDisallow: /developerworks/forums/abuse\nDisallow: /developerworks/forums/post\nDisallow: /docs/api\nDisallow: /fcgi-\nDisallow: /fscripts\n# Disallow: /homepage\nDisallow: /image\nDisallow: /mashupmaker\nDisallow: /mysupport/s/forumshome\nDisallow: /mysupport/s/forumsproduct\nDisallow: /mysupport/s/forumsquestion\nDisallow: /partnerworld/portal\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /smartmarket/*/productListInitial.action?\nDisallow: /standards\nDisallow: /support/knowledgecenter/api\nDisallow: /support/knowledgecenter/v1\nDisallow: /survey\nDisallow: /testing\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\nDisallow: /*.ssi$\nDisallow: /account/myibm/InterestsEdit.do\nDisallow: /wcs\nDisallow: /wcsstore\nDisallow: /webapp\nDisallow: /web/portal/software/websphere\nDisallow: /common/austin-summit\nDisallow: /link\nDisallow: /links\nDisallow: /web/portal/commerce \nDisallow: /industries/clients\nDisallow: /standards\n# Disallow: /internal\nDisallow: /test\nDisallow: /test-kick-tires\nDisallow: /test-v1-page-template\nDisallow: /product-detail\nDisallow: /watson/assets/pdfs/reg\nDisallow: /zprod-ease\nDisallow: /zProd-ease\nDisallow: /zshowcase\nDisallow: /widgets-admin\nDisallow: /w3\nDisallow: /mintlify-assets\nDisallow: /industries/federal/fedcat/ibm-automation-services-for-government\n# Disallow: /multimedia\n\nsitemap: https://www.ibm.com/content/sitemap/href-sitemap-index.xml\nsitemap: https://www.ibm.com/content/dam/adobe-cms/IBM_Adobe_Sitemap.xml\nsitemap: https://www.ibm.com/mysupport/s/sitemap.xml\nsitemap: https://www.ibm.com/us-en.sitemap.news-sitemap.xml\nsitemap: https://www.ibm.com/docs/en/sitemap.xml\nsitemap: https://www.ibm.com/quantum/sitemap.xml\n\nUser-agent: Fast corporate crawler\nDisallow: //\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /common\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks\nDisallow: /fcgi-\nDisallow: /fscripts\nDisallow: /homepage\nDisallow: /i/\nDisallow: /image\nDisallow: /investor\nDisallow: /link\nDisallow: /mashupmaker\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /SametimeWebApp\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /survey\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\n\nUser-agent: 008\nDisallow: /smartmarket\n\n# Added for IN4173782 on 7Aug2013\nUser-agent: magpie-crawler\nDisallow: /connections/\n\n# Added for IN4177562 on 8Aug2013\nUser-agent: magpie-crawler/1.1\nDisallow: /connections/\n\n# Added for IN4177562 on 8Aug2013\nUser-agent: MagpieRSS\nDisallow: /connections/   \n\nUser-agent: psnsearch\nDisallow: /developerworks/wikis/login.action\n\n# Added to block site mirroring\nUser-agent: HTTrack\nDisallow: /\n\n\nUser-agent: Acrolinx-bot\n# Disallow: //\nDisallow: /account/registration\nDisallow: /account/mypro\nDisallow: /account/myint\nDisallow: /Admin\nDisallow: /cgi-\nDisallow: /contact/employees/servlets\nDisallow: /data/\nDisallow: /db2s\nDisallow: /developerworks/*-pdf.pdf$\nDisallow: /developerworks/forums/servlet\nDisallow: /developerworks/forums/abuse\nDisallow: /developerworks/forums/post\nDisallow: /docs/api\nDisallow: /fcgi-\nDisallow: /fscripts\n# Disallow: /homepage\nDisallow: /image\nDisallow: /mashupmaker\nDisallow: /mysupport/s/forumshome\nDisallow: /mysupport/s/forumsproduct\nDisallow: /mysupport/s/forumsquestion\nDisallow: /partnerworld/portal\nDisallow: /portal/home\nDisallow: /products/finder\nDisallow: /profiles\nDisallow: /scripts\nDisallow: /Scripts\nDisallow: /search/?\nDisallow: /Search\nDisallow: /smartmarket/*/productListInitial.action?\nDisallow: /standards\nDisallow: /support/knowledgecenter/api\nDisallow: /support/knowledgecenter/v1\nDisallow: /survey\nDisallow: /testing\nDisallow: /tmp\nDisallow: /vrm/bin/sendThisPage\nDisallow: /webmaster\nDisallow: /zx\nDisallow: /zz\nDisallow: /*.ssi$\nDisallow: /account/myibm/InterestsEdit.do\nDisallow: /wcs\nDisallow: /wcsstore\nDisallow: /webapp\nDisallow: /web/portal/software/websphere\nDisallow: /common/austin-summit\nDisallow: /link\nDisallow: /links\nDisallow: /web/portal/commerce \nDisallow: /industries/clients\nDisallow: /standards\n\nUser-agent: amazon-Quick-on-behalf-of\nDisallow: /mysupport\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.ibm.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.92
+}

@@ -1,0 +1,753 @@
+{
+  "site": {
+    "rank": "823",
+    "domain": "frontiersin.org",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://frontiersin.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:46.854173+00:00",
+      "final_url": "https://www.frontiersin.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 259427,
+      "truncated": false,
+      "body_sha256": "b7acd7b367d06cd50c15ac332f43fc1acd141eabbd723bfed14ab5009a991335",
+      "redirect_chain": [
+        {
+          "url": "https://frontiersin.org/",
+          "status": 301,
+          "location": "https://www.frontiersin.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers | Publisher of peer-reviewed articles in open access journals",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/about/mission",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:47.648812+00:00",
+      "final_url": "https://www.frontiersin.org/about/mission",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 157874,
+      "truncated": false,
+      "body_sha256": "be7b29dd11caea3981a636b54acbfad3b9289e621c0af754ead48b008db2bee6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers | Mission",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/journals/science/",
+      "depth": 2,
+      "parent_url": "https://www.frontiersin.org/about/mission",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:48.570097+00:00",
+      "final_url": "https://www.frontiersin.org/journals/science",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1375115,
+      "truncated": false,
+      "body_sha256": "5831fb8a37f7067071dd060850ddb8048bc54a248b63a65fbb77f751f21f3790",
+      "redirect_chain": [
+        {
+          "url": "https://www.frontiersin.org/journals/science/",
+          "status": 301,
+          "location": "/journals/science",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers in Science",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/articles//full",
+      "depth": 3,
+      "parent_url": "https://www.frontiersin.org/journals/science",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:49.937651+00:00",
+      "final_url": "https://www.frontiersin.org/articles//full",
+      "status": 404,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 136848,
+      "truncated": false,
+      "body_sha256": "c15b72da0a803d552127b68d656770a4c1caf3bec66412c7d02486003c02547a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/open-access-agreements/consortia",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:50.588507+00:00",
+      "final_url": "https://www.frontiersin.org/open-access-agreements/consortia",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 174516,
+      "truncated": false,
+      "body_sha256": "f44606b972216c9b93b8aa3d18afb2792b8e8432dd09fda90f6d1c7e68de14f9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About | Institutional partnerships for consortia",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/news/2018/07/19/frontiers-and-qatar-national-library-form-open-access-publishing-agreement",
+      "depth": 2,
+      "parent_url": "https://www.frontiersin.org/open-access-agreements/consortia",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:51.295784+00:00",
+      "final_url": "https://www.frontiersin.org/news/2018/07/19/frontiers-and-qatar-national-library-form-open-access-publishing-agreement",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 235236,
+      "truncated": false,
+      "body_sha256": "2776b52146599ade5a247e25272653299f40edd1e594acec09bc7192ad9a7f4f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers and Qatar National Library form Open Access publishing agreement",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/submission/submit",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:52.134485+00:00",
+      "final_url": "https://www.frontiersin.org/submission/submit",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 51681,
+      "truncated": false,
+      "body_sha256": "9b9ff53176015ccd0f3ebf8cac0a389259114ecde1a2435a88789b8a9956c7b3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u200e",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/search",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:52.667025+00:00",
+      "final_url": "https://www.frontiersin.org/search",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2517,
+      "truncated": false,
+      "body_sha256": "424538255eaa0a28cc2bfdb5cacfe9c06e2a12d031707c4b813f107034b25aad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers - Search",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/for-authors/home",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:52.830522+00:00",
+      "final_url": "https://www.frontiersin.org/for-authors/home",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 188285,
+      "truncated": false,
+      "body_sha256": "58da568794fbbd4b877954790fca585c618051781f2bfc3373dbbbf196da1e60",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Author resources | How to plan, publish and promote your research",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/for-editors/home",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:53.747882+00:00",
+      "final_url": "https://www.frontiersin.org/for-editors/home",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 181008,
+      "truncated": false,
+      "body_sha256": "84558f54f6cf97063997b4fce6e0f71428daa37bf282baeb7b33ec7af79af404",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Editor resources | the tools you need to thrive in your editorial career",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/editors/join-as-editor",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:54.299549+00:00",
+      "final_url": "https://www.frontiersin.org/editors/join-as-editor",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 191387,
+      "truncated": false,
+      "body_sha256": "f7b99c04cfe71e065789e22e3c86b1ff99977c65089c6e8a9700bd12c4ee18bc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Join as editor",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/my-frontiers/overview",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:55.175103+00:00",
+      "final_url": "https://www.frontiersin.org/people/login?returnUrl=http%3a%2f%2finternal-myfrontiers.frontiersin.org%2fmy-frontiers%2foverview",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 7845,
+      "truncated": false,
+      "body_sha256": "d9b8a65280b554f83325ee67d12274b408d94210cc84c9be54361fa0ff187251",
+      "redirect_chain": [
+        {
+          "url": "https://www.frontiersin.org/my-frontiers/overview",
+          "status": 302,
+          "location": "https://www.frontiersin.org/people/login?returnUrl=http%3a%2f%2finternal-myfrontiers.frontiersin.org%2fmy-frontiers%2foverview",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/guidelines/author-guidelines",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:55.668568+00:00",
+      "final_url": "https://www.frontiersin.org/guidelines/author-guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 290087,
+      "truncated": false,
+      "body_sha256": "99d6f1f9b2ae6d1ed190b9ad6bece24cb20d616ff85c8c7c805c90f06a8bfccf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers | Author guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/policies-and-publication-ethics",
+      "depth": 2,
+      "parent_url": "https://www.frontiersin.org/guidelines/author-guidelines",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:56.675433+00:00",
+      "final_url": "https://www.frontiersin.org/policies-and-publication-ethics",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 10097,
+      "truncated": false,
+      "body_sha256": "d676a48fee5eb86a2fe2248260ea673ead6ad7af3c5db711907327546133053c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/research-topics",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:57.013144+00:00",
+      "final_url": "https://www.frontiersin.org/research-topics",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1772423,
+      "truncated": false,
+      "body_sha256": "cfba5d8212f8d2667af25fe6deb24c5d6ef4bd8a04ed1d03b9ec1ef0ac198c0b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Research Topics | Frontiers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/legal/privacy-policy",
+      "depth": 1,
+      "parent_url": "https://www.frontiersin.org/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:58.439248+00:00",
+      "final_url": "https://www.frontiersin.org/legal/privacy-policy",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 7845,
+      "truncated": false,
+      "body_sha256": "d9b8a65280b554f83325ee67d12274b408d94210cc84c9be54361fa0ff187251",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/journals/science",
+      "depth": 3,
+      "parent_url": "https://www.frontiersin.org/journals/science",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:58.812259+00:00",
+      "final_url": "https://www.frontiersin.org/journals/science",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1375114,
+      "truncated": false,
+      "body_sha256": "4794be9fe72587eec72a32f74283f113d97b0db37129b69d7051c514d41f4e12",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers in Science",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/news/all",
+      "depth": 3,
+      "parent_url": "https://www.frontiersin.org/news/2018/07/19/frontiers-and-qatar-national-library-form-open-access-publishing-agreement",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:00.199282+00:00",
+      "final_url": "https://www.frontiersin.org/news/all",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 270088,
+      "truncated": false,
+      "body_sha256": "9df4bba97700bec96f856ad212351e87453f9afc54c2f780e490f928fd6a7c16",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers | Science news all news",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/open-access-agreements/how-we-work",
+      "depth": 2,
+      "parent_url": "https://www.frontiersin.org/open-access-agreements/consortia",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:01.000682+00:00",
+      "final_url": "https://www.frontiersin.org/open-access-agreements/how-we-work",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 156530,
+      "truncated": false,
+      "body_sha256": "eee280a8c47c2b2b7f51b8246bce277c834b3296d742c7aa406ca88561caf7a8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About | Institutional partnerships | How we work",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/about/institutional-membership",
+      "depth": 3,
+      "parent_url": "https://www.frontiersin.org/news/2018/07/19/frontiers-and-qatar-national-library-form-open-access-publishing-agreement",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:02.446872+00:00",
+      "final_url": "https://www.frontiersin.org/about/open-access-agreements",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 206394,
+      "truncated": false,
+      "body_sha256": "3f2024cac159202865925dc75a0631affef3e5576762c0f0b84bde5b1f1fad13",
+      "redirect_chain": [
+        {
+          "url": "https://www.frontiersin.org/about/institutional-membership",
+          "status": 301,
+          "location": "/about/institutional-memberships",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.frontiersin.org/about/institutional-memberships",
+          "status": 301,
+          "location": "/about/open-access-agreements",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Institutional partnerships",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/for-authors/preparing-your-research/home",
+      "depth": 2,
+      "parent_url": "https://www.frontiersin.org/for-authors/home",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:03.258657+00:00",
+      "final_url": "https://www.frontiersin.org/for-authors/preparing-your-research/home",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 181428,
+      "truncated": false,
+      "body_sha256": "dbec44a3031cc326baf45190205b7e03af87e74941759e1ccdffd8f5e426f968",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Preparing your research pillar",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/ai-playbook/home",
+      "depth": 3,
+      "parent_url": "https://www.frontiersin.org/for-authors/preparing-your-research/home",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:03:04.017867+00:00",
+      "final_url": "https://www.frontiersin.org/ai-playbook/home",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 223448,
+      "truncated": false,
+      "body_sha256": "fa11f82c994a9b1f485607e5faa47bc5c8398a31e682768e1f821ab2668de5af",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frontiers | AI playbook",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "823",
+      "domain": "frontiersin.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
+      "depth": 4,
+      "parent_url": "https://www.frontiersin.org/ai-playbook/home",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:03:04.769932+00:00",
+      "final_url": "https://www.frontiersin.org/ai-playbook/be-wise-framework",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 173363,
+      "truncated": false,
+      "body_sha256": "a515b70aa6a2087b7b1d5f4b2b8524c19475b4628c63010e7cbe84591f9ba628",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BE WISE: The six principles of human oversight in AI-assisted research",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://frontiersin.org/robots.txt",
+      "timestamp": "2026-12-06T02:02:46.180837+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.frontiersin.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://frontiersin.org/robots.txt",
+          "status": 301,
+          "location": "https://www.frontiersin.org/robots.txt"
+        }
+      ],
+      "body_sha256": "65821a4794de1eed81dd505e9cd356d9a4000377c53fe79a608b7f5146efdf5d",
+      "body": "User-agent: *\r\nAllow: / \r\nDisallow: /images/\r\nDisallow: /Images/\r\nDisallow: /production/\r\nDisallow: /Production/\r\nDisallow: /review/\r\nDisallow: /Review/\r\nDisallow: /mail/\r\nDisallow: /Mail/\r\nDisallow: /admin/\r\nDisallow: /Admin/\r\nDisallow: /journals/testfieldhumanities/\r\nSitemap: https://www.frontiersin.org/sitemap.xml\r\nSitemap: https://www.frontiersin.org/articles/sitemap-index.xml\r\nSitemap: https://www.frontiersin.org/sitemap-article-pages-2024.xml\r\nSitemap: https://www.frontiersin.org/sitemap-journals.xml\r\n\r\nSitemap: https://www.frontiersin.org/sitemap-home.xml\r\nSitemap: https://www.frontiersin.org/sitemap-science-news.xml\r\nSitemap: https://www.frontiersin.org/sitemap-field-notes.xml\r\nSitemap: https://kids.frontiersin.org/sitemap.xml\r\n\r\nSitemap: https://coronavirus.frontiersin.org/sitemap.xml\r\nSitemap: https://careers.frontiersin.org/sitemap.xml\r\n\r\n"
+    },
+    {
+      "url": "https://www.frontiersin.org/robots.txt",
+      "timestamp": "2026-12-06T02:02:46.854084+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.frontiersin.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "65821a4794de1eed81dd505e9cd356d9a4000377c53fe79a608b7f5146efdf5d",
+      "body": "User-agent: *\r\nAllow: / \r\nDisallow: /images/\r\nDisallow: /Images/\r\nDisallow: /production/\r\nDisallow: /Production/\r\nDisallow: /review/\r\nDisallow: /Review/\r\nDisallow: /mail/\r\nDisallow: /Mail/\r\nDisallow: /admin/\r\nDisallow: /Admin/\r\nDisallow: /journals/testfieldhumanities/\r\nSitemap: https://www.frontiersin.org/sitemap.xml\r\nSitemap: https://www.frontiersin.org/articles/sitemap-index.xml\r\nSitemap: https://www.frontiersin.org/sitemap-article-pages-2024.xml\r\nSitemap: https://www.frontiersin.org/sitemap-journals.xml\r\n\r\nSitemap: https://www.frontiersin.org/sitemap-home.xml\r\nSitemap: https://www.frontiersin.org/sitemap-science-news.xml\r\nSitemap: https://www.frontiersin.org/sitemap-field-notes.xml\r\nSitemap: https://kids.frontiersin.org/sitemap.xml\r\n\r\nSitemap: https://coronavirus.frontiersin.org/sitemap.xml\r\nSitemap: https://careers.frontiersin.org/sitemap.xml\r\n\r\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.frontiersin.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 20.2
+}

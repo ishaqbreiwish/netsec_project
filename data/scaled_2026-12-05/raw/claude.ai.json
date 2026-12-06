@@ -1,0 +1,61 @@
+{
+  "site": {
+    "rank": "390",
+    "domain": "claude.ai",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "390",
+      "domain": "claude.ai",
+      "stratum": "101-1000",
+      "requested_url": "https://claude.ai/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:05.253351+00:00",
+      "final_url": "https://claude.ai/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-mYTyU1oZHSX0kMLY3ACrDI' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5549,
+      "truncated": false,
+      "body_sha256": "d29e8ccd9930898809bebbefaf9b7be19a4b5cd60c528dd7549c0cf6d4b9588b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://claude.ai/robots.txt",
+      "timestamp": "2026-12-06T02:01:05.253196+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://claude.ai/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "21770a27e65ae166ad0bd7d90eb549cc5fada1a70a55e8411b23f9a57db98130",
+      "body": "User-Agent: ia_archiver\nAllow: /$\nAllow: /login\nDisallow: /\n\nUser-Agent: GPTBot\nUser-Agent: OAI-SearchBot\nUser-Agent: ChatGPT-User\nUser-Agent: Google-Extended\nDisallow: /\n\nUser-Agent: AdsBot-Google\nUser-Agent: AdsBot-Google-Mobile\nDisallow: /artifact/\nDisallow: /artifacts/\nDisallow: /code/artifact/\nDisallow: /code/frame/\nDisallow: /docs/\nDisallow: /motion/\nDisallow: /public/artifacts/\nDisallow: /share/\nDisallow: /sheets/\nDisallow: /slides/\n\nUser-Agent: adidxbot\nAllow: /api/desktop/\nDisallow: /api/*\nDisallow: /lti/*\nDisallow: /artifact/\nDisallow: /artifacts/\nDisallow: /code/artifact/\nDisallow: /code/frame/\nDisallow: /docs/\nDisallow: /motion/\nDisallow: /public/artifacts/\nDisallow: /share/\nDisallow: /sheets/\nDisallow: /slides/\n\nUser-Agent: *\nAllow: /api/desktop/\nDisallow: /api/*\nDisallow: /lti/*\n\nSitemap: https://claude.ai/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "claude.ai",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.62
+}

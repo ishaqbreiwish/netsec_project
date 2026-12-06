@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "108",
+    "domain": "europa.eu",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "108",
+      "domain": "europa.eu",
+      "stratum": "101-1000",
+      "requested_url": "https://europa.eu/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:20.439886+00:00",
+      "final_url": "https://europa.eu/",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://europa.eu/",
+          "status": 301,
+          "location": "https://european-union.europa.eu/select-language?destination=/node/1",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://europa.eu/robots.txt",
+      "timestamp": "2026-12-06T02:00:20.434759+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://europa.eu/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "bede8dd1fdd4b10f8a4ba2f0087e13cce1d83a52c192323b7959fd8213aeeb31",
+      "body": "#EUROPA.EU ROBOTS.TXT\n\n#BINGBOT\n#IM0022076229 / IM0022372707\nUser-agent: bingbot\nDisallow: /taxation_customs/dds2/ecics/\n\n#ALL AGENTS\nUser-agent: *\t\t# match any robot name\nDisallow: /cgi-bin/\t# don't allow robots into cgi-bin\nDisallow: /eur-lex/\t# don't index old Eurlex - 13/09/2006 Request from OPOCE (Mr O. Grossmann)\nDisallow: /archives/\t# don't index the archives\n\n#IM0012723685 - 03/04/2014\nDisallow: /youth/dissemination/\t\t\nDisallow: /youth/archive/\nDisallow: /youth/includes/\nDisallow: /youth/misc/\nDisallow: /youth/modules/\nDisallow: /youth/profiles/\nDisallow: /youth/themes/\nDisallow: /youth/cron.php\nDisallow: /youth/install.php\nDisallow: /youth/LICENSE.txt\nDisallow: /youth/xmlrpc.php\nDisallow: /youth/admin/\nDisallow: /youth/comment/reply/\nDisallow: /youth/filter/tips/\nDisallow: /youth/node/add/\nDisallow: /youth/search/\nDisallow: /youth/user/register/\nDisallow: /youth/user/password/\nDisallow: /youth/user/login/\nDisallow: /youth/user/logout/\n\n#IM0017899419 - 20/06/2019\nCrawl-delay: 10\nDisallow: /capacity4dev/includes/\nDisallow: /capacity4dev/misc/\nDisallow: /capacity4dev/modules/\nDisallow: /capacity4dev/profiles/\nDisallow: /capacity4dev/scripts/\nDisallow: /capacity4dev/themes/\nDisallow: /capacity4dev/CHANGELOG.txt\nDisallow: /capacity4dev/cron.php\nDisallow: /capacity4dev/INSTALL.mysql.txt\nDisallow: /capacity4dev/INSTALL.pgsql.txt\nDisallow: /capacity4dev/INSTALL.sqlite.txt\nDisallow: /capacity4dev/install.php\nDisallow: /capacity4dev/INSTALL.txt\nDisallow: /capacity4dev/LICENSE.txt\nDisallow: /capacity4dev/MAINTAINERS.txt\nDisallow: /capacity4dev/update.php\nDisallow: /capacity4dev/UPGRADE.txt\nDisallow: /capacity4dev/xmlrpc.php\nDisallow: /capacity4dev/admin/\nDisallow: /capacity4dev/comment/reply/\nDisallow: /capacity4dev/filter/tips/\nDisallow: /capacity4dev/node/add/\nDisallow: /capacity4dev/search/\nDisallow: /capacity4dev/user/register/\nDisallow: /capacity4dev/user/password/\nDisallow: /capacity4dev/user/login/\nDisallow: /capacity4dev/user/logout/\nDisallow: /capacity4dev/results-reporting-eud-or-hq-unit\nDisallow: /capacity4dev/eu-rfi\nDisallow: /capacity4dev/results_reporting_2013-14\nDisallow: /capacity4dev/results_reporting_2014-15\nDisallow: /capacity4dev/?q=admin/\nDisallow: /capacity4dev/?q=comment/reply/\nDisallow: /capacity4dev/?q=filter/tips/\nDisallow: /capacity4dev/?q=node/add/\nDisallow: /capacity4dev/?q=search/\nDisallow: /capacity4dev/?q=user/password/\nDisallow: /capacity4dev/?q=user/register/\nDisallow: /capacity4dev/?q=user/login/\nDisallow: /capacity4dev/?q=user/logout/\nDisallow: /capacity4dev/*/includes/\nDisallow: /capacity4dev/*/misc/\nDisallow: /capacity4dev/*/modules/\nDisallow: /capacity4dev/*/profiles/\nDisallow: /capacity4dev/*/scripts/\nDisallow: /capacity4dev/*/themes/\nDisallow: /capacity4dev/*/CHANGELOG.txt\nDisallow: /capacity4dev/*/cron.php\nDisallow: /capacity4dev/*/INSTALL.mysql.txt\nDisallow: /capacity4dev/*/INSTALL.pgsql.txt\nDisallow: /capacity4dev/*/INSTALL.sqlite.txt\nDisallow: /capacity4dev/*/install.php\nDisallow: /capacity4dev/*/INSTALL.txt\nDisallow: /capacity4dev/*/LICENSE.txt\nDisallow: /capacity4dev/*/MAINTAINERS.txt\nDisallow: /capacity4dev/*/update.php\nDisallow: /capacity4dev/*/UPGRADE.txt\nDisallow: /capacity4dev/*/xmlrpc.php\nDisallow: /capacity4dev/*/admin/\nDisallow: /capacity4dev/*/comment/reply/\nDisallow: /capacity4dev/*/filter/tips/\nDisallow: /capacity4dev/*/node/add/\nDisallow: /capacity4dev/*/search/\nDisallow: /capacity4dev/*/user/register/\nDisallow: /capacity4dev/*/user/password/\nDisallow: /capacity4dev/*/user/login/\nDisallow: /capacity4dev/*/user/logout/\nDisallow: /capacity4dev/*/?q=admin/\nDisallow: /capacity4dev/*/?q=comment/reply/\nDisallow: /capacity4dev/*/?q=filter/tips/\nDisallow: /capacity4dev/*/?q=node/add/\nDisallow: /capacity4dev/*/?q=search/\nDisallow: /capacity4dev/*/?q=user/password/\nDisallow: /capacity4dev/*/?q=user/register/\nDisallow: /capacity4dev/*/?q=user/login/\nDisallow: /capacity4dev/*/?q=user/logout/\nDisallow: /capacity4dev/flag/\nDisallow: /capacity4dev/?q=flag/\nDisallow: /capacity4dev/*/flag/\nDisallow: /capacity4dev/capacity4dev/flag/\nDisallow: /capacity4dev/*/?q=flag/\nDisallow: /capacity4dev/*/searchgroup/\nDisallow: /capacity4dev/events/\nDisallow: /capacity4dev/*/events/\nDisallow: /capacity4dev/*/blogs/\nDisallow: /capacity4dev/*/news/\nDisallow: /capacity4dev/*/discussions/\nDisallow: /capacity4dev/*/media/\nDisallow: /capacity4dev/*/documents/\nDisallow: /capacity4dev/*/library/\nDisallow: /capacity4dev/*/calendar/\nDisallow: /capacity4dev/*/members/\nDisallow: /capacity4dev/people/\nDisallow: /capacity4dev/people\nDisallow: /capacity4dev/user/\nDisallow: /capacity4dev/users/\nDisallow: /capacity4dev/*/members/\nDisallow: /capacity4dev/*/members\nDisallow: /capacity4dev/*/people/\nDisallow: /capacity4dev/*/people\nDisallow: /capacity4dev/*/user/\nDisallow: /capacity4dev/*/users/\nDisallow: /youreurope/citizensACC/\nDisallow: /youreurope/businessACC/\nDisallow: /youreurope/citizensDEV/\nDisallow: /youreurope/businessDEV/"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 10.6
+}

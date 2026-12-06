@@ -1,0 +1,207 @@
+{
+  "site": {
+    "rank": "7321",
+    "domain": "vhlcentral.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7321",
+      "domain": "vhlcentral.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://vhlcentral.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:32.658025+00:00",
+      "final_url": "https://www.vhlcentral.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 9963,
+      "truncated": false,
+      "body_sha256": "9e5926470eded366f63bd878bfa99e31966cbf03fe16eccb4d6b1cf76fa64d9f",
+      "redirect_chain": [
+        {
+          "url": "https://vhlcentral.com/",
+          "status": 301,
+          "location": "https://www.vhlcentral.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "VHL Central | Login",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7321",
+      "domain": "vhlcentral.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.vhlcentral.com/home",
+      "depth": 1,
+      "parent_url": "https://www.vhlcentral.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:07:33.669060+00:00",
+      "final_url": "https://www.vhlcentral.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 9963,
+      "truncated": false,
+      "body_sha256": "99a69b784b0a44f3a9c92e15215be7a1ff0c8715bf055cc4dc2c81dd6ed44108",
+      "redirect_chain": [
+        {
+          "url": "https://www.vhlcentral.com/home",
+          "status": 302,
+          "location": "https://www.vhlcentral.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "VHL Central | Login",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "7321",
+      "domain": "vhlcentral.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.vhlcentral.com/password_resets/recover_login",
+      "depth": 1,
+      "parent_url": "https://www.vhlcentral.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:07:34.206237+00:00",
+      "final_url": "https://www.vhlcentral.com/password_resets/recover_login",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 8535,
+      "truncated": false,
+      "body_sha256": "b857a114da0e39173c53f49c252c8cfd6d91e6c086eb54581a0e6dfc1d42af67",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "VHL Central | Password Reset",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7321",
+      "domain": "vhlcentral.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.vhlcentral.com/terms_of_use",
+      "depth": 1,
+      "parent_url": "https://www.vhlcentral.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:07:34.729998+00:00",
+      "final_url": "https://www.vhlcentral.com/terms_of_use",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 41137,
+      "truncated": false,
+      "body_sha256": "ae29080dbae91afea867f606fa8864e31ee415ed1730d84ff0b179ae7d7e43d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "VHL Central | Home",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7321",
+      "domain": "vhlcentral.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.vhlcentral.com/",
+      "depth": 2,
+      "parent_url": "https://www.vhlcentral.com/password_resets/recover_login",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:07:35.227730+00:00",
+      "final_url": "https://www.vhlcentral.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 9963,
+      "truncated": false,
+      "body_sha256": "0e21d37ea1393ef5a42bcc5ca63ef678bbb283fca3d0d83f327cf4b8683ea4c6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "VHL Central | Login",
+      "duplicate_final": true,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://vhlcentral.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:32.173252+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.vhlcentral.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://vhlcentral.com/robots.txt",
+          "status": 301,
+          "location": "https://www.vhlcentral.com/robots.txt"
+        }
+      ],
+      "body_sha256": "5d716fc9e75fd1d9082f6ea0dba3fc85fa1bfb14a4b204d2c436e232cbb52c2f",
+      "body": "# See http://www.robotstxt.org/wc/norobots.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-Agent: *\n# Disallow: /\n"
+    },
+    {
+      "url": "https://www.vhlcentral.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:32.657985+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.vhlcentral.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "5d716fc9e75fd1d9082f6ea0dba3fc85fa1bfb14a4b204d2c436e232cbb52c2f",
+      "body": "# See http://www.robotstxt.org/wc/norobots.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-Agent: *\n# Disallow: /\n"
+    }
+  ],
+  "eligible_pages": 3,
+  "canonical_origin": [
+    "https",
+    "www.vhlcentral.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.89
+}

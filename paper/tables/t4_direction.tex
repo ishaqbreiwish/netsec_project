@@ -1,0 +1,16 @@
+% Requires \usepackage{booktabs}; use table* for wide tables in two-column formats.
+\begin{table}[t]
+\centering
+\small
+\caption{Each numerator counts sites with at least one interior response in the stated direction. Denominators are conditional: home-present sites in the second column and home-absent sites in the third. Missing HSTS on a response does not establish absence of cached browser protection.}
+\label{tab:t4_direction}
+\begin{tabular}{lrr}
+\toprule
+Header & Home present; interior absent & Home absent; interior present \\
+\midrule
+Enforced CSP & 19/86 (22.1\%) & 8/114 (7.0\%) \\
+Report-only CSP & 7/17 (41.2\%) & 6/183 (3.3\%) \\
+HSTS & 11/156 (7.1\%) & 5/44 (11.4\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

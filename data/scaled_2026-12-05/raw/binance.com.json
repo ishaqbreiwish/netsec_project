@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "673",
+    "domain": "binance.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "673",
+      "domain": "binance.com",
+      "stratum": "101-1000",
+      "requested_url": "https://binance.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:17.559112+00:00",
+      "final_url": "https://www.binance.com/",
+      "status": 202,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2105,
+      "truncated": false,
+      "body_sha256": "e3dbc0e9033801228ff72bba8bb53b3870cdc282fc3083535fdf5163d9ab70b9",
+      "redirect_chain": [
+        {
+          "url": "https://binance.com/",
+          "status": 301,
+          "location": "https://www.binance.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://binance.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:16.559974+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.binance.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://binance.com/robots.txt",
+          "status": 301,
+          "location": "https://www.binance.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b1a9ffd6bf1c48c6db86dade15f2d11203105c90dc01e1aa32213eb9fe12b6c4",
+      "body": "# ---------------------------------------------------------------------------\n# Major search engines (Baidu / Bing / DuckDuckGo / Yahoo Slurp / Google)\n# ---------------------------------------------------------------------------\nUser-agent: Baiduspider\nUser-agent: Bingbot\nUser-agent: DuckDuckBot\nUser-agent: Slurp\nUser-agent: Googlebot\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Query-parameter blocks (?hl= honored reliably only by Google)\nDisallow: */price*?hl=\nDisallow: */how-to-buy*?hl=\nDisallow: */price-prediction*?hl=\nDisallow: */altcoins*?hl=\n\n# Legacy / undefined URL fragments\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\n\n# Activity / campaign landing (kept out of index)\nDisallow: */activity/challenge-competition/\nDisallow: */activity/collect-and-win/\nDisallow: */activity/referral-entry/\n\n# Tracking / noise query params\nDisallow: *fbclid=\nDisallow: /*?sqb=\n\n# Internal / non-indexable content surfaces\nDisallow: */advertiserDetail\nDisallow: */funding-history\nDisallow: */trading-rules\nDisallow: */comments\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */version.web\nDisallow: */loan/data/\nDisallow: */markets/spot-FIAT/\nDisallow: */markets/spot-USDT/\nDisallow: */OTC-Trading/\nDisallow: */backtest/\nDisallow: */buy-sell-crypto/referral/\nDisallow: */buy-sell-crypto/buy-sell/result/buy/\nDisallow: */buy-sell-crypto/buy-sell/result/sell/\nDisallow: */chart-webview/\nDisallow: */chat/\nDisallow: */convert-modal-ui/\nDisallow: */customindicator/\nDisallow: */delivery/\nDisallow: */crypto/recurring/\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\n\n# Compliance / privacy / account surfaces\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\n\n# Internal / API / non-HTML endpoints\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */sitemap_.xml\n\n# Square (social) non-canonical surfaces\nDisallow: */en-AU/square\nDisallow: */en-GB/square\nDisallow: */square/creator-center/\nDisallow: */square/notification\nDisallow: */square/bookmark\nDisallow: */square/settings\n\n# ---------------------------------------------------------------------------\n# Yandex\n# ---------------------------------------------------------------------------\nUser-agent: Yandex\nHost: www.binance.com\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Query-parameter blocks\nDisallow: /*ref=\nDisallow: /*symbol=\nDisallow: /*version=\nDisallow: /*theme=\nDisallow: /*contract=\nDisallow: /*code=\nDisallow: /*tab=\nDisallow: /*poolId=\nDisallow: /*type=\nDisallow: /*layout=\nDisallow: /*navId=\nDisallow: /*channel=\nDisallow: /*utm_source=\nDisallow: /*source=\nDisallow: /*utm=\nDisallow: /*fbclid=\nDisallow: /*sqb=\n\n# Path-level blocks (mirrored from the major-engine group for compliance/privacy parity)\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */sitemap_.xml\n\n# Yandex-specific dynamic parameter deduplication (compact multi-param form).\nClean-param: layout&callback&fiat&from&type&asset&packetId&shareCode\nClean-param: r&return_to&productid\nClean-param: _escaped_fragment_\n\n# ---------------------------------------------------------------------------\n# Default: all other crawlers (incl. AI crawlers, scrapers, etc.)\n# ---------------------------------------------------------------------------\nUser-agent: *\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Marketing/activity landing pages - explicitly allowed (documents intent)\nAllow: */activity/challenge-competition/\nAllow: */activity/collect-and-win/\nAllow: */activity/referral-entry/\n\n# Sensitive / internal paths - denied even to unlisted crawlers\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */sitemap_.xml\n\n# ---------------------------------------------------------------------------\n# Sitemaps (global - honored by all crawlers)\n# ---------------------------------------------------------------------------\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Trade_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Blog_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_SupportAndAnnouncement_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Futures_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Earn_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Loan_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Market_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Default_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Fiat_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Crypto_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Square_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Academy_New_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Muses_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Growth_index.xml\n"
+    },
+    {
+      "url": "https://www.binance.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:17.558391+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.binance.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b1a9ffd6bf1c48c6db86dade15f2d11203105c90dc01e1aa32213eb9fe12b6c4",
+      "body": "# ---------------------------------------------------------------------------\n# Major search engines (Baidu / Bing / DuckDuckGo / Yahoo Slurp / Google)\n# ---------------------------------------------------------------------------\nUser-agent: Baiduspider\nUser-agent: Bingbot\nUser-agent: DuckDuckBot\nUser-agent: Slurp\nUser-agent: Googlebot\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Query-parameter blocks (?hl= honored reliably only by Google)\nDisallow: */price*?hl=\nDisallow: */how-to-buy*?hl=\nDisallow: */price-prediction*?hl=\nDisallow: */altcoins*?hl=\n\n# Legacy / undefined URL fragments\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\n\n# Activity / campaign landing (kept out of index)\nDisallow: */activity/challenge-competition/\nDisallow: */activity/collect-and-win/\nDisallow: */activity/referral-entry/\n\n# Tracking / noise query params\nDisallow: *fbclid=\nDisallow: /*?sqb=\n\n# Internal / non-indexable content surfaces\nDisallow: */advertiserDetail\nDisallow: */funding-history\nDisallow: */trading-rules\nDisallow: */comments\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */version.web\nDisallow: */loan/data/\nDisallow: */markets/spot-FIAT/\nDisallow: */markets/spot-USDT/\nDisallow: */OTC-Trading/\nDisallow: */backtest/\nDisallow: */buy-sell-crypto/referral/\nDisallow: */buy-sell-crypto/buy-sell/result/buy/\nDisallow: */buy-sell-crypto/buy-sell/result/sell/\nDisallow: */chart-webview/\nDisallow: */chat/\nDisallow: */convert-modal-ui/\nDisallow: */customindicator/\nDisallow: */delivery/\nDisallow: */crypto/recurring/\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\n\n# Compliance / privacy / account surfaces\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\n\n# Internal / API / non-HTML endpoints\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */sitemap_.xml\n\n# Square (social) non-canonical surfaces\nDisallow: */en-AU/square\nDisallow: */en-GB/square\nDisallow: */square/creator-center/\nDisallow: */square/notification\nDisallow: */square/bookmark\nDisallow: */square/settings\n\n# ---------------------------------------------------------------------------\n# Yandex\n# ---------------------------------------------------------------------------\nUser-agent: Yandex\nHost: www.binance.com\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Query-parameter blocks\nDisallow: /*ref=\nDisallow: /*symbol=\nDisallow: /*version=\nDisallow: /*theme=\nDisallow: /*contract=\nDisallow: /*code=\nDisallow: /*tab=\nDisallow: /*poolId=\nDisallow: /*type=\nDisallow: /*layout=\nDisallow: /*navId=\nDisallow: /*channel=\nDisallow: /*utm_source=\nDisallow: /*source=\nDisallow: /*utm=\nDisallow: /*fbclid=\nDisallow: /*sqb=\n\n# Path-level blocks (mirrored from the major-engine group for compliance/privacy parity)\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */sitemap_.xml\n\n# Yandex-specific dynamic parameter deduplication (compact multi-param form).\nClean-param: layout&callback&fiat&from&type&asset&packetId&shareCode\nClean-param: r&return_to&productid\nClean-param: _escaped_fragment_\n\n# ---------------------------------------------------------------------------\n# Default: all other crawlers (incl. AI crawlers, scrapers, etc.)\n# ---------------------------------------------------------------------------\nUser-agent: *\n\n# Selective Allow overrides (carve-outs).\nAllow: /\nAllow: */bapi/fe/\nAllow: */sitemap_output/\nAllow: */funding-history/perpetual/\nAllow: */funding-history/quarterly/\n\n# Marketing/activity landing pages - explicitly allowed (documents intent)\nAllow: */activity/challenge-competition/\nAllow: */activity/collect-and-win/\nAllow: */activity/referral-entry/\n\n# Sensitive / internal paths - denied even to unlisted crawlers\nDisallow: *undefine*\nDisallow: *UNDEFINE*\nDisallow: */collected/undefined\nDisallow: */complaint-form/\nDisallow: */compliance-confirm/\nDisallow: */kyc-ui/\nDisallow: */my/\nDisallow: */deposit/result/order-v3/\nDisallow: */fiat/deposit/result/order\nDisallow: */survey/\nDisallow: */academy/courses/certificate/\nDisallow: */bapi/\nDisallow: */api/\nDisallow: */fapi/\nDisallow: */fvideo/\nDisallow: */mp-cms/app/\nDisallow: */mp-cms/disclaimer/\nDisallow: */feed/search\nDisallow: */feed/sitemap/\nDisallow: */sitemap_.xml\n\n# ---------------------------------------------------------------------------\n# Sitemaps (global - honored by all crawlers)\n# ---------------------------------------------------------------------------\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Trade_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Blog_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_SupportAndAnnouncement_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Futures_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Earn_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Loan_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Market_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Default_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Fiat_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Crypto_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Square_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Academy_New_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Muses_index.xml\nSitemap: https://www.binance.com/sitemap_output/domain=www.binance.com/sitemap_Growth_index.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.binance.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.37
+}

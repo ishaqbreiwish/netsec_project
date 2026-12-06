@@ -1,0 +1,774 @@
+{
+  "site": {
+    "rank": "62",
+    "domain": "whatsapp.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://whatsapp.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:16.783021+00:00",
+      "final_url": "https://www.whatsapp.com/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-6DGEhzQr' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-6DGEhzQr' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-6DGEhzQr' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-6DGEhzQr' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 272464,
+      "truncated": false,
+      "body_sha256": "35cfca1a2da76ce87e9c799465e2d21dd17d7c7d8dc2808ee3e1ea1b790337d6",
+      "redirect_chain": [
+        {
+          "url": "https://whatsapp.com/",
+          "status": 302,
+          "location": "https://www.whatsapp.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp | Secure and Reliable Free Private Messaging and Calling",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/calling",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:17.331846+00:00",
+      "final_url": "https://www.whatsapp.com/calling",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-CaASdGmb' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-CaASdGmb' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 330699,
+      "truncated": false,
+      "body_sha256": "dad798261997801b4ecdd31548f1e504fc2381c87172b8c07f9e0f484502b627",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Voice and Video Calling",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/messaging",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:17.863427+00:00",
+      "final_url": "https://www.whatsapp.com/messaging",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FSTKN7Xz' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FSTKN7Xz' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FSTKN7Xz' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FSTKN7Xz' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 352804,
+      "truncated": false,
+      "body_sha256": "000b3775b71becad188a64e4c423213ad857e29bea371f6456c1cf6ec1184b56",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Messaging",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/groups",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:18.395453+00:00",
+      "final_url": "https://www.whatsapp.com/groups",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-xwXE7UC9' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-xwXE7UC9' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 354077,
+      "truncated": false,
+      "body_sha256": "ca6cf9b067ea19607a56438c348a2d9fbd72f846ddb4d1d3e7f86c127da25c7c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Group Chats: Messaging, Calling, & Events",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/communities/learning",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/groups",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:18.960781+00:00",
+      "final_url": "https://www.whatsapp.com/communities/learning",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-n1PJyF0c' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-n1PJyF0c' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-n1PJyF0c' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-n1PJyF0c' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 248688,
+      "truncated": false,
+      "body_sha256": "e1e7d8ba5d6120817411d5ffc137d5d1585567d5595f264112898c68d9fb6c2b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Communities Learning Center",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/channels",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:19.425034+00:00",
+      "final_url": "https://www.whatsapp.com/channels",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-bvdcCxbl' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-bvdcCxbl' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 284258,
+      "truncated": false,
+      "body_sha256": "390e6636621b8b0c815ca5ef33a6168965ff53bd4dfd93d84143e26bf76bb11f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Channels: Follow People and Topics That You Care About",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/channel/directory",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/channels",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:19.954208+00:00",
+      "final_url": "https://www.whatsapp.com/channel/directory",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-HhMybdmW' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob: *.whatsapp.net;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-HhMybdmW' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 195523,
+      "truncated": false,
+      "body_sha256": "9f276730d65e2b1a5365b484d5b85a93fa784249a94caf52469ebcd2532b7c4f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Channel Directory",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/meta-ai",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:20.224719+00:00",
+      "final_url": "https://www.whatsapp.com/meta-ai",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-j0dZASoW' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-j0dZASoW' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 321038,
+      "truncated": false,
+      "body_sha256": "226f04c2ef967241ae30882beeaec399ce46227a889105292a03a5993e7d9761",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta AI in WhatsApp: Chat, Create & Get Things Done",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/status",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:21.087300+00:00",
+      "final_url": "https://www.whatsapp.com/status",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FAsbQc3O' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-FAsbQc3O' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 326565,
+      "truncated": false,
+      "body_sha256": "360fd2fe137981ae67a0452eadc280ca9ef40b872b6ecc253f81989cdb08e26b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Status | Say More Than Words",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/security",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:21.546893+00:00",
+      "final_url": "https://www.whatsapp.com/security",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-zSqRsjgM' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-zSqRsjgM' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 319560,
+      "truncated": false,
+      "body_sha256": "02c3ef417ba3a9a3fe881bdfd75ac84833cc16e4b3044fe9f38194f041e335e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security Features, Safety Tools & Tips | WhatsApp",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/parentalcontrols",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:22.057874+00:00",
+      "final_url": "https://www.whatsapp.com/parentalcontrols",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-OKdXFU7g' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-OKdXFU7g' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 329872,
+      "truncated": false,
+      "body_sha256": "de41e708e61b7b163f3a0991fbebf4ee030ff2b866207e48003caad5cc1287e9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Parental Controls",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/privacy",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:22.580718+00:00",
+      "final_url": "https://www.whatsapp.com/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-Yo7XdRw1' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-Yo7XdRw1' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 323783,
+      "truncated": false,
+      "body_sha256": "8b5e102c6b48f683c7a9fca777cd52f67db8be87f464bc6646ca11f870f77ba6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Privacy | Secure and Private Messaging",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/privacyquestions",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/privacy",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:23.101701+00:00",
+      "final_url": "https://www.whatsapp.com/privacyquestions",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-S3aASbc8' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-S3aASbc8' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 225696,
+      "truncated": false,
+      "body_sha256": "1010684a6daffc421601e6071bfaafe6bfc80d5c241fa25c6d68b7d3127c7a45",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp | Answering Your Privacy Questions",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/download",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:23.359038+00:00",
+      "final_url": "https://www.whatsapp.com/download",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-62tKLLS1' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-62tKLLS1' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-62tKLLS1' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-62tKLLS1' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 260235,
+      "truncated": false,
+      "body_sha256": "bc19133ea677c5c72244a609ea58d2e4863589c3f5db454ad63965262d523d77",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download WhatsApp",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/legal/terms-of-service",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/download",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:24.148608+00:00",
+      "final_url": "https://www.whatsapp.com/legal/terms-of-service",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-bUDvItHf' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-bUDvItHf' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 226528,
+      "truncated": false,
+      "body_sha256": "3272f4df2cd1883c5898763c42e7b37a1a5b095d6e4532c68dca38088f7937b5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Terms of Service",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/community",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:24.761053+00:00",
+      "final_url": "https://www.whatsapp.com/groups",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-z0xmMEll' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-z0xmMEll' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 354095,
+      "truncated": false,
+      "body_sha256": "6283bcfbbb6de37c1e8236493de992c1f8de4fae62b6058b2a8d20cb059020f7",
+      "redirect_chain": [
+        {
+          "url": "https://www.whatsapp.com/community",
+          "status": 301,
+          "location": "https://www.whatsapp.com/groups",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-pQaoKhgX' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-pQaoKhgX' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+            ],
+            "content-security-policy-report-only": [
+              "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-pQaoKhgX' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-pQaoKhgX' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+            ],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WhatsApp Group Chats: Messaging, Calling, & Events",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/about",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:25.518813+00:00",
+      "final_url": "https://www.whatsapp.com/about",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kwlUvZNJ' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kwlUvZNJ' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kwlUvZNJ' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kwlUvZNJ' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 200989,
+      "truncated": false,
+      "body_sha256": "e64fc69ac7e6aa943de54a73044506b12ac23847955748bdeeafc296f6584f6e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Us | WhatsApp",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/contact",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:25.951266+00:00",
+      "final_url": "https://www.whatsapp.com/contact",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kw8k3zjk' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-kw8k3zjk' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 202390,
+      "truncated": false,
+      "body_sha256": "e519a78ff1fec0854497a411262c0f569754a4c9d9021f441d50b97782b83fea",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact WhatsApp",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/sitemap",
+      "depth": 1,
+      "parent_url": "https://www.whatsapp.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:26.487439+00:00",
+      "final_url": "https://www.whatsapp.com/sitemap",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-Q8eb9sZL' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-Q8eb9sZL' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 254065,
+      "truncated": false,
+      "body_sha256": "27c9b8701d6f72257f600a467ebf25c2c7c1e4f1535a52cc11a96b2ad374306c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sitemap & Content Directory | WhatsApp",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/campus",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/sitemap",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:27.017721+00:00",
+      "final_url": "https://www.whatsapp.com/campus",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-TmZzEvX2' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-TmZzEvX2' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 251181,
+      "truncated": false,
+      "body_sha256": "dce1d43aba322402de3864494e0ed890b423f2c94650a23dfa4efe60dee386ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Whatsapp for college students",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "62",
+      "domain": "whatsapp.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.whatsapp.com/whatsapp-plus",
+      "depth": 2,
+      "parent_url": "https://www.whatsapp.com/sitemap",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:27.854280+00:00",
+      "final_url": "https://www.whatsapp.com/plus",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-futoCivm' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-futoCivm' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-futoCivm' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-futoCivm' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 289716,
+      "truncated": false,
+      "body_sha256": "252e1bfe1c30ebabcf0756dedee99b26911cd20191f90115357c9ab309dd3fed",
+      "redirect_chain": [
+        {
+          "url": "https://www.whatsapp.com/whatsapp-plus",
+          "status": 301,
+          "location": "https://www.whatsapp.com/plus",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob:;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-79BpqJQc' 'self' blob:;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' data: blob:;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net data:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net *.fbsbx.com static.xx.fbcdn.net *.cdninstagram.com 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' data: blob:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-79BpqJQc' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get more with WhatsApp Plus",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://whatsapp.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.032047+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.whatsapp.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://whatsapp.com/robots.txt",
+          "status": 302,
+          "location": "https://www.whatsapp.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6d6febc5de572ecaca22e0169030eb4e4cd41ecaf12af30d64f2cdd9c000d0cb",
+      "body": "# Notice: Collection of data on Facebook through automated means is\n# prohibited unless you have express written permission from Facebook\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# See: http://www.facebook.com/apps/site_scraping_tos_terms.php\n\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: facebookexternalhit\nAllow: *\n\nUser-agent: meta-externalads\nAllow: *\n\nUser-agent: *\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: /android/third_party\nDisallow: /settings\n\nSitemap: https://www.whatsapp.com/sitemap/www_whatsapp_com_sitemap.xml.gz"
+    },
+    {
+      "url": "https://www.whatsapp.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.782903+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.whatsapp.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6d6febc5de572ecaca22e0169030eb4e4cd41ecaf12af30d64f2cdd9c000d0cb",
+      "body": "# Notice: Collection of data on Facebook through automated means is\n# prohibited unless you have express written permission from Facebook\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# See: http://www.facebook.com/apps/site_scraping_tos_terms.php\n\nUser-agent: __usage_ai-training\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: facebookexternalhit\nAllow: *\n\nUser-agent: meta-externalads\nAllow: *\n\nUser-agent: *\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: /android/third_party\nDisallow: /settings\n\nSitemap: https://www.whatsapp.com/sitemap/www_whatsapp_com_sitemap.xml.gz"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.whatsapp.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.93
+}

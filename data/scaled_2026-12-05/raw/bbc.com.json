@@ -1,0 +1,791 @@
+{
+  "site": {
+    "rank": "218",
+    "domain": "bbc.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://bbc.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:35.230941+00:00",
+      "final_url": "https://www.bbc.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 673034,
+      "truncated": false,
+      "body_sha256": "b936b4f51a8b2ca585021cdf6e74f30c0cdcce2ef7cca03413b4cbf3c65768e2",
+      "redirect_chain": [
+        {
+          "url": "https://bbc.com/",
+          "status": 301,
+          "location": "https://www.bbc.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & AudioBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/watch-live-news/",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:36.277207+00:00",
+      "final_url": "https://www.bbc.com/watch-live-news",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 307332,
+      "truncated": false,
+      "body_sha256": "a3626f2c1fd9e714fc78c1835a17a701e56fcce71f61b835a93a9c0975693e45",
+      "redirect_chain": [
+        {
+          "url": "https://www.bbc.com/watch-live-news/",
+          "status": 301,
+          "location": "/watch-live-news",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC News Channel | Watch Live Breaking NewsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/news/articles/crgqxlq810glo",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/watch-live-news",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:36.934711+00:00",
+      "final_url": "https://www.bbc.com/news/articles/crgqxlq810glo",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 345161,
+      "truncated": false,
+      "body_sha256": "4cb11764f596653ea8a980ad30cd16466c064883b65a2d83a06802a881f160f2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Delhi pollution: The air in India's capital is now so toxic, we limit our three-year-old's time outsideBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/sport",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:37.391876+00:00",
+      "final_url": "https://www.bbc.com/sport",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src tpc.googlesyndication.com *.safeframe.googlesyndication.com; script-src 'strict-dynamic' 'nonce-HR6DA8sX4TxM+z4lmE2xy5TTA4o32hTlEmpd6c8e7bPJYA4dMl' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com adservice.google.co.uk adservice.google.com *.g.doubleclick.net www.googletagservices.com cdn.ampproject.org tpc.googlesyndication.com *.adsafeprotected.com *.effectivemeasure.net *.3lift.com cdn.permutive.com sb.scorecardresearch.com bbc.gscontxt.net bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk *.googlesyndication.com *.doubleclick.net edigitalsurvey.com eb2.3lift.com cdn-gl.imrworldwide.com *.teads.tv bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 639002,
+      "truncated": false,
+      "body_sha256": "a16501b5991ed1fb4bdd3cc211651e9a8ae1bfe7051efa1c7fa6101d306eab97",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Sport - Scores, Fixtures, News - Live Sport",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/sounds/play/p0prpf13",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/sport",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:37.932224+00:00",
+      "final_url": "https://www.bbc.com/sounds/play/p0prpf13",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.bbc.com/sounds/play/p0prpf13",
+          "status": 301,
+          "location": "https://www.bbc.co.uk/sounds/play/p0prpf13",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/business",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:38.361168+00:00",
+      "final_url": "https://www.bbc.com/business",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 588796,
+      "truncated": false,
+      "body_sha256": "db2a879c8d0c62564567c571b17ca8fd85bd0f388b585c9a14b15218f2895ab2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Business | Economy, Tech, AI, Work, Personal Finance, Market newsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/usingthebbc/cookies",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/sport",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:38.977728+00:00",
+      "final_url": "https://www.bbc.com/usingthebbc/cookies",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 318099,
+      "truncated": false,
+      "body_sha256": "072549608aad8a23c14c76242843d31a1e165c1479313ae9a622735a1a9e3848",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Take control of your cookies",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/advertisingcontact",
+      "depth": 3,
+      "parent_url": "https://www.bbc.com/usingthebbc/cookies",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:40.506016+00:00",
+      "final_url": "https://www.bbc.com/advertisingcontact",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 10489,
+      "truncated": false,
+      "body_sha256": "b251ec907852e283f9c1e2d80e68a40cb4bb04270fb23d66c76acb0cde85e5f2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\n      BBC Advertising Sales Contact - Breaking News, World News, U.S. News, Sports, Business, Innovation, Climate,\n      Culture, Travel, Video & Audio\n    ",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/technology",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:40.889714+00:00",
+      "final_url": "https://www.bbc.com/technology",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 570972,
+      "truncated": false,
+      "body_sha256": "3f7972ac6694172d63e4dcce2005cb375125527f5a6ade1feacd15d7417164b1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Technology | Technology, Health, Environment, AIBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/reel/video/p0pr2p07/watch",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/business",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:41.218902+00:00",
+      "final_url": "https://www.bbc.com/reel/video/p0pr2p07/watch",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 310569,
+      "truncated": false,
+      "body_sha256": "eed34a49906505aac6c4443318968a5ad0c341766850da40335047e706921688",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business leaders pay tribute to Warren BuffettBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/health",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:41.957337+00:00",
+      "final_url": "https://www.bbc.com/health",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 470434,
+      "truncated": false,
+      "body_sha256": "f9fcf58768a9bf2e4017a05fd0c1a84d7b27dd3986ab1f721579bd103fc77542",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Health | Nutrition, Exercise, Relationships, Sleep, LongevityBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/audio/category/business",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/business",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:42.223305+00:00",
+      "final_url": "https://www.bbc.com/audio/category/business",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 397735,
+      "truncated": false,
+      "body_sha256": "a7dd5bf8ee2e7674716157896cbc805ab874355ad0af1420813d16c419719e45",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Audio | Podcasts | BusinessBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/culture",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:42.721404+00:00",
+      "final_url": "https://www.bbc.com/culture",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 479059,
+      "truncated": false,
+      "body_sha256": "38858eca87bf47d0795c31d4159ac1d386c4cf96c621ae09f65c7bc03ac5c19f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Culture | Arts, Film & TV, Reviews, Books, Music, StyleBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/future/tags/keeping-tabs",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/technology",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:43.239121+00:00",
+      "final_url": "https://www.bbc.com/future/tags/keeping-tabs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 239904,
+      "truncated": false,
+      "body_sha256": "920d2a1206b0365533802078e6b94884d4bc3afbe49eafde556720a287ced338",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBCBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/arts",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:43.702495+00:00",
+      "final_url": "https://www.bbc.com/arts",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 411761,
+      "truncated": false,
+      "body_sha256": "760443d5919ab4bcd8e01035c0d8c3a1b3d3c315c27faa5afecd8bced3148f65",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Arts | Theatre, Opera, Art, Classical Music, DanceBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/video/docs/series/10334558",
+      "depth": 2,
+      "parent_url": "https://www.bbc.com/technology",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:44.261549+00:00",
+      "final_url": "https://www.bbc.com/video/docs/series/10334558",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 232932,
+      "truncated": false,
+      "body_sha256": "54d8949111b7a87e9f62574d37eeaca7879921c8aa97bd5b6f2a797b836f3693",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Einstein and Hawking: Masters of Our Universe | BBC DocumentariesBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/travel",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:44.710661+00:00",
+      "final_url": "https://www.bbc.com/travel",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 467358,
+      "truncated": false,
+      "body_sha256": "98ab8c590e270e281c6962fdc4136b06c2d2b26ba4f5b8bb09b6d318f8e0c4a8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Travel | Food & drink, History, Destinations, Road tripsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/future-planet",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:45.271638+00:00",
+      "final_url": "https://www.bbc.com/future-planet",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 390901,
+      "truncated": false,
+      "body_sha256": "ee2370d687f03d19e2e86d6f349821fed953fbf71030287e7c09901e564defc6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Earth | Environment, Climate Change, AI, Food, Health, Social, & TechnologyBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/live",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:45.839801+00:00",
+      "final_url": "https://www.bbc.com/live",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 452438,
+      "truncated": false,
+      "body_sha256": "b1109309e6f9c29aa6924df797f5470b28dae5019d8e37f04e8e9c0c3e752c30",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Live & Breaking World and U.S. NewsBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/home",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:46.336105+00:00",
+      "final_url": "https://www.bbc.com/home",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.bbc.com/home",
+          "status": 302,
+          "location": "http://www.bbc.co.uk/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/innovation/science",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:46.777937+00:00",
+      "final_url": "https://www.bbc.com/innovation/science",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 371506,
+      "truncated": false,
+      "body_sha256": "6340c8630625f1a0f56b06ac52b30c960613bccc55f123106ed826ca2abd8834",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Innovation | ScienceBritish Broadcasting CorporationBritish Broadcasting Corporation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/undefined",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:47.352788+00:00",
+      "final_url": "https://www.bbc.com/undefined",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 32428,
+      "truncated": false,
+      "body_sha256": "1d76e54236d324a5855ecc22ec9b25267ddcef008983b3e4773bc89172e5d24f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "218",
+      "domain": "bbc.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.com/weather",
+      "depth": 1,
+      "parent_url": "https://www.bbc.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:47.835222+00:00",
+      "final_url": "https://www.bbc.com/weather",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 324382,
+      "truncated": false,
+      "body_sha256": "7279e25ed7309519717aeb1cd3c81c7d10ec2de5133928b996ba330c7b12b540",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Weather - Home",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bbc.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:34.716112+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bbc.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://bbc.com/robots.txt",
+          "status": 301,
+          "location": "https://www.bbc.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c2bb93901c38a3de9a2b64020997dbc18be34a43fa0c1bc370af0b090b475357",
+      "body": "\n# version: 2323e66fcb22a9568be0b7ab535fafcd2bf666ad\n# The BBC's Terms of Use: https://www.bbc.co.uk/terms\n# - Explain the rules for using our services\n# - Tell you what you can do with our content\n#\n# In short: Please use our site like a human, not a robot.\n# That means:\n# - No scraping, crawling, or systematic extraction of content \n# - No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\n# - No retrieval-augmented generation (RAG), AI-powered search, agentic AI or grounding using BBC content\n# - No creating datasets from BBC content\n# - No text and data mining (TDM) under Article 4 of the EU Directive on Copyright in the Digital Single Market\n# - No using BBC content to create summaries for your own use\n# - No business use without permission (details: https://www.bbc.co.uk/usingthebbc/terms/can-i-use-bbc-content-for-my-business/)\n# - The BBC reserves all rights in its content and expressly opts out of any statutory exceptions in any jurisdiction for text and data mining, as permitted by law\n \n# TL;DR: Browse, read, watch, enjoy - like a human.\n#\n\n# HTTPS www.bbc.com\n\nUser-agent: *\nSitemap: https://www.bbc.com/afrique/sitemap.xml\nSitemap: https://www.bbc.com/arabic/sitemap.xml\nSitemap: https://www.bbc.com/bbcx/audio_archive_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/content_index_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/index_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/video_documentaries_sitemap.xml\nSitemap: https://www.bbc.com/bengali/sitemap.xml\nSitemap: https://www.bbc.com/burmese/sitemap.xml\nSitemap: https://www.bbc.com/gahuza/sitemap.xml\nSitemap: https://www.bbc.com/hausa/sitemap.xml\nSitemap: https://www.bbc.com/hindi/sitemap.xml\nSitemap: https://www.bbc.com/indonesia/sitemap.xml\nSitemap: https://www.bbc.com/mundo/sitemap.xml\nSitemap: https://www.bbc.com/pashto/sitemap.xml\nSitemap: https://www.bbc.com/persian/sitemap.xml\nSitemap: https://www.bbc.com/portuguese/sitemap.xml\nSitemap: https://www.bbc.com/russian/sitemap.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-archive_video.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-archive.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-archive_video.xml \nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-archive.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-news.xml \nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-video.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-news.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-video.xml\nSitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml\nSitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml\nSitemap: https://www.bbc.com/sitemaps/world-service-homepages.xml\nSitemap: https://www.bbc.com/sport/sitemap.xml\nSitemap: https://www.bbc.com/swahili/sitemap.xml\nSitemap: https://www.bbc.com/tajik/sitemap.xml\nSitemap: https://www.bbc.com/turkce/sitemap.xml\nSitemap: https://www.bbc.com/ukchina/simp/sitemap.xml\nSitemap: https://www.bbc.com/ukrainian/sitemap.xml\nSitemap: https://www.bbc.com/urdu/sitemap.xml\nSitemap: https://www.bbc.com/uzbek/sitemap.xml\nSitemap: https://www.bbc.com/vietnamese/sitemap.xml\nSitemap: https://www.bbc.com/zhongwen/simp/sitemap.xml\nSitemap: https://www.bbc.com/zhongwen/trad/sitemap.xml\n\nDisallow: /asset/\nDisallow: /backstage/bbc-login-help/\nDisallow: /backstage/bbc-login-help$\nDisallow: /bitesize/search$\nDisallow: /bitesize/search/\nDisallow: /bitesize/search?\nDisallow: /cbbc/search/\nDisallow: /cbbc/search$\nDisallow: /cbbc/search?\nDisallow: /cbeebies/search/\nDisallow: /cbeebies/search$\nDisallow: /cbeebies/search?\nDisallow: /chwilio/\nDisallow: /chwilio$\nDisallow: /chwilio?\nDisallow: /education/blocks$\nDisallow: /education/blocks/\nDisallow: /newsround\nDisallow: /search/\nDisallow: /search$\nDisallow: /search?\nDisallow: /food/favourites\nDisallow: /food/search*?*\nDisallow: /food/recipes/search*?*\nDisallow: /education/my$\nDisallow: /education/my/\nDisallow: /bitesize/my$\nDisallow: /bitesize/my/\nDisallow: /food/recipes/*/shopping-list\nDisallow: /food/menus/*/shopping-list\nDisallow: /news/0\nDisallow: /sport/alpha/\nDisallow: /ugc$\nDisallow: /ugc/\nDisallow: /ugcsupport$\nDisallow: /ugcsupport/\nDisallow: /userinfo/\nDisallow: /userinfo\nDisallow: /u5llnop$\nDisallow: /u5llnop/\nDisallow: /sounds/search$\nDisallow: /sounds/search/\nDisallow: /sounds/search?\nDisallow: /ws/includes\nDisallow: /radio/imda\nDisallow: /storyworks/preview/*\nDisallow: /rd/search$\nDisallow: /rd/search/\nDisallow: /rd/search?\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: omgili\nDisallow: /\n \nUser-Agent: omgilibot\nDisallow: /\n \nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n \nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.bbc.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:35.230582+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bbc.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c2bb93901c38a3de9a2b64020997dbc18be34a43fa0c1bc370af0b090b475357",
+      "body": "\n# version: 2323e66fcb22a9568be0b7ab535fafcd2bf666ad\n# The BBC's Terms of Use: https://www.bbc.co.uk/terms\n# - Explain the rules for using our services\n# - Tell you what you can do with our content\n#\n# In short: Please use our site like a human, not a robot.\n# That means:\n# - No scraping, crawling, or systematic extraction of content \n# - No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\n# - No retrieval-augmented generation (RAG), AI-powered search, agentic AI or grounding using BBC content\n# - No creating datasets from BBC content\n# - No text and data mining (TDM) under Article 4 of the EU Directive on Copyright in the Digital Single Market\n# - No using BBC content to create summaries for your own use\n# - No business use without permission (details: https://www.bbc.co.uk/usingthebbc/terms/can-i-use-bbc-content-for-my-business/)\n# - The BBC reserves all rights in its content and expressly opts out of any statutory exceptions in any jurisdiction for text and data mining, as permitted by law\n \n# TL;DR: Browse, read, watch, enjoy - like a human.\n#\n\n# HTTPS www.bbc.com\n\nUser-agent: *\nSitemap: https://www.bbc.com/afrique/sitemap.xml\nSitemap: https://www.bbc.com/arabic/sitemap.xml\nSitemap: https://www.bbc.com/bbcx/audio_archive_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/content_index_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/index_sitemap.xml\nSitemap: https://www.bbc.com/bbcx/video_documentaries_sitemap.xml\nSitemap: https://www.bbc.com/bengali/sitemap.xml\nSitemap: https://www.bbc.com/burmese/sitemap.xml\nSitemap: https://www.bbc.com/gahuza/sitemap.xml\nSitemap: https://www.bbc.com/hausa/sitemap.xml\nSitemap: https://www.bbc.com/hindi/sitemap.xml\nSitemap: https://www.bbc.com/indonesia/sitemap.xml\nSitemap: https://www.bbc.com/mundo/sitemap.xml\nSitemap: https://www.bbc.com/pashto/sitemap.xml\nSitemap: https://www.bbc.com/persian/sitemap.xml\nSitemap: https://www.bbc.com/portuguese/sitemap.xml\nSitemap: https://www.bbc.com/russian/sitemap.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-archive_video.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-archive.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-archive_video.xml \nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-archive.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-news.xml \nSitemap: https://www.bbc.com/sitemaps/https-index-com-mundo-video.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-news.xml\nSitemap: https://www.bbc.com/sitemaps/https-index-com-video.xml\nSitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml\nSitemap: https://www.bbc.com/sitemaps/sitemap-com-ws-topics.xml\nSitemap: https://www.bbc.com/sitemaps/world-service-homepages.xml\nSitemap: https://www.bbc.com/sport/sitemap.xml\nSitemap: https://www.bbc.com/swahili/sitemap.xml\nSitemap: https://www.bbc.com/tajik/sitemap.xml\nSitemap: https://www.bbc.com/turkce/sitemap.xml\nSitemap: https://www.bbc.com/ukchina/simp/sitemap.xml\nSitemap: https://www.bbc.com/ukrainian/sitemap.xml\nSitemap: https://www.bbc.com/urdu/sitemap.xml\nSitemap: https://www.bbc.com/uzbek/sitemap.xml\nSitemap: https://www.bbc.com/vietnamese/sitemap.xml\nSitemap: https://www.bbc.com/zhongwen/simp/sitemap.xml\nSitemap: https://www.bbc.com/zhongwen/trad/sitemap.xml\n\nDisallow: /asset/\nDisallow: /backstage/bbc-login-help/\nDisallow: /backstage/bbc-login-help$\nDisallow: /bitesize/search$\nDisallow: /bitesize/search/\nDisallow: /bitesize/search?\nDisallow: /cbbc/search/\nDisallow: /cbbc/search$\nDisallow: /cbbc/search?\nDisallow: /cbeebies/search/\nDisallow: /cbeebies/search$\nDisallow: /cbeebies/search?\nDisallow: /chwilio/\nDisallow: /chwilio$\nDisallow: /chwilio?\nDisallow: /education/blocks$\nDisallow: /education/blocks/\nDisallow: /newsround\nDisallow: /search/\nDisallow: /search$\nDisallow: /search?\nDisallow: /food/favourites\nDisallow: /food/search*?*\nDisallow: /food/recipes/search*?*\nDisallow: /education/my$\nDisallow: /education/my/\nDisallow: /bitesize/my$\nDisallow: /bitesize/my/\nDisallow: /food/recipes/*/shopping-list\nDisallow: /food/menus/*/shopping-list\nDisallow: /news/0\nDisallow: /sport/alpha/\nDisallow: /ugc$\nDisallow: /ugc/\nDisallow: /ugcsupport$\nDisallow: /ugcsupport/\nDisallow: /userinfo/\nDisallow: /userinfo\nDisallow: /u5llnop$\nDisallow: /u5llnop/\nDisallow: /sounds/search$\nDisallow: /sounds/search/\nDisallow: /sounds/search?\nDisallow: /ws/includes\nDisallow: /radio/imda\nDisallow: /storyworks/preview/*\nDisallow: /rd/search$\nDisallow: /rd/search/\nDisallow: /rd/search?\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: omgili\nDisallow: /\n \nUser-Agent: omgilibot\nDisallow: /\n \nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n \nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: ChatGPT-User\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-agent: OAI-SearchBot\nDisallow: /\nAllow: /storyworks\nAllow: /storyworks/\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.bbc.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 14.11
+}

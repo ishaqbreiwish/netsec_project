@@ -1,0 +1,782 @@
+{
+  "site": {
+    "rank": "207",
+    "domain": "roku.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://roku.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:34.063808+00:00",
+      "final_url": "https://www.roku.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 647711,
+      "truncated": false,
+      "body_sha256": "aebfdb9be79ad94903709f1a73587dbeb8e004491f0a3d26223abff7f379c880",
+      "redirect_chain": [
+        {
+          "url": "https://roku.com/",
+          "status": 301,
+          "location": "https://www.roku.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku \u2013 Streaming devices, smart TVs, smart home & audio products | RokuMenu",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/deals",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:35.228983+00:00",
+      "final_url": "https://www.roku.com/deals",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 206334,
+      "truncated": false,
+      "body_sha256": "dbb9057f363bc1255cc3f1eeb360a62637acbcac86926794e3d13a794c4a6fa1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/products/finder/roku-tv",
+      "depth": 2,
+      "parent_url": "https://www.roku.com/deals",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:35.814025+00:00",
+      "final_url": "https://www.roku.com/products/finder/roku-tv",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 192659,
+      "truncated": false,
+      "body_sha256": "eaf8482fb2647e83fe615dff42d7cccfcb3a207bfcbe9ab62c6bfaab4b6e0ebb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/roku-app",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:36.951207+00:00",
+      "final_url": "https://www.roku.com/roku-app",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 314963,
+      "truncated": false,
+      "body_sha256": "d2b18636a27b33edd5afc2c6a1d19747e4f907d5d1927126f47cda9db84b6851",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/whats-on/live-tv",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:37.518350+00:00",
+      "final_url": "https://www.roku.com/whats-on/live-tv",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 246617,
+      "truncated": false,
+      "body_sha256": "fc5d363ce49b0eb5f67836f2f2f0c7a3f4df2d1a71b94bcbedd318d2d4d61a64",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/blog",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:38.356271+00:00",
+      "final_url": "https://www.roku.com/blog",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 41516,
+      "truncated": false,
+      "body_sha256": "b07c4d485f06023fcfe3404c28438b3e0b84e79a2b6bf3761e63783259b5510d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/what-is-roku/stream-and-save/how-to-cut-the-cord",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:39.367409+00:00",
+      "final_url": "https://www.roku.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 647711,
+      "truncated": false,
+      "body_sha256": "6c47cd61f6ac0ca73e92b0fdd92d919698a647243ac90ab8da53898cd7d98666",
+      "redirect_chain": [
+        {
+          "url": "https://www.roku.com/what-is-roku/stream-and-save/how-to-cut-the-cord",
+          "status": 302,
+          "location": "/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku \u2013 Streaming devices, smart TVs, smart home & audio products | RokuMenu",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/mobile-app",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:39.952277+00:00",
+      "final_url": "https://www.roku.com/mobile-app",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 234049,
+      "truncated": false,
+      "body_sha256": "c8232d9cd4173164ed1f7c6e994d59632a47133c29a39d5c5fe8d8539099a2e0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/about/company",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:40.884076+00:00",
+      "final_url": "https://www.roku.com/about/company",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 227032,
+      "truncated": false,
+      "body_sha256": "8dbf21720c52be725ad76572696b06563cc3bf4e5a2c970726d18d7f71ec2fdb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/investor",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:41.454110+00:00",
+      "final_url": "https://www.roku.com/investor",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 192412,
+      "truncated": false,
+      "body_sha256": "0b09ba3c76b1c5b16d4ad777add14da961f74d401d38aa3288a23a9f7aa18120",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/accessibility",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:41.615334+00:00",
+      "final_url": "https://www.roku.com/accessibility",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 199666,
+      "truncated": false,
+      "body_sha256": "dd3c7173ec0f48e75c5cd922f861511022d4e8c0c47f5f6204833b45dcfbf6df",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/betatesting",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:42.518224+00:00",
+      "final_url": "https://www.roku.com/betatesting",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 189431,
+      "truncated": false,
+      "body_sha256": "64212c31a9d740b4a0afec22642d059e8c0d6989e779ba6d1ad87a1523bbaa71",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/roku-powered",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:43.023112+00:00",
+      "final_url": "https://www.roku.com/roku-powered",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 235960,
+      "truncated": false,
+      "body_sha256": "9ca18c8aca7e210b08ece4a1339da4bf12c93fc2f221b2e7e6e804eecb306b81",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/legal",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:43.625167+00:00",
+      "final_url": "https://www.roku.com/legal",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 184325,
+      "truncated": false,
+      "body_sha256": "2be791cb697df61b13e843ef4e7719efa725d82ae27af97fe38ad145eeed41e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/products/order-faqs",
+      "depth": 2,
+      "parent_url": "https://www.roku.com/deals",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:44.067950+00:00",
+      "final_url": "https://www.roku.com/products/order-faqs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 192755,
+      "truncated": false,
+      "body_sha256": "597b643a5a46161e4f762970beab05ea54fa72226574c12afb10cc3ff8904d7e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:44.752359+00:00",
+      "final_url": "https://www.roku.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 647711,
+      "truncated": false,
+      "body_sha256": "0075c9cfa33ab6ba7b67e5627658ec4b7a70ac54a3790c5869e156f543364fc1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku \u2013 Streaming devices, smart TVs, smart home & audio products | RokuMenu",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/whats-on/stream-live-sports",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:45.152962+00:00",
+      "final_url": "https://www.roku.com/whats-on/stream-live-sports",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 254625,
+      "truncated": false,
+      "body_sha256": "1660b5b098be3a692a8dc6edbd903f13fc335a173e7b13861452e620767882e7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/what-is-roku/stream-and-save",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:46.390031+00:00",
+      "final_url": "https://www.roku.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
+        ],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 647711,
+      "truncated": false,
+      "body_sha256": "a79d53c6f008b27d19a630705ab68e62004c092e0ac69d88ec13b158777de824",
+      "redirect_chain": [
+        {
+          "url": "https://www.roku.com/what-is-roku/stream-and-save",
+          "status": 302,
+          "location": "/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku \u2013 Streaming devices, smart TVs, smart home & audio products | RokuMenu",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/about/inclusion",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:46.800787+00:00",
+      "final_url": "https://www.roku.com/about/inclusion",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 230393,
+      "truncated": false,
+      "body_sha256": "2fff31952c7fb14268d4793b308ae99873e5463eedcd0ae59a88036919b29448",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/blog/36-hours-in-roku",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:47.748289+00:00",
+      "final_url": "https://www.roku.com/blog/36-hours-in-roku",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 41598,
+      "truncated": false,
+      "body_sha256": "3bea36acfaf5ac52d747cedfda8f759af9bc6e3c01650e7a72adc2ecc611801d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/products/roku-tv",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:48.228397+00:00",
+      "final_url": "https://www.roku.com/products/roku-tv",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 258618,
+      "truncated": false,
+      "body_sha256": "b93bf89446fb9c7e93a4638f2554f7a60584bf19f20008988180a71035582820",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/whats-on",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:48.968993+00:00",
+      "final_url": "https://www.roku.com/whats-on",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 308924,
+      "truncated": false,
+      "body_sha256": "1259d98ecd8e80ef6a91bb7edcc1e7c07a32b85fe57069177c207360c1bb9173",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "207",
+      "domain": "roku.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.roku.com/about/content-policy",
+      "depth": 1,
+      "parent_url": "https://www.roku.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:49.583614+00:00",
+      "final_url": "https://www.roku.com/about/content-policy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 197494,
+      "truncated": false,
+      "body_sha256": "4c28db94e05244de0799b5c63ef75a173611df58221a4e78d16eb428b9ba91fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roku",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://roku.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:33.633136+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.roku.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://roku.com/robots.txt",
+          "status": 301,
+          "location": "https://www.roku.com/robots.txt"
+        }
+      ],
+      "body_sha256": "066ab71c9b66d7b45625514669f588125f1a455552ca8cc79f9d496b680b4cd1",
+      "body": "User-agent: *\nAllow: /\nDisallow: /*?*bvstate=\nSitemap: https://www.roku.com/sitemap.xml\nSitemap: https://www.roku.com/blog/post_tag-sitemap.xml\nSitemap: https://www.roku.com/blog/post-sitemap3.xml\nSitemap: https://www.roku.com/blog/post-sitemap2.xml\nSitemap: https://www.roku.com/blog/post-sitemap1.xml\n"
+    },
+    {
+      "url": "https://www.roku.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:34.063738+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.roku.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "066ab71c9b66d7b45625514669f588125f1a455552ca8cc79f9d496b680b4cd1",
+      "body": "User-agent: *\nAllow: /\nDisallow: /*?*bvstate=\nSitemap: https://www.roku.com/sitemap.xml\nSitemap: https://www.roku.com/blog/post_tag-sitemap.xml\nSitemap: https://www.roku.com/blog/post-sitemap3.xml\nSitemap: https://www.roku.com/blog/post-sitemap2.xml\nSitemap: https://www.roku.com/blog/post-sitemap1.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.roku.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 18.37
+}

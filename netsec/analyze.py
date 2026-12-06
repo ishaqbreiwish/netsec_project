@@ -55,7 +55,7 @@ def write_csv(path, rows, fields=None):
             w.writerow({k: json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list, tuple)) else v for k, v in row.items()})
 
 
-def describe(run):
+def describe(run, page_budget_cap=40):
     pages, sites, visits, examples, curves = [], [], [], [], []
     files = sorted(p for p in run.glob('*.json') if p.name != 'metadata.json')
     for path in files:
@@ -115,9 +115,14 @@ def describe(run):
             # A robots redirect-limit event may name a target never fetched.
             if not (len(chain) >= 6 and event.get('status') in (301, 302, 303, 307, 308)):
                 visits.append(dict(identity, kind='robots_final' if chain else 'robots', url=event.get('final_url', event['url']), status=event.get('status', ''), destination='', timestamp=event['timestamp'], timestamp_kind='robots_event_time', decision=event['decision'], error=event.get('error', '')))
-        # Fixed cohort for a valid paired page-budget comparison: full 40-page sites only.
-        if comparable and len(eligible) >= 40:
-            for budget in (1, 5, 10, 20, 40):
+        # Fixed cohort: only sites with the full requested number of eligible pages.
+        if comparable and len(eligible) >= page_budget_cap:
+            budgets = {1, 5, 10, 20, 40, page_budget_cap}
+            if page_budget_cap == 20:
+                budgets.update({6, 12})
+            if page_budget_cap > 40:
+                budgets.add(30)
+            for budget in sorted(b for b in budgets if b <= page_budget_cap):
                 subset = eligible[:budget]
                 for key, alias in [(HEADERS[0], 'csp'), (HEADERS[2], 'hsts')]:
                     curves.append(dict(identity, page_budget=budget, header=alias,
@@ -153,7 +158,8 @@ def main():
     p.add_argument('--output', type=Path, default=Path('data/exports'))
     a = p.parse_args()
     a.output.mkdir(parents=True, exist_ok=True)
-    pages, sites, visits, examples, curves = describe(a.run)
+    metadata = json.loads((a.run / 'metadata.json').read_text())
+    pages, sites, visits, examples, curves = describe(a.run, metadata['config']['pages'])
     for name, rows, fields in [('pages', pages, ['domain', 'requested_url', 'eligible']),
                                ('sites', sites, ['domain', 'eligible_pages', 'comparable']),
                                ('visits', visits, ['domain', 'kind', 'url']),

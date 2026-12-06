@@ -1,0 +1,1943 @@
+{
+  "site": {
+    "rank": "5813",
+    "domain": "empik.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://empik.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:39.147503+00:00",
+      "final_url": "https://www.empik.com/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 956326,
+      "truncated": false,
+      "body_sha256": "558662817f21aed4b81cded28e913dbfe9aae509b41108713d7131bc7ce1d266",
+      "redirect_chain": [
+        {
+          "url": "https://empik.com/",
+          "status": 301,
+          "location": "https://www.empik.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=2592000; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Empik.com | 10 000 000 produkt\u00f3w i pomys\u0142\u00f3w na prezent | Dostawa za 0 z\u0142 z Empik Premium",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/twoje-konto/listy",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:06:39.814783+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.empik.com/konto/logowanie?continue=/twoje-konto/listy",
+      "redirect_chain": [
+        {
+          "url": "https://www.empik.com/twoje-konto/listy",
+          "status": 302,
+          "location": "https://www.empik.com/konto/logowanie?continue=/twoje-konto/listy",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=2592000; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/premium",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:06:40.302422+00:00",
+      "final_url": "https://www.empik.com/premium",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; style-src 'self' https: 'unsafe-inline'; object-src 'none'; font-src 'self' https: data:; img-src 'self' https: data: https://www.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net; script-src 'self' 'unsafe-eval' 'unsafe-inline' https: https://www.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://challenges.cloudflare.com; connect-src 'self' https: https://www.googletagmanager.com https://tagmanager.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://challenges.cloudflare.com; frame-src 'self' https:; worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 370014,
+      "truncated": false,
+      "body_sha256": "6ce8fe079b6e7254f8c25b08e0e1bb63f0c94f2744f73dad6d4bc64e8eecef4f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Empik Premium | Kup na rok za 39,99 z\u0142",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/moje-premium",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:06:40.932794+00:00",
+      "final_url": "https://www.empik.com/moje-premium",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 190216,
+      "truncated": false,
+      "body_sha256": "ce33832d429ff50305294bd1711ae9bb1bde9216a7950d2f4c096c3041c5894d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Empik Premium",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/konto/logowanie",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/moje-premium",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:06:41.651294+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.empik.com/konto/logowanie",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/cdn-cgi/l/email-protection",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:06:41.653653+00:00",
+      "final_url": "https://www.empik.com/cdn-cgi/l/email-protection",
+      "status": 404,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 4735,
+      "truncated": false,
+      "body_sha256": "60f26e1c47b45ee8b9eec5bdebf0c8353c88e9aa48624cbce5b096fa24039d2b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/salony-empik-promocje",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:06:41.768101+00:00",
+      "final_url": "https://www.empik.com/salony-empik-promocje",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 294516,
+      "truncated": false,
+      "body_sha256": "ab3e6b881b099d9028f2e7f23e5dade7656b1d0a525a911db284b5e93c69f87f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Promocje w salonach Empik - EMPIK.COM",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:06:42.710374+00:00",
+      "final_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 480315,
+      "truncated": false,
+      "body_sha256": "2676df4dd2e2142cc4f4cdd8c3df0c08de6b1ae2d5687e55cd57415073d5274a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Jaki smartfon do 2000 z\u0142 \u2013 ranking LISTOPAD 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/elektronika/smartfony",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:06:45.715527+00:00",
+      "final_url": "https://www.empik.com/elektronika/smartfony",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 985988,
+      "truncated": false,
+      "body_sha256": "da9f46abd608118631e25e961bee82afcc05278bc7b4b4828a480c094b3bc707",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Smartfony i telefony\ud83d\udcf1na Empik.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/bestsellery/elektronika",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:06:47.451180+00:00",
+      "final_url": "https://www.empik.com/bestsellery/elektronika",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 442570,
+      "truncated": false,
+      "body_sha256": "dcbe88427ae2fba6a011c95e395be2616052b1e0d250f391250b8c0411c7c834",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Bestsellery \u2013 Elektronika \u2013 top 100 sprzeda\u017cy EMPIK.COM",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/sluchawki-bezprzewodowe-tws-apple-airpods-5-mkfw4zm-a-bialy-apple,p1795338855,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:06:48.315119+00:00",
+      "final_url": "https://www.empik.com/sluchawki-bezprzewodowe-tws-apple-airpods-5-mkfw4zm-a-bialy-apple,p1795338855,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-zRU9bDkxnW2Jpl0CKPoFoB' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5995,
+      "truncated": false,
+      "body_sha256": "34f144173debc9113cbc8267a6c3aa5cf6465370b9322aa5302ad345ddf411ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/nowosci/elektronika",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:06:48.480114+00:00",
+      "final_url": "https://www.empik.com/nowosci/elektronika",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 700160,
+      "truncated": false,
+      "body_sha256": "24040cd7d03299de5e5c456ef2bd8591ee8e0da74b168ce12f22232dc7bcda55",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Elektronika - Nowo\u015bci - Empik.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/instax-fujifilm-wklad-do-aparatu-colorfilm-instax-mini-glossy-20-szt-instax-fujifilm,p1221184744,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:06:50.144325+00:00",
+      "final_url": "https://www.empik.com/instax-fujifilm-wklad-do-aparatu-colorfilm-instax-mini-glossy-20-szt-instax-fujifilm,p1221184744,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-29Z4YzM22WidW4gQwJ1ddO' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6057,
+      "truncated": false,
+      "body_sha256": "a7bff6751fa2176fa10e0b08c171481a9fd216961d003fe250a8e0997a09dc79",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/xiaomi",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:06:50.244801+00:00",
+      "final_url": "https://www.empik.com/xiaomi",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 563459,
+      "truncated": false,
+      "body_sha256": "88381dbf085b8826923574268505e309cd83c5e656cd5640dfa45054fd804480",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Xiaomi - Strefa marki | Empik.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/motorola-edge-60-neo-5g-8-256gb-szary-grisaille-motorola,p1733067588,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:06:53.199978+00:00",
+      "final_url": "https://www.empik.com/motorola-edge-60-neo-5g-8-256gb-szary-grisaille-motorola,p1733067588,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-3IBkmZ1WyogDN9QoplhoGI' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5956,
+      "truncated": false,
+      "body_sha256": "2ebc2dcfd68e9980502730d3534e9375ae33e45e7130ee6aaecea45180b69ebf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/sluchawki-airpods-pro-3-apple,p1671508266,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:06:53.307756+00:00",
+      "final_url": "https://www.empik.com/sluchawki-airpods-pro-3-apple,p1671508266,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-n2yDYSuiOHk1swkonWtzIo' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5848,
+      "truncated": false,
+      "body_sha256": "93f4e391e04206b9a4431a672e46b99f0a6be0c8b3e3a9ffe6572da866b35b56",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/okazje/produkty",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:06:53.811610+00:00",
+      "final_url": "https://www.empik.com/okazje/produkty",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 774058,
+      "truncated": false,
+      "body_sha256": "7b52452419059a58bc90679429c2cf08ee58ebe2c6e02782805764c4e6792f74",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Okazje - Empik",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/03070-gra-boom-boom-bluey-pl-en-de-cz-sk-hu-ro-bbc-bluey-fsc-mix-70-brak-danych,p1723691340,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:06:55.119135+00:00",
+      "final_url": "https://www.empik.com/03070-gra-boom-boom-bluey-pl-en-de-cz-sk-hu-ro-bbc-bluey-fsc-mix-70-brak-danych,p1723691340,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-g2yXN7sfaOFnacs8mzZPaz' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6033,
+      "truncated": false,
+      "body_sha256": "08bf55fb95bf610fff785a97f80dfc233cbbf20f630f035044954a5116dc6e50",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-czarny-6-83-amoled-120hz-xiaomi,p1792427006,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:06:55.271759+00:00",
+      "final_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-czarny-6-83-amoled-120hz-xiaomi,p1792427006,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-t7wIKHJuXuYCs9tpXEQo5z' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6056,
+      "truncated": false,
+      "body_sha256": "192ebb9a449192ffdf04e5e633248dd486debe28b5a581887ed5dac843e1f024",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-s26-5g-12gb-256gb-czarny,p1716152418,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:06:55.771424+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-s26-5g-12gb-256gb-czarny,p1716152418,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-LTvWMP0kTjiKUMOGONI6vQ' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5882,
+      "truncated": false,
+      "body_sha256": "889a7760112bff50ca2dd06c439a8c1755a48c14a92b1c8cba5f1e87a1f19451",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/powerbank-10000mah-22-5w-enerfill-fp21-usb-a-usb-c-z-kablem-usb-c-czarny-baseus,p1741705850,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:06:56.296713+00:00",
+      "final_url": "https://www.empik.com/powerbank-10000mah-22-5w-enerfill-fp21-usb-a-usb-c-z-kablem-usb-c-czarny-baseus,p1741705850,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-FhnWMbeT5fLvQHUMPy3lip' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6045,
+      "truncated": false,
+      "body_sha256": "67ad66960d5132929cb311eecdffe7853f3d57d9a5c0033d8fd637543058d113",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/konsola-nintendo-switch-2-256-gb-z-wymienna-bateria-nintendo,p1795845902,multimedia-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:06:56.795515+00:00",
+      "final_url": "https://www.empik.com/konsola-nintendo-switch-2-256-gb-z-wymienna-bateria-nintendo,p1795845902,multimedia-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-jROGgnEzyoUOSo9VNmTenb' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5966,
+      "truncated": false,
+      "body_sha256": "1f184e22bc8063c480aa514713df5b75c1681061bf7964e9cd431f03dfdaf337",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/03088-gra-dr-frankenstein-michael-schacht-frankenstein-fsc-mix-70-trefl,p1727130397,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:06:57.229637+00:00",
+      "final_url": "https://www.empik.com/03088-gra-dr-frankenstein-michael-schacht-frankenstein-fsc-mix-70-trefl,p1727130397,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-lU98gfP6TsRuR6QdO2MLDD' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5994,
+      "truncated": false,
+      "body_sha256": "aaea93069a31b3f3f6f6c2e88a0485fb3b01a10e6246f3d5daf8f83978b391d7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-zielony-6-83-amoled-120hz-xiaomi,p1792427024,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:06:57.741514+00:00",
+      "final_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-zielony-6-83-amoled-120hz-xiaomi,p1792427024,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-j0TgR7Pvix7OcBeHWorAto' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6054,
+      "truncated": false,
+      "body_sha256": "5e24628553c611b34fba28f2937f023df767bbbb0e31c517a1190addd694a1d5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-s25-fe-5g-8-256gb-nfc-dualsim-czarny-s731-inny-producent,p1665433244,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:06:58.235858+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-s25-fe-5g-8-256gb-nfc-dualsim-czarny-s731-inny-producent,p1665433244,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-n8hKcaovK9XMPT70bmN7cq' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6013,
+      "truncated": false,
+      "body_sha256": "021f25b56f03493c9074d38d54d2a39ebff9ecbfe2f055845b39f9e017eae7e5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/apple-airpods-5-z-bezprzewodowym-etui-ladujacym-biale-apple,p1800085334,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:06:58.778358+00:00",
+      "final_url": "https://www.empik.com/apple-airpods-5-z-bezprzewodowym-etui-ladujacym-biale-apple,p1800085334,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-rbEO4GOtuuD9YVSt6bW9zF' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5969,
+      "truncated": false,
+      "body_sha256": "243c017c47f9f7660a1053502da3915baa0cc52376a5fd15907c0aa723c9be42",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/slodkie-rozkoszne-przepisy-pelne-przyjemnosci-korkosz-michal,p1778824391,ksiazka-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:06:59.255474+00:00",
+      "final_url": "https://www.empik.com/slodkie-rozkoszne-przepisy-pelne-przyjemnosci-korkosz-michal,p1778824391,ksiazka-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-ngiTZvAf05KdYMpvP3FcPq' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5960,
+      "truncated": false,
+      "body_sha256": "423dc78f6ec566657be87c4ccf513fed8b448f81f73f12b0c4edcfbfbb371d01",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/7-cudow-swiata-gra-strategiczna-rebel-nowa-edycja-rebel,p1249747495,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:06:59.746164+00:00",
+      "final_url": "https://www.empik.com/7-cudow-swiata-gra-strategiczna-rebel-nowa-edycja-rebel,p1249747495,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-IqIZgGGMU9a9lWr00o1pYx' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5936,
+      "truncated": false,
+      "body_sha256": "be72773cba6002e42aa48e3685505e7f875df48b30e890a68565d1fa710c0de3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-bialy-6-83-amoled-120hz-xiaomi,p1792427060,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:07:00.296551+00:00",
+      "final_url": "https://www.empik.com/smartfon-xiaomi-redmi-note-17-pro-max-5g-8-256gb-bialy-6-83-amoled-120hz-xiaomi,p1792427060,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-llQfuJzsKKDXuY4ecvO6ST' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6045,
+      "truncated": false,
+      "body_sha256": "a6f70a4a618145c72263081295ea3085b8260cd79dd861f9f63770cea279e454",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/realme-16-pro-12-512gb-master-gold-realme,p1720865865,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:07:00.764037+00:00",
+      "final_url": "https://www.empik.com/realme-16-pro-12-512gb-master-gold-realme,p1720865865,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-6wltT6tkjqIxYuLMdlvtpF' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5884,
+      "truncated": false,
+      "body_sha256": "06fca19a922bf9ba7bb59cf301f97df862219b321d4c6f42d0c0bbbf6726f696",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/sluchawki-apple-earpods-usb-c-bialy-apple-inny-producent,p1576972557,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:07:01.282198+00:00",
+      "final_url": "https://www.empik.com/sluchawki-apple-earpods-usb-c-bialy-apple-inny-producent,p1576972557,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-OaV2I0Pi2JLB2854h6ZIdL' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5947,
+      "truncated": false,
+      "body_sha256": "6507c293796ac30344d183f63040fcb2cc31285a667e2c0306c12870503f78c1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/lego-friends-grand-hotel-w-miescie-heartlake-42704-lego,p1727094165,zabawki-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 32,
+      "timestamp": "2026-12-06T02:07:01.774706+00:00",
+      "final_url": "https://www.empik.com/lego-friends-grand-hotel-w-miescie-heartlake-42704-lego,p1727094165,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-XoMMVL3AW9w6SZ0CBmhDSn' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5936,
+      "truncated": false,
+      "body_sha256": "355cabb488d105e0f3eee9184324f532aa9c6a07f19e4e11ab53d21c62492ac1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/avalon-hill-talisman-magia-i-miecz-5-edycja-avalon-hill-hasbro,p1487134794,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 33,
+      "timestamp": "2026-12-06T02:07:02.274054+00:00",
+      "final_url": "https://www.empik.com/avalon-hill-talisman-magia-i-miecz-5-edycja-avalon-hill-hasbro,p1487134794,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-ZkLjHae4VapdDjSa582HyK' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5966,
+      "truncated": false,
+      "body_sha256": "6d908f36224b31fbc177d760558b2185cc1888f2c5c9e499f1ac17dfab1732a2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/marka/samsung",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 34,
+      "timestamp": "2026-12-06T02:07:02.765470+00:00",
+      "final_url": "https://www.empik.com/marka/samsung",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 840649,
+      "truncated": false,
+      "body_sha256": "7a79543dfda23facfbb7440a2eb6a0891d04905268ce96bc8548879b2e4f31b1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Strefa Samsung - Empik.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/apple-iphone-16-128gb-rozowy-inny-producent,p1614796099,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 35,
+      "timestamp": "2026-12-06T02:07:05.999136+00:00",
+      "final_url": "https://www.empik.com/apple-iphone-16-128gb-rozowy-inny-producent,p1614796099,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-D6j5eKtvy0VwoYeHqHDUlj' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5893,
+      "truncated": false,
+      "body_sha256": "53f1c699a423089996a39fce6c8f17e56cc04220783c51d58380374aba4471db",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/sluchawki-bezprzewodowe-douszne-jbl-wave-beam-tws-bluetooth-bt-wodoodporne-inny-producent,p1597834526,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 36,
+      "timestamp": "2026-12-06T02:07:06.100664+00:00",
+      "final_url": "https://www.empik.com/sluchawki-bezprzewodowe-douszne-jbl-wave-beam-tws-bluetooth-bt-wodoodporne-inny-producent,p1597834526,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-5ZRacdvMKhcRtviEXD2G55' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6088,
+      "truncated": false,
+      "body_sha256": "ca9f119fbedec8672fdb9dbbf704ed8a438f016a8c83f8538bba54ecc204f17b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/smartfon-xiaomi-poco-x8-pro-5g-12-512gb-black-xiaomi,p1725332964,elektronika-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 37,
+      "timestamp": "2026-12-06T02:07:06.608591+00:00",
+      "final_url": "https://www.empik.com/smartfon-xiaomi-poco-x8-pro-5g-12-512gb-black-xiaomi,p1725332964,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-zxWZGARxjXZXiNvh83WfBC' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5931,
+      "truncated": false,
+      "body_sha256": "9e89c5fc174bf520d7941832450f926244dd309181629d3884e2b4b03cedc822",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/boom-boom-psiaki-i-kociaki-gra-planszowa-trefl-trefl,p1246839698,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 38,
+      "timestamp": "2026-12-06T02:07:07.110245+00:00",
+      "final_url": "https://www.empik.com/boom-boom-psiaki-i-kociaki-gra-planszowa-trefl-trefl,p1246839698,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-JKDAdHl8qxBUrROtH2569e' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5919,
+      "truncated": false,
+      "body_sha256": "fee942bf6a54d6adf388d425e5966cda829c35ebff2ad6470807231acdfd160a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-256gb-grey-samsung-electronics,p1728010674,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 39,
+      "timestamp": "2026-12-06T02:07:07.631095+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-256gb-grey-samsung-electronics,p1728010674,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-a3NmN3Aaienz0ph29u70UN' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6021,
+      "truncated": false,
+      "body_sha256": "53ea0e4be1bd4a1c896da50c0cc3dcb65844ce90d634a509b5f6a58463711d00",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-s25-ultra-sm-s938bzbdeue-12-gb-ram-256-gb-niebieski-samsung,p1576975314,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 40,
+      "timestamp": "2026-12-06T02:07:08.123029+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-s25-ultra-sm-s938bzbdeue-12-gb-ram-256-gb-niebieski-samsung,p1576975314,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-bCUEAAIodOQjWFBWwXSpMu' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6026,
+      "truncated": false,
+      "body_sha256": "7604bbe7ae0f0218ba6cc3a36d766740d3c1a62b0ae36ca9d71f68b38ce69d15",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/smartband-xiaomi-smart-band-11-active-czarny-1-47-5-atm-xiaomi,p1791662514,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 41,
+      "timestamp": "2026-12-06T02:07:08.626339+00:00",
+      "final_url": "https://www.empik.com/smartband-xiaomi-smart-band-11-active-czarny-1-47-5-atm-xiaomi,p1791662514,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-LeESddBHUrBdwIDmkG4oqW' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5975,
+      "truncated": false,
+      "body_sha256": "51307cdcc65ed52c1bfc12aab73f91d65c60a6e4fab4088f611fc4031bc31ac2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/jaka-piekna-zima-kicia-kocia-i-nunus-glowinska-anita,p1324641098,ksiazka-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 42,
+      "timestamp": "2026-12-06T02:07:09.128803+00:00",
+      "final_url": "https://www.empik.com/jaka-piekna-zima-kicia-kocia-i-nunus-glowinska-anita,p1324641098,ksiazka-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-WupOc67DBfeF9p55qsgnjV' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5921,
+      "truncated": false,
+      "body_sha256": "3eac43307d38e0fa62b4000ba91a482e4699911e4e4446df89cf9fbc1606dbb8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/czolko-druzyny-gra-planszowa-portal-games-portal-games,p1406312676,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 43,
+      "timestamp": "2026-12-06T02:07:09.623607+00:00",
+      "final_url": "https://www.empik.com/czolko-druzyny-gra-planszowa-portal-games-portal-games,p1406312676,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-pqp6N8adKHqTcbkvlsuKQ0' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5930,
+      "truncated": false,
+      "body_sha256": "a946171b91ffb9a0954b0850c7ea3fdd8f4ceeb27b166925c94c2e965fea0829",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-256gb-navy-samsung-electronics,p1728010683,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 44,
+      "timestamp": "2026-12-06T02:07:10.220027+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-256gb-navy-samsung-electronics,p1728010683,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-Y0TC21o1LUgtomLs3XQSIq' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6015,
+      "truncated": false,
+      "body_sha256": "ed9e7277900fc734e8311c4abbc537949b37dc0b1a83c6a85a46cbf23a122ee3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/apple-iphone-17-512gb-white-apple,p1666693074,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 45,
+      "timestamp": "2026-12-06T02:07:10.626337+00:00",
+      "final_url": "https://www.empik.com/apple-iphone-17-512gb-white-apple,p1666693074,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-35XECoiqON5JKK7rugo9mf' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5866,
+      "truncated": false,
+      "body_sha256": "5186d3b9567c50888c973e7a6336ec44b459cfbc284c05dd3c5c0fbf283e2c50",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/pocketbook-629-verse-mist-grey-pocketbook,p1413194953,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 46,
+      "timestamp": "2026-12-06T02:07:11.151763+00:00",
+      "final_url": "https://www.empik.com/pocketbook-629-verse-mist-grey-pocketbook,p1413194953,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-U1xkSjSGZtxhG7B65DiwtR' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5888,
+      "truncated": false,
+      "body_sha256": "ae08bbbfd90e792eb6eef209d60f083dadfe475b220d134fcf3b89bab10b4b79",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/szczoteczka-magnetyczna-oral-b-proio2-kids-stitch-etui-rozowy,p1786424257,agd-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 47,
+      "timestamp": "2026-12-06T02:07:11.705796+00:00",
+      "final_url": "https://www.empik.com/szczoteczka-magnetyczna-oral-b-proio2-kids-stitch-etui-rozowy,p1786424257,agd-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-PS79SIbmRZc81JL7eugYaR' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5948,
+      "truncated": false,
+      "body_sha256": "0bbb58c2da41fc9dc08b0271df7190e918eb8d2261e6a702c04ce431f98cb577",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/ego-family-gra-planszowa-trefl-trefl,p1130646072,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 48,
+      "timestamp": "2026-12-06T02:07:12.140375+00:00",
+      "final_url": "https://www.empik.com/ego-family-gra-planszowa-trefl-trefl,p1130646072,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-8w6awdfciDp7i6F3AlMW2s' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5861,
+      "truncated": false,
+      "body_sha256": "db154561067a2a00a60b78e36ff22da81ac058d70a65cbd5d376173f94054384",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-a57-a576-8-128gb-5g-dual-sim-szary-samsung,p1728922555,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 49,
+      "timestamp": "2026-12-06T02:07:12.649433+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-a57-a576-8-128gb-5g-dual-sim-szary-samsung,p1728922555,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-eNwBLXUC8kguMqUi3FKi0f' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5952,
+      "truncated": false,
+      "body_sha256": "a0029152359fa778b65c2d3678c4e1c91c831241f6fc037d648732ef269ebf90",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/realme-14t-5g-8-256gb-nfc-dualsim-obsidian-black-inny-producent,p1623016047,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 50,
+      "timestamp": "2026-12-06T02:07:13.152388+00:00",
+      "final_url": "https://www.empik.com/realme-14t-5g-8-256gb-nfc-dualsim-obsidian-black-inny-producent,p1623016047,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-OtHGL8JKuS1wk3CPnuAJtv' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5980,
+      "truncated": false,
+      "body_sha256": "add6c93d70b652da8588b09b5a0d6efd27717c20149d56a4a8e619cf2a7362a9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/telewizor-samsung-ue55m80hauxxh-55-miniled-4k-uhd-144hz-tizen-samsung,p1760227441,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 51,
+      "timestamp": "2026-12-06T02:07:13.678205+00:00",
+      "final_url": "https://www.empik.com/telewizor-samsung-ue55m80hauxxh-55-miniled-4k-uhd-144hz-tizen-samsung,p1760227441,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-OTNuYfKfd7IjCYGpHfwPME' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6010,
+      "truncated": false,
+      "body_sha256": "dc5e3a1f5438e923090e70f706a0916dbb8e3312f791988303b81c4df772f6d5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/hugo-boss-boss-bottled-woda-toaletowa-100-ml-hugo-boss,p1045744335,perfumy-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 52,
+      "timestamp": "2026-12-06T02:07:14.190602+00:00",
+      "final_url": "https://www.empik.com/hugo-boss-boss-bottled-woda-toaletowa-100-ml-hugo-boss,p1045744335,perfumy-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-e6PPFxGA1jNDHN8Dg9YJJg' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5926,
+      "truncated": false,
+      "body_sha256": "4bfa3e6dcab5cc5f0c57351cf18193e8759102ff91aaaf6452c93c1f1a14b5ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/eksplodujacy-golab-rebel,p1666695957,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 53,
+      "timestamp": "2026-12-06T02:07:14.728750+00:00",
+      "final_url": "https://www.empik.com/eksplodujacy-golab-rebel,p1666695957,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-Tz902XHQrdW7kHz8qfuDfr' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5815,
+      "truncated": false,
+      "body_sha256": "9db201b7f2c6496b8540a026c17eb7de5947345a0f71f6f83f14161f313c29b3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-a57-a576-8-256gb-5g-dual-sim-niebieski-samsung,p1728922537,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 54,
+      "timestamp": "2026-12-06T02:07:15.233714+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-a57-a576-8-256gb-5g-dual-sim-niebieski-samsung,p1728922537,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-ioj2pCakpSCEuaMd9CPjSG' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5975,
+      "truncated": false,
+      "body_sha256": "31baed5c2ddc86083590b5852a5b8625ba4284abe3671177be4540d40795e837",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/apple-iphone-16-128gb-ultramaryna-apple,p1538555880,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 55,
+      "timestamp": "2026-12-06T02:07:15.731863+00:00",
+      "final_url": "https://www.empik.com/apple-iphone-16-128gb-ultramaryna-apple,p1538555880,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-sqxOUzu1ZS3IFulFpXkWz0' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5884,
+      "truncated": false,
+      "body_sha256": "2d846720af2e69669e8cd99c7f47657937755fd7d3d23bb48ce0c8d23f955d5d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/instax-fujifilm-zestaw-aparat-do-fotografii-natychmiastowej-mini-12-fioletowy-wklady-20-szt-instax-fujifilm,p1395564595,elektronika-p",
+      "depth": 5,
+      "parent_url": "https://www.empik.com/bestsellery/elektronika",
+      "attempt": 56,
+      "timestamp": "2026-12-06T02:07:16.221225+00:00",
+      "final_url": "https://www.empik.com/instax-fujifilm-zestaw-aparat-do-fotografii-natychmiastowej-mini-12-fioletowy-wklady-20-szt-instax-fujifilm,p1395564595,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-GWCl1nbJQaf2TKbwIAnqNJ' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6154,
+      "truncated": false,
+      "body_sha256": "07ce3a017ab2d7ee67fa3f145710d570d1420f96462f1530ab37bfab27f97f1f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/the-floor-gra-familijna-edycja-polska-epee,p1655632299,zabawki-p",
+      "depth": 1,
+      "parent_url": "https://www.empik.com/",
+      "attempt": 57,
+      "timestamp": "2026-12-06T02:07:16.740400+00:00",
+      "final_url": "https://www.empik.com/the-floor-gra-familijna-edycja-polska-epee,p1655632299,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-VowWnTRaiFmpaWYeNygPZp' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 5883,
+      "truncated": false,
+      "body_sha256": "ca48b50350d528250517679b4ad3c1cdb3cd87079793f32d5a8227b145a875ad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/gra-kalambury-de-luxe-trefl-pokazujesz-rysujesz-zgadujesz-towarzyska-trefl,p1081759469,zabawki-p",
+      "depth": 2,
+      "parent_url": "https://www.empik.com/premium",
+      "attempt": 58,
+      "timestamp": "2026-12-06T02:07:17.246959+00:00",
+      "final_url": "https://www.empik.com/gra-kalambury-de-luxe-trefl-pokazujesz-rysujesz-zgadujesz-towarzyska-trefl,p1081759469,zabawki-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-XrbuvtRWc0ogEGk7hFrl6S' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6013,
+      "truncated": false,
+      "body_sha256": "695032c83ab5c34dcec458a0a287ddebd2de5ec05613b5cec106b4e6a36cb788",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-128gb-navy-samsung-electronics,p1728041027,elektronika-p",
+      "depth": 3,
+      "parent_url": "https://www.empik.com/pasje/jaki-smartfon-do-2000-zl-ranking-top-10-najlepszych-modeli,125500,a",
+      "attempt": 59,
+      "timestamp": "2026-12-06T02:07:17.682818+00:00",
+      "final_url": "https://www.empik.com/samsung-galaxy-a57-a576-5g-dual-sim-8gb-ram-128gb-navy-samsung-electronics,p1728041027,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-0F0mEewvkGXpbLyGpWeGkw' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6015,
+      "truncated": false,
+      "body_sha256": "5fcd10263d09bfcd85d92e3eb968a52d6ae2bff528c566c489a0ff9ade3e9c49",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5813",
+      "domain": "empik.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.empik.com/xiaomi-poco-x8-pro-5g-dual-sim-12gb-ram-512gb-gold-iron-man-edition-xiaomi,p1737876106,elektronika-p",
+      "depth": 4,
+      "parent_url": "https://www.empik.com/elektronika/smartfony",
+      "attempt": 60,
+      "timestamp": "2026-12-06T02:07:18.179288+00:00",
+      "final_url": "https://www.empik.com/xiaomi-poco-x8-pro-5g-dual-sim-12gb-ram-512gb-gold-iron-man-edition-xiaomi,p1737876106,elektronika-p",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-CM80wf7OVgTM6jDcfxOd4I' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=2592000; preload"
+        ]
+      },
+      "body_bytes": 6018,
+      "truncated": false,
+      "body_sha256": "afd3790ff4137a95eb1616443ac5c9b7119e8cde159419d62ae51ae70a32a97c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://empik.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:38.441983+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.empik.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://empik.com/robots.txt",
+          "status": 301,
+          "location": "https://www.empik.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b11cc71be49520a820cd14b34ae2f9e89199fdf7bb13b983097ffb65dc83613c",
+      "body": "Sitemap: https://www.empik.com/sitemap.xml\r\nSitemap: https://www.empik.com/sitemap-products/product-sitemap-index.xml\r\n\r\nUser-agent: *\r\nAllow: /\r\n\r\nDisallow: /ajax/\r\nDisallow: /cart/\r\nDisallow: /cart$\r\nDisallow: /cart?*\r\nDisallow: /koszyk/\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /gateway/api/graphql/products\r\nDisallow: /pf/assets*.js\r\n\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\n\r\nDisallow: /moj-empik/rejestracja*\r\nDisallow: /b/mp/js/chatbot.js\r\n\r\nDisallow: /twoje-zamowienie/\r\nDisallow: /twoje-zamowienie?*\r\nDisallow: /tz/\r\nDisallow: /zamowienia/\r\nDisallow: /formularz-zwrotu/\r\n\r\nDisallow: /sysaction/\r\nDisallow: /coll/text*\r\n\r\nDisallow: *addtolist*\r\nDisallow: *?*sort=*\r\nDisallow: *?*searchCategory=*\r\nDisallow: *?*priceFrom=*\r\nDisallow: *?*continue=*\r\nDisallow: *?*hideUnavailable=*\r\nDisallow: *?*resultsPP=*\r\nDisallow: *?*qtype=*\r\nDisallow: *?*reko=*\r\nDisallow: *?*salePrice=*\r\nDisallow: *?*ac=*\r\nDisallow: *?*availability=*\r\nDisallow: *?*editionFrequency=*\r\nDisallow: *?*catalogType=*\r\nDisallow: *?*spellCheck=*\r\nDisallow: *?*availabilitySeparable=*\r\nDisallow: *?*slotName=*\r\nDisallow: *?*curvature=*\r\nDisallow: *?*utm_source=*\r\nDisallow: *?*utm_medium=*\r\nDisallow: *?*productPoolId=*\r\nDisallow: *?*utm_campaign=*\r\nDisallow: *?*productId=*\r\nDisallow: *?*carrierFacet=*\r\nDisallow: *?*_dyncharset=*\r\nDisallow: *?*fr=*\r\nDisallow: *?*availabilityFacet=*\r\nDisallow: *?*pl=*\r\nDisallow: *?*strict=*\r\nDisallow: *?*specialProgram=*\r\nDisallow: *?*salePriceSortFacet=*\r\nDisallow: *?*drilldown=*\r\nDisallow: *?*novelties=*\r\nDisallow: *?*bgCollection=*\r\nDisallow: *?*puste=*\r\nDisallow: *?*utm_content=*\r\nDisallow: *?*SuperSocializerAuth=*\r\nDisallow: *?*composerFacet=*\r\nDisallow: *?*conductorFacet=*\r\nDisallow: *?*specialProgramFacet=*\r\nDisallow: *?*forWhom=*\r\nDisallow: *?*albumOrTrack=*\r\nDisallow: *?*ean=*\r\nDisallow: *?*kwnazwa=*\r\nDisallow: *?*subQuery=*\r\nDisallow: *?*kwinfo=*\r\nDisallow: *?*ref_page=*\r\nDisallow: *?*performerFacet=*\r\nDisallow: *?*recommendedWeight=*\r\nDisallow: *?*authorFacet=*\r\nDisallow: *?*formatFacet=*\r\nDisallow: *?*additionalInformation=*\r\nDisallow: *?*searchcategory=*\r\nDisallow: *?*page1=*\r\nDisallow: *?*resultspp=*\r\nDisallow: *?*noredirect=*\r\nDisallow: *?*_name_=*\r\nDisallow: *?*rateScore=*\r\nDisallow: *?*title=*\r\nDisallow: *?*category=*\r\nDisallow: *?*productPage=*\r\nDisallow: *?*language=*\r\nDisallow: *?*modelFacet=*\r\nDisallow: *?*brand=*\r\nDisallow: *?*rel=*\r\nDisallow: *?*enablejsapi=*\r\nDisallow: *?*objectId=*\r\nDisallow: *?*currentCategory=*\r\nDisallow: *?*_csrf=*\r\nDisallow: *?*lf=*\r\nDisallow: *?*dominantColor=*\r\nDisallow: *?*yearTo=*\r\nDisallow: *?*yearFrom=*\r\nDisallow: *?*utm_term=*\r\nDisallow: *?*utm_conten=*\r\nDisallow: *?*utm_con=*\r\nDisallow: *?*utm_co=*\r\nDisallow: *?*sprzedawca=*\r\nDisallow: *?*source=*\r\nDisallow: *?*saleprice=*\r\n# Disallow: *?*offerId=*\r\nDisallow: *?*numberOfItemsInRange=*\r\nDisallow: *?*mpPriceTo=*\r\nDisallow: *?*letter=*\r\nDisallow: *?*kwnazw=*\r\nDisallow: *?*info=*\r\nDisallow: *?*id=*\r\nDisallow: *?*hideunavailable=*\r\nDisallow: *?*csm=*\r\nDisallow: *?*brandfacet=*\r\nDisallow: *?*_a=*\r\nDisallow: /konto/*\r\n\r\n# Disallow: /szukaj/produkt?start=*\r\n# Allow: /szukaj/produkt?start=*q=*\r\nDisallow: /szukaj/produkt?*&*&*&*\r\nDisallow: /*,s?*&*&*&*\r\nDisallow: /*,s,*?*&*&*&*\r\n\r\n\r\n#-----------------------\r\n#       AdsBot\r\n#-----------------------\r\n\r\nUser-agent: AdsBot-Google\r\nUser-agent: AdsBot-Mobile-Google\r\n\r\nAllow: /\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\nDisallow: /b/mp/js/chatbot.js\r\nDisallow: /coll/text*\r\nDisallow: /pf/assets*.js\r\nDisallow: /gateway/api/graphql/products\r\n\r\n#-----------------------\r\n#       BingBot\r\n#-----------------------\r\n\r\nUser-agent: Bingbot\r\nUser-agent: AdIdxBot\r\nAllow: /\r\n\r\nDisallow: /ajax/\r\nDisallow: /cart/\r\nDisallow: /cart$\r\nDisallow: /cart?*\r\nDisallow: /koszyk/\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /gateway/api/graphql/products\r\nDisallow: /pf/assets*.js\r\n\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\n\r\nDisallow: /moj-empik/rejestracja*\r\nDisallow: /b/mp/js/chatbot.js\r\n\r\nDisallow: /twoje-zamowienie/\r\nDisallow: /twoje-zamowienie?*\r\nDisallow: /tz/\r\nDisallow: /zamowienia/\r\nDisallow: /formularz-zwrotu/\r\n\r\nDisallow: /sysaction/\r\nDisallow: /coll/text*\r\n\r\nDisallow: *addtolist*\r\nDisallow: *?*sort=*\r\nDisallow: *?*searchCategory=*\r\nDisallow: *?*priceFrom=*\r\nDisallow: *?*continue=*\r\nDisallow: *?*hideUnavailable=*\r\nDisallow: *?*resultsPP=*\r\nDisallow: *?*qtype=*\r\nDisallow: *?*reko=*\r\nDisallow: *?*salePrice=*\r\nDisallow: *?*ac=*\r\nDisallow: *?*availability=*\r\nDisallow: *?*editionFrequency=*\r\nDisallow: *?*catalogType=*\r\nDisallow: *?*spellCheck=*\r\nDisallow: *?*availabilitySeparable=*\r\nDisallow: *?*slotName=*\r\nDisallow: *?*curvature=*\r\nDisallow: *?*utm_source=*\r\nDisallow: *?*utm_medium=*\r\nDisallow: *?*productPoolId=*\r\nDisallow: *?*utm_campaign=*\r\nDisallow: *?*productId=*\r\nDisallow: *?*carrierFacet=*\r\nDisallow: *?*_dyncharset=*\r\nDisallow: *?*fr=*\r\nDisallow: *?*availabilityFacet=*\r\nDisallow: *?*pl=*\r\nDisallow: *?*strict=*\r\nDisallow: *?*specialProgram=*\r\nDisallow: *?*salePriceSortFacet=*\r\nDisallow: *?*drilldown=*\r\nDisallow: *?*novelties=*\r\nDisallow: *?*bgCollection=*\r\nDisallow: *?*puste=*\r\nDisallow: *?*utm_content=*\r\nDisallow: *?*SuperSocializerAuth=*\r\nDisallow: *?*composerFacet=*\r\nDisallow: *?*conductorFacet=*\r\nDisallow: *?*specialProgramFacet=*\r\nDisallow: *?*forWhom=*\r\nDisallow: *?*albumOrTrack=*\r\nDisallow: *?*ean=*\r\nDisallow: *?*kwnazwa=*\r\nDisallow: *?*subQuery=*\r\nDisallow: *?*kwinfo=*\r\nDisallow: *?*ref_page=*\r\nDisallow: *?*performerFacet=*\r\nDisallow: *?*recommendedWeight=*\r\nDisallow: *?*authorFacet=*\r\nDisallow: *?*formatFacet=*\r\nDisallow: *?*additionalInformation=*\r\nDisallow: *?*searchcategory=*\r\nDisallow: *?*page1=*\r\nDisallow: *?*resultspp=*\r\nDisallow: *?*noredirect=*\r\nDisallow: *?*_name_=*\r\nDisallow: *?*rateScore=*\r\nDisallow: *?*title=*\r\nDisallow: *?*category=*\r\nDisallow: *?*productPage=*\r\nDisallow: *?*language=*\r\nDisallow: *?*modelFacet=*\r\nDisallow: *?*brand=*\r\nDisallow: *?*rel=*\r\nDisallow: *?*enablejsapi=*\r\nDisallow: *?*objectId=*\r\nDisallow: *?*currentCategory=*\r\nDisallow: *?*_csrf=*\r\nDisallow: *?*lf=*\r\nDisallow: *?*dominantColor=*\r\nDisallow: *?*yearTo=*\r\nDisallow: *?*yearFrom=*\r\nDisallow: *?*utm_term=*\r\nDisallow: *?*utm_conten=*\r\nDisallow: *?*utm_con=*\r\nDisallow: *?*utm_co=*\r\nDisallow: *?*sprzedawca=*\r\nDisallow: *?*source=*\r\nDisallow: *?*saleprice=*\r\n# Disallow: *?*offerId=*\r\nDisallow: *?*numberOfItemsInRange=*\r\nDisallow: *?*mpPriceTo=*\r\nDisallow: *?*letter=*\r\nDisallow: *?*kwnazw=*\r\nDisallow: *?*info=*\r\nDisallow: *?*id=*\r\nDisallow: *?*hideunavailable=*\r\nDisallow: *?*csm=*\r\nDisallow: *?*brandfacet=*\r\nDisallow: *?*_a=*\r\nDisallow: /konto/*\r\n\r\nDisallow: /szukaj/produkt*start=*\r\n# Allow: /szukaj/produkt?start=*q=*\r\nDisallow: /szukaj/produkt?*&*&*\r\nDisallow: /*,s?*&*&*&*\r\nDisallow: /*,*s?*&*&*&*\r\n\r\n\r\n\r\n#2025-09-17 12:58\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "url": "https://www.empik.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:39.147164+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.empik.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b11cc71be49520a820cd14b34ae2f9e89199fdf7bb13b983097ffb65dc83613c",
+      "body": "Sitemap: https://www.empik.com/sitemap.xml\r\nSitemap: https://www.empik.com/sitemap-products/product-sitemap-index.xml\r\n\r\nUser-agent: *\r\nAllow: /\r\n\r\nDisallow: /ajax/\r\nDisallow: /cart/\r\nDisallow: /cart$\r\nDisallow: /cart?*\r\nDisallow: /koszyk/\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /gateway/api/graphql/products\r\nDisallow: /pf/assets*.js\r\n\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\n\r\nDisallow: /moj-empik/rejestracja*\r\nDisallow: /b/mp/js/chatbot.js\r\n\r\nDisallow: /twoje-zamowienie/\r\nDisallow: /twoje-zamowienie?*\r\nDisallow: /tz/\r\nDisallow: /zamowienia/\r\nDisallow: /formularz-zwrotu/\r\n\r\nDisallow: /sysaction/\r\nDisallow: /coll/text*\r\n\r\nDisallow: *addtolist*\r\nDisallow: *?*sort=*\r\nDisallow: *?*searchCategory=*\r\nDisallow: *?*priceFrom=*\r\nDisallow: *?*continue=*\r\nDisallow: *?*hideUnavailable=*\r\nDisallow: *?*resultsPP=*\r\nDisallow: *?*qtype=*\r\nDisallow: *?*reko=*\r\nDisallow: *?*salePrice=*\r\nDisallow: *?*ac=*\r\nDisallow: *?*availability=*\r\nDisallow: *?*editionFrequency=*\r\nDisallow: *?*catalogType=*\r\nDisallow: *?*spellCheck=*\r\nDisallow: *?*availabilitySeparable=*\r\nDisallow: *?*slotName=*\r\nDisallow: *?*curvature=*\r\nDisallow: *?*utm_source=*\r\nDisallow: *?*utm_medium=*\r\nDisallow: *?*productPoolId=*\r\nDisallow: *?*utm_campaign=*\r\nDisallow: *?*productId=*\r\nDisallow: *?*carrierFacet=*\r\nDisallow: *?*_dyncharset=*\r\nDisallow: *?*fr=*\r\nDisallow: *?*availabilityFacet=*\r\nDisallow: *?*pl=*\r\nDisallow: *?*strict=*\r\nDisallow: *?*specialProgram=*\r\nDisallow: *?*salePriceSortFacet=*\r\nDisallow: *?*drilldown=*\r\nDisallow: *?*novelties=*\r\nDisallow: *?*bgCollection=*\r\nDisallow: *?*puste=*\r\nDisallow: *?*utm_content=*\r\nDisallow: *?*SuperSocializerAuth=*\r\nDisallow: *?*composerFacet=*\r\nDisallow: *?*conductorFacet=*\r\nDisallow: *?*specialProgramFacet=*\r\nDisallow: *?*forWhom=*\r\nDisallow: *?*albumOrTrack=*\r\nDisallow: *?*ean=*\r\nDisallow: *?*kwnazwa=*\r\nDisallow: *?*subQuery=*\r\nDisallow: *?*kwinfo=*\r\nDisallow: *?*ref_page=*\r\nDisallow: *?*performerFacet=*\r\nDisallow: *?*recommendedWeight=*\r\nDisallow: *?*authorFacet=*\r\nDisallow: *?*formatFacet=*\r\nDisallow: *?*additionalInformation=*\r\nDisallow: *?*searchcategory=*\r\nDisallow: *?*page1=*\r\nDisallow: *?*resultspp=*\r\nDisallow: *?*noredirect=*\r\nDisallow: *?*_name_=*\r\nDisallow: *?*rateScore=*\r\nDisallow: *?*title=*\r\nDisallow: *?*category=*\r\nDisallow: *?*productPage=*\r\nDisallow: *?*language=*\r\nDisallow: *?*modelFacet=*\r\nDisallow: *?*brand=*\r\nDisallow: *?*rel=*\r\nDisallow: *?*enablejsapi=*\r\nDisallow: *?*objectId=*\r\nDisallow: *?*currentCategory=*\r\nDisallow: *?*_csrf=*\r\nDisallow: *?*lf=*\r\nDisallow: *?*dominantColor=*\r\nDisallow: *?*yearTo=*\r\nDisallow: *?*yearFrom=*\r\nDisallow: *?*utm_term=*\r\nDisallow: *?*utm_conten=*\r\nDisallow: *?*utm_con=*\r\nDisallow: *?*utm_co=*\r\nDisallow: *?*sprzedawca=*\r\nDisallow: *?*source=*\r\nDisallow: *?*saleprice=*\r\n# Disallow: *?*offerId=*\r\nDisallow: *?*numberOfItemsInRange=*\r\nDisallow: *?*mpPriceTo=*\r\nDisallow: *?*letter=*\r\nDisallow: *?*kwnazw=*\r\nDisallow: *?*info=*\r\nDisallow: *?*id=*\r\nDisallow: *?*hideunavailable=*\r\nDisallow: *?*csm=*\r\nDisallow: *?*brandfacet=*\r\nDisallow: *?*_a=*\r\nDisallow: /konto/*\r\n\r\n# Disallow: /szukaj/produkt?start=*\r\n# Allow: /szukaj/produkt?start=*q=*\r\nDisallow: /szukaj/produkt?*&*&*&*\r\nDisallow: /*,s?*&*&*&*\r\nDisallow: /*,s,*?*&*&*&*\r\n\r\n\r\n#-----------------------\r\n#       AdsBot\r\n#-----------------------\r\n\r\nUser-agent: AdsBot-Google\r\nUser-agent: AdsBot-Mobile-Google\r\n\r\nAllow: /\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\nDisallow: /b/mp/js/chatbot.js\r\nDisallow: /coll/text*\r\nDisallow: /pf/assets*.js\r\nDisallow: /gateway/api/graphql/products\r\n\r\n#-----------------------\r\n#       BingBot\r\n#-----------------------\r\n\r\nUser-agent: Bingbot\r\nUser-agent: AdIdxBot\r\nAllow: /\r\n\r\nDisallow: /ajax/\r\nDisallow: /cart/\r\nDisallow: /cart$\r\nDisallow: /cart?*\r\nDisallow: /koszyk/\r\nDisallow: /gateway/api/graphql/cart\r\nDisallow: /gateway/api/graphql/products\r\nDisallow: /pf/assets*.js\r\n\r\nDisallow: /cdn-cgi/challenge-platform/\r\nDisallow: /cdn-cgi/rum*\r\n\r\nDisallow: /moj-empik/rejestracja*\r\nDisallow: /b/mp/js/chatbot.js\r\n\r\nDisallow: /twoje-zamowienie/\r\nDisallow: /twoje-zamowienie?*\r\nDisallow: /tz/\r\nDisallow: /zamowienia/\r\nDisallow: /formularz-zwrotu/\r\n\r\nDisallow: /sysaction/\r\nDisallow: /coll/text*\r\n\r\nDisallow: *addtolist*\r\nDisallow: *?*sort=*\r\nDisallow: *?*searchCategory=*\r\nDisallow: *?*priceFrom=*\r\nDisallow: *?*continue=*\r\nDisallow: *?*hideUnavailable=*\r\nDisallow: *?*resultsPP=*\r\nDisallow: *?*qtype=*\r\nDisallow: *?*reko=*\r\nDisallow: *?*salePrice=*\r\nDisallow: *?*ac=*\r\nDisallow: *?*availability=*\r\nDisallow: *?*editionFrequency=*\r\nDisallow: *?*catalogType=*\r\nDisallow: *?*spellCheck=*\r\nDisallow: *?*availabilitySeparable=*\r\nDisallow: *?*slotName=*\r\nDisallow: *?*curvature=*\r\nDisallow: *?*utm_source=*\r\nDisallow: *?*utm_medium=*\r\nDisallow: *?*productPoolId=*\r\nDisallow: *?*utm_campaign=*\r\nDisallow: *?*productId=*\r\nDisallow: *?*carrierFacet=*\r\nDisallow: *?*_dyncharset=*\r\nDisallow: *?*fr=*\r\nDisallow: *?*availabilityFacet=*\r\nDisallow: *?*pl=*\r\nDisallow: *?*strict=*\r\nDisallow: *?*specialProgram=*\r\nDisallow: *?*salePriceSortFacet=*\r\nDisallow: *?*drilldown=*\r\nDisallow: *?*novelties=*\r\nDisallow: *?*bgCollection=*\r\nDisallow: *?*puste=*\r\nDisallow: *?*utm_content=*\r\nDisallow: *?*SuperSocializerAuth=*\r\nDisallow: *?*composerFacet=*\r\nDisallow: *?*conductorFacet=*\r\nDisallow: *?*specialProgramFacet=*\r\nDisallow: *?*forWhom=*\r\nDisallow: *?*albumOrTrack=*\r\nDisallow: *?*ean=*\r\nDisallow: *?*kwnazwa=*\r\nDisallow: *?*subQuery=*\r\nDisallow: *?*kwinfo=*\r\nDisallow: *?*ref_page=*\r\nDisallow: *?*performerFacet=*\r\nDisallow: *?*recommendedWeight=*\r\nDisallow: *?*authorFacet=*\r\nDisallow: *?*formatFacet=*\r\nDisallow: *?*additionalInformation=*\r\nDisallow: *?*searchcategory=*\r\nDisallow: *?*page1=*\r\nDisallow: *?*resultspp=*\r\nDisallow: *?*noredirect=*\r\nDisallow: *?*_name_=*\r\nDisallow: *?*rateScore=*\r\nDisallow: *?*title=*\r\nDisallow: *?*category=*\r\nDisallow: *?*productPage=*\r\nDisallow: *?*language=*\r\nDisallow: *?*modelFacet=*\r\nDisallow: *?*brand=*\r\nDisallow: *?*rel=*\r\nDisallow: *?*enablejsapi=*\r\nDisallow: *?*objectId=*\r\nDisallow: *?*currentCategory=*\r\nDisallow: *?*_csrf=*\r\nDisallow: *?*lf=*\r\nDisallow: *?*dominantColor=*\r\nDisallow: *?*yearTo=*\r\nDisallow: *?*yearFrom=*\r\nDisallow: *?*utm_term=*\r\nDisallow: *?*utm_conten=*\r\nDisallow: *?*utm_con=*\r\nDisallow: *?*utm_co=*\r\nDisallow: *?*sprzedawca=*\r\nDisallow: *?*source=*\r\nDisallow: *?*saleprice=*\r\n# Disallow: *?*offerId=*\r\nDisallow: *?*numberOfItemsInRange=*\r\nDisallow: *?*mpPriceTo=*\r\nDisallow: *?*letter=*\r\nDisallow: *?*kwnazw=*\r\nDisallow: *?*info=*\r\nDisallow: *?*id=*\r\nDisallow: *?*hideunavailable=*\r\nDisallow: *?*csm=*\r\nDisallow: *?*brandfacet=*\r\nDisallow: *?*_a=*\r\nDisallow: /konto/*\r\n\r\nDisallow: /szukaj/produkt*start=*\r\n# Allow: /szukaj/produkt?start=*q=*\r\nDisallow: /szukaj/produkt?*&*&*\r\nDisallow: /*,s?*&*&*&*\r\nDisallow: /*,*s?*&*&*&*\r\n\r\n\r\n\r\n#2025-09-17 12:58\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    }
+  ],
+  "eligible_pages": 11,
+  "canonical_origin": [
+    "https",
+    "www.empik.com",
+    443
+  ],
+  "stop_reason": "attempt_budget",
+  "elapsed_seconds": 40.75
+}

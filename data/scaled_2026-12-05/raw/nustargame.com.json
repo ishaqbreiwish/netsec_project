@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "1643",
+    "domain": "nustargame.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1643",
+      "domain": "nustargame.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://nustargame.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:07.971415+00:00",
+      "final_url": "https://nustargame.com/",
+      "status": 403,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 2693,
+      "truncated": false,
+      "body_sha256": "9c2615583cf0f6a7993611565ff3ff194bba2b4302c8b9795d6dc59073edabd8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nustargame.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:07.971274+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://nustargame.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b20a86e86bf69b8369fabf5af5d8361aabe28ebd82f6a311ccfb2cf69d1a4e64",
+      "body": "# NuStar Official \u2014 robots.txt\n# Last updated: 2026\n\n# === Google Ads Crawlers (Explicitly Allowed \u2014 bypass IP geo-restriction) ===\n\nUser-agent: AdsBot-Google\nAllow: /\n\nUser-agent: AdsBot-Google-Mobile\nAllow: /\n\nUser-agent: Googlebot-Mobile\nAllow: /\n\nUser-agent: Googlebot-Image\nAllow: /\n\nUser-agent: *\nAllow: /\nDisallow: /account\nDisallow: /kyc\n\n# === AI Search Crawlers (All Allowed) ===\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Applebot\nAllow: /\n\nUser-agent: Amazonbot\nAllow: /\n\nUser-agent: Bytespider\nAllow: /\n\nUser-agent: cohere-ai\nAllow: /\n\nSitemap: https://nustargame.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "nustargame.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.23
+}

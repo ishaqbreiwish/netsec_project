@@ -1,0 +1,114 @@
+{
+  "site": {
+    "rank": "5953",
+    "domain": "nc.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5953",
+      "domain": "nc.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://nc.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:50.097010+00:00",
+      "final_url": "https://www.nc.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 274181,
+      "truncated": false,
+      "body_sha256": "a76c7296d5efbd8584790100efb0f309fd1465b64f3759f7011fd3fb973f9a1c",
+      "redirect_chain": [
+        {
+          "url": "https://nc.com/",
+          "status": 307,
+          "location": "https://www.nc.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NC - Welcome to a New world Connected Through Joy",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5953",
+      "domain": "nc.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.nc.com/newsroom/news/",
+      "depth": 1,
+      "parent_url": "https://www.nc.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:06:51.292113+00:00",
+      "final_url": "https://www.nc.com/newsroom/news/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors *.plaync.com *.ncsoft.com *.plaync.com.tw *.ncsoft.jp *.ncvgames.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 4572,
+      "truncated": false,
+      "body_sha256": "f1d4cad215d232494ade98827cc33ded36f0ebf21eeca57cbfaa010e81724c69",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "- NC",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nc.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:49.596938+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nc.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://nc.com/robots.txt",
+          "status": 307,
+          "location": "https://www.nc.com/robots.txt"
+        }
+      ],
+      "body_sha256": "2e4a46c639d937af56b17e0f12d5b1a0fb616f533b74c4977af74cfb3ab808d7",
+      "body": "User-Agent: *\nDisallow: /kr/\nDisallow: /jp/\nDisallow: /th/\nDisallow: /sa/\nDisallow: /au/\nDisallow: /eu/\nDisallow: /ra/\nDisallow: /intro/\nDisallow: /i/\nDisallow: /invited/\nDisallow: /g/\nDisallow: /group/\nDisallow: /live/\n\nSitemap: https://purple.plaync.com/sitemap.xml\nSitemap: https://www.nc.com/company/sitemap/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.nc.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:50.096941+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nc.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "2e4a46c639d937af56b17e0f12d5b1a0fb616f533b74c4977af74cfb3ab808d7",
+      "body": "User-Agent: *\nDisallow: /kr/\nDisallow: /jp/\nDisallow: /th/\nDisallow: /sa/\nDisallow: /au/\nDisallow: /eu/\nDisallow: /ra/\nDisallow: /intro/\nDisallow: /i/\nDisallow: /invited/\nDisallow: /g/\nDisallow: /group/\nDisallow: /live/\n\nSitemap: https://purple.plaync.com/sitemap.xml\nSitemap: https://www.nc.com/company/sitemap/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 2,
+  "canonical_origin": [
+    "https",
+    "www.nc.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.54
+}

@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "1861",
+    "domain": "acs.org",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1861",
+      "domain": "acs.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://acs.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:15.964891+00:00",
+      "final_url": "https://www.acs.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 212,
+      "truncated": false,
+      "body_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "redirect_chain": [
+        {
+          "url": "https://acs.org/",
+          "status": 301,
+          "location": "https://www.acs.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://acs.org/robots.txt",
+      "timestamp": "2026-12-06T02:04:15.430235+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.acs.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://acs.org/robots.txt",
+          "status": 301,
+          "location": "https://www.acs.org/robots.txt"
+        }
+      ],
+      "body_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "body": "<html>\r\n<head>\r\n<META NAME=\"robots\" CONTENT=\"noindex,nofollow\">\r\n<script src=\"/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3\">\r\n</script>\r\n<body>\r\n</body></html>\r\n"
+    },
+    {
+      "url": "https://www.acs.org/robots.txt",
+      "timestamp": "2026-12-06T02:04:15.964847+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.acs.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+      "body": "<html>\r\n<head>\r\n<META NAME=\"robots\" CONTENT=\"noindex,nofollow\">\r\n<script src=\"/_Incapsula_Resource?SWJIYLWA=5074a744e2e3d891814e9a2dace20bd4,719d34d31c8e3a6e6fffd425f7e032f3\">\r\n</script>\r\n<body>\r\n</body></html>\r\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.acs.org",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.41
+}

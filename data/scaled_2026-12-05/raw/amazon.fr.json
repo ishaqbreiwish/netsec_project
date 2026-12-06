@@ -1,0 +1,177 @@
+{
+  "site": {
+    "rank": "627",
+    "domain": "amazon.fr",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "627",
+      "domain": "amazon.fr",
+      "stratum": "101-1000",
+      "requested_url": "https://amazon.fr/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:01.209886+00:00",
+      "final_url": "https://www.amazon.fr/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob: https: data: mediastream: 'unsafe-eval' 'unsafe-inline';report-uri https://metrics.media-amazon.com/"
+        ],
+        "strict-transport-security": [
+          "max-age=47474747; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1096938,
+      "truncated": false,
+      "body_sha256": "98744a2f2b6bdd9d89644166ff6f40e50701905dab1b55018d0cbaf2100d525e",
+      "redirect_chain": [
+        {
+          "url": "https://amazon.fr/",
+          "status": 301,
+          "location": "https://www.amazon.fr/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Amazon.fr : livres, DVD, jeux vid\u00e9o, musique, high-tech, informatique, jouets, v\u00eatements, chaussures, sport, bricolage, maison, beaut\u00e9, pu\u00e9riculture, \u00e9picerie et plus encore !",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "627",
+      "domain": "amazon.fr",
+      "stratum": "101-1000",
+      "requested_url": "https://www.amazon.fr/ref=nav_logo",
+      "depth": 1,
+      "parent_url": "https://www.amazon.fr/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:02.814209+00:00",
+      "final_url": "https://www.amazon.fr/ref=nav_logo",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob: https: data: mediastream: 'unsafe-eval' 'unsafe-inline';report-uri https://metrics.media-amazon.com/"
+        ],
+        "strict-transport-security": [
+          "max-age=47474747; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1088245,
+      "truncated": false,
+      "body_sha256": "816508479328bdb7805bbcfa0f9c560cef1233b18bc14ad7f2c2fdba71df7fbd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Amazon.fr : livres, DVD, jeux vid\u00e9o, musique, high-tech, informatique, jouets, v\u00eatements, chaussures, sport, bricolage, maison, beaut\u00e9, pu\u00e9riculture, \u00e9picerie et plus encore !",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "627",
+      "domain": "amazon.fr",
+      "stratum": "101-1000",
+      "requested_url": "https://www.amazon.fr/gp/history",
+      "depth": 1,
+      "parent_url": "https://www.amazon.fr/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:03.919386+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.amazon.fr/gp/history",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "627",
+      "domain": "amazon.fr",
+      "stratum": "101-1000",
+      "requested_url": "https://www.amazon.fr/",
+      "depth": 1,
+      "parent_url": "https://www.amazon.fr/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:03.922347+00:00",
+      "final_url": "https://www.amazon.fr/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests;report-uri https://metrics.media-amazon.com/"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self' blob: https: data: mediastream: 'unsafe-eval' 'unsafe-inline';report-uri https://metrics.media-amazon.com/"
+        ],
+        "strict-transport-security": [
+          "max-age=47474747; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1018949,
+      "truncated": false,
+      "body_sha256": "32bd671709591fa70e084b36acd6f767ffbc9d3a8214a88d14a0667ed645e7db",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Amazon.fr : livres, DVD, jeux vid\u00e9o, musique, high-tech, informatique, jouets, v\u00eatements, chaussures, sport, bricolage, maison, beaut\u00e9, pu\u00e9riculture, \u00e9picerie et plus encore !",
+      "duplicate_final": true,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://amazon.fr/robots.txt",
+      "timestamp": "2026-12-06T02:02:00.352298+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.amazon.fr/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://amazon.fr/robots.txt",
+          "status": 301,
+          "location": "https://www.amazon.fr/robots.txt"
+        }
+      ],
+      "body_sha256": "7bc69859053e614be026bfb89f05ebf9700177b43a25b33fad361df726a5a2d1",
+      "body": "User-agent: *\nDisallow: */s?k=*&rh=n*p_*p_*p_\nDisallow: /dp/product-availability/\nDisallow: /dp/rate-this-item/\nDisallow: /exec/obidos/account-access-login\nDisallow: /exec/obidos/change-style\nDisallow: /exec/obidos/dt/assoc/handle-buy-box\nDisallow: /exec/obidos/flex-sign-in\nDisallow: /exec/obidos/handle-buy-box\nDisallow: /exec/obidos/refer-a-friend-login\nDisallow: /exec/obidos/subst/associates/join\nDisallow: /exec/obidos/subst/marketplace/sell-your-collection.html\nDisallow: /exec/obidos/subst/marketplace/sell-your-stuff.html\nDisallow: /exec/obidos/subst/partners/friends/access.html\nDisallow: /exec/obidos/tg/cm/member/\nDisallow: /gp/cart\nDisallow: /gp/content-form\nDisallow: /gp/customer-images\nDisallow: /gp/customer-media/upload\nDisallow: /gp/customer-reviews/common/du\nDisallow: /gp/customer-reviews/write-a-review.html\nDisallow: /gp/flex\nDisallow: /gp/gfix\nDisallow: /gp/history\nDisallow: /gp/item-dispatch\nDisallow: /gp/legacy-handle-buy-box.html\nDisallow: /gp/reader\nDisallow: /gp/registry/wishlist/*/reserve\nDisallow: /gp/richpub/listmania/createpipeline\nDisallow: /gp/music/clipserve\nDisallow: /gp/recsradio\nDisallow: /gp/sign-in\nDisallow: /gp/slides/make-money\nDisallow: /gp/structured-ratings/actions/get-experience.html\nDisallow: /gp/twitter/\nDisallow: /gp/vote\nDisallow: /gp/voting/\nDisallow: /gp/yourstore\nDisallow: /ap/signin\nDisallow: /gp/registry/search.html\nDisallow: /gp/orc/rml/\nDisallow: /gp/dmusic/mp3/player\nDisallow: /gp/entity-alert/external\nDisallow: /gp/customer-reviews/dynamic/sims-box\nDisallow: /review/dynamic/sims-box\nDisallow: /gp/redirect.html\nDisallow: /gp/customer-media/actions/delete/\nDisallow: /gp/customer-media/actions/edit-caption/\nDisallow: /gp/dmusic/\nDisallow: /gp/customer-media/product-gallery/B007HCCOD0\nDisallow: /gp/help/customer/display.html?*nodeId=200534000\nDisallow: /gp/feature.html?*docId=1000632623\nDisallow: /gp/aag\nDisallow: /gp/socialmedia/giveaways\nDisallow: /gp/aw/so.html\nDisallow: /gp/pdp/profile/\nDisallow: /gp/product/product-availability\nDisallow: /gp/offer-listing\nDisallow: /dp/twister-update/\nDisallow: /dp/e-mail-friend/\nDisallow: /gp/registry/wishlist/\nDisallow: /wishlist/\nAllow: /wishlist/universal\nAllow: /wishlist/vendor-button\nAllow: /wishlist/get-button\nDisallow: /gp/wishlist/\nAllow: /gp/wishlist/universal\nAllow: /gp/wishlist/vendor-button\nAllow: /gp/wishlist/ipad-install\nDisallow: /registry/wishlist/\nDisallow: /local/ajax/\nDisallow: /gp/rentallist\nDisallow: /gp/video/dvd-rental/settings\nDisallow: /gp/rl/settings\nDisallow: /gp/video/settings\nDisallow: /gp/video/watchlist\nDisallow: /gp/video/library\nDisallow: /gp/profile/\nDisallow: /reviews/iframe\nDisallow: /gp/help/reports/infringement/jquery/handle-notice-submit.html\nDisallow: /gp/help/customer/handler/handle-email-submit.html\nDisallow: /gp/ask-widget/askWidget*\nDisallow: /gp/dmusic/\nAllow: /gp/dmusic/promotions/AmazonMusicUnlimited\nDisallow: /ss/customer-reviews/lighthouse/\nDisallow: /gp/aw/ol/\nDisallow: /gp/promotion/\nDisallow: /hz/leaderboard/top-reviewers/\nDisallow: /hz/leaderboard/hall-of-fame/\nDisallow: /review/top-reviewers/\nDisallow: /review/top-reviewers\nDisallow: /review/hall-of-fame\nDisallow: /reviews/top-reviewers/\nDisallow: /reviews/top-reviewers\nDisallow: /reviews/hall-of-fame\nDisallow: /hz/help/contact/*/message/$\nDisallow: /-/\nAllow: /-/en/\nDisallow: /gp/aw/shoppingAids/\n\nUser-agent: EtaoSpider\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GoogleAgent-Mariner\nDisallow: /\n\nUser-agent: GoogleAgent-Shopping\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Devin\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: Gemini-Deep-Research\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Sidetrade indexer bot\nDisallow: /\n\nUser-agent: Google-NotebookLM\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: Copilot\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: iaskspider\nDisallow: /\n\nUser-agent: wpbot\nDisallow: /\n\nUser-agent: aiHitBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: img2dataset\nDisallow: /\n\nUser-agent: VelenPublicWebCrawler\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: ISSCyberRiskCrawler\nDisallow: /\n\nUser-agent: CopilotNative\nDisallow: /\n\nUser-agent: CopilotSapphire\nDisallow: /\n\nUser-agent: imgproxy\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Thinkbot\nDisallow: /\n\nUser-agent: AddSearchBot\nDisallow: /\n\nUser-agent: AI2Bot-DeepResearchEval\nDisallow: /\n\nUser-agent: Andibot\nDisallow: /\n\nUser-agent: Anomura\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: BuddyBot\nDisallow: /\n\nUser-agent: Channel3Bot\nDisallow: /\n\nUser-agent: ChatGLM-Spider\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Cloudflare-AutoRAG\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: Crawl4AI\nDisallow: /\n\nUser-agent: Datenbank Crawler\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: Echobot Bot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: factset_spyderbot\nDisallow: /\n\nUser-agent: Google-Firebase\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Grok-DeepSearch\nDisallow: /\n\nUser-agent: GrokBot\nDisallow: /\n\nUser-agent: iAskBot\nDisallow: /\n\nUser-agent: IbouBot\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: imageSpider\nDisallow: /\n\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: KlaviyoAIBot\nDisallow: /\n\nUser-agent: KunatoCrawler\nDisallow: /\n\nUser-agent: laion-huggingface-processor\nDisallow: /\n\nUser-agent: Linguee Bot\nDisallow: /\n\nUser-agent: LinkupBot\nDisallow: /\n\nUser-agent: Manus-User\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\n\nUser-agent: netEstate Imprint Crawler\nDisallow: /\n\nUser-agent: Panscient\nDisallow: /\n\nUser-agent: panscient.com\nDisallow: /\n\nUser-agent: PhindBot\nDisallow: /\n\nUser-agent: Poggio-Citations\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: SBIntuitionsBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: TerraCotta\nDisallow: /\n\nUser-agent: TwinAgent\nDisallow: /\n\nUser-agent: webzio-extended\nDisallow: /\n\nUser-agent: WRTNBot\nDisallow: /\n\nUser-agent: xAI-Grok\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: ZanistaBot\nDisallow: /"
+    },
+    {
+      "url": "https://www.amazon.fr/robots.txt",
+      "timestamp": "2026-12-06T02:02:01.205326+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.amazon.fr/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "7bc69859053e614be026bfb89f05ebf9700177b43a25b33fad361df726a5a2d1",
+      "body": "User-agent: *\nDisallow: */s?k=*&rh=n*p_*p_*p_\nDisallow: /dp/product-availability/\nDisallow: /dp/rate-this-item/\nDisallow: /exec/obidos/account-access-login\nDisallow: /exec/obidos/change-style\nDisallow: /exec/obidos/dt/assoc/handle-buy-box\nDisallow: /exec/obidos/flex-sign-in\nDisallow: /exec/obidos/handle-buy-box\nDisallow: /exec/obidos/refer-a-friend-login\nDisallow: /exec/obidos/subst/associates/join\nDisallow: /exec/obidos/subst/marketplace/sell-your-collection.html\nDisallow: /exec/obidos/subst/marketplace/sell-your-stuff.html\nDisallow: /exec/obidos/subst/partners/friends/access.html\nDisallow: /exec/obidos/tg/cm/member/\nDisallow: /gp/cart\nDisallow: /gp/content-form\nDisallow: /gp/customer-images\nDisallow: /gp/customer-media/upload\nDisallow: /gp/customer-reviews/common/du\nDisallow: /gp/customer-reviews/write-a-review.html\nDisallow: /gp/flex\nDisallow: /gp/gfix\nDisallow: /gp/history\nDisallow: /gp/item-dispatch\nDisallow: /gp/legacy-handle-buy-box.html\nDisallow: /gp/reader\nDisallow: /gp/registry/wishlist/*/reserve\nDisallow: /gp/richpub/listmania/createpipeline\nDisallow: /gp/music/clipserve\nDisallow: /gp/recsradio\nDisallow: /gp/sign-in\nDisallow: /gp/slides/make-money\nDisallow: /gp/structured-ratings/actions/get-experience.html\nDisallow: /gp/twitter/\nDisallow: /gp/vote\nDisallow: /gp/voting/\nDisallow: /gp/yourstore\nDisallow: /ap/signin\nDisallow: /gp/registry/search.html\nDisallow: /gp/orc/rml/\nDisallow: /gp/dmusic/mp3/player\nDisallow: /gp/entity-alert/external\nDisallow: /gp/customer-reviews/dynamic/sims-box\nDisallow: /review/dynamic/sims-box\nDisallow: /gp/redirect.html\nDisallow: /gp/customer-media/actions/delete/\nDisallow: /gp/customer-media/actions/edit-caption/\nDisallow: /gp/dmusic/\nDisallow: /gp/customer-media/product-gallery/B007HCCOD0\nDisallow: /gp/help/customer/display.html?*nodeId=200534000\nDisallow: /gp/feature.html?*docId=1000632623\nDisallow: /gp/aag\nDisallow: /gp/socialmedia/giveaways\nDisallow: /gp/aw/so.html\nDisallow: /gp/pdp/profile/\nDisallow: /gp/product/product-availability\nDisallow: /gp/offer-listing\nDisallow: /dp/twister-update/\nDisallow: /dp/e-mail-friend/\nDisallow: /gp/registry/wishlist/\nDisallow: /wishlist/\nAllow: /wishlist/universal\nAllow: /wishlist/vendor-button\nAllow: /wishlist/get-button\nDisallow: /gp/wishlist/\nAllow: /gp/wishlist/universal\nAllow: /gp/wishlist/vendor-button\nAllow: /gp/wishlist/ipad-install\nDisallow: /registry/wishlist/\nDisallow: /local/ajax/\nDisallow: /gp/rentallist\nDisallow: /gp/video/dvd-rental/settings\nDisallow: /gp/rl/settings\nDisallow: /gp/video/settings\nDisallow: /gp/video/watchlist\nDisallow: /gp/video/library\nDisallow: /gp/profile/\nDisallow: /reviews/iframe\nDisallow: /gp/help/reports/infringement/jquery/handle-notice-submit.html\nDisallow: /gp/help/customer/handler/handle-email-submit.html\nDisallow: /gp/ask-widget/askWidget*\nDisallow: /gp/dmusic/\nAllow: /gp/dmusic/promotions/AmazonMusicUnlimited\nDisallow: /ss/customer-reviews/lighthouse/\nDisallow: /gp/aw/ol/\nDisallow: /gp/promotion/\nDisallow: /hz/leaderboard/top-reviewers/\nDisallow: /hz/leaderboard/hall-of-fame/\nDisallow: /review/top-reviewers/\nDisallow: /review/top-reviewers\nDisallow: /review/hall-of-fame\nDisallow: /reviews/top-reviewers/\nDisallow: /reviews/top-reviewers\nDisallow: /reviews/hall-of-fame\nDisallow: /hz/help/contact/*/message/$\nDisallow: /-/\nAllow: /-/en/\nDisallow: /gp/aw/shoppingAids/\n\nUser-agent: EtaoSpider\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GoogleAgent-Mariner\nDisallow: /\n\nUser-agent: GoogleAgent-Shopping\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Devin\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: Gemini-Deep-Research\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: MistralAI-User\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Sidetrade indexer bot\nDisallow: /\n\nUser-agent: Google-NotebookLM\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: Copilot\nDisallow: /\n\nUser-agent: Ai2Bot-Dolma\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: iaskspider\nDisallow: /\n\nUser-agent: wpbot\nDisallow: /\n\nUser-agent: aiHitBot\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: img2dataset\nDisallow: /\n\nUser-agent: VelenPublicWebCrawler\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: ISSCyberRiskCrawler\nDisallow: /\n\nUser-agent: CopilotNative\nDisallow: /\n\nUser-agent: CopilotSapphire\nDisallow: /\n\nUser-agent: imgproxy\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Thinkbot\nDisallow: /\n\nUser-agent: AddSearchBot\nDisallow: /\n\nUser-agent: AI2Bot-DeepResearchEval\nDisallow: /\n\nUser-agent: Andibot\nDisallow: /\n\nUser-agent: Anomura\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: BuddyBot\nDisallow: /\n\nUser-agent: Channel3Bot\nDisallow: /\n\nUser-agent: ChatGLM-Spider\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Cloudflare-AutoRAG\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: Crawl4AI\nDisallow: /\n\nUser-agent: Datenbank Crawler\nDisallow: /\n\nUser-agent: DeepSeekBot\nDisallow: /\n\nUser-agent: Echobot Bot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: factset_spyderbot\nDisallow: /\n\nUser-agent: Google-Firebase\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Grok-DeepSearch\nDisallow: /\n\nUser-agent: GrokBot\nDisallow: /\n\nUser-agent: iAskBot\nDisallow: /\n\nUser-agent: IbouBot\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: imageSpider\nDisallow: /\n\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: KlaviyoAIBot\nDisallow: /\n\nUser-agent: KunatoCrawler\nDisallow: /\n\nUser-agent: laion-huggingface-processor\nDisallow: /\n\nUser-agent: Linguee Bot\nDisallow: /\n\nUser-agent: LinkupBot\nDisallow: /\n\nUser-agent: Manus-User\nDisallow: /\n\nUser-agent: meta-webindexer\nDisallow: /\n\nUser-agent: netEstate Imprint Crawler\nDisallow: /\n\nUser-agent: Panscient\nDisallow: /\n\nUser-agent: panscient.com\nDisallow: /\n\nUser-agent: PhindBot\nDisallow: /\n\nUser-agent: Poggio-Citations\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: SBIntuitionsBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: TerraCotta\nDisallow: /\n\nUser-agent: TwinAgent\nDisallow: /\n\nUser-agent: webzio-extended\nDisallow: /\n\nUser-agent: WRTNBot\nDisallow: /\n\nUser-agent: xAI-Grok\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: ZanistaBot\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 2,
+  "canonical_origin": [
+    "https",
+    "www.amazon.fr",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 5.72
+}

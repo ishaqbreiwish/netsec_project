@@ -1,0 +1,732 @@
+{
+  "site": {
+    "rank": "4562",
+    "domain": "howtogeek.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://howtogeek.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:01.739747+00:00",
+      "final_url": "https://www.howtogeek.com/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 982755,
+      "truncated": false,
+      "body_sha256": "e9600f1e9fd59fc40688c184b5e9d653fd4b448e22bc6bf3b0ed1aa6465a5ebf",
+      "redirect_chain": [
+        {
+          "url": "https://howtogeek.com/",
+          "status": 301,
+          "location": "https://www.howtogeek.com/",
+          "headers": {
+            "content-security-policy": [
+              "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How-To Geek - We Explain Technology",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/news/",
+      "depth": 1,
+      "parent_url": "https://www.howtogeek.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:06:02.424843+00:00",
+      "final_url": "https://www.howtogeek.com/news/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 295201,
+      "truncated": false,
+      "body_sha256": "3390e9d2fed0bd2d8bca5e309a6cc1a8e8c39656d697952831842aeb74afb5c0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "News | How-To Geek",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/feed/news/",
+      "depth": 2,
+      "parent_url": "https://www.howtogeek.com/news/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:06:02.906640+00:00",
+      "final_url": "https://www.howtogeek.com/feed/news/",
+      "status": 200,
+      "content_type": "application/xml; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 17674,
+      "truncated": false,
+      "body_sha256": "16028f1f83def3fa061cc20c0c7d715a9786126aeee3290cebf6832a7996f576",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/pc-hardware/",
+      "depth": 1,
+      "parent_url": "https://www.howtogeek.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:06:03.228253+00:00",
+      "final_url": "https://www.howtogeek.com/pc-hardware/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 291253,
+      "truncated": false,
+      "body_sha256": "9c666922a9a4d79b1ac6bd6931cc7a5a9ef54ee6680fbf888b6760cd9ed837dc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "PC Hardware | How-To Geek",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "depth": 2,
+      "parent_url": "https://www.howtogeek.com/news/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:06:03.955806+00:00",
+      "final_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 277924,
+      "truncated": false,
+      "body_sha256": "5d5d5a145827fbe7e02ebb28f90838db0e89d496d80225c5e1ae24cfd58f9563",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "DoorDash confirms data breach exposed customer contact details",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "depth": 3,
+      "parent_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:06:04.462532+00:00",
+      "final_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 292711,
+      "truncated": false,
+      "body_sha256": "81acb1e5c12a95368da9cddf9fc88a41aaca89fdc8b9329ca5e25db092752af7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How You Can Protect Yourself Against Inevitable Data Breaches",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "depth": 4,
+      "parent_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:06:04.967716+00:00",
+      "final_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 297107,
+      "truncated": false,
+      "body_sha256": "3d2734243718b16573fb8ba2f6a3f13d90ecbcd2e89bb79251a2413ad7289dbc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Here's Why You Should Use Two-Factor Authentication (2FA)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/author/jasonfitzpatrick/",
+      "depth": 5,
+      "parent_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:06:05.460403+00:00",
+      "final_url": "https://www.howtogeek.com/author/jasonfitzpatrick/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 240772,
+      "truncated": false,
+      "body_sha256": "06b850705defdf61afba4b0f27383125a3d4a730c0af45be5b4b4062684211cb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Jason Fitzpatrick | How-To Geek",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/doordash-new-data-breach-leaked-emails-and-physical-addresses/",
+      "depth": 3,
+      "parent_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:06:05.848896+00:00",
+      "final_url": "https://www.howtogeek.com/doordash-new-data-breach-leaked-emails-and-physical-addresses/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 290264,
+      "truncated": false,
+      "body_sha256": "2521342f385c0bf2c9fbd17c1edd3fda9092e4a320d285eefbe8e145537a509d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "DoorDash's new data breach leaked emails and physical addresses",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/780233/best-password-manager/",
+      "depth": 4,
+      "parent_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:06:06.412410+00:00",
+      "final_url": "https://www.howtogeek.com/780233/best-password-manager/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 433765,
+      "truncated": false,
+      "body_sha256": "66351979db8579a48b6f28df19dfd2e73eac7029d894e12fbc281a47acb003ae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Best Password Managers of 2025",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/794722/what-is-multi-factor-authentication-mfa/",
+      "depth": 5,
+      "parent_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:06:06.936046+00:00",
+      "final_url": "https://www.howtogeek.com/794722/what-is-multi-factor-authentication-mfa/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 271928,
+      "truncated": false,
+      "body_sha256": "40f5259671d7012825a06a247fa9e3e6e2c861a37c3de7398b1a6b3cc958590f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What Is Multi-Factor Authentication (MFA)?",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/networking/",
+      "depth": 1,
+      "parent_url": "https://www.howtogeek.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:06:07.406702+00:00",
+      "final_url": "https://www.howtogeek.com/networking/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 292208,
+      "truncated": false,
+      "body_sha256": "da7a1a584ff63f58babbc15b625d2144e79d2081489b3fd10ae0d9e16f64d115",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Networking | How-To Geek",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/your-youtube-tv-bill-is-going-up/",
+      "depth": 2,
+      "parent_url": "https://www.howtogeek.com/news/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:06:07.919745+00:00",
+      "final_url": "https://www.howtogeek.com/your-youtube-tv-bill-is-going-up/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 273154,
+      "truncated": false,
+      "body_sha256": "d9a8404036832fc147b0c0234af13a888b6043fd2268a3e50a9d4a0b877458c2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your YouTube TV bill is going up: the plan now costs $90 a month",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/828893/doordash-just-had-a-security-breach/",
+      "depth": 3,
+      "parent_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:06:08.389146+00:00",
+      "final_url": "https://www.howtogeek.com/828893/doordash-just-had-a-security-breach/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 251815,
+      "truncated": false,
+      "body_sha256": "88891215559058507334dc4c909ccf643eb150e6eed8f1f242a1a322ec2fa640",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "DoorDash Just Had a Security Breach",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/343947/how-to-check-if-your-password-has-been-stolen/",
+      "depth": 4,
+      "parent_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:06:08.907158+00:00",
+      "final_url": "https://www.howtogeek.com/343947/how-to-check-if-your-password-has-been-stolen/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 281113,
+      "truncated": false,
+      "body_sha256": "ca78e4ddab41d54397051d0704bf1666241dd28f3b2c41ce6f147424cb80c76d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to Check if Your Password Has Been Stolen",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/195430/how-to-create-a-strong-password-and-remember-it/",
+      "depth": 5,
+      "parent_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:06:09.398657+00:00",
+      "final_url": "https://www.howtogeek.com/195430/how-to-create-a-strong-password-and-remember-it/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 296723,
+      "truncated": false,
+      "body_sha256": "09979835762f3c4115a1025d70cf3f910527d735635b50dbce885b237a6315e6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to Create a Strong Password (and Remember It)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/storage-and-nas/",
+      "depth": 1,
+      "parent_url": "https://www.howtogeek.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:06:09.904252+00:00",
+      "final_url": "https://www.howtogeek.com/storage-and-nas/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 290778,
+      "truncated": false,
+      "body_sha256": "ead9639f3ba860e890d2d009fc316635139022744b85e49c0b566e055b84608c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Storage and NAS | How-To Geek",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/mechanical-keyboard-potential-malicious-macros/",
+      "depth": 2,
+      "parent_url": "https://www.howtogeek.com/news/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:06:10.390771+00:00",
+      "final_url": "https://www.howtogeek.com/mechanical-keyboard-potential-malicious-macros/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 278072,
+      "truncated": false,
+      "body_sha256": "848f77fbdc6baee5290406099a554f532cefb413c93abffa03f6b4f1934cf5ef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your keyboard software may have a web security problem you shouldn't ignore",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/scammers-are-smarter/",
+      "depth": 3,
+      "parent_url": "https://www.howtogeek.com/doordash-data-breach-details/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:06:10.919142+00:00",
+      "final_url": "https://www.howtogeek.com/scammers-are-smarter/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 320585,
+      "truncated": false,
+      "body_sha256": "ba2ac4c72d8d3c62eaee78b93003957f3740d9f75b0c9eed9cc61ff8dd58edf5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "6 Ways Phishing Scammers Imitate Real People and Brands",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/687906/how-to-get-data-breach-alerts-from-mozillas-firefox-monitor/",
+      "depth": 4,
+      "parent_url": "https://www.howtogeek.com/protect-yourself-against-inevitable-data-breaches/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:06:11.470570+00:00",
+      "final_url": "https://www.howtogeek.com/687906/how-to-get-data-breach-alerts-from-mozillas-firefox-monitor/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 291084,
+      "truncated": false,
+      "body_sha256": "aed9354c351f4226451620441fce6d40b7e0cb1fc6d155708ef5663f194804b9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to Get Data Breach Alerts from Mozilla's Firefox Monitor",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4562",
+      "domain": "howtogeek.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.howtogeek.com/141500/why-you-should-use-a-password-manager-and-how-to-get-started/",
+      "depth": 5,
+      "parent_url": "https://www.howtogeek.com/117047/why-you-should-use-two-factor-authentication-2fa/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:06:11.959396+00:00",
+      "final_url": "https://www.howtogeek.com/141500/why-you-should-use-a-password-manager-and-how-to-get-started/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * data: 'unsafe-eval' 'unsafe-inline' blob: steam:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 310116,
+      "truncated": false,
+      "body_sha256": "353ab419689c424309098fb86c7a0368f2aa1fde4c362eafb33514949822b4a2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Why You Should Use a Password Manager, and How to Get Started",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://howtogeek.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:01.241225+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.howtogeek.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://howtogeek.com/robots.txt",
+          "status": 301,
+          "location": "https://www.howtogeek.com/robots.txt"
+        }
+      ],
+      "body_sha256": "eb34f0bca17c4358c13a002da0a4342e7c326bc294729e15913552f685478f92",
+      "body": "# Valnet content is made available for your non-commercial use subject to our\n# Terms of Use here: https://www.valnetinc.com/en/terms-of-use\n# Use of any robot, crawler, or other tool to scrape, harvest, extract, or retrieve any content on\n# this website using automated means is prohibited without written permission from Valnet.\n# Prohibited uses include but are not limited to:\n# (1) text and data mining under Art. 4 of the EU Directive on Copyright in the Digital Single\n# Market;\n# (2) development or operation of artificial intelligence or machine learning software or\n# databases, including by training, fine-tuning, embedding, and retrieval-augmented generation;\n# (3) creating data sets containing our content or sharing it with others; and\n# (4) any commercial purposes.\n# Contact info@valnetinc.com for assistance.\nUser-agent: *\nDisallow: /admin/\nDisallow: /api/auth\nDisallow: /api/v1\nDisallow: /api/v2\nDisallow: /api/v3\nDisallow: /author/*/page/\nDisallow: /comment-fetch/\nDisallow: /comment-reply-fetch/\nDisallow: /fetch/\nDisallow: /modules-fetch/\nDisallow: /mymodule/tag/\nDisallow: /mymodule/vehicle-sub-model-year-tag-trim/compare/\nDisallow: /mymodule/vehicle-sub-model-year-tag/\nDisallow: /*pixel.png\nDisallow: /profile/\nDisallow: /public/build/quill\nDisallow: /search/\nDisallow: /tag/interaction-card/\nDisallow: /tag/search/db-home/\nDisallow: /tag/search/listing-page/\nDisallow: /tldr/\nDisallow: /wordpress/wp-content/\n\n# Block AI content scrapers\nUser-agent: \"008\"\nUser-agent: Amazonbot\nUser-agent: amazon-Quick-on-behalf-of\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: FriendlyCrawler\nUser-agent: Google-Extended\nUser-agent: GPTBot\nUser-agent: HTTrack\nUser-agent: ImagesiftBot\nUser-agent: meta-externalagent\nUser-agent: MistralAI-Training\nUser-agent: Nutch\nUser-agent: Offline Explorer\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: Scrapy\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: YouBot\nDisallow: /\n\nSitemap: https://www.howtogeek.com/sitemap.xml\nSitemap: https://www.howtogeek.com/post_google_news.xml\n\n"
+    },
+    {
+      "url": "https://www.howtogeek.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:01.739577+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.howtogeek.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "eb34f0bca17c4358c13a002da0a4342e7c326bc294729e15913552f685478f92",
+      "body": "# Valnet content is made available for your non-commercial use subject to our\n# Terms of Use here: https://www.valnetinc.com/en/terms-of-use\n# Use of any robot, crawler, or other tool to scrape, harvest, extract, or retrieve any content on\n# this website using automated means is prohibited without written permission from Valnet.\n# Prohibited uses include but are not limited to:\n# (1) text and data mining under Art. 4 of the EU Directive on Copyright in the Digital Single\n# Market;\n# (2) development or operation of artificial intelligence or machine learning software or\n# databases, including by training, fine-tuning, embedding, and retrieval-augmented generation;\n# (3) creating data sets containing our content or sharing it with others; and\n# (4) any commercial purposes.\n# Contact info@valnetinc.com for assistance.\nUser-agent: *\nDisallow: /admin/\nDisallow: /api/auth\nDisallow: /api/v1\nDisallow: /api/v2\nDisallow: /api/v3\nDisallow: /author/*/page/\nDisallow: /comment-fetch/\nDisallow: /comment-reply-fetch/\nDisallow: /fetch/\nDisallow: /modules-fetch/\nDisallow: /mymodule/tag/\nDisallow: /mymodule/vehicle-sub-model-year-tag-trim/compare/\nDisallow: /mymodule/vehicle-sub-model-year-tag/\nDisallow: /*pixel.png\nDisallow: /profile/\nDisallow: /public/build/quill\nDisallow: /search/\nDisallow: /tag/interaction-card/\nDisallow: /tag/search/db-home/\nDisallow: /tag/search/listing-page/\nDisallow: /tldr/\nDisallow: /wordpress/wp-content/\n\n# Block AI content scrapers\nUser-agent: \"008\"\nUser-agent: Amazonbot\nUser-agent: amazon-Quick-on-behalf-of\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: FriendlyCrawler\nUser-agent: Google-Extended\nUser-agent: GPTBot\nUser-agent: HTTrack\nUser-agent: ImagesiftBot\nUser-agent: meta-externalagent\nUser-agent: MistralAI-Training\nUser-agent: Nutch\nUser-agent: Offline Explorer\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: QuillBot\nUser-agent: quillbot.com\nUser-agent: Scrapy\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: YouBot\nDisallow: /\n\nSitemap: https://www.howtogeek.com/sitemap.xml\nSitemap: https://www.howtogeek.com/post_google_news.xml\n\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.howtogeek.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 11.58
+}

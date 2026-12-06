@@ -1,0 +1,773 @@
+{
+  "site": {
+    "rank": "284",
+    "domain": "zendesk.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://zendesk.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:44.819091+00:00",
+      "final_url": "https://www.zendesk.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 911167,
+      "truncated": false,
+      "body_sha256": "9fad07c6c96bea6b05408dd985678adf46af02c6b83354a878126ca672a9c324",
+      "redirect_chain": [
+        {
+          "url": "https://zendesk.com/",
+          "status": 301,
+          "location": "https://www.zendesk.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI-Powered Customer Service Platform | Zendesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/demo/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:45.455950+00:00",
+      "final_url": "https://www.zendesk.com/demo/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 157101,
+      "truncated": false,
+      "body_sha256": "844176fbcf18bd9c160209a18196e8caabaf284d3082b5d8ffa5cb159d9c9ef9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk Demo | Watch a Quick Help Desk Software Demo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/platform/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:45.900622+00:00",
+      "final_url": "https://www.zendesk.com/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 893960,
+      "truncated": false,
+      "body_sha256": "5239d1e62a8853f5525ae67d36e60737305cfdcca892038dd594aec4a3716707",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Develop custom experiences with the Zendesk Platform | Zendesk Sunshine",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/it/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:46.477449+00:00",
+      "final_url": "https://www.zendesk.com/it/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 888771,
+      "truncated": false,
+      "body_sha256": "4542c3245d95d19b9b7b02bd391043a8ec6b800df3c25d5755694f4873888f03",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sviluppa esperienze personalizzate con la piattaforma Zendesk | Zendesk Sunshine",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/dk/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:46.968529+00:00",
+      "final_url": "https://www.zendesk.com/dk/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 881535,
+      "truncated": false,
+      "body_sha256": "5636901803fd37d019b28d969084fdfe99953004bab4394bafcc20c7b0ec7b85",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Develop customised experiences with the Zendesk Platform | Zendesk Sunshine",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/service/ai/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:47.483569+00:00",
+      "final_url": "https://www.zendesk.com/service/ai/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 819955,
+      "truncated": false,
+      "body_sha256": "0602d1d791a3a6d1e9669ae00216677e8f59e5686808962e2fe92e84c2b06437",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk AI for customer service and support",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/se/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:47.986343+00:00",
+      "final_url": "https://www.zendesk.com/se/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 881589,
+      "truncated": false,
+      "body_sha256": "60c8695ff6ba0a6a6599fc7ab23a3ae263ecccc403f78221143f801e3e724a98",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Develop customised experiences with the Zendesk Platform | Zendesk Sunshine",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/marketplace/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:48.497882+00:00",
+      "final_url": "https://www.zendesk.com/marketplace/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-RSHiUvZiskFMTbcyM3HXk3' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 5603,
+      "truncated": false,
+      "body_sha256": "0adfd378c9ff41cf619aa267b8e949cb7cd52eb224bfeaa240f83357c2e3583b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/au/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:48.863240+00:00",
+      "final_url": "https://www.zendesk.com/au/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 889402,
+      "truncated": false,
+      "body_sha256": "df8aa199ac4cc6e78bac68d4dabda6fcf58bfb14bd6a65800632794b26c30493",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk Platform for customised experiences | Zendesk Australia",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/trust-center/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:49.512732+00:00",
+      "final_url": "https://www.zendesk.com/trust-center/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 885381,
+      "truncated": false,
+      "body_sha256": "c69acc93a4f307e19772ee566ee6bd5bedede0e52748281b27c8760a4e20068e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security, Privacy and Legal | Zendesk Trust Center",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/in/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:50.009788+00:00",
+      "final_url": "https://www.zendesk.com/in/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 890427,
+      "truncated": false,
+      "body_sha256": "f74030ecbf8df63c7728b0487b79f0c32595f9282e6c03523faef6cde2ee8123",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Build custom experiences on Zendesk Platform | Zendesk India",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/employee-service/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:50.573407+00:00",
+      "final_url": "https://www.zendesk.com/employee-service/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 942369,
+      "truncated": false,
+      "body_sha256": "0e9497132a6e10be5354f8ed1092c078e46bbabcb9e04de58dc4abfca6e1d446",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk: AI-Powered Employee Service Solution",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/sg/platform/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:51.098694+00:00",
+      "final_url": "https://www.zendesk.com/sg/platform/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 889414,
+      "truncated": false,
+      "body_sha256": "90f8c584d7d08bfb132909c5d778af1de37e918610c03ae22564716aa44a3c22",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk Platform for customised experiences | Zendesk Singapore",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/business/startups/",
+      "depth": 1,
+      "parent_url": "https://www.zendesk.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:51.593974+00:00",
+      "final_url": "https://www.zendesk.com/business/startups/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 818537,
+      "truncated": false,
+      "body_sha256": "5d2d909db41e879eca6804e98650f2fc8ebe1e7e1de3cd033f4c3a0dff2b3371",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk for startups: AI customer service solution that scales",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-policy/",
+      "depth": 2,
+      "parent_url": "https://www.zendesk.com/platform/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:52.536904+00:00",
+      "final_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 535996,
+      "truncated": false,
+      "body_sha256": "cdf66b86dd02949498439e683b6304a33ffd7506c4fe514f9c25cbbe7d97f3d8",
+      "redirect_chain": [
+        {
+          "url": "https://www.zendesk.com/company/agreements-and-terms/privacy-policy/",
+          "status": 301,
+          "location": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
+          "headers": {
+            "content-security-policy": [
+              "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=0; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy Notice",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/customer-experience/",
+      "depth": 3,
+      "parent_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:53.566305+00:00",
+      "final_url": "https://www.zendesk.com/service/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 847804,
+      "truncated": false,
+      "body_sha256": "ad7edfd3c0af49f9b93f15bef9b0cd65614e71df16c084941eaff3d64e5930d8",
+      "redirect_chain": [
+        {
+          "url": "https://www.zendesk.com/customer-experience/",
+          "status": 301,
+          "location": "https://www.zendesk.com/service/",
+          "headers": {
+            "content-security-policy": [
+              "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=0; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI-powered customer service software | Zendesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/campaigns/gartner-mq-crm-2025/",
+      "depth": 4,
+      "parent_url": "https://www.zendesk.com/service/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:54.640068+00:00",
+      "final_url": "https://www.zendesk.com/campaigns/gartner-mq-crm-2026/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 369342,
+      "truncated": false,
+      "body_sha256": "b2e8078ae6c82893d60a8bf54221ef21d730a7213aae861e03706b0af71eed9d",
+      "redirect_chain": [
+        {
+          "url": "https://www.zendesk.com/campaigns/gartner-mq-crm-2025/",
+          "status": 301,
+          "location": "https://www.zendesk.com/campaigns/gartner-mq-crm-2026/",
+          "headers": {
+            "content-security-policy": [
+              "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=0; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/newsroom/press-releases/zendesk-named-a-leader-for-the-second-consecutive-year-in-the-2026-gartner-magic-quadrant-for-crm-customer-engagement-center/",
+      "depth": 5,
+      "parent_url": "https://www.zendesk.com/campaigns/gartner-mq-crm-2026/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:55.135490+00:00",
+      "final_url": "https://www.zendesk.com/newsroom/press-releases/zendesk-named-a-leader-for-the-second-consecutive-year-in-the-2026-gartner-magic-quadrant-for-crm-customer-engagement-center/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 394453,
+      "truncated": false,
+      "body_sha256": "fa10666cb42ef84acde8d93476c03637c56da7db2a728eb50d567cd9c76bf954",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zendesk Named a Leader for the Second Consecutive Year in the 2026 Gartner\u00ae Magic Quadrant\u2122 for CRM Customer Engagement Center",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/sitemap/",
+      "depth": 3,
+      "parent_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:55.749606+00:00",
+      "final_url": "https://www.zendesk.com/sitemap/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 393223,
+      "truncated": false,
+      "body_sha256": "2ed43206dacf64d37df0398cba8c2a43d0eb6e5f1de492d0a82fd414723d25e1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Zendesk Sitemap for Quick Navigation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/customer/vimeo-services/",
+      "depth": 4,
+      "parent_url": "https://www.zendesk.com/service/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:56.189711+00:00",
+      "final_url": "https://www.zendesk.com/customer/vimeo-services/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 435896,
+      "truncated": false,
+      "body_sha256": "697771c456f14b30e2775a152ca47484921817161f6434a13b641e7fa9230860",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Vimeo taps Zendesk pro services for enterprise-level CX solution",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "284",
+      "domain": "zendesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zendesk.com/sell/crm/what-is-crm/",
+      "depth": 3,
+      "parent_url": "https://www.zendesk.com/company/agreements-and-terms/privacy-notice/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:56.791061+00:00",
+      "final_url": "https://www.zendesk.com/sell/crm/what-is-crm/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src * wss://*.zopim.com 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'self' *.zendesk.com *.zendesk.co.jp *.zendesk.co.uk *.zendesk.com.br *.zendesk.com.mx *.zendesk.de *.zendesk.es *.zendesk.fr *.zendesk.kr *.zendesk.nl *.zendesk.tw *.zendesk.hk staging500.resultsbydesign.com zendesk.ddev.site; font-src * data:; img-src * blob: data:; media-src * blob:;worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; preload"
+        ]
+      },
+      "body_bytes": 697773,
+      "truncated": false,
+      "body_sha256": "a9a1bb17379362065b3603a62aea54395fc84dc093b0916677c7f5b1cb1f22a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What is CRM (customer relationship management)? Full guide",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://zendesk.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:44.311366+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.zendesk.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://zendesk.com/robots.txt",
+          "status": 301,
+          "location": "https://www.zendesk.com/robots.txt"
+        }
+      ],
+      "body_sha256": "febf032bdcc18f83dbd17c75b2903f569c43c3f21f364616b2cda97714c36166",
+      "body": "User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /thank-you-enterprise-demo/\nDisallow: /company/index/thank-you/\nDisallow: /lp/adwords\nDisallow: /zendesk-adwords-template/\nDisallow: /brand\nDisallow: /brand/\nDisallow: /public/assets/html/\nDisallow: /company/add-ons-agreement/\nDisallow: /company/reseller-add-ons-agreement/\nDisallow: /public/assets/sitemaps/\nDisallow: /blog-ads-api-output/\nDisallow: /blog/tags/expertise-zip\nDisallow: /blog/tags/innovation-zip\nDisallow: /blog/tags/trends-insight-zip\nDisallow: /blog/tags/customer-service-zip\nDisallow: /blog/tags/employee-service-zip\nDisallow: /blog/tags/executive-insights-zip\nDisallow: /blog/tags/best-practices-zip\nDisallow: /blog/tags/product-news-zip\nDisallow: /blog/tags/research-and-data-zip\nDisallow: /blog/tags/customers-and-partners-zip\nDisallow: /blog/tags/benchmark-zip\nDisallow: /blog/tags/guides-zip\nDisallow: /blog/tags/leadership-zip\nDisallow: /blog/tags/podcasts-zip\nDisallow: /blog/tags/reports-zip\nSitemap: https://www.zendesk.com/generated_sitemap.xml"
+    },
+    {
+      "url": "https://www.zendesk.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:44.818424+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.zendesk.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "febf032bdcc18f83dbd17c75b2903f569c43c3f21f364616b2cda97714c36166",
+      "body": "User-agent: *\nAllow: /\nDisallow: /thank-you/\nDisallow: /thank-you-enterprise-demo/\nDisallow: /company/index/thank-you/\nDisallow: /lp/adwords\nDisallow: /zendesk-adwords-template/\nDisallow: /brand\nDisallow: /brand/\nDisallow: /public/assets/html/\nDisallow: /company/add-ons-agreement/\nDisallow: /company/reseller-add-ons-agreement/\nDisallow: /public/assets/sitemaps/\nDisallow: /blog-ads-api-output/\nDisallow: /blog/tags/expertise-zip\nDisallow: /blog/tags/innovation-zip\nDisallow: /blog/tags/trends-insight-zip\nDisallow: /blog/tags/customer-service-zip\nDisallow: /blog/tags/employee-service-zip\nDisallow: /blog/tags/executive-insights-zip\nDisallow: /blog/tags/best-practices-zip\nDisallow: /blog/tags/product-news-zip\nDisallow: /blog/tags/research-and-data-zip\nDisallow: /blog/tags/customers-and-partners-zip\nDisallow: /blog/tags/benchmark-zip\nDisallow: /blog/tags/guides-zip\nDisallow: /blog/tags/leadership-zip\nDisallow: /blog/tags/podcasts-zip\nDisallow: /blog/tags/reports-zip\nSitemap: https://www.zendesk.com/generated_sitemap.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.zendesk.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 13.17
+}

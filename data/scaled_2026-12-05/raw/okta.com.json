@@ -1,0 +1,790 @@
+{
+  "site": {
+    "rank": "346",
+    "domain": "okta.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://okta.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:58.180306+00:00",
+      "final_url": "https://www.okta.com/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 442238,
+      "truncated": false,
+      "body_sha256": "16dfa3df2dfe6aa71d12a5276312c188515ee950f2150b77b581798fe14cffa0",
+      "redirect_chain": [
+        {
+          "url": "https://okta.com/",
+          "status": 301,
+          "location": "https://www.okta.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Secure Identity for Employees, Customers, and AI | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/webinars/hub/masterclass-govern-all-identities-at-scale/",
+      "depth": 1,
+      "parent_url": "https://www.okta.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:58.852697+00:00",
+      "final_url": "https://www.okta.com/webinars/hub/masterclass-govern-all-identities-at-scale/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 331682,
+      "truncated": false,
+      "body_sha256": "5146e4602cd40f0a3385381449056675209687317353ed5be8a31b918b4a812a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Masterclass: Govern all identities at scaleOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/resources/",
+      "depth": 2,
+      "parent_url": "https://www.okta.com/webinars/hub/masterclass-govern-all-identities-at-scale/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:59.757639+00:00",
+      "final_url": "https://www.okta.com/resources/discovery/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 372144,
+      "truncated": false,
+      "body_sha256": "5da4ae4140dd8d66e49584d294af84bb39c3b7b61da18c21500c0d94dc8f4789",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/resources/",
+          "status": 301,
+          "location": "https://www.okta.com/resources/discovery/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Okta Resource Hub: Identity & Access Management (IAM) GuidesOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/search",
+      "depth": 1,
+      "parent_url": "https://www.okta.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:00.306321+00:00",
+      "final_url": "https://www.okta.com/search",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri /report-csp-violation"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=315360000"
+        ]
+      },
+      "body_bytes": 1066090,
+      "truncated": false,
+      "body_sha256": "869aa8972feace8eb17af77a84536adae14abe095b83922db4b715eb74ce793c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Search | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/au/search",
+      "depth": 2,
+      "parent_url": "https://www.okta.com/search",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:00.950393+00:00",
+      "final_url": "https://www.okta.com/au/search",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri /report-csp-violation"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=315360000"
+        ]
+      },
+      "body_bytes": 1049883,
+      "truncated": false,
+      "body_sha256": "446c9ba52f6a729db3e235832d42a563e7a783b8697e76b67c48ab8f149f2b61",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Search | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/oktane/on-demand/",
+      "depth": 3,
+      "parent_url": "https://www.okta.com/au/search",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:01.429970+00:00",
+      "final_url": "https://www.okta.com/oktane/on-demand/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 117704,
+      "truncated": false,
+      "body_sha256": "b886dadf1403360236dfd07aff6e08e419f37a8fc7185ff632787616b154d230",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Oktane On-Demand: Watch Keynotes & Breakout Sessions | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/form-oktane-early-interest/",
+      "depth": 4,
+      "parent_url": "https://www.okta.com/oktane/on-demand/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:01.888295+00:00",
+      "final_url": "https://www.okta.com/form-oktane-early-interest/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri /report-csp-violation"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=315360000"
+        ]
+      },
+      "body_bytes": 968880,
+      "truncated": false,
+      "body_sha256": "f9341e08917149bdc9a379339edb7cd319d0547f83507f41c9fcbb2e079bf48c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Oktane Early Interest | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/pt/",
+      "depth": 5,
+      "parent_url": "https://www.okta.com/form-oktane-early-interest/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:02.586379+00:00",
+      "final_url": "https://www.okta.com/pt-br/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 472223,
+      "truncated": false,
+      "body_sha256": "9db585a5fd63af24ab6b56d859deba54a53ecff9960f23892106306be1e8620c",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/pt/",
+          "status": 301,
+          "location": "https://www.okta.com/pt-br/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Identidade segura para funcion\u00e1rios, clientes e IA | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/en-au/blog/product-innovations/",
+      "depth": 3,
+      "parent_url": "https://www.okta.com/au/search",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:03.288762+00:00",
+      "final_url": "https://www.okta.com/en-au/blog/product-innovations/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 536263,
+      "truncated": false,
+      "body_sha256": "4ddf986c26a5422775f2444d129e1354a5ec2241a4942afe4b63d7006bdd12b8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Product Innovation Hub | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/blog/ai/shadow-ai-agent-discovery/",
+      "depth": 4,
+      "parent_url": "https://www.okta.com/en-au/blog/product-innovations/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:04.803906+00:00",
+      "final_url": "https://www.okta.com/blog/ai/shadow-ai-agent-discovery/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 317508,
+      "truncated": false,
+      "body_sha256": "297fcfa4e7430aac91dd02edb4fe958a8debdfee4ff011dceef5673a6c1c58a9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Shadow AI Endpoint Security: Discover & Govern Local Agents | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/fr/",
+      "depth": 5,
+      "parent_url": "https://www.okta.com/form-oktane-early-interest/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:05.608678+00:00",
+      "final_url": "https://www.okta.com/fr-fr/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 453458,
+      "truncated": false,
+      "body_sha256": "1875d551dbdf8511e5594dcee4c445f9cd4277cd2d4b5d5e826903275388f767",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/fr/",
+          "status": 301,
+          "location": "https://www.okta.com/fr-fr/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Le nouveau standard de l\u2019identit\u00e9 num\u00e9rique par Okta | Okta FROkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/pt-br/",
+      "depth": 1,
+      "parent_url": "https://www.okta.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:06.386200+00:00",
+      "final_url": "https://www.okta.com/pt-br/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 472223,
+      "truncated": false,
+      "body_sha256": "9db585a5fd63af24ab6b56d859deba54a53ecff9960f23892106306be1e8620c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Identidade segura para funcion\u00e1rios, clientes e IA | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/de/search",
+      "depth": 2,
+      "parent_url": "https://www.okta.com/search",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:06.730150+00:00",
+      "final_url": "https://www.okta.com/de/search",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri /report-csp-violation"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=315360000"
+        ]
+      },
+      "body_bytes": 1054132,
+      "truncated": false,
+      "body_sha256": "8848104c02263a78b099256ac058d6e52311bdff9576667a8c110d62482194fc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Suche | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/services/training",
+      "depth": 3,
+      "parent_url": "https://www.okta.com/au/search",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:07.656918+00:00",
+      "final_url": "https://www.okta.com/services/training/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 311184,
+      "truncated": false,
+      "body_sha256": "39b6ffcae2f4bceb64a14ab328ba347b1323f3dcb6faf2da707d169c23067623",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/services/training",
+          "status": 301,
+          "location": "https://www.okta.com/services/training/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubdomains;"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Training | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/newsroom/press-releases/okta-for-ai-agents-core-brings-lifecycle-governance-to-regulated-environments/",
+      "depth": 4,
+      "parent_url": "https://www.okta.com/en-au/blog/product-innovations/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:08.545034+00:00",
+      "final_url": "https://www.okta.com/newsroom/press-releases/okta-for-ai-agents-core-brings-lifecycle-governance-to-regulated-environments/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 307919,
+      "truncated": false,
+      "body_sha256": "d174f5ca71107b993bd4af67a79ab028d2af872555438cca0af6a86bdf6bf4a7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Okta is the first independent and neutral identity platform to bring AI agent governance to highly regulated environmentsOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/jp/",
+      "depth": 5,
+      "parent_url": "https://www.okta.com/form-oktane-early-interest/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:09.325083+00:00",
+      "final_url": "https://www.okta.com/ja-jp/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 487911,
+      "truncated": false,
+      "body_sha256": "998bb373508321576cb50f56a0970d6632eccac2b67347feee36f1d968d624db",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/jp/",
+          "status": 301,
+          "location": "https://www.okta.com/ja-jp/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u30a2\u30a4\u30c7\u30f3\u30c6\u30a3\u30c6\u30a3\u7ba1\u7406\u3067\u30bb\u30ad\u30e5\u30ea\u30c6\u30a3\u3092\u5f37\u5316\uff5cOktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/en-ca/",
+      "depth": 1,
+      "parent_url": "https://www.okta.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:10.050097+00:00",
+      "final_url": "https://www.okta.com/en-ca/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 443773,
+      "truncated": false,
+      "body_sha256": "e81cbdd7a4c18c6e188873b5c12dd3b88a4768a7efade306543eb9c2609ff533",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Secure Identity for Employees, Customers, and AI | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/kr/search",
+      "depth": 2,
+      "parent_url": "https://www.okta.com/search",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:10.870001+00:00",
+      "final_url": "https://www.okta.com/kr/search",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri /report-csp-violation"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=315360000"
+        ]
+      },
+      "body_bytes": 1052948,
+      "truncated": false,
+      "body_sha256": "9daf36dbed1da953069d25e1d635cbb996a606c741816a00bae8f54c3b792a11",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\uac80\uc0c9 | Okta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/company",
+      "depth": 3,
+      "parent_url": "https://www.okta.com/au/search",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:11.690966+00:00",
+      "final_url": "https://www.okta.com/company/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 391240,
+      "truncated": false,
+      "body_sha256": "7c3c319edae475c21d4b7ec409d2eaae4638bd4ec829cc171107e9a34c3b46a5",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/company",
+          "status": 301,
+          "location": "https://www.okta.com/company/",
+          "headers": {
+            "content-security-policy": [
+              "report-uri /report-csp-violation"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=315360000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Identity for Customers, Workforce, and AI | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/responsibility/supporting-our-communities/",
+      "depth": 4,
+      "parent_url": "https://www.okta.com/company/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:12.582601+00:00",
+      "final_url": "https://www.okta.com/company/responsibility/supporting-our-communities/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 316258,
+      "truncated": false,
+      "body_sha256": "1a04b031dbfbc403c7862a1ad9787c1dec9b7ef58f3c1fc180eda8772d412421",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/responsibility/supporting-our-communities/",
+          "status": 301,
+          "location": "https://www.okta.com/company/responsibility/supporting-our-communities/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Social and Environmental Responsibility - Supporting Our Communities | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "346",
+      "domain": "okta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.okta.com/es/",
+      "depth": 5,
+      "parent_url": "https://www.okta.com/form-oktane-early-interest/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:13.592216+00:00",
+      "final_url": "https://www.okta.com/es-mx/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains;"
+        ]
+      },
+      "body_bytes": 450884,
+      "truncated": false,
+      "body_sha256": "694d9635d649d724ccbf2da6b88950c5cd57165ba3a9af482526fa80a337e891",
+      "redirect_chain": [
+        {
+          "url": "https://www.okta.com/es/",
+          "status": 301,
+          "location": "https://www.okta.com/es-mx/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Identidad segura para empleados, clientes e IA | OktaOkta on YoutubeOkta on XOkta on LinkedIn",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://okta.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:57.797482+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.okta.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://okta.com/robots.txt",
+          "status": 301,
+          "location": "https://www.okta.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c1f9eb29d75800e04f12993a7c62259ed447a6afb5d4ee352318cd2469d5c533",
+      "body": "# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\n# User-agent: *\n# Disallow: /\n\nUser-agent: *AdobeEdgeOptimize/1.0*\nAllow: /\n\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password/\nDisallow: /index.php/user/register/\nDisallow: /index.php/user/login/\nDisallow: /index.php/user/logout/\nDisallow: /investor-nav/\nDisallow: /integrations/?page=*\nDisallow: /blog/?*page=*\nDisallow: /press-room/*?page=*\n\nSitemap: https://www.okta.com/sitemap.xml\nSitemap: https://www.okta.com/jp/sitemap.xml\nSitemap: https://www.okta.com/nl/sitemap.xml\nSitemap: https://www.okta.com/uk/sitemap.xml\nSitemap: https://www.okta.com/fr/sitemap.xml\nSitemap: https://www.okta.com/de/sitemap.xml\nSitemap: https://www.okta.com/au/sitemap.xml\nSitemap: https://www.okta.com/sg/sitemap.xml\nSitemap: https://www.okta.com/kr/sitemap.xml\n\nSitemap: https://www.okta.com/sitemap-root.xml\nSitemap: https://www.okta.com/sitemap-aem.xml\nSitemap: https://www.okta.com/ja-jp/sitemap-aem.xml\nSitemap: https://www.okta.com/en-nl/sitemap-aem.xml\nSitemap: https://www.okta.com/en-gb/sitemap-aem.xml\nSitemap: https://www.okta.com/fr-fr/sitemap-aem.xml\nSitemap: https://www.okta.com/de-de/sitemap-aem.xml\nSitemap: https://www.okta.com/en-au/sitemap-aem.xml\nSitemap: https://www.okta.com/en-sg/sitemap-aem.xml\nSitemap: https://www.okta.com/ko-kr/sitemap-aem.xml\nSitemap: https://www.okta.com/en-se/sitemap-aem.xml\n\nSitemap: https://www.okta.com/es-mx/sitemap-aem.xml\nSitemap: https://www.okta.com/pt-br/sitemap-aem.xml\nSitemap: https://www.okta.com/es-es/sitemap-aem.xml\nSitemap: https://www.okta.com/en-ca/sitemap-aem.xml"
+    },
+    {
+      "url": "https://www.okta.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:58.180229+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.okta.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c1f9eb29d75800e04f12993a7c62259ed447a6afb5d4ee352318cd2469d5c533",
+      "body": "# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\n# User-agent: *\n# Disallow: /\n\nUser-agent: *AdobeEdgeOptimize/1.0*\nAllow: /\n\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register/\nDisallow: /user/password/\nDisallow: /user/login/\nDisallow: /user/logout/\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password/\nDisallow: /index.php/user/register/\nDisallow: /index.php/user/login/\nDisallow: /index.php/user/logout/\nDisallow: /investor-nav/\nDisallow: /integrations/?page=*\nDisallow: /blog/?*page=*\nDisallow: /press-room/*?page=*\n\nSitemap: https://www.okta.com/sitemap.xml\nSitemap: https://www.okta.com/jp/sitemap.xml\nSitemap: https://www.okta.com/nl/sitemap.xml\nSitemap: https://www.okta.com/uk/sitemap.xml\nSitemap: https://www.okta.com/fr/sitemap.xml\nSitemap: https://www.okta.com/de/sitemap.xml\nSitemap: https://www.okta.com/au/sitemap.xml\nSitemap: https://www.okta.com/sg/sitemap.xml\nSitemap: https://www.okta.com/kr/sitemap.xml\n\nSitemap: https://www.okta.com/sitemap-root.xml\nSitemap: https://www.okta.com/sitemap-aem.xml\nSitemap: https://www.okta.com/ja-jp/sitemap-aem.xml\nSitemap: https://www.okta.com/en-nl/sitemap-aem.xml\nSitemap: https://www.okta.com/en-gb/sitemap-aem.xml\nSitemap: https://www.okta.com/fr-fr/sitemap-aem.xml\nSitemap: https://www.okta.com/de-de/sitemap-aem.xml\nSitemap: https://www.okta.com/en-au/sitemap-aem.xml\nSitemap: https://www.okta.com/en-sg/sitemap-aem.xml\nSitemap: https://www.okta.com/ko-kr/sitemap-aem.xml\nSitemap: https://www.okta.com/en-se/sitemap-aem.xml\n\nSitemap: https://www.okta.com/es-mx/sitemap-aem.xml\nSitemap: https://www.okta.com/pt-br/sitemap-aem.xml\nSitemap: https://www.okta.com/es-es/sitemap-aem.xml\nSitemap: https://www.okta.com/en-ca/sitemap-aem.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.okta.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 17.24
+}

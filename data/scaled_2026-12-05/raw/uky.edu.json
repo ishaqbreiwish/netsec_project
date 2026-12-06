@@ -1,0 +1,2218 @@
+{
+  "site": {
+    "rank": "5182",
+    "domain": "uky.edu",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://uky.edu/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:17.471012+00:00",
+      "final_url": "https://www.uky.edu/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 105451,
+      "truncated": false,
+      "body_sha256": "250e98e13a9550b18e67693acb646409e6c84f65c4204de8177d00a1410978ec",
+      "redirect_chain": [
+        {
+          "url": "https://uky.edu/",
+          "status": 301,
+          "location": "https://www.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/canvas/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:06:18.100636+00:00",
+      "final_url": "https://www.uky.edu/canvas/",
+      "status": 200,
+      "content_type": "text/html; charset=ISO-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 4367,
+      "truncated": false,
+      "body_sha256": "fb5d0c32206d7805aa82104b6269cf488cbbea5ac83a630a0a0ab5d8e5ac8169",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Canvas | University of Kentucky",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/its/customer-support-student-it-enablement/customer-services",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/canvas/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:06:18.431347+00:00",
+      "final_url": "https://www.uky.edu/its/customer-support-student-it-enablement/customer-services",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/its/customer-support-student-it-enablement/customer-services",
+          "status": 302,
+          "location": "https://its.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/faculty-and-staff/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:06:18.945968+00:00",
+      "final_url": "https://www.uky.edu/faculty-and-staff/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 302,
+      "truncated": false,
+      "body_sha256": "c80ddca2418dfb114de36a6f5052c9f7094dab006484186bde3fd31babb8bbca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Redirecting to /faculty-staff",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/faculty-staff",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/faculty-and-staff/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:06:19.928536+00:00",
+      "final_url": "https://www.uky.edu/faculty-staff/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 105735,
+      "truncated": false,
+      "body_sha256": "8dc51f58738b45f79f9ac91833e38ec36f36e1d2c0998ad7d9d12a6744c280ae",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/faculty-staff",
+          "status": 301,
+          "location": "https://www.uky.edu/faculty-staff/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Faculty and Staff | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/linkblue",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:06:20.527175+00:00",
+      "final_url": "https://www.uky.edu/linkblue",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/linkblue",
+          "status": 301,
+          "location": "https://its.uky.edu/linkblue",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/severe-weather-procedures",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:06:21.437409+00:00",
+      "final_url": "https://www.uky.edu/severe-weather-procedures/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 111536,
+      "truncated": false,
+      "body_sha256": "92ebe0766a1345108353c14d9d92eac7992a99aefd4a1914154022a4dc2c11d6",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/severe-weather-procedures",
+          "status": 301,
+          "location": "https://www.uky.edu/severe-weather-procedures/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Severe Weather Procedures | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/alerts/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/severe-weather-procedures/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:06:22.057568+00:00",
+      "final_url": "https://www.uky.edu/alerts/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 90949,
+      "truncated": false,
+      "body_sha256": "e9da7cbf8dcbf892217c6a2448e2639ea86cc42c969eef9c03fab27c9f8b3eba",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "UK Alerts | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/hr/work-life-and-well-being",
+      "depth": 3,
+      "parent_url": "https://www.uky.edu/alerts/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:06:22.502660+00:00",
+      "final_url": "https://www.uky.edu/hr/work-life-and-well-being",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/hr/work-life-and-well-being",
+          "status": 301,
+          "location": "https://hr.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/accreditation",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:06:23.465592+00:00",
+      "final_url": "https://www.uky.edu/accreditation/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89577,
+      "truncated": false,
+      "body_sha256": "0077953f295b9aa6050b0dfe1aaccac61c383306bb3ed68090989091af823df0",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/accreditation",
+          "status": 301,
+          "location": "https://www.uky.edu/accreditation/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accreditation | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/administration",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:06:24.472304+00:00",
+      "final_url": "https://www.uky.edu/administration/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 101540,
+      "truncated": false,
+      "body_sha256": "72c536b532f465c5be6d8fe686ab49bf1c85bc8d46e682af08ec5dfebe554d3d",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/administration",
+          "status": 301,
+          "location": "https://www.uky.edu/administration/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Administration | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/internalaudit/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:06:25.083738+00:00",
+      "final_url": "https://www.uky.edu/internalaudit/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/internalaudit/",
+          "status": 302,
+          "location": "https://internalaudit.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/sal",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:06:25.470451+00:00",
+      "final_url": "https://www.uky.edu/sal",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/sal",
+          "status": 302,
+          "location": "https://studentsuccess.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/regs/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:06:25.967367+00:00",
+      "final_url": "https://www.uky.edu/regs/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/regs/",
+          "status": 301,
+          "location": "https://regs.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/community-and-engagement",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:06:26.995254+00:00",
+      "final_url": "https://www.uky.edu/community-and-engagement/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 113933,
+      "truncated": false,
+      "body_sha256": "92b9d28e75d69c1d7cb4b186505419dcf73b5a9d8e12fad093de9e5a546f7bef",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/community-and-engagement",
+          "status": 301,
+          "location": "https://www.uky.edu/community-and-engagement/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Community and Engagement | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/chs/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:06:27.652968+00:00",
+      "final_url": "https://www.uky.edu/chs/",
+      "status": 302,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/chs/",
+          "status": 302,
+          "location": "https://chs.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/contact-uk",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:06:28.552610+00:00",
+      "final_url": "https://www.uky.edu/contact-uk/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89680,
+      "truncated": false,
+      "body_sha256": "545d41f34f63fae8173a847a9c97d5c82085d327edda9bb1cb1c660c7136942c",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/contact-uk",
+          "status": 301,
+          "location": "https://www.uky.edu/contact-uk/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact UK | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/nursing/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:06:29.123867+00:00",
+      "final_url": "https://www.uky.edu/nursing/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/nursing/",
+          "status": 301,
+          "location": "https://nursing.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/edc/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:06:29.570027+00:00",
+      "final_url": "https://www.uky.edu/edc/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/edc/",
+          "status": 302,
+          "location": "https://edc.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/honors/home",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:06:30.089137+00:00",
+      "final_url": "https://www.uky.edu/honors/home",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/honors/home",
+          "status": 301,
+          "location": "https://honors.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/esports",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:06:30.577370+00:00",
+      "final_url": "https://www.uky.edu/esports",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/esports",
+          "status": 302,
+          "location": "https://esports.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/pattersonschool/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:06:31.010176+00:00",
+      "final_url": "https://www.uky.edu/pattersonschool/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/pattersonschool/",
+          "status": 301,
+          "location": "https://pattersonschool.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/traditions",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:06:32.018605+00:00",
+      "final_url": "https://www.uky.edu/traditions/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 92532,
+      "truncated": false,
+      "body_sha256": "ed17ed9008aeafd3fbf0e49800e27449d339d36e6c8f5d7fcad18ecbec6d611a",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/traditions",
+          "status": 301,
+          "location": "https://www.uky.edu/traditions/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Traditions | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/art-museum/faculty-staff/stuart-horodner",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:06:32.606808+00:00",
+      "final_url": "https://www.uky.edu/art-museum/faculty-staff/stuart-horodner",
+      "status": 404,
+      "content_type": "text/html; charset=ISO-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 31824,
+      "truncated": false,
+      "body_sha256": "e261a2caf24a077db51444f14062e46a9174b22707cdc1236db5592f234f487d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/smartcampus/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:06:33.086762+00:00",
+      "final_url": "https://www.uky.edu/smartcampus/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/smartcampus/",
+          "status": 302,
+          "location": "https://smartcampus.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/KGS/aboutKGS/communityEngagement.php",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/community-and-engagement/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:06:33.527973+00:00",
+      "final_url": "https://www.uky.edu/KGS/aboutKGS/communityEngagement.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 47183,
+      "truncated": false,
+      "body_sha256": "63834d5bc0ae3df587a8c6384a7f92314e24bd233d6f3211bf0cfdc63f6de009",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kentucky Geological Survey Community Engagement, Kentucky Geological Survey, University of Kentucky",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/sustainability/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:06:34.130859+00:00",
+      "final_url": "https://www.uky.edu/sustainability/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/sustainability/",
+          "status": 301,
+          "location": "https://sustainability.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/universityrelations/departments/business-engagement",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/community-and-engagement/",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:06:34.587973+00:00",
+      "final_url": "https://www.uky.edu/universityrelations/departments/business-engagement",
+      "status": 302,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/universityrelations/departments/business-engagement",
+          "status": 302,
+          "location": "http://www.uky.edu/universityrelations",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/professional-schools",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:06:35.561343+00:00",
+      "final_url": "https://www.uky.edu/professional-schools/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 96766,
+      "truncated": false,
+      "body_sha256": "9e01480bba648e44f7b88b55cf77672981ea76c5d560774706720ae281291970",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/professional-schools",
+          "status": 301,
+          "location": "https://www.uky.edu/professional-schools/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Professional Schools | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/financialaid/scholarships",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:06:36.123016+00:00",
+      "final_url": "https://www.uky.edu/financialaid/scholarships",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/financialaid/scholarships",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/financial-aid-and-scholarships/academic-scholarships",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/irads/interactive-fact-book",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:06:36.568160+00:00",
+      "final_url": "https://www.uky.edu/irads/interactive-fact-book",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/irads/interactive-fact-book",
+          "status": 301,
+          "location": "https://irads.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/equal-opportunity-university/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 32,
+      "timestamp": "2026-12-06T02:06:37.059022+00:00",
+      "final_url": "https://www.uky.edu/equal-opportunity-university/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 90402,
+      "truncated": false,
+      "body_sha256": "4449e3adfdc3276c46a8862781050d43576983fbb8d48fd3f56076a7bebe7aeb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "An Equal Opportunity University | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/privacy",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 33,
+      "timestamp": "2026-12-06T02:06:38.062779+00:00",
+      "final_url": "https://www.uky.edu/privacy/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 102010,
+      "truncated": false,
+      "body_sha256": "f4a63007dd1693ff1034a747f8e0d0f20d6e0908099791bb3c54c5596138cab4",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/privacy",
+          "status": 301,
+          "location": "https://www.uky.edu/privacy/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/web-accessibility",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 34,
+      "timestamp": "2026-12-06T02:06:39.074643+00:00",
+      "final_url": "https://www.uky.edu/web-accessibility/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89332,
+      "truncated": false,
+      "body_sha256": "7eea44734b741038c22feb5088a66c1716d793108eafd4eb78a5f6b0460061e8",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/web-accessibility",
+          "status": 301,
+          "location": "https://www.uky.edu/web-accessibility/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web Accessibility | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/disclosures",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 35,
+      "timestamp": "2026-12-06T02:06:40.107185+00:00",
+      "final_url": "https://www.uky.edu/disclosures/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 116458,
+      "truncated": false,
+      "body_sha256": "a5518cabf1cde1cc89f0cb699514d17b3f7b6e08f1207ac5e068f217579518eb",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/disclosures",
+          "status": 301,
+          "location": "https://www.uky.edu/disclosures/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Disclosures | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/deanofstudents/student-complaints",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 36,
+      "timestamp": "2026-12-06T02:06:40.789672+00:00",
+      "final_url": "https://www.uky.edu/deanofstudents/student-complaints",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/deanofstudents/student-complaints",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/dean-students",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/registrar/schedule-of-classes",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 37,
+      "timestamp": "2026-12-06T02:06:41.149267+00:00",
+      "final_url": "https://www.uky.edu/registrar/schedule-of-classes",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/registrar/schedule-of-classes",
+          "status": 302,
+          "location": "https://registrar.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/DisabilityResourceCenter/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 38,
+      "timestamp": "2026-12-06T02:06:41.663561+00:00",
+      "final_url": "https://www.uky.edu/DisabilityResourceCenter/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/DisabilityResourceCenter/",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/disability-resource-center",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/studentaccount/content/federal-regulations-cash-management-0",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 39,
+      "timestamp": "2026-12-06T02:06:42.160493+00:00",
+      "final_url": "https://www.uky.edu/studentaccount/content/federal-regulations-cash-management-0",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/studentaccount/content/federal-regulations-cash-management-0",
+          "status": 301,
+          "location": "https://studentaccount.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/facilities/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 40,
+      "timestamp": "2026-12-06T02:06:42.711422+00:00",
+      "final_url": "https://www.uky.edu/facilities/",
+      "status": 301,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/facilities/",
+          "status": 301,
+          "location": "https://facilities.uky.edu",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/financialwellness/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 41,
+      "timestamp": "2026-12-06T02:06:43.157716+00:00",
+      "final_url": "https://www.uky.edu/financialwellness/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/financialwellness/",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/financial-wellness",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/cmp/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 42,
+      "timestamp": "2026-12-06T02:06:43.604595+00:00",
+      "final_url": "https://www.uky.edu/cmp/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/cmp/",
+          "status": 302,
+          "location": "https://police.uky.edu/crisis-management-and-preparedness",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/directions",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 43,
+      "timestamp": "2026-12-06T02:06:44.666694+00:00",
+      "final_url": "https://www.uky.edu/directions/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 91592,
+      "truncated": false,
+      "body_sha256": "17ad456ad27e3643fce3ff1983f0606287d854d0f630c1a1023ffbe0c910409c",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/directions",
+          "status": 301,
+          "location": "https://www.uky.edu/directions/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Directions | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/recwell/wellness/aod",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 44,
+      "timestamp": "2026-12-06T02:06:45.287003+00:00",
+      "final_url": "https://www.uky.edu/recwell/wellness/aod",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/recwell/wellness/aod",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/power",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/counselingcenter/alcohol-and-drug-treatment",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 45,
+      "timestamp": "2026-12-06T02:06:45.638681+00:00",
+      "final_url": "https://www.uky.edu/counselingcenter/alcohol-and-drug-treatment",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/counselingcenter/alcohol-and-drug-treatment",
+          "status": 301,
+          "location": "https://studentsuccess.uky.edu/counseling-center/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/careercenter/where-our-graduates-go",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 46,
+      "timestamp": "2026-12-06T02:06:46.136405+00:00",
+      "final_url": "https://www.uky.edu/careercenter/where-our-graduates-go",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/careercenter/where-our-graduates-go",
+          "status": 301,
+          "location": "https://analytics.uky.edu/t/iraa/views/FDS/Public1200?%3Aembed=y&%3AisGuestRedirectFromVizportal=y",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/faculty-staff/",
+      "depth": 3,
+      "parent_url": "https://www.uky.edu/faculty-staff/",
+      "attempt": 47,
+      "timestamp": "2026-12-06T02:06:46.634322+00:00",
+      "final_url": "https://www.uky.edu/faculty-staff/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 105735,
+      "truncated": false,
+      "body_sha256": "8dc51f58738b45f79f9ac91833e38ec36f36e1d2c0998ad7d9d12a6744c280ae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Faculty and Staff | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/KGS/index.php",
+      "depth": 3,
+      "parent_url": "https://www.uky.edu/KGS/aboutKGS/communityEngagement.php",
+      "attempt": 48,
+      "timestamp": "2026-12-06T02:06:47.237514+00:00",
+      "final_url": "https://www.uky.edu/KGS/index.php",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/KGS/index.php",
+          "status": 301,
+          "location": "https://kygs.uky.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 49,
+      "timestamp": "2026-12-06T02:06:47.701993+00:00",
+      "final_url": "https://www.uky.edu/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 105451,
+      "truncated": false,
+      "body_sha256": "250e98e13a9550b18e67693acb646409e6c84f65c4204de8177d00a1410978ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/accreditation/",
+      "depth": 1,
+      "parent_url": "https://www.uky.edu/",
+      "attempt": 50,
+      "timestamp": "2026-12-06T02:06:48.239643+00:00",
+      "final_url": "https://www.uky.edu/accreditation/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89577,
+      "truncated": false,
+      "body_sha256": "0077953f295b9aa6050b0dfe1aaccac61c383306bb3ed68090989091af823df0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accreditation | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/severe-weather-procedures/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/severe-weather-procedures/",
+      "attempt": 51,
+      "timestamp": "2026-12-06T02:06:48.710241+00:00",
+      "final_url": "https://www.uky.edu/severe-weather-procedures/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 111536,
+      "truncated": false,
+      "body_sha256": "92ebe0766a1345108353c14d9d92eac7992a99aefd4a1914154022a4dc2c11d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Severe Weather Procedures | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/administration/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/administration/",
+      "attempt": 52,
+      "timestamp": "2026-12-06T02:06:49.229899+00:00",
+      "final_url": "https://www.uky.edu/administration/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 101540,
+      "truncated": false,
+      "body_sha256": "72c536b532f465c5be6d8fe686ab49bf1c85bc8d46e682af08ec5dfebe554d3d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Administration | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/community-and-engagement/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/community-and-engagement/",
+      "attempt": 53,
+      "timestamp": "2026-12-06T02:06:49.754732+00:00",
+      "final_url": "https://www.uky.edu/community-and-engagement/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 113933,
+      "truncated": false,
+      "body_sha256": "92b9d28e75d69c1d7cb4b186505419dcf73b5a9d8e12fad093de9e5a546f7bef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Community and Engagement | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/contact-uk/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/contact-uk/",
+      "attempt": 54,
+      "timestamp": "2026-12-06T02:06:50.317807+00:00",
+      "final_url": "https://www.uky.edu/contact-uk/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89680,
+      "truncated": false,
+      "body_sha256": "545d41f34f63fae8173a847a9c97d5c82085d327edda9bb1cb1c660c7136942c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact UK | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/traditions/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/traditions/",
+      "attempt": 55,
+      "timestamp": "2026-12-06T02:06:50.805665+00:00",
+      "final_url": "https://www.uky.edu/traditions/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 92532,
+      "truncated": false,
+      "body_sha256": "ed17ed9008aeafd3fbf0e49800e27449d339d36e6c8f5d7fcad18ecbec6d611a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Traditions | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/professional-schools/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/professional-schools/",
+      "attempt": 56,
+      "timestamp": "2026-12-06T02:06:51.244069+00:00",
+      "final_url": "https://www.uky.edu/professional-schools/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 96766,
+      "truncated": false,
+      "body_sha256": "9e01480bba648e44f7b88b55cf77672981ea76c5d560774706720ae281291970",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Professional Schools | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/chs/physical-therapy",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/professional-schools/",
+      "attempt": 57,
+      "timestamp": "2026-12-06T02:06:51.779855+00:00",
+      "final_url": "https://www.uky.edu/chs/physical-therapy",
+      "status": 302,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.uky.edu/chs/physical-therapy",
+          "status": 302,
+          "location": "https://chs.uky.edu/physical-therapy",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/privacy/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/privacy/",
+      "attempt": 58,
+      "timestamp": "2026-12-06T02:06:52.172199+00:00",
+      "final_url": "https://www.uky.edu/privacy/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 102010,
+      "truncated": false,
+      "body_sha256": "f4a63007dd1693ff1034a747f8e0d0f20d6e0908099791bb3c54c5596138cab4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/web-accessibility/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/web-accessibility/",
+      "attempt": 59,
+      "timestamp": "2026-12-06T02:06:52.781852+00:00",
+      "final_url": "https://www.uky.edu/web-accessibility/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 89332,
+      "truncated": false,
+      "body_sha256": "7eea44734b741038c22feb5088a66c1716d793108eafd4eb78a5f6b0460061e8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web Accessibility | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "5182",
+      "domain": "uky.edu",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.uky.edu/disclosures/",
+      "depth": 2,
+      "parent_url": "https://www.uky.edu/disclosures/",
+      "attempt": 60,
+      "timestamp": "2026-12-06T02:06:53.323856+00:00",
+      "final_url": "https://www.uky.edu/disclosures/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 116458,
+      "truncated": false,
+      "body_sha256": "a5518cabf1cde1cc89f0cb699514d17b3f7b6e08f1207ac5e068f217579518eb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Disclosures | University of KentuckyUniversity of Kentucky Homepage",
+      "duplicate_final": true,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://uky.edu/robots.txt",
+      "timestamp": "2026-12-06T02:06:16.973692+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.uky.edu/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://uky.edu/robots.txt",
+          "status": 301,
+          "location": "https://www.uky.edu/robots.txt"
+        }
+      ],
+      "body_sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d",
+      "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n"
+    },
+    {
+      "url": "https://www.uky.edu/robots.txt",
+      "timestamp": "2026-12-06T02:06:17.468173+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.uky.edu/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "773fb8d35bb9a39d35335ee6db8dc5c912d2aacbfb823152d9c61cd647dd902d",
+      "body": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n"
+    }
+  ],
+  "eligible_pages": 18,
+  "canonical_origin": [
+    "https",
+    "www.uky.edu",
+    443
+  ],
+  "stop_reason": "attempt_budget",
+  "elapsed_seconds": 37.24
+}

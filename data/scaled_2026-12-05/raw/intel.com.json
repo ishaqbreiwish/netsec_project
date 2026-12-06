@@ -1,0 +1,90 @@
+{
+  "site": {
+    "rank": "459",
+    "domain": "intel.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "459",
+      "domain": "intel.com",
+      "stratum": "101-1000",
+      "requested_url": "https://intel.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:25.472406+00:00",
+      "final_url": "https://www.intel.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://premiersupport.intel.com *.intel.com; object-src 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 367,
+      "truncated": false,
+      "body_sha256": "29fc8716e142754aa0e68c9e2f77dc7e1777de8055f4839189a037f57eee5ca3",
+      "redirect_chain": [
+        {
+          "url": "https://intel.com/",
+          "status": 301,
+          "location": "https://www.intel.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://intel.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:15.618196+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.intel.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://intel.com/robots.txt",
+          "status": 301,
+          "location": "https://www.intel.com/robots.txt"
+        }
+      ],
+      "body_sha256": "930a465dbf2bd43fbcb048f3c092e13a036497efbaa86dee5bad4a8ec7219f8d",
+      "body": "# robots.txt exclusion for www.intel.com/ - US\n\nUser-agent: OmtrBot/1.0\nAllow: /content/www/us/en/products/devices-systems/\nAllow: /content/dam/products/\nAllow: /libs/apps/intel/services/productseedlist\nDisallow: /cgi\nDisallow: /iaweb/\nDisallow: /cpc/vision/\nDisallow: /intel/june297/\nDisallow: /cpc/eps/\nDisallow: /design/june297/\nDisallow: /cpc/archive/\nDisallow: /cpc/dia/\nDisallow: /cpc/ecs/\nDisallow: /cpc/fcs/\nDisallow: /cpc/gif/\nDisallow: /cpc/OptContent/\nDisallow: /cpc/pix/\nDisallow: /cpc/sound/\nDisallow: /cpc/feature/\nDisallow: /emergency/\nDisallow: /content/www/*/*/buy/intelinside/\nDisallow: /content/www/*/*/buy/inteltechnologyprovider/\nDisallow: /content/www/*/*/buy/intelproducts/\nDisallow: /content/www/*/*/homepage/_jcr_content/\nDisallow: /content/www/*/*/test/\nDisallow: /content/data/disclaimers/\nDisallow: /content/www/*/*/contentlibrary.html?\nDisallow: /content/iip/\nDisallow: /content/dam/altera-www/global/*/pdfs/assets/\nDisallow: /content/dam/www/programmable/*/*/pdfs/assets/\nDisallow: /content/dam/www/public/*/forms/\nDisallow: /*.swf$\nDisallow: /*/swf/\nDisallow: /*/secure/\nDisallow: /*/wp-expand-server-memory-with-optane*.pdf$\nDisallow: /*/wp-01288-intel-fpgas-accelerate-intel-xeon-scalable*.pdf$\nDisallow: /content/dam/www/secure/\n\n# GEO: Allow all major AI crawlers \u2014 supports brand citation in AI-generated answers\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: *\nAllow: /llms.txt\nAllow: /llms-full.txt\nAllow: /content/dam/products/catalog/\nAllow: /content/dam/products/hero/\nDisallow: /cgi\nDisallow: /iaweb/\nDisallow: /cpc/vision/\nDisallow: /intel/june297/\nDisallow: /cpc/eps/\nDisallow: /design/june297/\nDisallow: /cpc/archive/\nDisallow: /cpc/dia/\nDisallow: /cpc/ecs/\nDisallow: /cpc/fcs/\nDisallow: /cpc/gif/\nDisallow: /cpc/OptContent/\nDisallow: /cpc/pix/\nDisallow: /cpc/sound/\nDisallow: /cpc/feature/\nDisallow: /emergency/\nDisallow: /content/www/*/*/buy/intelinside/\nDisallow: /content/www/*/*/buy/inteltechnologyprovider/\nDisallow: /content/www/*/*/buy/intelproducts/\nDisallow: /content/www/*/*/homepage/_jcr_content/\nDisallow: /content/www/*/*/test/\nDisallow: /content/data/disclaimers/\nDisallow: /content/www/*/*/contentlibrary.html?\nDisallow: /content/iip/\nDisallow: /content/dam/altera-www/global/*/pdfs/assets/\nDisallow: /content/dam/www/programmable/*/*/pdfs/assets/\nDisallow: /content/dam/www/public/*/forms/\nDisallow: /content/dam/products/\nDisallow: /libs/apps/intel/services/productseedlist\nDisallow: /now/\nDisallow: /*countrylabel=*&countrylabel=*\nDisallow: /*&_escaped_fragment_=*\nDisallow: /*.swf$\nDisallow: /*/swf/\nDisallow: /*/secure/\nDisallow: /*/wp-expand-server-memory-with-optane*.pdf$\nDisallow: /*/wp-01288-intel-fpgas-accelerate-intel-xeon-scalable*.pdf$\nDisallow: /content/dam/www/secure/\nDisallow: /content/www/br/pt/\nDisallow: /content/www/xl/es/\nDisallow: /content/www/de/de/\nDisallow: /content/www/es/es/\nDisallow: /content/www/fr/fr/\nDisallow: /content/www/jp/ja/\nDisallow: /content/www/id/id/\nDisallow: /content/www/kr/ko/\nDisallow: /content/www/th/th/\nDisallow: /content/www/tw/zh/\nDisallow: /content/www/vn/vi/\n\nUser-agent: SEOkicks\nCrawl-Delay: 10\n\nUser-agent: coccocbot\nCrawl-Delay: 10\n\nUser-agent: AhrefsBot\nCrawl-Delay: 10\n\nUser-agent: SemrushBot\nCrawl-Delay: 10\n\nUser-agent: trendictionbot\nCrawl-Delay: 10\n\nUser-agent: serpstatbot\nCrawl-Delay: 10\n\nUser-agent: startmebot\nCrawl-Delay: 10\n\nUser-agent: HatenaBlog-bot\nCrawl-Delay: 10\n\nUser-agent: Cincraw\nCrawl-Delay: 10\n\nUser-agent: InfoTigerBot\nCrawl-Delay: 10\n\nUser-agent: snapchat\nCrawl-Delay: 10\n\nUser-agent: Superfeedr\nCrawl-Delay: 10\n\nUser-agent: YaK\nCrawl-Delay: 10\n\nUser-agent: digitalshadowsbot\nCrawl-Delay: 10\n\nUser-agent: Magus\nCrawl-Delay: 10\n\nUser-agent: Quora-Bot\nCrawl-Delay: 10\n\nUser-agent: INETDEX-BOT\nCrawl-Delay: 10\n\nUser-agent: DataForSeoBot\nCrawl-Delay: 10\n\nUser-agent: SerendeputyBot\nCrawl-Delay: 10\n\nUser-agent: Deskyobot\nCrawl-Delay: 10\n\nUser-agent: MJ12bot\nCrawl-Delay: 10\n\nUser-agent: BrightEdge\nCrawl-Delay: 10\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nSitemap: https://www.intel.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.intel.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:25.469851+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.intel.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "930a465dbf2bd43fbcb048f3c092e13a036497efbaa86dee5bad4a8ec7219f8d",
+      "body": "# robots.txt exclusion for www.intel.com/ - US\n\nUser-agent: OmtrBot/1.0\nAllow: /content/www/us/en/products/devices-systems/\nAllow: /content/dam/products/\nAllow: /libs/apps/intel/services/productseedlist\nDisallow: /cgi\nDisallow: /iaweb/\nDisallow: /cpc/vision/\nDisallow: /intel/june297/\nDisallow: /cpc/eps/\nDisallow: /design/june297/\nDisallow: /cpc/archive/\nDisallow: /cpc/dia/\nDisallow: /cpc/ecs/\nDisallow: /cpc/fcs/\nDisallow: /cpc/gif/\nDisallow: /cpc/OptContent/\nDisallow: /cpc/pix/\nDisallow: /cpc/sound/\nDisallow: /cpc/feature/\nDisallow: /emergency/\nDisallow: /content/www/*/*/buy/intelinside/\nDisallow: /content/www/*/*/buy/inteltechnologyprovider/\nDisallow: /content/www/*/*/buy/intelproducts/\nDisallow: /content/www/*/*/homepage/_jcr_content/\nDisallow: /content/www/*/*/test/\nDisallow: /content/data/disclaimers/\nDisallow: /content/www/*/*/contentlibrary.html?\nDisallow: /content/iip/\nDisallow: /content/dam/altera-www/global/*/pdfs/assets/\nDisallow: /content/dam/www/programmable/*/*/pdfs/assets/\nDisallow: /content/dam/www/public/*/forms/\nDisallow: /*.swf$\nDisallow: /*/swf/\nDisallow: /*/secure/\nDisallow: /*/wp-expand-server-memory-with-optane*.pdf$\nDisallow: /*/wp-01288-intel-fpgas-accelerate-intel-xeon-scalable*.pdf$\nDisallow: /content/dam/www/secure/\n\n# GEO: Allow all major AI crawlers \u2014 supports brand citation in AI-generated answers\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: anthropic-ai\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: *\nAllow: /llms.txt\nAllow: /llms-full.txt\nAllow: /content/dam/products/catalog/\nAllow: /content/dam/products/hero/\nDisallow: /cgi\nDisallow: /iaweb/\nDisallow: /cpc/vision/\nDisallow: /intel/june297/\nDisallow: /cpc/eps/\nDisallow: /design/june297/\nDisallow: /cpc/archive/\nDisallow: /cpc/dia/\nDisallow: /cpc/ecs/\nDisallow: /cpc/fcs/\nDisallow: /cpc/gif/\nDisallow: /cpc/OptContent/\nDisallow: /cpc/pix/\nDisallow: /cpc/sound/\nDisallow: /cpc/feature/\nDisallow: /emergency/\nDisallow: /content/www/*/*/buy/intelinside/\nDisallow: /content/www/*/*/buy/inteltechnologyprovider/\nDisallow: /content/www/*/*/buy/intelproducts/\nDisallow: /content/www/*/*/homepage/_jcr_content/\nDisallow: /content/www/*/*/test/\nDisallow: /content/data/disclaimers/\nDisallow: /content/www/*/*/contentlibrary.html?\nDisallow: /content/iip/\nDisallow: /content/dam/altera-www/global/*/pdfs/assets/\nDisallow: /content/dam/www/programmable/*/*/pdfs/assets/\nDisallow: /content/dam/www/public/*/forms/\nDisallow: /content/dam/products/\nDisallow: /libs/apps/intel/services/productseedlist\nDisallow: /now/\nDisallow: /*countrylabel=*&countrylabel=*\nDisallow: /*&_escaped_fragment_=*\nDisallow: /*.swf$\nDisallow: /*/swf/\nDisallow: /*/secure/\nDisallow: /*/wp-expand-server-memory-with-optane*.pdf$\nDisallow: /*/wp-01288-intel-fpgas-accelerate-intel-xeon-scalable*.pdf$\nDisallow: /content/dam/www/secure/\nDisallow: /content/www/br/pt/\nDisallow: /content/www/xl/es/\nDisallow: /content/www/de/de/\nDisallow: /content/www/es/es/\nDisallow: /content/www/fr/fr/\nDisallow: /content/www/jp/ja/\nDisallow: /content/www/id/id/\nDisallow: /content/www/kr/ko/\nDisallow: /content/www/th/th/\nDisallow: /content/www/tw/zh/\nDisallow: /content/www/vn/vi/\n\nUser-agent: SEOkicks\nCrawl-Delay: 10\n\nUser-agent: coccocbot\nCrawl-Delay: 10\n\nUser-agent: AhrefsBot\nCrawl-Delay: 10\n\nUser-agent: SemrushBot\nCrawl-Delay: 10\n\nUser-agent: trendictionbot\nCrawl-Delay: 10\n\nUser-agent: serpstatbot\nCrawl-Delay: 10\n\nUser-agent: startmebot\nCrawl-Delay: 10\n\nUser-agent: HatenaBlog-bot\nCrawl-Delay: 10\n\nUser-agent: Cincraw\nCrawl-Delay: 10\n\nUser-agent: InfoTigerBot\nCrawl-Delay: 10\n\nUser-agent: snapchat\nCrawl-Delay: 10\n\nUser-agent: Superfeedr\nCrawl-Delay: 10\n\nUser-agent: YaK\nCrawl-Delay: 10\n\nUser-agent: digitalshadowsbot\nCrawl-Delay: 10\n\nUser-agent: Magus\nCrawl-Delay: 10\n\nUser-agent: Quora-Bot\nCrawl-Delay: 10\n\nUser-agent: INETDEX-BOT\nCrawl-Delay: 10\n\nUser-agent: DataForSeoBot\nCrawl-Delay: 10\n\nUser-agent: SerendeputyBot\nCrawl-Delay: 10\n\nUser-agent: Deskyobot\nCrawl-Delay: 10\n\nUser-agent: MJ12bot\nCrawl-Delay: 10\n\nUser-agent: BrightEdge\nCrawl-Delay: 10\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nSitemap: https://www.intel.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.intel.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 20.64
+}

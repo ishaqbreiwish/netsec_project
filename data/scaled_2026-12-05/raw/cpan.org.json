@@ -1,0 +1,896 @@
+{
+  "site": {
+    "rank": "3043",
+    "domain": "cpan.org",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://cpan.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:57.147123+00:00",
+      "final_url": "https://www.cpan.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 8912,
+      "truncated": false,
+      "body_sha256": "88c164c62fbffd5d75490bc76b6679ce6c7c76b02376de8b5c3c2b8b37d13aaa",
+      "redirect_chain": [
+        {
+          "url": "https://cpan.org/",
+          "status": 301,
+          "location": "https://www.cpan.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072010; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Comprehensive Perl Archive Network - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/index.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:04:57.680844+00:00",
+      "final_url": "https://www.cpan.org/index.html",
+      "status": 302,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.cpan.org/index.html",
+          "status": 302,
+          "location": "http://www.cpan.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/modules/index.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:04:58.133337+00:00",
+      "final_url": "https://www.cpan.org/modules/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 6208,
+      "truncated": false,
+      "body_sha256": "58427846aa5103b136d2207996aa29834e48f9223e8a0529289d5b8a5306aafe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Modules - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/authors/id/",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/modules/index.html",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:04:58.655133+00:00",
+      "final_url": "https://www.cpan.org/authors/id/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5036,
+      "truncated": false,
+      "body_sha256": "257aa6f4bb5aa41508c00707e48e1e39ea3b5563e1e96c7034edecd38fa99591",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Modules by author ID - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/ports/index.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:04:59.172482+00:00",
+      "final_url": "https://www.cpan.org/ports/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5105,
+      "truncated": false,
+      "body_sha256": "3ad9095a93acffba8a2289a8af0bf1bc1193cbffc9afad8ae22d3c323a515bcd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Ports - Perl on different platforms - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/src/",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/ports/index.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:04:59.688668+00:00",
+      "final_url": "https://www.cpan.org/src/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 18142,
+      "truncated": false,
+      "body_sha256": "7dfa509c9715323da351a19fa1cd331a1cd0535c91e5204de8e8e5ec60271d22",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Source - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/misc/cpan-faq.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:05:00.174371+00:00",
+      "final_url": "https://www.cpan.org/misc/cpan-faq.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 52671,
+      "truncated": false,
+      "body_sha256": "6756f97638a4b651e29e85664afa2be843e44e302851d89e7e213a46315847a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The CPAN Frequently Asked Questions - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/SITES.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:05:00.753863+00:00",
+      "final_url": "https://www.cpan.org/SITES.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4449,
+      "truncated": false,
+      "body_sha256": "cd0aeb2d7f3cc8923751621cdc72685bbddb7fad7ba1afbdaef0394d2a0cc572",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "CPAN Sites - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/disclaimer.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:05:01.210763+00:00",
+      "final_url": "https://www.cpan.org/disclaimer.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4965,
+      "truncated": false,
+      "body_sha256": "a6f43ef51e3af4cdc1bc025ba4c98d0eac2d58014e83b101120134d5c0f54195",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Disclaimer - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/authors/id/L/LL/LLAP",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/authors/id/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:05:01.715107+00:00",
+      "final_url": "https://www.cpan.org/authors/id/L/LL/LLAP",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.cpan.org/authors/id/L/LL/LLAP",
+          "status": 301,
+          "location": "http://www.cpan.org/authors/id/L/LL/LLAP/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/src/5.0/",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/src/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:05:02.221917+00:00",
+      "final_url": "https://www.cpan.org/src/5.0/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 682183,
+      "truncated": false,
+      "body_sha256": "bb90f7b3ad9e946da86bb3c72c959706bb056e3caa2b9ea574ac09acc1d624e8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Index of /src/5.0",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/modules/index.html",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:05:02.948253+00:00",
+      "final_url": "https://www.cpan.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 8912,
+      "truncated": false,
+      "body_sha256": "88c164c62fbffd5d75490bc76b6679ce6c7c76b02376de8b5c3c2b8b37d13aaa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Comprehensive Perl Archive Network - www.cpan.org",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/modules/01modules.index.html",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/modules/index.html",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:05:03.165406+00:00",
+      "final_url": "https://www.cpan.org/modules/01modules.index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "0ac98c5132390d48647a5c2c3ca4685b6915e788202cac4113204bc0c850ef5f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/ports/binaries.html",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/ports/index.html",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:05:03.896859+00:00",
+      "final_url": "https://www.cpan.org/ports/binaries.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 49477,
+      "truncated": false,
+      "body_sha256": "683792a29ea64aaf3a9d672f85fa15423179493b497877fe3e4353e27540f5c3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl binaries - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/misc/how-to-mirror.html",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/misc/cpan-faq.html",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:05:04.256786+00:00",
+      "final_url": "https://www.cpan.org/misc/how-to-mirror.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 9852,
+      "truncated": false,
+      "body_sha256": "32f2946c06d732d45613d35f493934cea3f7897a3ddbfdd206a6708fea5c23d2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to mirror CPAN - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/src/5.0/devel/",
+      "depth": 4,
+      "parent_url": "https://www.cpan.org/src/5.0/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:05:04.739959+00:00",
+      "final_url": "https://www.cpan.org/src/5.0/devel/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1725,
+      "truncated": false,
+      "body_sha256": "4c405b8e5212a13a44bff5fc0de824181a35106bd46fe1fc3a04528768fdb563",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Index of /src/5.0/devel",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/authors/id/A/",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/authors/id/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:05:05.305779+00:00",
+      "final_url": "https://www.cpan.org/authors/id/A/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4813,
+      "truncated": false,
+      "body_sha256": "abd892db96b1913da8de90338f269bd8d45e61ec6d96e69b1eb025883dd489e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Index of /authors/id/A",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/modules/INSTALL.html",
+      "depth": 1,
+      "parent_url": "https://www.cpan.org/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:05:05.822058+00:00",
+      "final_url": "https://www.cpan.org/modules/INSTALL.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 10537,
+      "truncated": false,
+      "body_sha256": "7e9b98a74bb50cc29d84b97f39d3431bc1b6635ea01bf2847fb2fd9a4d5508ff",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Installing Perl Modules - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/ports/archive-2011-03-26.html",
+      "depth": 2,
+      "parent_url": "https://www.cpan.org/ports/index.html",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:05:06.300662+00:00",
+      "final_url": "https://www.cpan.org/ports/archive-2011-03-26.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 56202,
+      "truncated": false,
+      "body_sha256": "1f2499041fc6d6e631284ee49299cbe1a7c178675d6a3b34650302e3306e5c23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "CPAN/ports - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/ENDINGS",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/ports/archive-2011-03-26.html",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:05:06.913889+00:00",
+      "final_url": "https://www.cpan.org/ENDINGS",
+      "status": 200,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 3954,
+      "truncated": false,
+      "body_sha256": "08d189603098ba3ca2f113546ce32ffd3026c6fe82db7422e6bbcaa3a7bfb1c1",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/doc/FAQs/FAQ/html/index.html",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/ports/archive-2011-03-26.html",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:05:07.303777+00:00",
+      "final_url": "https://www.cpan.org/doc/FAQs/FAQ/html/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5183,
+      "truncated": false,
+      "body_sha256": "cbc366019944311596d0a216114adde626e03eae76f3b6837e153c48fdd5d578",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Documentation - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/doc/FAQs/FAQ/index.html",
+      "depth": 4,
+      "parent_url": "https://www.cpan.org/doc/FAQs/FAQ/html/index.html",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:05:07.840221+00:00",
+      "final_url": "https://www.cpan.org/doc/FAQs/FAQ/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5183,
+      "truncated": false,
+      "body_sha256": "cbc366019944311596d0a216114adde626e03eae76f3b6837e153c48fdd5d578",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Documentation - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/doc/FAQs/index.html",
+      "depth": 5,
+      "parent_url": "https://www.cpan.org/doc/FAQs/FAQ/index.html",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:05:08.338603+00:00",
+      "final_url": "https://www.cpan.org/doc/FAQs/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5183,
+      "truncated": false,
+      "body_sha256": "cbc366019944311596d0a216114adde626e03eae76f3b6837e153c48fdd5d578",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Documentation - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/src/5.0/devel/latest_5.8",
+      "depth": 5,
+      "parent_url": "https://www.cpan.org/src/5.0/devel/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:05:08.796183+00:00",
+      "final_url": "https://www.cpan.org/src/5.0/devel/latest_5.8",
+      "status": 200,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 6,
+      "truncated": false,
+      "body_sha256": "794a495980132b2741146c50652467ad5e5bf4b0e8f1695b2af12572c35d6008",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/authors/id/A/AA/",
+      "depth": 4,
+      "parent_url": "https://www.cpan.org/authors/id/A/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:05:09.313794+00:00",
+      "final_url": "https://www.cpan.org/authors/id/A/AA/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4240,
+      "truncated": false,
+      "body_sha256": "dfeff7bf4f3d2f196aa78cbc49c6871c885355cbcd6efea0b993bd0b3c4975d2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Index of /authors/id/A/AA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/doc/FAQs/modules/index.html",
+      "depth": 5,
+      "parent_url": "https://www.cpan.org/doc/FAQs/FAQ/index.html",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:05:09.839382+00:00",
+      "final_url": "https://www.cpan.org/doc/FAQs/modules/index.html",
+      "status": 404,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 312,
+      "truncated": false,
+      "body_sha256": "9e317216be5f85d002a5a3f3f880529848f621648208d7bdb3f972ce5b097ad5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3043",
+      "domain": "cpan.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cpan.org/ports/",
+      "depth": 3,
+      "parent_url": "https://www.cpan.org/ports/archive-2011-03-26.html",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:05:10.269172+00:00",
+      "final_url": "https://www.cpan.org/ports/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 5105,
+      "truncated": false,
+      "body_sha256": "3ad9095a93acffba8a2289a8af0bf1bc1193cbffc9afad8ae22d3c323a515bcd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perl Ports - Perl on different platforms - www.cpan.org",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cpan.org/robots.txt",
+      "timestamp": "2026-12-06T02:04:56.727142+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cpan.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cpan.org/robots.txt",
+          "status": 301,
+          "location": "https://www.cpan.org/robots.txt"
+        }
+      ],
+      "body_sha256": "e88414f2848d0cd31aaf9cf3e95ec6ef98587adb9881a63630ef29e9c945fbe1",
+      "body": "\n\n# Hello Robots!\n# Welcome to CPAN.\n\nUser-agent: *\nDisallow: /badrobot/\n\nUser-Agent: The Knowledge AI\nDisallow: /\n\n"
+    },
+    {
+      "url": "https://www.cpan.org/robots.txt",
+      "timestamp": "2026-12-06T02:04:57.147005+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cpan.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e88414f2848d0cd31aaf9cf3e95ec6ef98587adb9881a63630ef29e9c945fbe1",
+      "body": "\n\n# Hello Robots!\n# Welcome to CPAN.\n\nUser-agent: *\nDisallow: /badrobot/\n\nUser-Agent: The Knowledge AI\nDisallow: /\n\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.cpan.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 14.56
+}

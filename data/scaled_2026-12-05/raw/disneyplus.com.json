@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "816",
+    "domain": "disneyplus.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "816",
+      "domain": "disneyplus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://disneyplus.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:44.546601+00:00",
+      "error": "robots_denied",
+      "final_url": "https://disneyplus.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://disneyplus.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:44.895819+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.disneyplus.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://disneyplus.com/robots.txt",
+          "status": 301,
+          "location": "https://www.disneyplus.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b2d97d05ec35a52acc24fce8cf846a03939c5f3524c93762df3c978929bdd98d",
+      "body": "#robots.txt for www.disneyplus.com/\n\nUser-agent: *\nDisallow: /\n\n# SEO Bots\nUser-agent: Googlebot\nUser-agent: Googlebot-Video\nUser-agent: Googlebot-Image\nUser-agent: Googlebot-News\nUser-agent: Storebot-Google\nUser-agent: Google-InspectionTool\nUser-agent: Applebot\nUser-agent: Bingbot\nUser-agent: BingPreview\nUser-agent: Slurp\nUser-agent: DuckDuckBot\nUser-agent: Baiduspider\nUser-agent: Baiduspider-mobile\nUser-agent: Baiduspider-video\nUser-agent: Baiduspider-image\nUser-agent: NaverBot\nUser-agent: Y!J-WSC\nUser-agent: YJ-WSC\nUser-agent: Yeti\nUser-agent: Yandex\nUser-agent: YandexBot\nUser-agent: YandexMobileBot\nUser-agent: YandexVideo\nUser-agent: YandexWebmaster\nUser-agent: YandexSitelinks\nUser-agent: SeznamBot\nUser-agent: PetalBot\nUser-agent: Sogou\nUser-agent: Qwantify\nUser-agent: Ecosia\nUser-agent: 360Spider\nUser-agent: Coc Coc\nUser-agent: Qwantbot\n# SEO Tools\nUser-agent: Botify\nUser-agent: SemrushBot\nUser-agent: Screaming Frog SEO Spider\nUser-agent: DataForSeoBot\nUser-agent: ia_archiver\n# Social\nUser-agent: Facebot\nUser-agent: Twitterbot\nUser-agent: facebookexternalhit\nUser-agent: instagram\nUser-agent: Threads\nUser-agent: TikTok\nUser-agent: Pinterest\nUser-agent: Pinterestbot\nUser-agent: redditbot\nUser-agent: WhatsApp\nUser-agent: Snapchat\nUser-agent: TelegramBot\nUser-agent: Viber\nUser-agent: KakaoTalk\nUser-agent: Line\n# Ad Bots\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nUser-agent: AdsBot-Google-Mobile-Apps\nUser-agent: Mediapartners-Google\nUser-agent: Google-Ads-Creatives-Assistant\nUser-agent: FacebookAdPreview\nUser-agent: meta-externalads\nUser-agent: Twitterbot\nUser-agent: Adidxbot\nUser-agent: Bytespider\nUser-agent: IAS-Crawler\nUser-agent: DoubleVerifyBot\nUser-agent: Moatbot\nUser-agent: TheTradeDesk\nUser-agent: TTDCrawler\nUser-agent: CriteoBot\n# AI Bots\nUser-agent: GPTBot\nUser-agent: ChatGPT-User\nUser-agent: OAI-SearchBot\nUser-agent: Google-Extended\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Applebot-Extended\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: Amazonbot\nUser-agent: CCBot\nUser-agent: Google-Agent\nUser-agent: GrokBot\nUser-agent: YouBot\nUser-agent: DuckAssistBot\nUser-agent: DeepSeekBot\nAllow: /\n\n# Auth Account Related Pages\nDisallow: /home\nDisallow: /*/home\nDisallow: /episode\nDisallow: /*/episode\nDisallow: /watch\nDisallow: /*/watch\nDisallow: /billing\nDisallow: /*/billing\nDisallow: /search\nDisallow: /*/search\nDisallow: /account\nDisallow: /*/account\nDisallow: /app-settings\nDisallow: /*/app-settings\nDisallow: /enter-password\nDisallow: /*/enter-password\nDisallow: /create-password\nDisallow: /*/create-password\nDisallow: /identity/login\nDisallow: /*/identity/login\nDisallow: /welcome/responder\n\n# Announce Sitemap\nSitemap: https://www.disneyplus.com/sitemap.xml\n\n# Source: static-root-proxy\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.35
+}

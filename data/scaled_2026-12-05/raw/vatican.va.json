@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "3323",
+    "domain": "vatican.va",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3323",
+      "domain": "vatican.va",
+      "stratum": "1001-10000",
+      "requested_url": "https://vatican.va/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:10.993342+00:00",
+      "final_url": "https://vatican.va/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15768000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 4371,
+      "truncated": false,
+      "body_sha256": "a7574801fb6497af289414b50782eb4bfe09147d380b5090e7cd8a2e7a448b88",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Vatican",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://vatican.va/robots.txt",
+      "timestamp": "2026-12-06T02:05:10.993238+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.vatican.va/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://vatican.va/robots.txt",
+          "status": 302,
+          "location": "https://www.vatican.va/robots.txt"
+        }
+      ],
+      "body_sha256": "ddff7b0e8e9f154e17e0e5edb1c366b0a1b2ede7b019e70ece12434f4647ea2f",
+      "body": "User-agent: *\nAllow: * \nCrawl-delay: 2\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "vatican.va",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.67
+}

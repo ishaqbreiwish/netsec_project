@@ -1,0 +1,847 @@
+{
+  "site": {
+    "rank": "986",
+    "domain": "nintendo.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://nintendo.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:36.302744+00:00",
+      "final_url": "https://www.nintendo.com/us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1698035,
+      "truncated": false,
+      "body_sha256": "098557bcd4514ca66ffdf8b2faa3fdb710b2275824c69e777ff6060fb0ed6107",
+      "redirect_chain": [
+        {
+          "url": "https://nintendo.com/",
+          "status": 301,
+          "location": "https://www.nintendo.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.nintendo.com/",
+          "status": 301,
+          "location": "https://www.nintendo.com/us/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - Official Site: Consoles, Games, News, and More",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/us/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:37.123325+00:00",
+      "final_url": "https://www.nintendo.com/us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1698035,
+      "truncated": false,
+      "body_sha256": "098557bcd4514ca66ffdf8b2faa3fdb710b2275824c69e777ff6060fb0ed6107",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - Official Site: Consoles, Games, News, and More",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/region-selector/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:37.595863+00:00",
+      "final_url": "https://www.nintendo.com/region-selector/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 18930,
+      "truncated": false,
+      "body_sha256": "675f6011ab70f39b21f4e3e525fa6151f5cea745f2dea2cb0aa36a95b3615a37",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Region Selector - Official Site",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/es-ar/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:37.978296+00:00",
+      "final_url": "https://www.nintendo.com/es-ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1615363,
+      "truncated": false,
+      "body_sha256": "e800c394b89e678de01f0c28c3da6e0d3c10f7e010b43a2a72449b3b7e2b2426",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - S\u00edtio Oficial para Argentina: Juegos, Noticias y Mas",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/pt-br/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:43.103875+00:00",
+      "final_url": "https://www.nintendo.com/pt-br/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1585615,
+      "truncated": false,
+      "body_sha256": "388e1a83dd108b806eb6779252a297973f29f074f2dbfe0020345682709e8f99",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - Site Oficial do Brasil: Videogames, Noticias e Mais",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/store/showroom/black-friday-cyber-monday/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:43.699797+00:00",
+      "final_url": "https://www.nintendo.com/us/store/showroom/black-friday-cyber-monday/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 640026,
+      "truncated": false,
+      "body_sha256": "5fcc31065aacfc2951673c7a965f57689931014d48f3044181eb839ab1bb67f5",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/store/showroom/black-friday-cyber-monday/",
+          "status": 301,
+          "location": "/us/store/showroom/black-friday-cyber-monday/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Black Friday & Cyber Monday Deals | Nintendo Store ",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/en-ca/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:44.296251+00:00",
+      "final_url": "https://www.nintendo.com/en-ca/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1687640,
+      "truncated": false,
+      "body_sha256": "d70ac628a512afc5b06023f00a75b46f91a9bfe665e383ddec3a9c2236f61955",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Official Site - Canada - Consoles, Games, and More",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/whatsnew/events/nintendo-switch-2-holiday-experience/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:51.716077+00:00",
+      "final_url": "https://www.nintendo.com/us/whatsnew/events/nintendo-switch-2-holiday-experience/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 914141,
+      "truncated": false,
+      "body_sha256": "6cbe42948cb56d54883ef4da530c3e5cf05e4eb40012d18183efc3404c9b2b6c",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/whatsnew/events/nintendo-switch-2-holiday-experience/",
+          "status": 301,
+          "location": "/us/whatsnew/events/nintendo-switch-2-holiday-experience/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Switch 2 Holiday Experience | Nintendo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/fr-ca/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:53.994040+00:00",
+      "final_url": "https://www.nintendo.com/fr-ca/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1702027,
+      "truncated": false,
+      "body_sha256": "59154e5f4792b21f2fff76f658e7dd762b4d47fbbc3d99d2a105fc804403cc00",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Site officiel Nintendo - Canada - Consoles, jeux, et plus",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/online/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:59.666411+00:00",
+      "final_url": "https://www.nintendo.com/us/online/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 520429,
+      "truncated": false,
+      "body_sha256": "35d40342d5d559b16183a443b7a234e0a1c7eee10ff47e1cc4d75aafe603fe37",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/online/",
+          "status": 301,
+          "location": "/us/online/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Switch Online overview - Nintendo Official Site",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/es-cl/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:04:02.023826+00:00",
+      "final_url": "https://www.nintendo.com/es-cl/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1616955,
+      "truncated": false,
+      "body_sha256": "422426e69dda743d023b0c7be020fd8eec74bc8c988dfbe4efc7d52af55d134d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - S\u00edtio Oficial para Chile: Juegos, Noticias y Mas",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/explore/characters/zelda/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:04:07.559262+00:00",
+      "final_url": "https://www.nintendo.com/us/explore/characters/zelda/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 184057,
+      "truncated": false,
+      "body_sha256": "c24689ec5a5c622e603898a63f2e09f79b478bb960bef98bb9ca36bdfd0da416",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/explore/characters/zelda/",
+          "status": 301,
+          "location": "/us/explore/characters/zelda/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - Official Site: The Legend of Zelda 40th anniversary ",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/es-co/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:04:08.124150+00:00",
+      "final_url": "https://www.nintendo.com/es-co/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1619299,
+      "truncated": false,
+      "body_sha256": "c7d702102c943a4c085b972152149e1fd62d659072cd0df1d49303de923d4b76",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - S\u00edtio Oficial para Colombia: Juegos, Noticias y Mas",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/about/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:04:15.400363+00:00",
+      "final_url": "https://www.nintendo.com/us/about/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 302736,
+      "truncated": false,
+      "body_sha256": "6b977be53a47d60913c5dfb9cd51fc4d842c0ff4ec686703266a45ef6f2c9fc1",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/about/",
+          "status": 301,
+          "location": "/us/about/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Nintendo: Creating smiles for generations",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/es-mx/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:04:16.663313+00:00",
+      "final_url": "https://www.nintendo.com/es-mx/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1617894,
+      "truncated": false,
+      "body_sha256": "dfa9ebec47ed49283206954f7d72556b30523b5c936c4986957126252e58b781",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - S\u00edtio Oficial para Mexico: Juegos, Noticias y Mas",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/retail-locations/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:04:22.400024+00:00",
+      "final_url": "https://www.nintendo.com/us/retail-locations/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 264860,
+      "truncated": false,
+      "body_sha256": "528de6d97c8dbb4f1387d5d0ccf0a5c8b2b9e74d4ce1431dba9ddea944c7cf94",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/retail-locations/",
+          "status": 301,
+          "location": "/us/retail-locations/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Retail Store Locations \u2013 Official Website",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/es-pe/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:04:23.363376+00:00",
+      "final_url": "https://www.nintendo.com/es-pe/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 1616637,
+      "truncated": false,
+      "body_sha256": "bb7f9d047c8e32d32ab349f47814607668a627ca152e458d094b125eb4eea671",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo - S\u00edtio Oficial para Peru: Juegos, Noticias y Mas",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/orders/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:04:30.091368+00:00",
+      "final_url": "https://www.nintendo.com/us/orders/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 219261,
+      "truncated": false,
+      "body_sha256": "8c60f1434782c4137f11db040e63a74a4d2a5f2853b18df359021f9a84ed76fd",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/orders/",
+          "status": 301,
+          "location": "/us/orders/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Order history - Nintendo Official Site",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/au/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:04:30.918113+00:00",
+      "final_url": "https://www.nintendo.com/au/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.contentful.com *.vercel-analytics.com *.algolia.net *.algolianet.com *.algolia.io *.doubleclick.net *.google-analytics.com *.analytics.google.com www.google.com *.clarity.ms *.snapchat.com analytics.tiktok.com analytics-ipv6.tiktokw.us *.nintendo.com *.intercom.io wss://nexus-australia-websocket.intercom.io js.intercomcdn.com tagmanager.google.com use.typekit.net p.typekit.net assets.nintendo.eu assets.nintendo.com assets.nintendo.com.au nal-website-next-develop.vercel.app nal-website-next-uat.vercel.app nal-website-next.vercel.app vercel.live *.adsrvr.org *.wingify.com *.wingify.net blob:;    frame-src 'self' intercom-sheets.com *.algolia.net optimize.google.com *.google.com/recaptcha www.gstatic.com www.google.com googletagmanager.com www.googletagmanager.com googleanalytics.com google-analytics.com googleoptimize.com *.youtube.com nintendoaustralia.formstack.com *.accounts.nintendo.com *.nintendo.com *.nintendo.com.au *.adsrvr.org *.snapchat.com *.doubleclick.net www.facebook.com *.facebook https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ vercel.live *.wingify.com *.wingify.net;    script-src 'self' *.google.com/recaptcha *.gstatic.com *.youtube.com *.nintendo-europe.com cdnjs.cloudflare.com ajax.googleapis.com *.formstack.com *.algolia.net *.doubleclick.net *.snapchat.com widget.intercom.io js.intercomcdn.com nintendo.com nintendo.com.au optimize.google.com www.googleoptimize.com connect.facebook.net *.accounts.nintendo.com *.clarity.ms js.adsrvr.org/up_loader.1.1.0.js sc-static.net/scevent.min.js static.ads-twitter.com www.googletagmanager.com www.googleanalytics.com www.google-analytics.com *.vercel.app vercel.live *.cdn.nintendo.net analytics.tiktok.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://unpkg.com/web-vitals@5.0.1/dist/web-vitals.iife.js *.wingify.com *.wingify.net 'unsafe-inline' 'unsafe-eval';    style-src 'self' use.typekit.net p.typekit.net *.vercel.app optimize.google.com fonts.googleapis.com fonts.gstatic.com assets.nintendo.eu *.cdn.nintendo.net *.nintendo.com assets.nintendo.com.au 'unsafe-inline' *.wingify.com *.wingify.net;    img-src 'self' https: assets.nintendo.eu assets.nintendo.com.au ad.doubleclick.net cdn02.nintendo-europe.com *.wingify.com *.wingify.net *.wingify.io data:;    font-src 'self' fonts.intercomcdn.com *.assets.nintendo.eu *.nintendo.eu assets.nintendo.com.au fonts.gstatic.com use.typekit.net *.nintendo.com data: *.wingify.com *.wingify.io;    frame-ancestors *.contentful.com *.wingify.com;    base-uri 'self';    form-action switch-software-compatibility.nintendo.com 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 557759,
+      "truncated": false,
+      "body_sha256": "233202f9f3161b50e90a655a652bc2778b53953c1170e056ce08f17ccc219e35",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Australia - Official Site - Video Game Consoles, Games",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/regionselector/",
+      "depth": 3,
+      "parent_url": "https://www.nintendo.com/au/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:04:31.650141+00:00",
+      "final_url": "https://www.nintendo.com/region-selector/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 18930,
+      "truncated": false,
+      "body_sha256": "675f6011ab70f39b21f4e3e525fa6151f5cea745f2dea2cb0aa36a95b3615a37",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/regionselector/",
+          "status": 301,
+          "location": "https://www.nintendo.com/region-selector/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Region Selector - Official Site",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/refund-return-policy/",
+      "depth": 1,
+      "parent_url": "https://www.nintendo.com/us/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:04:32.663316+00:00",
+      "final_url": "https://www.nintendo.com/us/refund-return-policy/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 221504,
+      "truncated": false,
+      "body_sha256": "43b4626a92cf0c6ab6b1c44e8d17a4f209477e2b1ffb168e5b78305b7f8afb45",
+      "redirect_chain": [
+        {
+          "url": "https://www.nintendo.com/refund-return-policy/",
+          "status": 301,
+          "location": "/us/refund-return-policy/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31557600"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nintendo Refund & Return Policy - Nintendo US",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "986",
+      "domain": "nintendo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nintendo.com/hk/",
+      "depth": 2,
+      "parent_url": "https://www.nintendo.com/region-selector/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:04:33.518584+00:00",
+      "final_url": "https://www.nintendo.com/hk/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 10321,
+      "truncated": false,
+      "body_sha256": "01e151e875815ae9cde704ba08326dd61ba8edfc8f727c5216a82ae8933d55f8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u4efb\u5929\u5802(\u9999\u6e2f)\u6709\u9650\u516c\u53f8\u7db2\u7ad9",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nintendo.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:35.324495+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nintendo.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://nintendo.com/robots.txt",
+          "status": 301,
+          "location": "https://www.nintendo.com/robots.txt"
+        }
+      ],
+      "body_sha256": "9f7c4501d6487be15b78c3e5bb84f2355b95705def720c1d43d17f0fc92d9ccc",
+      "body": "User-agent: *\nAllow: /\n\nDaumWebMasterTool: 32aa5c28d33b91d5b7ca65e51ab5af74e84941e2c30d294caa1a3dc55aea1191:/KZk3GCODdcSqsR4mp1dtQ==\n\n# Blocked Bots\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: Nutch\nDisallow: /\n\nUser-agent: Omgili\nDisallow: /\n\nUser-agent: Omgilibot\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: AI2Bot-Dolma\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: GPTBot\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Claude-Web\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Claudebot\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Applebot-Extended\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: cohere-ai\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\n# Existing restrictions\n\nUser-agent: *\nDisallow: /sg/support/qa-list\nDisallow: /my/support/qa-list\nDisallow: /th/support/qa-list\nDisallow: /ph/support/qa-list\n\n# Sitemaps\n\nSitemap: https://www.nintendo.com/au/sitemap/0.xml\nSitemap: https://www.nintendo.com/jp/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/jp/topics/sitemap.xml\nSitemap: https://www.nintendo.com/jp/nintendo-direct/description/sitemap.xml\nSitemap: https://www.nintendo.com/kr/sitemap.xml\nSitemap: https://www.nintendo.com/hk/sitemap.xml\nSitemap: https://www.nintendo.com/tw/sitemap.xml\nSitemap: https://www.nintendo.com/sg/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/th/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/my/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/ph/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/us/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/us/nintendo-direct/sitemap.xml\nSitemap: https://www.nintendo.com/us/store/sitemap.xml\nSitemap: https://www.nintendo.com/us/news/sitemap.xml\nSitemap: https://www.nintendo.com/us/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/nintendo-direct/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/store/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/news/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/store/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/news/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/store/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/news/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/sitemap.xml\n\n\n\n#Nintendo Co., Ltd. and its affiliated companies (\"Nintendo\") therefore explicitly reserve all their rights in any content made available, including, without limitation, content made available by Nintendo on websites, social media pages and any other platforms, as well as in Nintendo games, video content, and social media posts.\n#Any use of such content for the development, training, programming, improvement and/or enhancement of artificial intelligence (including, but not limited to, generative AI systems), web scraping, machine learning, or any form of text or data mining by any means, is strictly prohibited, unless specifically and explicitly authorized in writing by the Nintendo company that owns the respective rights. \n#This statement is a reservation of rights (also known as an \"opt-out\") with respect to text and data mining, to the extent that this concept is recognised by applicable law in all jurisdictions worldwide, such as Article 4 (3) of Directive (EU) 2019/790 and national implementation laws in the EU region. \n#It applies to any Nintendo content including, without limitation, video games, visual displays of video games, characters, brands, artworks, images, videos, music, dialogue, story, and any Nintendo works or data."
+    },
+    {
+      "url": "https://www.nintendo.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:35.805612+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nintendo.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9f7c4501d6487be15b78c3e5bb84f2355b95705def720c1d43d17f0fc92d9ccc",
+      "body": "User-agent: *\nAllow: /\n\nDaumWebMasterTool: 32aa5c28d33b91d5b7ca65e51ab5af74e84941e2c30d294caa1a3dc55aea1191:/KZk3GCODdcSqsR4mp1dtQ==\n\n# Blocked Bots\nUser-agent: Kangaroo Bot\nDisallow: /\n\nUser-agent: Nutch\nDisallow: /\n\nUser-agent: Omgili\nDisallow: /\n\nUser-agent: Omgilibot\nDisallow: /\n\nUser-agent: PanguBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Webzio-Extended\nDisallow: /\n\nUser-agent: AI2Bot\nDisallow: /\n\nUser-agent: AI2Bot-Dolma\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: GPTBot\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Claude-Web\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Claudebot\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Applebot-Extended\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: cohere-ai\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\nUser-agent: cohere-training-data-crawler\nAllow: /jp/nintendo-direct/description/\nDisallow: /\n\n# Existing restrictions\n\nUser-agent: *\nDisallow: /sg/support/qa-list\nDisallow: /my/support/qa-list\nDisallow: /th/support/qa-list\nDisallow: /ph/support/qa-list\n\n# Sitemaps\n\nSitemap: https://www.nintendo.com/au/sitemap/0.xml\nSitemap: https://www.nintendo.com/jp/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/jp/topics/sitemap.xml\nSitemap: https://www.nintendo.com/jp/nintendo-direct/description/sitemap.xml\nSitemap: https://www.nintendo.com/kr/sitemap.xml\nSitemap: https://www.nintendo.com/hk/sitemap.xml\nSitemap: https://www.nintendo.com/tw/sitemap.xml\nSitemap: https://www.nintendo.com/sg/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/th/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/my/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/ph/data/sitemap/sitemap.xml\nSitemap: https://www.nintendo.com/us/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/us/nintendo-direct/sitemap.xml\nSitemap: https://www.nintendo.com/us/store/sitemap.xml\nSitemap: https://www.nintendo.com/us/news/sitemap.xml\nSitemap: https://www.nintendo.com/us/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/nintendo-direct/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/store/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/news/sitemap.xml\nSitemap: https://www.nintendo.com/en-ca/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/store/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/news/sitemap.xml\nSitemap: https://www.nintendo.com/fr-ca/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/store/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/news/sitemap.xml\nSitemap: https://www.nintendo.com/pt-br/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-mx/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-pe/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-cl/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-co/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/whatsnew/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/store/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/news/sitemap.xml\nSitemap: https://www.nintendo.com/es-ar/sitemap.xml\n\n\n\n#Nintendo Co., Ltd. and its affiliated companies (\"Nintendo\") therefore explicitly reserve all their rights in any content made available, including, without limitation, content made available by Nintendo on websites, social media pages and any other platforms, as well as in Nintendo games, video content, and social media posts.\n#Any use of such content for the development, training, programming, improvement and/or enhancement of artificial intelligence (including, but not limited to, generative AI systems), web scraping, machine learning, or any form of text or data mining by any means, is strictly prohibited, unless specifically and explicitly authorized in writing by the Nintendo company that owns the respective rights. \n#This statement is a reservation of rights (also known as an \"opt-out\") with respect to text and data mining, to the extent that this concept is recognised by applicable law in all jurisdictions worldwide, such as Article 4 (3) of Directive (EU) 2019/790 and national implementation laws in the EU region. \n#It applies to any Nintendo content including, without limitation, video games, visual displays of video games, characters, brands, artworks, images, videos, music, dialogue, story, and any Nintendo works or data."
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.nintendo.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 59.46
+}

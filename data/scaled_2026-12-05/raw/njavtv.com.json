@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "1615",
+    "domain": "njavtv.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1615",
+      "domain": "njavtv.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://njavtv.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:06.077129+00:00",
+      "final_url": "https://njavtv.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-86z69Kon4hVM2nf5pqnk3R' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5533,
+      "truncated": false,
+      "body_sha256": "a19ee9d63619212ee310f71b084acb26b6b0f874b6b0e2a324279ae169ea6b9b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://njavtv.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:06.077123+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://njavtv.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
+      "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "njavtv.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.75
+}

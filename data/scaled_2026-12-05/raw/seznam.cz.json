@@ -1,0 +1,97 @@
+{
+  "site": {
+    "rank": "852",
+    "domain": "seznam.cz",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "852",
+      "domain": "seznam.cz",
+      "stratum": "101-1000",
+      "requested_url": "https://seznam.cz/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:58.649002+00:00",
+      "final_url": "https://www.seznam.cz/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://seznam.cz/",
+          "status": 301,
+          "location": "https://www.seznam.cz/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.seznam.cz/",
+          "status": 302,
+          "location": "https://bcr.iva.seznam.cz/?cwtkn=di9_ZGkvNy86ODQ7aTg-PCBobzo5IDk9PTsgNTw1NSBsaGg0O281OWxpPjUvIS9hfmQvNy9lYmBofWxqaC8hL29lLzcvemh1f2x-SnlDX2IvIS94f2EvNy9leXl9fjciInp6eiN-aHdjbGAjbnciLyEveX4vNzw6NDs4Pz84OjQjPD80IS97bH8vNy9uYn0vcA",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://seznam.cz/robots.txt",
+      "timestamp": "2026-12-06T02:02:57.525279+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.seznam.cz/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://seznam.cz/robots.txt",
+          "status": 301,
+          "location": "https://www.seznam.cz/robots.txt"
+        }
+      ],
+      "body_sha256": "bc759a9ffea145d451e17a716008a0fb49b1ea11c70daa32a3a31ae32946c856",
+      "body": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\ufffd=\ufffd\ufffd@\fF{N\ufffd\u001a)q\ufffd\u0012q\ufffd,\u0007p\u0012\ufffd1\u031f\u0186\ufffd9=\u0012+VY\u0014\ufffdRR\ufffd\ufffd\ufffd\ufffdg[o'\ufffdj\ufffd\ufffdk[\ufffdW[\u0016\ufffd6\u4d82\ufffd\u009e-\ufffd\ufffdr\u03f5\ufffd\"\ufffd\ufffd%\u0499\ufffd\ufffd\ufffd\u0015K\ufffd\ufffd@\u007f0\u001ex0s\ufffd\ufffd\ufffd\ufffd\ufffd:=\ufffdS\ufffdy2\ufffd\ufffd`,\ufffd\ufffd\ufffd\ufffdN!\ufffd\ufffdLHA\ufffd!.B\ufffd\u0013\u0016\ufffd?h\ufffd\ufffd\u0019\ufffdxt\ufffd\ufffd\u001fS/\ufffd\ufffd\ufffd\ufffdh\ufffd|\ufffd\u03d3_\ufffdU)\ufffd\ufffd\ufffd_\ufffdJ\u000ec[\u0019\ufffd(-@\u03b9\ufffd\ufffd\ufffdf( \ufffdX\u001eC\ufffd8Isq\ufffd\ufffd\ufffd\ufffd\ufffd9\ufffdx}T\ufffd\u001b\ufffd\ufffd9O\u0000\u0004\u0000\u0000"
+    },
+    {
+      "url": "https://www.seznam.cz/robots.txt",
+      "timestamp": "2026-12-06T02:02:58.648943+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.seznam.cz/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "bc759a9ffea145d451e17a716008a0fb49b1ea11c70daa32a3a31ae32946c856",
+      "body": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\ufffd=\ufffd\ufffd@\fF{N\ufffd\u001a)q\ufffd\u0012q\ufffd,\u0007p\u0012\ufffd1\u031f\u0186\ufffd9=\u0012+VY\u0014\ufffdRR\ufffd\ufffd\ufffd\ufffdg[o'\ufffdj\ufffd\ufffdk[\ufffdW[\u0016\ufffd6\u4d82\ufffd\u009e-\ufffd\ufffdr\u03f5\ufffd\"\ufffd\ufffd%\u0499\ufffd\ufffd\ufffd\u0015K\ufffd\ufffd@\u007f0\u001ex0s\ufffd\ufffd\ufffd\ufffd\ufffd:=\ufffdS\ufffdy2\ufffd\ufffd`,\ufffd\ufffd\ufffd\ufffdN!\ufffd\ufffdLHA\ufffd!.B\ufffd\u0013\u0016\ufffd?h\ufffd\ufffd\u0019\ufffdxt\ufffd\ufffd\u001fS/\ufffd\ufffd\ufffd\ufffdh\ufffd|\ufffd\u03d3_\ufffdU)\ufffd\ufffd\ufffd_\ufffdJ\u000ec[\u0019\ufffd(-@\u03b9\ufffd\ufffd\ufffdf( \ufffdX\u001eC\ufffd8Isq\ufffd\ufffd\ufffd\ufffd\ufffd9\ufffdx}T\ufffd\u001b\ufffd\ufffd9O\u0000\u0004\u0000\u0000"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.95
+}

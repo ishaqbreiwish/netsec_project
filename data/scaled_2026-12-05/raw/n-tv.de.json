@@ -1,0 +1,748 @@
+{
+  "site": {
+    "rank": "983",
+    "domain": "n-tv.de",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://n-tv.de/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:30.765010+00:00",
+      "final_url": "https://www.n-tv.de/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1390046,
+      "truncated": false,
+      "body_sha256": "a3022f2cb92c00e40afd759645984010acf0c599d8abeb1bf2ce422f3a895b29",
+      "redirect_chain": [
+        {
+          "url": "https://n-tv.de/",
+          "status": 301,
+          "location": "https://www.n-tv.de/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Nachrichten, aktuelle Schlagzeilen und Videos - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/ressorts/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:31.530883+00:00",
+      "final_url": "https://www.n-tv.de/ressorts/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1406860,
+      "truncated": false,
+      "body_sha256": "da83cd503a047e4ca1a4238bc434d346ae1f3e525121a8e86e53cffe4bb7036a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Ressorts - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/mediathek/videos/politik/Flugzeug-wirft-kritische-Flugblaetter-ueber-Havanna-ab-id31613352.html",
+      "depth": 2,
+      "parent_url": "https://www.n-tv.de/ressorts/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:31.898964+00:00",
+      "final_url": "https://www.n-tv.de/mediathek/videos/politik/Flugzeug-wirft-kritische-Flugblaetter-ueber-Havanna-ab-id31613352.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 766116,
+      "truncated": false,
+      "body_sha256": "8b037fcd182c1c20f3cb66b41fdefc57c97fa2927a705733c20278883f896b8e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Regierung verurteilt Aktion scharf: Flugzeug wirft kritische Flugbl\u00e4tter \u00fcber Havanna ab - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/thema/kuba",
+      "depth": 3,
+      "parent_url": "https://www.n-tv.de/mediathek/videos/politik/Flugzeug-wirft-kritische-Flugblaetter-ueber-Havanna-ab-id31613352.html",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:32.428091+00:00",
+      "final_url": "https://www.n-tv.de/thema/kuba",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 677722,
+      "truncated": false,
+      "body_sha256": "4faeb7aaca8e16cdb28753e475e745ffcb95b894c6fef9b6b9d789a372ec1c46",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Kuba - Thema - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/politik/Kuba-bereitet-sich-auf-US-Angriff-vor-id31533536.html",
+      "depth": 4,
+      "parent_url": "https://www.n-tv.de/thema/kuba",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:33.001126+00:00",
+      "final_url": "https://www.n-tv.de/politik/Kuba-bereitet-sich-auf-US-Angriff-vor-id31533536.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 740225,
+      "truncated": false,
+      "body_sha256": "b9116c09553715a4a38df4a454c4f3f80ec7585f1c0126a78c153e3cd37383ed",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Trump will Land \"erledigt haben\": Kuba bereitet sich auf US-Angriff vor - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/wirtschaft/Oekonomen-erwarten-erhebliche-aussenpolitische-Turbulenzen-id31492718.html",
+      "depth": 5,
+      "parent_url": "https://www.n-tv.de/politik/Kuba-bereitet-sich-auf-US-Angriff-vor-id31533536.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:33.433746+00:00",
+      "final_url": "https://www.n-tv.de/wirtschaft/Oekonomen-erwarten-erhebliche-aussenpolitische-Turbulenzen-id31492718.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 767865,
+      "truncated": false,
+      "body_sha256": "2782e63457d9cda205250f8e48bb921b28d794de1451631e67b4cc1e99dfe45c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Wird Trump noch unberechenbarer?: \u00d6konomen erwarten \"erhebliche au\u00dfenpolitische Turbulenzen\" - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/boersenkurse/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:34.038239+00:00",
+      "final_url": "https://www.n-tv.de/boersenkurse/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 777532,
+      "truncated": false,
+      "body_sha256": "386e10b1530f1b48c05605760c61eca17458e4ce87f0fa5dcb894e98262fccce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "B\u00f6rse, Aktienkurse, Fonds und Zertifikate - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/sport/mediathek/videos/sport/Sandro-Wagner-Ich-wusste-gar-nicht-dass-er-das-kann-id31614545.html",
+      "depth": 2,
+      "parent_url": "https://www.n-tv.de/ressorts/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:34.307631+00:00",
+      "final_url": "https://www.n-tv.de/sport/mediathek/videos/sport/Sandro-Wagner-Ich-wusste-gar-nicht-dass-er-das-kann-id31614545.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 323582,
+      "truncated": false,
+      "body_sha256": "0885a6fded1c57aada9e211fb53ddd1886fde75a0b7afbeec32cd5b61620849d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Torwart-Tor bereitet \"Sorgen\": Sandro Wagner: \"Ich wusste gar nicht, dass er das kann\"",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/leute/hoerbuecher/Zwischen-SS-Schergen-und-Kuba-Krise-id31132477.html",
+      "depth": 4,
+      "parent_url": "https://www.n-tv.de/thema/kuba",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:35.104853+00:00",
+      "final_url": "https://www.n-tv.de/leute/hoerbuecher/Zwischen-SS-Schergen-und-Kuba-Krise-id31132477.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 799305,
+      "truncated": false,
+      "body_sha256": "8dceddc73de278fb10a4e4aa7e6ee5915d6028f8b81d69dd9b41fedc0056ae4c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Langroths \"Schwarzer Samstag\": Zwischen SS-Schergen und Kuba-Krise - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/autoren/Thomas-Badtke-article24110372.html",
+      "depth": 5,
+      "parent_url": "https://www.n-tv.de/leute/hoerbuecher/Zwischen-SS-Schergen-und-Kuba-Krise-id31132477.html",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:35.536319+00:00",
+      "final_url": "https://www.n-tv.de/autoren/Thomas-Badtke-article24110372.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1151013,
+      "truncated": false,
+      "body_sha256": "ca78255d5237fc34e69583d83346086fe2c5a5e94b76a5e5c39e3ca1a9e4e4f9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Thomas Badtke - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/Spezial/finance26/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:36.541252+00:00",
+      "final_url": "https://www.n-tv.de/Spezial/finance26/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 685827,
+      "truncated": false,
+      "body_sha256": "4d0cf580fdef2b3b6f2bd17b7c448613415e159132a0b1bfb6bbac80b6b5ae42",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Finance26 - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/technik/Sonys-neuer-alter-Walkman-Kopfhoerer-klingt-wie-frueher-id31575334.html",
+      "depth": 2,
+      "parent_url": "https://www.n-tv.de/ressorts/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:36.809002+00:00",
+      "final_url": "https://www.n-tv.de/technik/Sonys-neuer-alter-Walkman-Kopfhoerer-klingt-wie-frueher-id31575334.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 808939,
+      "truncated": false,
+      "body_sha256": "780ea4c31ca49c740b2ebfdfcc50bc621fd38db8ad771482b73691907baca4fc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "MDR-3R ausprobiert: Sonys neuer, alter Walkman-Kopfh\u00f6rer klingt wie fr\u00fcher - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/vergleich/fensterputzroboter-test/",
+      "depth": 3,
+      "parent_url": "https://www.n-tv.de/technik/Sonys-neuer-alter-Walkman-Kopfhoerer-klingt-wie-frueher-id31575334.html",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:37.372357+00:00",
+      "final_url": "https://www.n-tv.de/vergleich/fensterputzroboter-test/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://strapi-cms.vgl.services https://qa1-strapi-cms.vgl.services https://staging-strapi-cms.vgl.services https://cms.vgl.org https://staging-cms.vgl.org https://*.cms.vgl.org http://localhost:* https://www.krone.at https://www.welt.de https://www.heimwerker.de https://www.n-tv.de https://www.bild.de https://widget.vgl.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 667581,
+      "truncated": false,
+      "body_sha256": "d010e79dd13495c1652b96560b18d25d7f68df9bfe6d6c574a4035ea883ba40d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Fensterputzroboter Test & Vergleich 2026 auf N-TV \u00bb Die besten Produkte auf N-TV",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/geschaeftskonto-vergleich/kostenloses-geschaeftskonto/",
+      "depth": 3,
+      "parent_url": "https://www.n-tv.de/technik/Sonys-neuer-alter-Walkman-Kopfhoerer-klingt-wie-frueher-id31575334.html",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:37.750816+00:00",
+      "final_url": "https://www.n-tv.de/geschaeftskonto-vergleich/kostenloses-geschaeftskonto/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 307803,
+      "truncated": false,
+      "body_sha256": "2622ba9d0810bdf3d5cedbbfbad607bcf348b07947fc4843af8bc8e5ee1313af",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kostenloses Gesch\u00e4ftskonto \u2013 die besten Anbieter 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/affiliate-disclaimer/",
+      "depth": 4,
+      "parent_url": "https://www.n-tv.de/geschaeftskonto-vergleich/kostenloses-geschaeftskonto/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:39.158470+00:00",
+      "final_url": "https://www.n-tv.de/affiliate-disclaimer/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 622965,
+      "truncated": false,
+      "body_sha256": "3167a53b38ea2c1ce3e47184d96e35924c883aeedac39dfb5870299b4ebabc9e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/produkt-check/beauty-gesundheit/Elektrische-Schallzahnbuersten-im-Test-Welche-putzt-gruendlich-und-sanft-id30863547.html",
+      "depth": 5,
+      "parent_url": "https://www.n-tv.de/leute/hoerbuecher/Zwischen-SS-Schergen-und-Kuba-Krise-id31132477.html",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:39.477082+00:00",
+      "final_url": "https://www.n-tv.de/produkt-check/beauty-gesundheit/Elektrische-Schallzahnbuersten-im-Test-Welche-putzt-gruendlich-und-sanft-id30863547.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 965219,
+      "truncated": false,
+      "body_sha256": "651ce73684cf36d4fd6526f812d9ffb83251f69748bd6258c98b19860a2a12e8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Elektrische Schallzahnb\u00fcrsten im Test: Welche putzt gr\u00fcndlich und sanft? - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/sportwetten/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:39.891789+00:00",
+      "final_url": "https://www.n-tv.de/sportwetten/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 244140,
+      "truncated": false,
+      "body_sha256": "d2bb95adca33fcb3d9288dbbcd78a69db962d23e601c8a2d75679b9b15dc23bf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Online Wetten in Deutschland 2026: Sportwetten mit Top Quoten",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/auto/Wie-funktioniert-der-Kettenantrieb-id31510757.html",
+      "depth": 2,
+      "parent_url": "https://www.n-tv.de/ressorts/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:41.042849+00:00",
+      "final_url": "https://www.n-tv.de/auto/Wie-funktioniert-der-Kettenantrieb-id31510757.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 766801,
+      "truncated": false,
+      "body_sha256": "6d1ceea82da16e4f0ae66c5036c64de43f6ffea837feace59b10742ca968eee7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Kraft\u00fcbertragung fast verlustfrei: Wie funktioniert der Kettenantrieb? - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/wettanbieter-vergleich/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:41.285819+00:00",
+      "final_url": "https://www.n-tv.de/wettanbieter-vergleich/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 267072,
+      "truncated": false,
+      "body_sha256": "4bdcec9afa3d1553d268730a753929c24dc55e336223ed3ee093e678dbc5f892",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Wettanbieter Vergleich: Die besten Sportwetten Anbieter 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/shopping-und-service/Familien-SUV-VW-Tayron-fuer-unter-300-Euro-leasen-id31598515.html",
+      "depth": 2,
+      "parent_url": "https://www.n-tv.de/ressorts/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:42.237474+00:00",
+      "final_url": "https://www.n-tv.de/shopping-und-service/Familien-SUV-VW-Tayron-fuer-unter-300-Euro-leasen-id31598515.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 704835,
+      "truncated": false,
+      "body_sha256": "3b3e755c5cbad1bdccdcc330c9ccf8bb3dfe730ad6cece407e4af9b176949b54",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Familien-SUV VW Tayron f\u00fcr unter 300 Euro leasen - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "983",
+      "domain": "n-tv.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.n-tv.de/panorama/",
+      "depth": 1,
+      "parent_url": "https://www.n-tv.de/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:42.570372+00:00",
+      "final_url": "https://www.n-tv.de/panorama/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; frame-ancestors 'self' *.n-tv.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 797801,
+      "truncated": false,
+      "body_sha256": "14468bea3ee0144ed01769e0c25b7161c0c920dcf4cd45301ee6ed01626f98c0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "upgrade-insecure-requests"
+      ],
+      "title": "Panorama und Vermischtes - n-tv.dentvAnmeldenSucheMen\u00fc",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://n-tv.de/robots.txt",
+      "timestamp": "2026-12-06T02:03:30.262260+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.n-tv.de/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://n-tv.de/robots.txt",
+          "status": 301,
+          "location": "https://www.n-tv.de/robots.txt"
+        }
+      ],
+      "body_sha256": "62e64baa322adee54efe7bd0441f6605f247584915455085ad14255ff7d456e9",
+      "body": "# robots.txt for n-tv.de\r\n\r\nUser-agent: *\r\nDisallow: /suche/\r\nDisallow: /boersenkurse/suche/\r\nDisallow: /stat/\r\nDisallow: /archiv/\r\nDisallow: /auth/\r\nDisallow: /mediathek/videos/etf-masterclass/\r\n\r\nUser-agent: 360Spider\r\nDisallow: /\r\n\r\nUser-agent: Adagiobot\r\nDisallow: /\r\n\r\nUser-agent: Amazonbot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: audisto\r\nDisallow: /\r\n\r\nUser-agent: audisto-essential\r\nDisallow: /\r\n\r\nUser-agent: Awario\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: coccocbot\r\nDisallow: /\r\n\r\nUser-agent: cohere-ai\r\nDisallow: /\r\n\r\nUser-agent: cohere-training-data-collector\r\nDisallow: /\r\n\r\nUser-agent: cohere-training-data-crawler\r\nDisallow: /\r\n\r\nUser-agent: Cotoyogi\r\nDisallow: /\r\n\r\nUser-agent: crawler4j\r\nDisallow: /\r\n\r\nUser-agent: DataForSeoBot\r\nDisallow: /\r\n\r\nUser-agent: deepcrawl\r\nDisallow: /\r\n\r\nUser-agent: DeepSeekBot\r\nDisallow: /\r\n\r\nUser-agent: Diffbot\r\nDisallow: /\r\n\r\nUser-agent: DotBot\r\nDisallow: /\r\n\r\nUser-agent: FullStoryBot\r\nDisallow: /\r\n\r\nUser-agent: Funnelback\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: Hatena\r\nDisallow: /\r\n\r\nUser-agent: heritrix\r\nDisallow: /\r\n\r\nUser-agent: LinkupBot\r\nDisallow: /\r\n\r\nUser-agent: lumar\r\nDisallow: /\r\n\r\nUser-agent: MarketGoo\r\nDisallow: /\r\n\r\nUser-agent: MegaIndex.ru\r\nDisallow: /\r\n\r\nUser-agent: meta-externalagent\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: mirrorweb\r\nDisallow: /\r\n\r\nUser-agent: MistralAI-Training\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Monsidobot\r\nDisallow: /\r\n\r\nUser-agent: mrfCompass\r\nDisallow: /\r\n\r\nUser-agent: NewsNow\r\nDisallow: /\r\n\r\nUser-agent: OneTrust\r\nDisallow: /\r\n\r\nUser-agent: rogerbot\r\nDisallow: /\r\n\r\nUser-agent: Scrapy\r\nDisallow: /\r\n\r\nUser-agent: SEBot-WA\r\nDisallow: /\r\n\r\nUser-agent: SearchAtlasBot\r\nDisallow: /\r\n\r\nUser-agent: SeekportBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-BA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SI\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SWA\r\nDisallow: /\r\n\r\nUser-agent: SeobilityBot\r\nDisallow: /\r\n\r\nUser-agent: SEOkicks\r\nDisallow: /\r\n\r\nUser-agent: SEOkicks-Robot\r\nDisallow: /\r\n\r\nUser-agent: SERankingBacklinksBot\r\nDisallow: /\r\n\r\nUser-agent: SerpstatBot\r\nDisallow: /\r\n\r\nUser-agent: ShapBot\r\nDisallow: /\r\n\r\nUser-agent: SiteAuditBot\r\nDisallow: /\r\n\r\nUser-agent: SiteimproveBot-Crawler\r\nDisallow: /\r\n\r\nUser-agent: SogouSpider\r\nDisallow: /\r\n\r\nUser-agent: StatusCake\r\nDisallow: /\r\n\r\nUser-agent: TermlyBot\r\nDisallow: /\r\n\r\nUser-agent: theHarvester\r\nDisallow: /\r\n\r\nUser-agent: trendictionbot\r\nDisallow: /\r\n\r\nUser-agent: Watchbot\r\nDisallow: /\r\n\r\nUser-agent: xovi\r\nDisallow: /\r\n\r\nUser-agent: XoviBot\r\nDisallow: /\r\n\r\nSitemap: https://www.n-tv.de/sitemap.xml\r\nSitemap: https://www.n-tv.de/sitemap-video.xml\r\nSitemap: https://www.n-tv.de/sitemap/sitemap-sections.xml.gz\r\nSitemap: https://www.n-tv.de/news.xml"
+    },
+    {
+      "url": "https://www.n-tv.de/robots.txt",
+      "timestamp": "2026-12-06T02:03:30.764655+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.n-tv.de/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "62e64baa322adee54efe7bd0441f6605f247584915455085ad14255ff7d456e9",
+      "body": "# robots.txt for n-tv.de\r\n\r\nUser-agent: *\r\nDisallow: /suche/\r\nDisallow: /boersenkurse/suche/\r\nDisallow: /stat/\r\nDisallow: /archiv/\r\nDisallow: /auth/\r\nDisallow: /mediathek/videos/etf-masterclass/\r\n\r\nUser-agent: 360Spider\r\nDisallow: /\r\n\r\nUser-agent: Adagiobot\r\nDisallow: /\r\n\r\nUser-agent: Amazonbot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: Applebot-Extended\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: audisto\r\nDisallow: /\r\n\r\nUser-agent: audisto-essential\r\nDisallow: /\r\n\r\nUser-agent: Awario\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: coccocbot\r\nDisallow: /\r\n\r\nUser-agent: cohere-ai\r\nDisallow: /\r\n\r\nUser-agent: cohere-training-data-collector\r\nDisallow: /\r\n\r\nUser-agent: cohere-training-data-crawler\r\nDisallow: /\r\n\r\nUser-agent: Cotoyogi\r\nDisallow: /\r\n\r\nUser-agent: crawler4j\r\nDisallow: /\r\n\r\nUser-agent: DataForSeoBot\r\nDisallow: /\r\n\r\nUser-agent: deepcrawl\r\nDisallow: /\r\n\r\nUser-agent: DeepSeekBot\r\nDisallow: /\r\n\r\nUser-agent: Diffbot\r\nDisallow: /\r\n\r\nUser-agent: DotBot\r\nDisallow: /\r\n\r\nUser-agent: FullStoryBot\r\nDisallow: /\r\n\r\nUser-agent: Funnelback\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: Hatena\r\nDisallow: /\r\n\r\nUser-agent: heritrix\r\nDisallow: /\r\n\r\nUser-agent: LinkupBot\r\nDisallow: /\r\n\r\nUser-agent: lumar\r\nDisallow: /\r\n\r\nUser-agent: MarketGoo\r\nDisallow: /\r\n\r\nUser-agent: MegaIndex.ru\r\nDisallow: /\r\n\r\nUser-agent: meta-externalagent\r\nDisallow: /\r\nAllow: /broker-vergleich/\r\nAllow: /casino-vergleich/\r\nAllow: /kreditvergleich/\r\nAllow: /geschaeftskonto-vergleich/\r\nAllow: /online-sprachschule/\r\nAllow: /sportwetten/\r\nAllow: /webtools-im-vergleich/\r\nAllow: /wettanbieter-vergleich/\r\nAllow: /ratgeber/So-findest-du-den-Streamingdienst-der-wirklich-zu-deinem-Alltag-passt-id31165054.html\r\nAllow: /ratgeber/Welcher-Streamingdienst-passt-zu-dir-Warum-RTL-fuer-Fans-deutscher-Serien-Reality-und-Live-TV-ideal-ist-id31160570.html\r\nAllow: /ratgeber/Wer-fuer-eine-Waermepumpe-bis-zu-22-400-Euro-Zuschuss-erhalten-kann-id31217878.html\r\nAllow: /ratgeber/Wann-sich-der-Umstieg-finanziell-rechnet-id31358008.html\r\n\r\nUser-agent: mirrorweb\r\nDisallow: /\r\n\r\nUser-agent: MistralAI-Training\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Monsidobot\r\nDisallow: /\r\n\r\nUser-agent: mrfCompass\r\nDisallow: /\r\n\r\nUser-agent: NewsNow\r\nDisallow: /\r\n\r\nUser-agent: OneTrust\r\nDisallow: /\r\n\r\nUser-agent: rogerbot\r\nDisallow: /\r\n\r\nUser-agent: Scrapy\r\nDisallow: /\r\n\r\nUser-agent: SEBot-WA\r\nDisallow: /\r\n\r\nUser-agent: SearchAtlasBot\r\nDisallow: /\r\n\r\nUser-agent: SeekportBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-BA\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SI\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot-SWA\r\nDisallow: /\r\n\r\nUser-agent: SeobilityBot\r\nDisallow: /\r\n\r\nUser-agent: SEOkicks\r\nDisallow: /\r\n\r\nUser-agent: SEOkicks-Robot\r\nDisallow: /\r\n\r\nUser-agent: SERankingBacklinksBot\r\nDisallow: /\r\n\r\nUser-agent: SerpstatBot\r\nDisallow: /\r\n\r\nUser-agent: ShapBot\r\nDisallow: /\r\n\r\nUser-agent: SiteAuditBot\r\nDisallow: /\r\n\r\nUser-agent: SiteimproveBot-Crawler\r\nDisallow: /\r\n\r\nUser-agent: SogouSpider\r\nDisallow: /\r\n\r\nUser-agent: StatusCake\r\nDisallow: /\r\n\r\nUser-agent: TermlyBot\r\nDisallow: /\r\n\r\nUser-agent: theHarvester\r\nDisallow: /\r\n\r\nUser-agent: trendictionbot\r\nDisallow: /\r\n\r\nUser-agent: Watchbot\r\nDisallow: /\r\n\r\nUser-agent: xovi\r\nDisallow: /\r\n\r\nUser-agent: XoviBot\r\nDisallow: /\r\n\r\nSitemap: https://www.n-tv.de/sitemap.xml\r\nSitemap: https://www.n-tv.de/sitemap-video.xml\r\nSitemap: https://www.n-tv.de/sitemap/sitemap-sections.xml.gz\r\nSitemap: https://www.n-tv.de/news.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.n-tv.de",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.98
+}

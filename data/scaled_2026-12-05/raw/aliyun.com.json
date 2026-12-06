@@ -1,0 +1,94 @@
+{
+  "site": {
+    "rank": "377",
+    "domain": "aliyun.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "377",
+      "domain": "aliyun.com",
+      "stratum": "101-1000",
+      "requested_url": "https://aliyun.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:02.558305+00:00",
+      "final_url": "https://www.aliyun.com/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://aliyun.com/",
+          "status": 301,
+          "location": "https://www.aliyun.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload",
+              "max-age=0"
+            ]
+          }
+        },
+        {
+          "url": "https://www.aliyun.com/",
+          "status": 302,
+          "location": "https://www.alibabacloud.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://aliyun.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:01.113717+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.aliyun.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://aliyun.com/robots.txt",
+          "status": 301,
+          "location": "https://www.aliyun.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c2ec566a51bbab46329648aa2afb60e368c13aa1b0caecf105b1e7d4d1e1710c",
+      "body": "User-agent: CCBot\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: ByteBot\nDisallow: /sswd/\nDisallow: /sswb/\n\nUser-agent: CCBot\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: ByteBot\nUser-agent: *\nDisallow: /*?tracelog=*\nDisallow: /template/\nDisallow: /admin/\nDisallow: /config/\nDisallow: /classes/\nDisallow: /log/\nDisallow: /language/\nDisallow: /script/\nDisallow: /static/\nDisallow: /alilog/\nDisallow: /zixun/articles/\nDisallow: /zixun/jiaocheng/\nDisallow: /zixun/wenjim/\nDisallow: /ss/\nDisallow: /search\nDisallow: /ai-assistant\nDisallow: /page-source/\nDisallow: /lowcode/\nDisallow: /employee-x/\nDisallow: /search?\n"
+    },
+    {
+      "url": "https://www.aliyun.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:02.557825+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.aliyun.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c2ec566a51bbab46329648aa2afb60e368c13aa1b0caecf105b1e7d4d1e1710c",
+      "body": "User-agent: CCBot\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: ByteBot\nDisallow: /sswd/\nDisallow: /sswb/\n\nUser-agent: CCBot\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: ByteBot\nUser-agent: *\nDisallow: /*?tracelog=*\nDisallow: /template/\nDisallow: /admin/\nDisallow: /config/\nDisallow: /classes/\nDisallow: /log/\nDisallow: /language/\nDisallow: /script/\nDisallow: /static/\nDisallow: /alilog/\nDisallow: /zixun/articles/\nDisallow: /zixun/jiaocheng/\nDisallow: /zixun/wenjim/\nDisallow: /ss/\nDisallow: /search\nDisallow: /ai-assistant\nDisallow: /page-source/\nDisallow: /lowcode/\nDisallow: /employee-x/\nDisallow: /search?\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.37
+}

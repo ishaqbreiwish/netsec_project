@@ -1,0 +1,992 @@
+{
+  "site": {
+    "rank": "2",
+    "domain": "cloudflare.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://cloudflare.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:16.064105+00:00",
+      "final_url": "https://www.cloudflare.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1359354,
+      "truncated": false,
+      "body_sha256": "c3b3be143b355db55ae2ff75788266e12dc1dcf65f66c5955db1e9342214e068",
+      "redirect_chain": [
+        {
+          "url": "https://cloudflare.com/",
+          "status": 301,
+          "location": "https://www.cloudflare.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15780000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloudflare: Build for the agent era",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/products/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:16.927322+00:00",
+      "final_url": "https://www.cloudflare.com/products/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 349788,
+      "truncated": false,
+      "body_sha256": "c1ed3f0b4f79368a67d2053d91644de8d2feda29410f155625242a9e7ebb270d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Products | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/es-es/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:17.373594+00:00",
+      "final_url": "https://www.cloudflare.com/es-es/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 401071,
+      "truncated": false,
+      "body_sha256": "2aa472f05b325c22f46882d23b5082b464a489a26f98f4310fa8629eef018a23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/solutions/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:17.916694+00:00",
+      "final_url": "https://www.cloudflare.com/solutions/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 291889,
+      "truncated": false,
+      "body_sha256": "e012a98995a0766fb8f0dcdb39dcc33e097c6893b12c6e63eb23b24ca46f5bd6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Solutions | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/fr-fr/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:18.409630+00:00",
+      "final_url": "https://www.cloudflare.com/fr-fr/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 401817,
+      "truncated": false,
+      "body_sha256": "dd8fd15a7aa8f9fcfd4376e178d02a410b3ea4b9c66fb39a710b123f7f3c1de2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/resource-hub/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:18.961909+00:00",
+      "final_url": "https://www.cloudflare.com/resource-hub/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 311451,
+      "truncated": false,
+      "body_sha256": "d72bbee820ef65aca0acea37ecea5e3d5ffbbc61c38c966b39aac6ee38d6094e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Resources | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/de-de/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:19.260097+00:00",
+      "final_url": "https://www.cloudflare.com/de-de/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 400701,
+      "truncated": false,
+      "body_sha256": "9480d50e725c0131424be44aef4a907b74392bf3e50e7b8b7c405914587240a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/plans/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:20.001554+00:00",
+      "final_url": "https://www.cloudflare.com/plans/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 739726,
+      "truncated": false,
+      "body_sha256": "2cbe5986897a4c2e91321da1552b7ee4efcbd7d102c456961ad2132aeed463f0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pricing",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/it-it/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:20.561827+00:00",
+      "final_url": "https://www.cloudflare.com/it-it/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 400664,
+      "truncated": false,
+      "body_sha256": "d21664163b1c4955ec84fd4c53670f62982f4922a1638a0700a8910b79007c92",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/pt-br",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:21.222164+00:00",
+      "final_url": "https://www.cloudflare.com/pt-br/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 987340,
+      "truncated": false,
+      "body_sha256": "8b67971fdefd4c2cf50c943dfc5d799edac84c18d6aa0292481f39ccec348e0f",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/pt-br",
+          "status": 301,
+          "location": "https://www.cloudflare.com/pt-br/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Conectar, proteger e criar em qualquer lugar | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/zh-cn/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:22.283238+00:00",
+      "final_url": "https://www.cloudflare.com/zh-cn/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 398948,
+      "truncated": false,
+      "body_sha256": "f357b31a903349e4be71772d89fb20a51d569e6ca36609e622e637e1e326fab1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/ja-jp",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:23.084664+00:00",
+      "final_url": "https://www.cloudflare.com/ja-jp/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 996173,
+      "truncated": false,
+      "body_sha256": "30cfa41c4bed46f75b86fdf7847358925ccc2aca0a8a5cb5dbc06a76d140cb27",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/ja-jp",
+          "status": 301,
+          "location": "https://www.cloudflare.com/ja-jp/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u3069\u3053\u3067\u3067\u3082\u63a5\u7d9a\u3001\u4fdd\u8b77\u3001\u69cb\u7bc9 | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/ko-kr/products/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/products/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:23.790740+00:00",
+      "final_url": "https://www.cloudflare.com/ko-kr/products/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 400293,
+      "truncated": false,
+      "body_sha256": "9bbe9404610e1259179d8d129e7bf9ee25278d75dd104f5af94456c693d6d4c8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/zh-tw",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:24.396882+00:00",
+      "final_url": "https://www.cloudflare.com/zh-tw/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 984651,
+      "truncated": false,
+      "body_sha256": "0f0154e52efac03997294c6dd125a774fcf74037d30a5d3ae02ecdd6917f1e66",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/zh-tw",
+          "status": 301,
+          "location": "https://www.cloudflare.com/zh-tw/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u96a8\u6642\u96a8\u5730\u9023\u7dda\u3001\u4fdd\u8b77\u548c\u5efa\u7f6e | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/blog/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/resource-hub/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:25.296178+00:00",
+      "final_url": "https://www.cloudflare.com/blog/",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/blog/",
+          "status": 301,
+          "location": "https://blog.cloudflare.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/under-attack-hotline/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:25.449988+00:00",
+      "final_url": "https://www.cloudflare.com/under-attack-hotline/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 280544,
+      "truncated": false,
+      "body_sha256": "65fc536d850db7b1ac2795072baf741ecffa36877b32660954f4349604236e73",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Website Under Attack? | 24/7 Emergency Support",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/architecture/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/resource-hub/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:26.279329+00:00",
+      "final_url": "https://www.cloudflare.com/architecture/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 405406,
+      "truncated": false,
+      "body_sha256": "6c960a55e4f4650f2c55199ce78f09a598c9a611870e6953c5b8775f2c1c83e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Reference architecture center | Diagrams & guides | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/en-gb/architecture/",
+      "depth": 3,
+      "parent_url": "https://www.cloudflare.com/architecture/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:26.777928+00:00",
+      "final_url": "https://www.cloudflare.com/en-gb/architecture/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 405425,
+      "truncated": false,
+      "body_sha256": "7c3908dd160e997bfa6c4ba32776040c563d6534e2875a6e7012a7573e0c3a73",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Reference architecture center | Diagrams & guides | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/es-la/architecture/",
+      "depth": 3,
+      "parent_url": "https://www.cloudflare.com/architecture/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:27.358185+00:00",
+      "final_url": "https://www.cloudflare.com/es-la/architecture/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 407339,
+      "truncated": false,
+      "body_sha256": "d5678bbbd7d4d6f04471b40a7c806b55051eb7e217ba56bbc333c7d39958e4db",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Centro de arquitectura de referencia | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/pl-pl/architecture/",
+      "depth": 3,
+      "parent_url": "https://www.cloudflare.com/architecture/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:27.891239+00:00",
+      "final_url": "https://www.cloudflare.com/pl-pl/architecture/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 407541,
+      "truncated": false,
+      "body_sha256": "5aa1a054b402253aac18b8a13c345223edf7c4d10b80ef48ed7e1ac687c5f6ba",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Centrum architektury referencyjnej | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/ru-ru/architecture/",
+      "depth": 3,
+      "parent_url": "https://www.cloudflare.com/architecture/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:28.458427+00:00",
+      "final_url": "https://www.cloudflare.com/ru-ru/architecture/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-ZhsiTcJcMHWiec6T61ATCV' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5685,
+      "truncated": false,
+      "body_sha256": "d520e0ef0131cca3ea0b74e6832d085245e0f8c4cdd066a0e5f67a75814b3075",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+      "depth": 1,
+      "parent_url": "https://www.cloudflare.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:28.573533+00:00",
+      "final_url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 446673,
+      "truncated": false,
+      "body_sha256": "147a43e0a65efbbc50ec0c405c16b5c07d001c0ae47d422f158bc55d3d270c30",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Enterprise Sales \u2014 Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/enterprise/",
+      "depth": 2,
+      "parent_url": "https://www.cloudflare.com/resource-hub/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:29.455351+00:00",
+      "final_url": "https://www.cloudflare.com/enterprise/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 373253,
+      "truncated": false,
+      "body_sha256": "96bebdb5a3da578cc18e99a38b784e06a65895728278ba018cfd3f8a9940977a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloudflare Enterprise Solutions | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/why-cloudflare/",
+      "depth": 3,
+      "parent_url": "https://www.cloudflare.com/enterprise/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:00:30.016560+00:00",
+      "final_url": "https://www.cloudflare.com/why-cloudflare/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 417538,
+      "truncated": false,
+      "body_sha256": "f830db1cc8b2e9da26fbb729603c90cd80c4a31762c831db619ce85ed5f1f570",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Why Cloudflare? | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/security/",
+      "depth": 4,
+      "parent_url": "https://www.cloudflare.com/why-cloudflare/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:00:30.647294+00:00",
+      "final_url": "https://www.cloudflare.com/cybersecurity/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1488109,
+      "truncated": false,
+      "body_sha256": "37d680750f24a32a496c8d4be92315f6e6e5a4ae9a94d6ac887946499e8f2468",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/security/",
+          "status": 301,
+          "location": "https://www.cloudflare.com/cybersecurity/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Everywhere Security | Unified Cybersecurity Platform | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/application-services/products/ai-security-for-apps/",
+      "depth": 5,
+      "parent_url": "https://www.cloudflare.com/cybersecurity/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:00:31.736333+00:00",
+      "final_url": "https://www.cloudflare.com/products/ai-security-for-apps/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com https://static-staging.cloudflareinsights.com https://challenges.cloudflare.com https://*.onetrust.com https://cdn.cookielaw.org https://ot.www.cloudflare.com https://www.googletagmanager.com https://tagmanager.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://adservice.google.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://platform.twitter.com https://static.ads-twitter.com https://scripts.demandbase.com https://tag.demandbase.com https://*.6sc.co https://*.qualified.com https://snap.licdn.com https://bat.bing.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://*.googletagmanager.com https://*.google-analytics.com https://*.google.com https://*.doubleclick.net https://www.googleadservices.com https://translate.googleapis.com https://cdn.bizible.com https://js.adsrvr.org https://*.marketo.net https://ads-twitter.com https://analytics.twitter.com https://*.twimg.com https://api.demandbase.com https://scripts.demandbase.com https://tag.demandbase.com https://tag-logger.demandbase.com https://api.company-target.com https://*.6sc.co https://epsilon.6sense.com https://*.qualified.com https://*.ads.linkedin.com https://www.linkedin.com https://bat.bing.com https: wss://*.qualified.com wss://*.registrar.cloudflare.com; frame-src https://*.adsrvr.org https://*.cloudflare.com https://*.videodelivery.net https://*.cloudflarestream.com https://www.googletagmanager.com https://*.qualified.com https://td.doubleclick.net https://bid.g.doubleclick.net https://9309168.fls.doubleclick.net https://9973066.fls.doubleclick.net https://s.company-target.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; worker-src 'self' blob:; child-src 'self' blob:; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 359401,
+      "truncated": false,
+      "body_sha256": "62eed90ceee665e439cc35d5fb5c45202d9a4bac4afc0f823b9680d3bf9c2798",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/application-services/products/ai-security-for-apps/",
+          "status": 301,
+          "location": "https://www.cloudflare.com/products/ai-security-for-apps/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Security for Apps - Protect Your AI Applications Securely",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/privacy-and-compliance/",
+      "depth": 4,
+      "parent_url": "https://www.cloudflare.com/why-cloudflare/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:00:32.781512+00:00",
+      "final_url": "https://www.cloudflare.com/trust-hub/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 416463,
+      "truncated": false,
+      "body_sha256": "a4ec2872f968867620a370e40927da7d7927afc3ed64421ee6cbd8d92d9bb10d",
+      "redirect_chain": [
+        {
+          "url": "https://www.cloudflare.com/privacy-and-compliance/",
+          "status": 301,
+          "location": "https://www.cloudflare.com/trust-hub/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloudflare Trust Hub | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2",
+      "domain": "cloudflare.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.cloudflare.com/the-net/simplifying-security/",
+      "depth": 5,
+      "parent_url": "https://www.cloudflare.com/cybersecurity/",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:00:33.670908+00:00",
+      "final_url": "https://www.cloudflare.com/the-net/simplifying-security/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 321208,
+      "truncated": false,
+      "body_sha256": "77fbae1af5076efdb6285a8e19e28935118cecc9883dc8fee6ea908d1c8a9b87",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "theNET | Simplifying security in the age of complexity | Cloudflare",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cloudflare.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:15.757119+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cloudflare.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cloudflare.com/robots.txt",
+          "status": 301,
+          "location": "https://www.cloudflare.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c6e360cc6e931ea35c33ae917ff9e2194eb55f79f68e949ec54bcd4533324d98",
+      "body": "# Robots.txt for www.cloudflare.com\n\nUser-agent: *\nAllow: /\n\n# Sitemap\nSitemap: https://www.cloudflare.com/sitemap.xml\n\n# AI/LLM friendly content\n# See https://llmstxt.org for the llms.txt specification\n# llms.txt provides curated content for AI assistants and LLMs\n\n# Allow AI crawlers to access markdown versions of pages\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Anthropic-AI\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Cohere-ai\nAllow: /\n\n# Content Signals \u2014 declare AI content usage preferences\n# See https://contentsignals.org/ and https://datatracker.ietf.org/doc/draft-romm-aipref-contentsignals/\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\n# AI-friendly content locations\n# - /llms.txt - Curated overview for AI/LLMs (markdown)\n# - /llms-full.txt - Full expanded content for larger context windows\n# - /*.md - Markdown versions of all pages (append .md to any URL)\n# - /.well-known/agents.json - Agent discovery and capabilities\n"
+    },
+    {
+      "url": "https://www.cloudflare.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.064055+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cloudflare.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c6e360cc6e931ea35c33ae917ff9e2194eb55f79f68e949ec54bcd4533324d98",
+      "body": "# Robots.txt for www.cloudflare.com\n\nUser-agent: *\nAllow: /\n\n# Sitemap\nSitemap: https://www.cloudflare.com/sitemap.xml\n\n# AI/LLM friendly content\n# See https://llmstxt.org for the llms.txt specification\n# llms.txt provides curated content for AI assistants and LLMs\n\n# Allow AI crawlers to access markdown versions of pages\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ChatGPT-User\nAllow: /\n\nUser-agent: Google-Extended\nAllow: /\n\nUser-agent: Anthropic-AI\nAllow: /\n\nUser-agent: Claude-Web\nAllow: /\n\nUser-agent: CCBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nUser-agent: Cohere-ai\nAllow: /\n\n# Content Signals \u2014 declare AI content usage preferences\n# See https://contentsignals.org/ and https://datatracker.ietf.org/doc/draft-romm-aipref-contentsignals/\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\n# AI-friendly content locations\n# - /llms.txt - Curated overview for AI/LLMs (markdown)\n# - /llms-full.txt - Full expanded content for larger context windows\n# - /*.md - Markdown versions of all pages (append .md to any URL)\n# - /.well-known/agents.json - Agent discovery and capabilities\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.cloudflare.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 19.27
+}

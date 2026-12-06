@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "1808",
+    "domain": "eleconomista.es",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1808",
+      "domain": "eleconomista.es",
+      "stratum": "1001-10000",
+      "requested_url": "https://eleconomista.es/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:14.628422+00:00",
+      "final_url": "https://www.eleconomista.es/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=600"
+        ]
+      },
+      "body_bytes": 373,
+      "truncated": false,
+      "body_sha256": "b922a2c91ee1e92f06c6cc1de82b371555cb6834c579529478e7fafee06eeff8",
+      "redirect_chain": [
+        {
+          "url": "https://eleconomista.es/",
+          "status": 301,
+          "location": "https://www.eleconomista.es/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://eleconomista.es/robots.txt",
+      "timestamp": "2026-12-06T02:04:14.085342+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.eleconomista.es/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://eleconomista.es/robots.txt",
+          "status": 301,
+          "location": "https://www.eleconomista.es/robots.txt"
+        }
+      ],
+      "body_sha256": "9092881779de63b634df09ed5e0049f81edb32dae03e5180a5329fd4f1839717",
+      "body": "User-agent: *\r\nDisallow: /noticias-previsualizacion/\r\nDisallow: /noticias-categoria/\r\nDisallow: /ajax/addNoticiaVisitada.php\r\nDisallow: /portada/noticiasPortadaRecomendaciones_json\r\n\r\nDisallow: /vendor/\r\nAllow: /vendor/*.js\r\nAllow: /vendor/*.css\r\nDisallow: /maquetasPWA/\r\nAllow: /maquetasPWA/*.js\r\nAllow: /maquetasPWA/*.css\r\n\r\nDisallow: /buscador/\r\nDisallow: /busqueda/\r\nDisallow: /informalia/resultados.php\r\nDisallow: /fondos/resultados_busqueda_avanzado.php\r\nDisallow: /indice/*/noticias-fecha/\r\nDisallow: /21768034058/\r\nDisallow: /*%7B%7Burl%7D%7D\r\nDisallow: /*{{url}}\r\nDisallow: /registro/\r\nDisallow: /noticias/salud-bienestar/belleza-estetica\r\n\r\n# Listados de categor\u00edas de funci\u00f3n\r\nDisallow: /noticias/seleccion-ee\r\nDisallow: /noticias/seleccionMS\r\nDisallow: /noticias/a-debate\r\nDisallow: /noticias/videos\r\n\r\n# Rutas fantasma de categor\u00edas de funci\u00f3n (301 a la URL buena)\r\nDisallow: /seleccion-ee/\r\nDisallow: /seleccionMS/\r\nDisallow: /seleccionms/\r\nDisallow: /informalia/seleccionMS-Informalia/\r\nDisallow: /a-debate/\r\nDisallow: /videos/\r\n\r\n# Agentes nocivos y crawlers externos agrupados\r\nUser-agent: Yandex\r\nUser-agent: Baiduspider\r\nUser-agent: 008\r\nUser-agent: AddThis.com\r\nUser-agent: admantx\r\nUser-agent: AhrefsBot\r\nUser-agent: BDCbot\r\nUser-agent: Bender\r\nUser-agent: BIXOCRAWLER\r\nUser-agent: bl.uk_lddc_bot\r\nUser-agent: BLEXBot\r\nUser-agent: BUbiNG\r\nUser-agent: CNCDialer\r\nUser-agent: crawler4j\r\nUser-agent: CrystalSemanticsBot\r\nUser-agent: CyberAlert\r\nUser-agent: DigExt\r\nUser-agent: discobot\r\nUser-agent: discoverybot\r\nUser-agent: dloader\r\nUser-agent: DOC\r\nUser-agent: dotbot\r\nUser-agent: Download Ninja\r\nUser-agent: DTS Agent\r\nUser-agent: Exabot\r\nUser-agent: Ezooms\r\nUser-agent: FairShare\r\nUser-agent: Fetch\r\nUser-agent: Flamingo_SearchEngine\r\nUser-agent: Genieo\r\nUser-agent: Gigabot\r\nUser-agent: grub-client\r\nUser-agent: Heritrix\r\nUser-agent: HTTrack\r\nUser-agent: ia_archiver\r\nUser-agent: integromedb\r\nUser-agent: IstellaBot\r\nUser-agent: JikeSpider\r\nUser-agent: Jyxobot\r\nUser-agent: k2spider\r\nUser-agent: Kimengi\r\nUser-agent: larbin\r\nUser-agent: LexxeBot\r\nUser-agent: libwww\r\nUser-agent: linko\r\nUser-agent: Livelapbot\r\nUser-agent: magpie-crawler\r\nUser-agent: Maxthon\r\nUser-agent: MetaURI\r\nUser-agent: Microsoft.URL.Control\r\nUser-agent: MJ12bot\r\nUser-agent: Moreover\r\nUser-agent: Moreoverbot\r\nUser-agent: MSIECrawler\r\nUser-agent: nabot\r\nUser-agent: NaverBot\r\nUser-agent: NerdByNature.Bot\r\nUser-agent: netEstate NE Crawler\r\nUser-agent: NetSeer crawler\r\nUser-agent: Newscan\r\nUser-agent: NextGenSearchBot\r\nUser-agent: NPBot\r\nUser-agent: nutch\r\nUser-agent: Offline Explorer\r\nUser-agent: Orthogaffe\r\nUser-agent: PiplBot\r\nUser-agent: Pixray-Seeker\r\nUser-agent: proximic\r\nUser-agent: psbot\r\nUser-agent: QuerySeekerSpider\r\nUser-agent: rogerbot\r\nUser-agent: seokicks\r\nUser-agent: SEOkicks-Robot\r\nUser-agent: SiteBot\r\nUser-agent: sitecheck.internetseer.com\r\nUser-agent: SiteSnagger\r\nUser-agent: sogou\r\nUser-agent: Sosospider\r\nUser-agent: spbot\r\nUser-agent: Teleport\r\nUser-agent: TeleportPro\r\nUser-agent: trendictionbot\r\nUser-agent: trovitBot\r\nUser-agent: TurnitinBot\r\nUser-agent: UbiCrawler\r\nUser-agent: uMBot-LN\r\nUser-agent: UnisterBot\r\nUser-agent: WBSearchBot\r\nUser-agent: WebCopier\r\nUser-agent: WebReaper\r\nUser-agent: WebStripper\r\nUser-agent: WebZIP\r\nUser-agent: WeSEE:Search\r\nUser-agent: wget\r\nUser-agent: Wotbot\r\nUser-agent: wotbox\r\nUser-agent: Xenu\r\nUser-agent: Yasni\r\nUser-agent: Zao\r\nUser-agent: Zealbot\r\nUser-agent: ZyBORG\r\nDisallow: /\r\n\r\nSitemap: https://www.eleconomista.es/sitemap_ssl.xml\r\nSitemap: https://www.eleconomista.es/sitemap_news_ssl.php\r\nSitemap: https://www.eleconomista.es/sitemap_noticias.php"
+    },
+    {
+      "url": "https://www.eleconomista.es/robots.txt",
+      "timestamp": "2026-12-06T02:04:14.627722+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.eleconomista.es/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9092881779de63b634df09ed5e0049f81edb32dae03e5180a5329fd4f1839717",
+      "body": "User-agent: *\r\nDisallow: /noticias-previsualizacion/\r\nDisallow: /noticias-categoria/\r\nDisallow: /ajax/addNoticiaVisitada.php\r\nDisallow: /portada/noticiasPortadaRecomendaciones_json\r\n\r\nDisallow: /vendor/\r\nAllow: /vendor/*.js\r\nAllow: /vendor/*.css\r\nDisallow: /maquetasPWA/\r\nAllow: /maquetasPWA/*.js\r\nAllow: /maquetasPWA/*.css\r\n\r\nDisallow: /buscador/\r\nDisallow: /busqueda/\r\nDisallow: /informalia/resultados.php\r\nDisallow: /fondos/resultados_busqueda_avanzado.php\r\nDisallow: /indice/*/noticias-fecha/\r\nDisallow: /21768034058/\r\nDisallow: /*%7B%7Burl%7D%7D\r\nDisallow: /*{{url}}\r\nDisallow: /registro/\r\nDisallow: /noticias/salud-bienestar/belleza-estetica\r\n\r\n# Listados de categor\u00edas de funci\u00f3n\r\nDisallow: /noticias/seleccion-ee\r\nDisallow: /noticias/seleccionMS\r\nDisallow: /noticias/a-debate\r\nDisallow: /noticias/videos\r\n\r\n# Rutas fantasma de categor\u00edas de funci\u00f3n (301 a la URL buena)\r\nDisallow: /seleccion-ee/\r\nDisallow: /seleccionMS/\r\nDisallow: /seleccionms/\r\nDisallow: /informalia/seleccionMS-Informalia/\r\nDisallow: /a-debate/\r\nDisallow: /videos/\r\n\r\n# Agentes nocivos y crawlers externos agrupados\r\nUser-agent: Yandex\r\nUser-agent: Baiduspider\r\nUser-agent: 008\r\nUser-agent: AddThis.com\r\nUser-agent: admantx\r\nUser-agent: AhrefsBot\r\nUser-agent: BDCbot\r\nUser-agent: Bender\r\nUser-agent: BIXOCRAWLER\r\nUser-agent: bl.uk_lddc_bot\r\nUser-agent: BLEXBot\r\nUser-agent: BUbiNG\r\nUser-agent: CNCDialer\r\nUser-agent: crawler4j\r\nUser-agent: CrystalSemanticsBot\r\nUser-agent: CyberAlert\r\nUser-agent: DigExt\r\nUser-agent: discobot\r\nUser-agent: discoverybot\r\nUser-agent: dloader\r\nUser-agent: DOC\r\nUser-agent: dotbot\r\nUser-agent: Download Ninja\r\nUser-agent: DTS Agent\r\nUser-agent: Exabot\r\nUser-agent: Ezooms\r\nUser-agent: FairShare\r\nUser-agent: Fetch\r\nUser-agent: Flamingo_SearchEngine\r\nUser-agent: Genieo\r\nUser-agent: Gigabot\r\nUser-agent: grub-client\r\nUser-agent: Heritrix\r\nUser-agent: HTTrack\r\nUser-agent: ia_archiver\r\nUser-agent: integromedb\r\nUser-agent: IstellaBot\r\nUser-agent: JikeSpider\r\nUser-agent: Jyxobot\r\nUser-agent: k2spider\r\nUser-agent: Kimengi\r\nUser-agent: larbin\r\nUser-agent: LexxeBot\r\nUser-agent: libwww\r\nUser-agent: linko\r\nUser-agent: Livelapbot\r\nUser-agent: magpie-crawler\r\nUser-agent: Maxthon\r\nUser-agent: MetaURI\r\nUser-agent: Microsoft.URL.Control\r\nUser-agent: MJ12bot\r\nUser-agent: Moreover\r\nUser-agent: Moreoverbot\r\nUser-agent: MSIECrawler\r\nUser-agent: nabot\r\nUser-agent: NaverBot\r\nUser-agent: NerdByNature.Bot\r\nUser-agent: netEstate NE Crawler\r\nUser-agent: NetSeer crawler\r\nUser-agent: Newscan\r\nUser-agent: NextGenSearchBot\r\nUser-agent: NPBot\r\nUser-agent: nutch\r\nUser-agent: Offline Explorer\r\nUser-agent: Orthogaffe\r\nUser-agent: PiplBot\r\nUser-agent: Pixray-Seeker\r\nUser-agent: proximic\r\nUser-agent: psbot\r\nUser-agent: QuerySeekerSpider\r\nUser-agent: rogerbot\r\nUser-agent: seokicks\r\nUser-agent: SEOkicks-Robot\r\nUser-agent: SiteBot\r\nUser-agent: sitecheck.internetseer.com\r\nUser-agent: SiteSnagger\r\nUser-agent: sogou\r\nUser-agent: Sosospider\r\nUser-agent: spbot\r\nUser-agent: Teleport\r\nUser-agent: TeleportPro\r\nUser-agent: trendictionbot\r\nUser-agent: trovitBot\r\nUser-agent: TurnitinBot\r\nUser-agent: UbiCrawler\r\nUser-agent: uMBot-LN\r\nUser-agent: UnisterBot\r\nUser-agent: WBSearchBot\r\nUser-agent: WebCopier\r\nUser-agent: WebReaper\r\nUser-agent: WebStripper\r\nUser-agent: WebZIP\r\nUser-agent: WeSEE:Search\r\nUser-agent: wget\r\nUser-agent: Wotbot\r\nUser-agent: wotbox\r\nUser-agent: Xenu\r\nUser-agent: Yasni\r\nUser-agent: Zao\r\nUser-agent: Zealbot\r\nUser-agent: ZyBORG\r\nDisallow: /\r\n\r\nSitemap: https://www.eleconomista.es/sitemap_ssl.xml\r\nSitemap: https://www.eleconomista.es/sitemap_news_ssl.php\r\nSitemap: https://www.eleconomista.es/sitemap_noticias.php"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.eleconomista.es",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.78
+}

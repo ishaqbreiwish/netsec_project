@@ -1,0 +1,57 @@
+{
+  "site": {
+    "rank": "926",
+    "domain": "character.ai",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "926",
+      "domain": "character.ai",
+      "stratum": "101-1000",
+      "requested_url": "https://character.ai/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:15.020798+00:00",
+      "final_url": "https://character.ai/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5216,
+      "truncated": false,
+      "body_sha256": "bb465f1fcfe42f0c4697e70365215028e61240dab79a6b723ee3c4ee7769cab0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://character.ai/robots.txt",
+      "timestamp": "2026-12-06T02:03:15.020637+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://character.ai/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "686f48ea0a3576a71286201597336dcad052a0cb8035f37cda078cbf6ca47f18",
+      "body": "User-agent: *\nDisallow: /search\nDisallow: /search?\nDisallow: /__/auth/\nDisallow: /*?*\nDisallow: /user/settings\nSitemap: https://character.ai/sitemap_index.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "character.ai",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.62
+}

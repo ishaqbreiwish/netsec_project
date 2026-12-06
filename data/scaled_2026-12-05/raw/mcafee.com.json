@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "443",
+    "domain": "mcafee.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "443",
+      "domain": "mcafee.com",
+      "stratum": "101-1000",
+      "requested_url": "https://mcafee.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:13.624982+00:00",
+      "final_url": "https://www.mcafee.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 368,
+      "truncated": false,
+      "body_sha256": "3661ee0642a29fb62463363574c4b8d17f7af1bbe08580dc33b4cd1e8353d3f3",
+      "redirect_chain": [
+        {
+          "url": "https://mcafee.com/",
+          "status": 301,
+          "location": "https://www.mcafee.com:443/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mcafee.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.046470+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mcafee.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://mcafee.com/robots.txt",
+          "status": 301,
+          "location": "https://www.mcafee.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c041bb270a7a29969a7669c1db579a64500e335e2252bed5126cd8cdba563cad",
+      "body": "# directory exclusion used for mcafee.com\nuser-agent: *\n#\n#\n##########################################################\n#Consumer Sitemap Starts\n##########################################################\n\nSitemap: https://www.mcafee.com/content/dam/npcld/ecommerce/site-config/main-sitemap-index.xml\nSitemap: https://www.mcafee.com/content/dam/npcld/ecommerce/site-config/corp-sitemap-index.xml\nSitemap: https://www.mcafee.com/learn/sitemap_index.xml\nSitemap: https://www.mcafee.com/blogs/sitemap_index.xml\nSitemap: https://www.mcafee.com/support/s/sitemap.xml\n\n##########################################################\n#Consumer Sitemap Ends\n##########################################################\n\n##########################################################\n#Consumer\n##########################################################\n# 2024-02-06T11:52:52.760\n\n# Applicable to all cultures\nDisallow: /consumer/*/promos\nDisallow: /consumer/*/support\nDisallow: /consumer/*/legal\nDisallow: /*/ipz/*\nDisallow: /consumer/*/referenced-content\nDisallow: /consumer/*/policy-referenced-content\nDisallow: /consumer/*/site-configurations\nDisallow: /consumer/*/InternalServerError\nDisallow: /consumer/*/403\nDisallow: /consumer/*/404\nDisallow: /consumer/*/VoucherredemptionEnd\nDisallow: /consumer/*/store/\nDisallow: /consumer/*/pstore\nDisallow: /consumer/*/microsite\nDisallow: /*/jcr:content/*\nDisallow: /*?path=\n\n# Restrictions per culture\n\nDisallow: /consumer/en-ca1\nDisallow: /consumer/sitemap\nDisallow: /consumer/sr-rs\n\n# Stop Google from crawling URLs with the news_id parameter, except for the press releases, which are fine to crawl\nDisallow: /*?news_id=\nAllow: /*/press-release.html?news_id=\n\n# Stop Google from crawling URLs with these parameters\nDisallow: /?dve_trk_id\nDisallow: /?v=\nDisallow: /*?ref=\nDisallow: /*?wcmmode=\nDisallow: /*?pkgCode=\nDisallow: /*?moguid=\n\n##########################################################\n# Consumer Ends\n##########################################################\n\n\n##########################################################\n#Support Starts\n##########################################################\n\nDisallow: /support/remote\nDisallow: /support/refund\nDisallow: /support/reimburserequest\nDisallow: /support/pop\nDisallow: /support/purchaseproof\nDisallow: /support/autorenewal\nDisallow: /support/mcafeesecurity\nDisallow: /support/rr\nDisallow: /support/idtp\nDisallow: /support/restorationhelp\nDisallow: /support/requestrefund\nDisallow: /support/techmaster\nDisallow: /support/business\nDisallow: /support/getstarted\nDisallow: /support/cyberscamswps\nDisallow: /support/restore\nDisallow: /support/gst\nDisallow: /support/s/remote\nDisallow: /support/s/refund\nDisallow: /support/s/reimburserequest\nDisallow: /support/s/pop\nDisallow: /support/s/purchaseproof\nDisallow: /support/s/autorenewal\nDisallow: /support/s/mcafeesecurity\nDisallow: /support/s/rr\nDisallow: /support/s/idtp\nDisallow: /support/s/restorationhelp\nDisallow: /support/s/requestrefund\nDisallow: /support/s/techmaster\nDisallow: /support/s/business\nDisallow: /support/s/getstarted\nDisallow: /support/s/cyberscamswps\nDisallow: /support/s/restore\nDisallow: /support/s/gst\nDisallow: /support/s/mobilesupport\n\n##########################################################\n#Support Ends\n##########################################################"
+    },
+    {
+      "url": "https://www.mcafee.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.624776+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mcafee.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c041bb270a7a29969a7669c1db579a64500e335e2252bed5126cd8cdba563cad",
+      "body": "# directory exclusion used for mcafee.com\nuser-agent: *\n#\n#\n##########################################################\n#Consumer Sitemap Starts\n##########################################################\n\nSitemap: https://www.mcafee.com/content/dam/npcld/ecommerce/site-config/main-sitemap-index.xml\nSitemap: https://www.mcafee.com/content/dam/npcld/ecommerce/site-config/corp-sitemap-index.xml\nSitemap: https://www.mcafee.com/learn/sitemap_index.xml\nSitemap: https://www.mcafee.com/blogs/sitemap_index.xml\nSitemap: https://www.mcafee.com/support/s/sitemap.xml\n\n##########################################################\n#Consumer Sitemap Ends\n##########################################################\n\n##########################################################\n#Consumer\n##########################################################\n# 2024-02-06T11:52:52.760\n\n# Applicable to all cultures\nDisallow: /consumer/*/promos\nDisallow: /consumer/*/support\nDisallow: /consumer/*/legal\nDisallow: /*/ipz/*\nDisallow: /consumer/*/referenced-content\nDisallow: /consumer/*/policy-referenced-content\nDisallow: /consumer/*/site-configurations\nDisallow: /consumer/*/InternalServerError\nDisallow: /consumer/*/403\nDisallow: /consumer/*/404\nDisallow: /consumer/*/VoucherredemptionEnd\nDisallow: /consumer/*/store/\nDisallow: /consumer/*/pstore\nDisallow: /consumer/*/microsite\nDisallow: /*/jcr:content/*\nDisallow: /*?path=\n\n# Restrictions per culture\n\nDisallow: /consumer/en-ca1\nDisallow: /consumer/sitemap\nDisallow: /consumer/sr-rs\n\n# Stop Google from crawling URLs with the news_id parameter, except for the press releases, which are fine to crawl\nDisallow: /*?news_id=\nAllow: /*/press-release.html?news_id=\n\n# Stop Google from crawling URLs with these parameters\nDisallow: /?dve_trk_id\nDisallow: /?v=\nDisallow: /*?ref=\nDisallow: /*?wcmmode=\nDisallow: /*?pkgCode=\nDisallow: /*?moguid=\n\n##########################################################\n# Consumer Ends\n##########################################################\n\n\n##########################################################\n#Support Starts\n##########################################################\n\nDisallow: /support/remote\nDisallow: /support/refund\nDisallow: /support/reimburserequest\nDisallow: /support/pop\nDisallow: /support/purchaseproof\nDisallow: /support/autorenewal\nDisallow: /support/mcafeesecurity\nDisallow: /support/rr\nDisallow: /support/idtp\nDisallow: /support/restorationhelp\nDisallow: /support/requestrefund\nDisallow: /support/techmaster\nDisallow: /support/business\nDisallow: /support/getstarted\nDisallow: /support/cyberscamswps\nDisallow: /support/restore\nDisallow: /support/gst\nDisallow: /support/s/remote\nDisallow: /support/s/refund\nDisallow: /support/s/reimburserequest\nDisallow: /support/s/pop\nDisallow: /support/s/purchaseproof\nDisallow: /support/s/autorenewal\nDisallow: /support/s/mcafeesecurity\nDisallow: /support/s/rr\nDisallow: /support/s/idtp\nDisallow: /support/s/restorationhelp\nDisallow: /support/s/requestrefund\nDisallow: /support/s/techmaster\nDisallow: /support/s/business\nDisallow: /support/s/getstarted\nDisallow: /support/s/cyberscamswps\nDisallow: /support/s/restore\nDisallow: /support/s/gst\nDisallow: /support/s/mobilesupport\n\n##########################################################\n#Support Ends\n##########################################################"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.mcafee.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.77
+}

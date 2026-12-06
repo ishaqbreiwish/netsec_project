@@ -1,0 +1,19 @@
+% Requires \usepackage{booktabs}; use table* for wide tables in two-column formats.
+\begin{table}[t]
+\centering
+\small
+\caption{All budgets use the same 181 sites with 20 eligible pages. Each budget is a prefix of eligible collection order and includes the homepage. Counts indicate sites with any homepage-relative difference in that prefix. Twenty pages provide an observed comparison endpoint, not complete-site ground truth. One page yields zero differences by definition.}
+\label{tab:t5_page_budget}
+\begin{tabular}{lrrrr}
+\toprule
+Pages/site & CSP presence & CSP normalized & HSTS presence & HSTS normalized \\
+\midrule
+1 & 0/181 (0.0\%) & 0/181 (0.0\%) & 0/181 (0.0\%) & 0/181 (0.0\%) \\
+5 & 12/181 (6.6\%) & 23/181 (12.7\%) & 6/181 (3.3\%) & 11/181 (6.1\%) \\
+6 & 13/181 (7.2\%) & 24/181 (13.3\%) & 7/181 (3.9\%) & 12/181 (6.6\%) \\
+10 & 18/181 (9.9\%) & 34/181 (18.8\%) & 10/181 (5.5\%) & 15/181 (8.3\%) \\
+12 & 19/181 (10.5\%) & 36/181 (19.9\%) & 10/181 (5.5\%) & 15/181 (8.3\%) \\
+20 & 25/181 (13.8\%) & 42/181 (23.2\%) & 12/181 (6.6\%) & 19/181 (10.5\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

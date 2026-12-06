@@ -1,0 +1,892 @@
+{
+  "site": {
+    "rank": "158",
+    "domain": "nytimes.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://nytimes.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:30.132025+00:00",
+      "final_url": "https://www.nytimes.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1066385,
+      "truncated": false,
+      "body_sha256": "91ca41d8d9fd8f31fe8b8592e410aa6522d31a663983210706e9a712f07d5ccd",
+      "redirect_chain": [
+        {
+          "url": "https://nytimes.com/",
+          "status": 301,
+          "location": "https://www.nytimes.com/",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The New York Times - Breaking News, US News, World News and Videos",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/international/",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:31.500075+00:00",
+      "final_url": "https://www.nytimes.com/international/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 983282,
+      "truncated": false,
+      "body_sha256": "793df9969713726dee1ff2860f930ae251046f7895549c7919cd9d05e5060c5a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The New York Times International - Breaking News, US News, World News, Videos",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/newsletters/the-interpreter",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/international/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:32.270740+00:00",
+      "final_url": "https://www.nytimes.com/newsletters/the-interpreter",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 93206,
+      "truncated": false,
+      "body_sha256": "7a62e457427fd5df2b048dd901768b4b8d8d3315800fc82a6eae69fb8f75c272",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/ca/",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:33.062927+00:00",
+      "final_url": "https://www.nytimes.com/ca/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1034738,
+      "truncated": false,
+      "body_sha256": "8f4bd18471b21266bb60d38b7af3529f8d0eb9752ab7dae5826c187efc0f2839",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The New York Times Canada - Breaking News, US News, World News, Videos",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/by/david-brooks",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/international/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:34.271982+00:00",
+      "final_url": "https://www.nytimes.com/by/david-brooks",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 344064,
+      "truncated": false,
+      "body_sha256": "116d9dfddeb1a24c4027a4d0cd3b20e74cf0794871dd1fe287df96b044d5cce1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "David Brooks - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/editorial-standards/ethical-journalism.html",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/by/david-brooks",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:35.733637+00:00",
+      "final_url": "https://www.nytimes.com/editorial-standards/ethical-journalism.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 198357,
+      "truncated": false,
+      "body_sha256": "13a21ed8f8fbe7b3ca39b3b5468a8e2c4fde6af31697e86ce75709859fdf3fb3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/privacy",
+      "depth": 4,
+      "parent_url": "https://www.nytimes.com/editorial-standards/ethical-journalism.html",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:35.958824+00:00",
+      "final_url": "https://www.nytimes.com/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 124177,
+      "truncated": false,
+      "body_sha256": "17e6a5a981ab51272da38b2720ed07aedc4095c9bb216685610d9b149400969c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy FAQ - The New York TimesThe New York TimesRight arrowRight arrowThe New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/es/privacy",
+      "depth": 5,
+      "parent_url": "https://www.nytimes.com/privacy",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:36.807584+00:00",
+      "final_url": "https://www.nytimes.com/es/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 125070,
+      "truncated": false,
+      "body_sha256": "d839ff718914f9a793757ed81504e83a840053b04f627f12a37e2ea4a12db6b7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy FAQ - The New York TimesThe New York TimesRight arrowRight arrowThe New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/2023/02/09/opinion/despair-friendship-suicide.html",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/by/david-brooks",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:38.037334+00:00",
+      "final_url": "https://www.nytimes.com/2023/02/09/opinion/despair-friendship-suicide.html",
+      "status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 774,
+      "truncated": false,
+      "body_sha256": "7c16240d584f44f44b0ad3b595039d3fac54ae3d0728c9f838136f5449d26268",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/content/help/rights/sale/terms-of-sale.html",
+      "depth": 4,
+      "parent_url": "https://www.nytimes.com/editorial-standards/ethical-journalism.html",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:38.322244+00:00",
+      "final_url": "https://www.nytimes.com/content/help/rights/sale/terms-of-sale.html",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.nytimes.com/content/help/rights/sale/terms-of-sale.html",
+          "status": 301,
+          "location": "https://help.nytimes.com/hc/en-us/articles/115014893968-Terms-of-sale",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/zh-hans/privacy",
+      "depth": 5,
+      "parent_url": "https://www.nytimes.com/privacy",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:38.848294+00:00",
+      "final_url": "https://www.nytimes.com/zh-hans/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 124224,
+      "truncated": false,
+      "body_sha256": "9258750640b6da4a64cb237329ac744b816b97932459298b1a0ad6d05a8c42d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy FAQ - The New York TimesThe New York TimesRight arrowRight arrowThe New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/section/todayspaper",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:39.895911+00:00",
+      "final_url": "https://www.nytimes.com/section/todayspaper",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 714641,
+      "truncated": false,
+      "body_sha256": "c8ebd47dacbbeabf0a10c8a7b7b04df22ff2f2e23150d3f1e87a9065a2f18ec2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Today's Paper - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/athletic/football/womens-football/",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/international/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:40.573767+00:00",
+      "final_url": "https://www.nytimes.com/athletic/football/womens-football/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 385354,
+      "truncated": false,
+      "body_sha256": "cb8b2d69706c7e8bc7c52d88b7f733d018e7145fd111a68fe0e3b3ecfffab653",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Women's Soccer News - Results, Fixtures, Scores, Stats, and Rumors - The Athletic",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/2022/11/24/opinion/middle-age-music-taste.html",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/by/david-brooks",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:41.532315+00:00",
+      "final_url": "https://www.nytimes.com/2022/11/24/opinion/middle-age-music-taste.html",
+      "status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 774,
+      "truncated": false,
+      "body_sha256": "1041c2e032040c24f2af84a59dfd56b557d922f8827a935b4cbd93867b48f729",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/series/new-york-times-privacy-project",
+      "depth": 5,
+      "parent_url": "https://www.nytimes.com/privacy",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:41.938394+00:00",
+      "final_url": "https://www.nytimes.com/series/new-york-times-privacy-project",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 280605,
+      "truncated": false,
+      "body_sha256": "29c0efa001e53647211e8f45692a0af2992c8a46a1011ba381fca31569d68b8b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Privacy Project - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/spotlight/california-news",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:42.679661+00:00",
+      "final_url": "https://www.nytimes.com/spotlight/california-news",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 625407,
+      "truncated": false,
+      "body_sha256": "16bd75bf88db8368eaef0e64435e9715acebf844a311697d65a53a3468150777",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "California News - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/international/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:43.623615+00:00",
+      "final_url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 343876,
+      "truncated": false,
+      "body_sha256": "1bb85f26c68e48567f2d174ab2759c97c952907a150277a150aba191595a65ff",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/2025/12/26/opinion/good-essays-news-sidneys.html",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/by/david-brooks",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:44.426142+00:00",
+      "final_url": "https://www.nytimes.com/2025/12/26/opinion/good-essays-news-sidneys.html",
+      "status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 774,
+      "truncated": false,
+      "body_sha256": "a9aa07bf26c488115e9a46ebbd72216aca3d8bd294fc44475f3e8f37eba79e2b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/weather",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:44.715637+00:00",
+      "final_url": "https://www.nytimes.com/weather",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 407284,
+      "truncated": false,
+      "body_sha256": "b4c656daf924c67d2c1773be236993aca41fe840ef781f98ffe97670dae69d91",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Your Local Weather Forecast - The New York TimesYour Local Weather Forecast",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/interactive/2026/12/03/travel/things-to-do-north-lake-tahoe.html",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/spotlight/california-news",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:46.229764+00:00",
+      "final_url": "https://www.nytimes.com/interactive/2026/12/03/travel/things-to-do-north-lake-tahoe.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 367426,
+      "truncated": false,
+      "body_sha256": "cbce7c6f0b4d3e33279df44eeadbe0dcfdb54532402daedd3b6586161c953c59",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "36 Hours in North Lake Tahoe, Calif.: Things to Do and See - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/subscription/athletic/gift/",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/athletic/football/womens-football/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:46.793953+00:00",
+      "final_url": "https://www.nytimes.com/subscription/athletic/gift/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 135351,
+      "truncated": false,
+      "body_sha256": "1f007090846cfd799dd5272b2afd4b64a2faf28efb34e60b31f493885df957e5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "New York Times Athletic Gift SubscriptionsThe Athletic LogoThe New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/topic/organization/us-supreme-court",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:47.438969+00:00",
+      "final_url": "https://www.nytimes.com/topic/organization/us-supreme-court",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 511558,
+      "truncated": false,
+      "body_sha256": "265a1ede29eac8fe0ec1c1cfdbaec36fe04bd1bdbe515c2f4561972c487a3921",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "U.S. Supreme Court - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "depth": 2,
+      "parent_url": "https://www.nytimes.com/weather",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:49.001688+00:00",
+      "final_url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 392588,
+      "truncated": false,
+      "body_sha256": "c440b4ea2b7e2e0f57b14b61e0c3664ff47fa651e26234827ffc1858e280fbd1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nepal\u2019s Official Death Toll From Summer Floods Rises Past 5,000 - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/contactus",
+      "depth": 3,
+      "parent_url": "https://www.nytimes.com/athletic/football/womens-football/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:00:50.081392+00:00",
+      "final_url": "https://www.nytimes.com/contactus",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.nytimes.com/contactus",
+          "status": 301,
+          "location": "https://help.nytimes.com/hc/en-us/articles/115015385887-Contact-Us",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "158",
+      "domain": "nytimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nytimes.com/news-event/immigration-us",
+      "depth": 1,
+      "parent_url": "https://www.nytimes.com/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:00:50.404309+00:00",
+      "final_url": "https://www.nytimes.com/news-event/immigration-us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests; default-src data: 'unsafe-inline' 'unsafe-eval' https: nytresource:; script-src data: 'unsafe-inline' 'unsafe-eval' https: blob: nytresource:; style-src data: 'unsafe-inline' https: nytresource:; img-src data: https: blob: android-webview-video-poster: nytresource:; font-src data: https: nytresource:; connect-src data: https: wss: blob: nytresource:; media-src data: https: blob: nytresource:; object-src https:; child-src https: data: blob: nytresource:; form-action https: nytimes: nytcooking: nytxwd:; report-uri https://csp.nytimes.com/report;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 659218,
+      "truncated": false,
+      "body_sha256": "d1503b20e4256f9727fcb8e60c78d9d0791bdd8048e60c5fb7fe4991a3de7b5a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "U.S. Immigration and Border News - The New York Times",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nytimes.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:29.620058+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nytimes.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://nytimes.com/robots.txt",
+          "status": 301,
+          "location": "https://www.nytimes.com/robots.txt"
+        }
+      ],
+      "body_sha256": "d0dbccfe5e661cfc34c9a48190ee3ac391b0e64f837b183e367fa63c15cc704b",
+      "body": "# New York Times content is made available for your personal, non-commercial\n# use subject to our Terms of Service here:\n# https://help.nytimes.com/hc/en-us/articles/115014893428-Terms-of-Service.\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# The New York Times Company.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# Contact https://nytlicensing.com/contact/ for assistance.\n\nUser-agent: *\nUser-agent: Googlebot\nDisallow: /ads/\nDisallow: /adx/bin/\nDisallow: /athletic/wp/wp-admin/\nAllow: /athletic/wp/wp-admin/admin-ajax.php\nDisallow: /athletic/async-*\nDisallow: /athletic/search/*\nAllow: /athletic/search/$\nDisallow: /athletic/checkout/\nDisallow: /athletic/checkout?plan_id*\nAllow: /athletic/checkout/$\nDisallow: /athletic/checkout2*\nDisallow: /athletic/login/\nDisallow: /athletic/login?login_source*\nDisallow: /athletic/login?ref_page*\nAllow: /athletic/login/$\nDisallow: /athletic/login2/\nDisallow: /athletic/login2?login_source*\nDisallow: /athletic/login2?ref_page*\nAllow: /athletic/login2/$\nDisallow: /athletic/report/\nDisallow: /athletic/*/discuss/*\nAllow: /athletic/live-blogs/discuss/\nAllow: /athletic/nfl/game/discuss/\nDisallow: /athletic/register/\nDisallow: /athletic/register?welcome_redirect*\nDisallow: /athletic/register2/\nDisallow: /athletic/register2?welcome_redirect*\nDisallow: /athletic/betmgm-redirect*\nDisallow: /athletic/cdn-cgi/\nDisallow: /athletic/verizon/*\nDisallow: /athletic/forgot-password/*\nDisallow: /athletic/forgot-password2/*\nDisallow: /athletic/amp-social-login*\nDisallow: /athletic/track-analytics/\nDisallow: /athletic/amp-auth/\nDisallow: /athletic/rss-feed/\nDisallow: /athletic/*?*rss=1\nDisallow: /athletic/global-color-test.php\nDisallow: /athletic/global-font-test.php\nDisallow: /athletic/graphql*\nDisallow: /athletic/api*\nDisallow: /athletic/ip*\nDisallow: /athletic/call-set-cookie-with-context/*\nDisallow: /athletic/get-current-user/\nDisallow: /athletic/pv.json\nDisallow: /athletic/following-feed-test/*\nDisallow: /athletic*/boxscore/*\nDisallow: /athletic/feed-test/\nDisallow: /athletic*/signed-mp3-redirect-url/*\nDisallow: /athletic/embedded-interactive/*\nDisallow: /card/panel/\nDisallow: /panel/\nDisallow: /puzzles/leaderboards/invite/*\nDisallow: /svc\nAllow: /svc/crosswords\nAllow: /svc/games\nAllow: /svc/letter-boxed\nAllow: /svc/spelling-bee\nAllow: /svc/wordle\nAllow: /svc/connections\nAllow: /svc/sudoku\nAllow: /svc/strands\nAllow: /svc/pips\nDisallow: /video/embedded/*\nDisallow: /search\nDisallow: /multiproduct/\nDisallow: /hd/\nDisallow: /inyt/\nDisallow: /*?*query=\nDisallow: /*.pdf$\nDisallow: /*?*login=\nDisallow: /*?*campaignId=\nDisallow: /*?*mcubz=\nDisallow: /*?*smprod=\nDisallow: /*?*ProfileID=\nDisallow: /*?*ListingID=\nDisallow: /*?*campaign_id=\nDisallow: /*?*hybrid=\nDisallow: /*?*entry=\nDisallow: /*?*embed=\nDisallow: /*?ls=\nDisallow: /*?*&ls=\nDisallow: /v1/initialize*\nDisallow: /v1/rgstr*\nDisallow: /wirecutter/wp-admin/\nDisallow: /wirecutter/*.zip$\nDisallow: /wirecutter/*.csv$\nDisallow: /wirecutter/deals/beta\nDisallow: /wirecutter/data-requests\nDisallow: /wirecutter/*?s=\nDisallow: /wirecutter/*&xid=\nDisallow: /wirecutter/*?q=\nDisallow: /wirecutter/*?l=\nDisallow: /wirecutter/*?merchant=\nDisallow: /wirecutter/out/\nDisallow: /search\nDisallow: /subscription/*?*source=\nDisallow: /subscription/*?*onboarded=\nDisallow: /*?*smid=\nDisallow: /*?*partner=\nDisallow: /*?*utm_source=\nAllow: /wirecutter/search\nAllow: /wirecutter/gifts/search\nAllow: /wirecutter/*?*utm_source=\nAllow: /ads/public/\nAllow: /svc/news/v3/all/pshb.rss\nAllow: /wirecutter/reviews/*?*utm_source=\nAllow: /wirecutter/blog/*?*utm_source=\nAllow: /wirecutter/lists/*?*utm_source=\nAllow: /wirecutter/gifts/*?*utm_source=\n\n\n# Googlebot Specific Rules\n\nUser-agent: Googlebot\nDisallow: /athletic*adgroupid*\nDisallow: /athletic*campaignid*\nDisallow: /athletic*ad_id*\nDisallow: /athletic*access_token*\nDisallow: /athletic*amp_reader_id*\nDisallow: /athletic*/?source=*\nDisallow: /athletic/*?*embed=1\n\n\n# Disallow Rules\n\nUser-agent: AliyunSecBot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /wirecutter/\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: AudigentAdBot\nDisallow: /\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\nAllow: /wirecutter/\nAllow: /athletic/\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Jetslide\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nUser-agent: meta-webindexer/1.1\nDisallow: /\n\nUser-agent: MyCentralAIScraperBot\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Poseidon Research Crawler\nDisallow: /\n\nUser-agent: quillbot.com\nDisallow: /\n\nUser-agent: Quora-Bot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: SeekrBot\nDisallow: /\n\nUser-agent: SeznamHomepageCrawler\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: ViennaTinyBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\n\n# Ad Bot Rules\n\nUser-agent: AmazonAdBot\nAllow: /\n\n\n# Social Bot Rules\n\nUser-agent: facebookexternalhit\nAllow: /*?*smid=\n\nUser-agent: Facebot\nAllow: /*?*smid=\n\nUser-agent: Twitterbot\nAllow: /*?*smid=\n\nUser-agent: RedditBot\nAllow: /*?*smid=\n\nUser-agent: LinkedInBot\nAllow: /*?*smid=\n\nUser-agent: Bluesky\nAllow: /*?*smid=\n\nUser-agent: TelegramBot\nAllow: /*?*smid=\n\nUser-agent: WhatsApp\nAllow: /*?*smid=\n\nUser-agent: Discordbot\nAllow: /*?*smid=\n\nUser-agent: Mastodon\nAllow: /*?*smid=\n\n# Sitemaps\n\nSitemap: https://www.nytimes.com/sitemaps/new/news.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/sitemap.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/collections.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/video.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/cooking.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/recipe-collects.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/regions.xml\nSitemap: https://www.nytimes.com/sitemaps/new/best-sellers.xml\nSitemap: https://www.nytimes.com/sitemaps/new/subscription-landing-pages.xml\nSitemap: https://www.nytimes.com/sitemaps/new/weather.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol-collects.xml.gz\nSitemap: https://www.nytimes.com/wirecutter/sitemapindex.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-videos-index.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-authors.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-verticals.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-teams.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-cities.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-players.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-tags.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-stats.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-schedule.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-roster.xml\nSitemap: https://www.nytimes.com/athletic/sitemap.xml\nSitemap: https://www.nytimes.com/games-assets/v2/assets/sitemap/games.xml\n"
+    },
+    {
+      "url": "https://www.nytimes.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:30.131564+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nytimes.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "d0dbccfe5e661cfc34c9a48190ee3ac391b0e64f837b183e367fa63c15cc704b",
+      "body": "# New York Times content is made available for your personal, non-commercial\n# use subject to our Terms of Service here:\n# https://help.nytimes.com/hc/en-us/articles/115014893428-Terms-of-Service.\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# The New York Times Company.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# Contact https://nytlicensing.com/contact/ for assistance.\n\nUser-agent: *\nUser-agent: Googlebot\nDisallow: /ads/\nDisallow: /adx/bin/\nDisallow: /athletic/wp/wp-admin/\nAllow: /athletic/wp/wp-admin/admin-ajax.php\nDisallow: /athletic/async-*\nDisallow: /athletic/search/*\nAllow: /athletic/search/$\nDisallow: /athletic/checkout/\nDisallow: /athletic/checkout?plan_id*\nAllow: /athletic/checkout/$\nDisallow: /athletic/checkout2*\nDisallow: /athletic/login/\nDisallow: /athletic/login?login_source*\nDisallow: /athletic/login?ref_page*\nAllow: /athletic/login/$\nDisallow: /athletic/login2/\nDisallow: /athletic/login2?login_source*\nDisallow: /athletic/login2?ref_page*\nAllow: /athletic/login2/$\nDisallow: /athletic/report/\nDisallow: /athletic/*/discuss/*\nAllow: /athletic/live-blogs/discuss/\nAllow: /athletic/nfl/game/discuss/\nDisallow: /athletic/register/\nDisallow: /athletic/register?welcome_redirect*\nDisallow: /athletic/register2/\nDisallow: /athletic/register2?welcome_redirect*\nDisallow: /athletic/betmgm-redirect*\nDisallow: /athletic/cdn-cgi/\nDisallow: /athletic/verizon/*\nDisallow: /athletic/forgot-password/*\nDisallow: /athletic/forgot-password2/*\nDisallow: /athletic/amp-social-login*\nDisallow: /athletic/track-analytics/\nDisallow: /athletic/amp-auth/\nDisallow: /athletic/rss-feed/\nDisallow: /athletic/*?*rss=1\nDisallow: /athletic/global-color-test.php\nDisallow: /athletic/global-font-test.php\nDisallow: /athletic/graphql*\nDisallow: /athletic/api*\nDisallow: /athletic/ip*\nDisallow: /athletic/call-set-cookie-with-context/*\nDisallow: /athletic/get-current-user/\nDisallow: /athletic/pv.json\nDisallow: /athletic/following-feed-test/*\nDisallow: /athletic*/boxscore/*\nDisallow: /athletic/feed-test/\nDisallow: /athletic*/signed-mp3-redirect-url/*\nDisallow: /athletic/embedded-interactive/*\nDisallow: /card/panel/\nDisallow: /panel/\nDisallow: /puzzles/leaderboards/invite/*\nDisallow: /svc\nAllow: /svc/crosswords\nAllow: /svc/games\nAllow: /svc/letter-boxed\nAllow: /svc/spelling-bee\nAllow: /svc/wordle\nAllow: /svc/connections\nAllow: /svc/sudoku\nAllow: /svc/strands\nAllow: /svc/pips\nDisallow: /video/embedded/*\nDisallow: /search\nDisallow: /multiproduct/\nDisallow: /hd/\nDisallow: /inyt/\nDisallow: /*?*query=\nDisallow: /*.pdf$\nDisallow: /*?*login=\nDisallow: /*?*campaignId=\nDisallow: /*?*mcubz=\nDisallow: /*?*smprod=\nDisallow: /*?*ProfileID=\nDisallow: /*?*ListingID=\nDisallow: /*?*campaign_id=\nDisallow: /*?*hybrid=\nDisallow: /*?*entry=\nDisallow: /*?*embed=\nDisallow: /*?ls=\nDisallow: /*?*&ls=\nDisallow: /v1/initialize*\nDisallow: /v1/rgstr*\nDisallow: /wirecutter/wp-admin/\nDisallow: /wirecutter/*.zip$\nDisallow: /wirecutter/*.csv$\nDisallow: /wirecutter/deals/beta\nDisallow: /wirecutter/data-requests\nDisallow: /wirecutter/*?s=\nDisallow: /wirecutter/*&xid=\nDisallow: /wirecutter/*?q=\nDisallow: /wirecutter/*?l=\nDisallow: /wirecutter/*?merchant=\nDisallow: /wirecutter/out/\nDisallow: /search\nDisallow: /subscription/*?*source=\nDisallow: /subscription/*?*onboarded=\nDisallow: /*?*smid=\nDisallow: /*?*partner=\nDisallow: /*?*utm_source=\nAllow: /wirecutter/search\nAllow: /wirecutter/gifts/search\nAllow: /wirecutter/*?*utm_source=\nAllow: /ads/public/\nAllow: /svc/news/v3/all/pshb.rss\nAllow: /wirecutter/reviews/*?*utm_source=\nAllow: /wirecutter/blog/*?*utm_source=\nAllow: /wirecutter/lists/*?*utm_source=\nAllow: /wirecutter/gifts/*?*utm_source=\n\n\n# Googlebot Specific Rules\n\nUser-agent: Googlebot\nDisallow: /athletic*adgroupid*\nDisallow: /athletic*campaignid*\nDisallow: /athletic*ad_id*\nDisallow: /athletic*access_token*\nDisallow: /athletic*amp_reader_id*\nDisallow: /athletic*/?source=*\nDisallow: /athletic/*?*embed=1\n\n\n# Disallow Rules\n\nUser-agent: AliyunSecBot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /wirecutter/\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: archive.org_bot\nDisallow: /\n\nUser-agent: AudigentAdBot\nDisallow: /\n\nUser-agent: AwarioRssBot\nUser-agent: AwarioSmartBot\nDisallow: /\n\nUser-agent: BLEXBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n\nUser-agent: EchoboxBot\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: ExaSearchBot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow: /\n\nUser-agent: FriendlyCrawler\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\nAllow: /wirecutter/\nAllow: /athletic/\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: Jetslide\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nUser-agent: meta-externalfetcher\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nUser-agent: meta-webindexer/1.1\nDisallow: /\n\nUser-agent: MyCentralAIScraperBot\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: news-please\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: peer39_crawler\nUser-agent: peer39_crawler/1.0\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Poseidon Research Crawler\nDisallow: /\n\nUser-agent: quillbot.com\nDisallow: /\n\nUser-agent: Quora-Bot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: SeekrBot\nDisallow: /\n\nUser-agent: SeznamHomepageCrawler\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: ViennaTinyBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\n\n# Ad Bot Rules\n\nUser-agent: AmazonAdBot\nAllow: /\n\n\n# Social Bot Rules\n\nUser-agent: facebookexternalhit\nAllow: /*?*smid=\n\nUser-agent: Facebot\nAllow: /*?*smid=\n\nUser-agent: Twitterbot\nAllow: /*?*smid=\n\nUser-agent: RedditBot\nAllow: /*?*smid=\n\nUser-agent: LinkedInBot\nAllow: /*?*smid=\n\nUser-agent: Bluesky\nAllow: /*?*smid=\n\nUser-agent: TelegramBot\nAllow: /*?*smid=\n\nUser-agent: WhatsApp\nAllow: /*?*smid=\n\nUser-agent: Discordbot\nAllow: /*?*smid=\n\nUser-agent: Mastodon\nAllow: /*?*smid=\n\n# Sitemaps\n\nSitemap: https://www.nytimes.com/sitemaps/new/news.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/sitemap.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/collections.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/video.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/cooking.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/recipe-collects.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/regions.xml\nSitemap: https://www.nytimes.com/sitemaps/new/best-sellers.xml\nSitemap: https://www.nytimes.com/sitemaps/new/subscription-landing-pages.xml\nSitemap: https://www.nytimes.com/sitemaps/new/weather.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol.xml.gz\nSitemap: https://www.nytimes.com/sitemaps/new/espanol-collects.xml.gz\nSitemap: https://www.nytimes.com/wirecutter/sitemapindex.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-videos-index.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-authors.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-verticals.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-teams.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-cities.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-players.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-tags.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-stats.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-schedule.xml\nSitemap: https://www.nytimes.com/athletic/sitemap-roster.xml\nSitemap: https://www.nytimes.com/athletic/sitemap.xml\nSitemap: https://www.nytimes.com/games-assets/v2/assets/sitemap/games.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.nytimes.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 21.72
+}

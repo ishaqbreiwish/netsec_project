@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "995",
+    "domain": "mailchi.mp",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "995",
+      "domain": "mailchi.mp",
+      "stratum": "101-1000",
+      "requested_url": "https://mailchi.mp/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:39.425879+00:00",
+      "error": "robots_denied",
+      "final_url": "https://mailchi.mp/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mailchi.mp/robots.txt",
+      "timestamp": "2026-12-06T02:03:39.712216+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://mailchi.mp/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "5ab623d21052b3e98340b667fd8f9ec2be65fc26674585f20a9a3257ff5e51f5",
+      "body": "User-agent: Twitterbot\nDisallow:\n\nUser-agent: facebookexternalhit\nDisallow:\n\nUser-agent: LinkedInBot\nDisallow:\n\nUser-agent: *\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.29
+}

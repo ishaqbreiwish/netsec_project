@@ -1,0 +1,1545 @@
+{
+  "site": {
+    "rank": "10",
+    "domain": "youtube.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://youtube.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:15.943752+00:00",
+      "final_url": "https://www.youtube.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-dnlS_A6wWC1gGJ0cApzutQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 945208,
+      "truncated": false,
+      "body_sha256": "525f9f0d9dd22462b71310c123f33b369a81e062ab0604d8e7ef0678758ede00",
+      "redirect_chain": [
+        {
+          "url": "https://youtube.com/",
+          "status": 301,
+          "location": "https://www.youtube.com/",
+          "headers": {
+            "content-security-policy": [
+              "require-trusted-types-for 'script'",
+              "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-axn0plBhk9RoR8zLVAtucw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/about/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:16.799596+00:00",
+      "final_url": "https://www.youtube.com/about/",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/about/",
+          "status": 301,
+          "location": "https://about.youtube/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/t/contact_us/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:16.971367+00:00",
+      "final_url": "https://www.youtube.com/t/contact_us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-1egJZXadQeryItoItjjBjg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 7422,
+      "truncated": false,
+      "body_sha256": "56aa07ce0f04d85a7bf5d9be0199470c2f7cb6b839a9c95968e6b10c9fb391cb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Us",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/yt/about",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/t/contact_us/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:17.965494+00:00",
+      "final_url": "https://www.youtube.com/about",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/yt/about",
+          "status": 301,
+          "location": "https://www.youtube.com/about",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/about",
+          "status": 301,
+          "location": "https://about.youtube/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/creators/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:18.586840+00:00",
+      "final_url": "https://www.youtube.com/creators/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1143433,
+      "truncated": false,
+      "body_sha256": "bf6446d61ce6d3750d77bd840c46ae38aa87e56bbf0f1a1d5e25aa3c02fd254b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Create, Grow & Earn on YouTube | YouTube for Creators",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/get-started",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:19.100551+00:00",
+      "final_url": "https://www.youtube.com/get-started",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Q0VpqTQZe46AXNpUvexovA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 755,
+      "truncated": false,
+      "body_sha256": "b6711b9928141a5a1b427c3a583dcaf6b4970cd21c2f7432050b0a064e1ce773",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/create/overview",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:19.553602+00:00",
+      "final_url": "https://www.youtube.com/create/overview",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-AdD8q7Gbk9RlSy6Nzu9zHg' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 7046,
+      "truncated": false,
+      "body_sha256": "a2670c14fff9d64a66e756bf22998d2ac16b0ea9168e90c5868fa14352043636",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/ads/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:20.044427+00:00",
+      "final_url": "https://www.youtube.com/ads/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'nonce-vZEqonCcL6J33-bYktbrvQ' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/yt-ce-dev; base-uri 'none'"
+        ],
+        "content-security-policy-report-only": [
+          "require-trusted-types-for 'script'; report-uri https://csp.withgoogle.com/csp/yt-ce-dev"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 294,
+      "truncated": false,
+      "body_sha256": "2a72e6825a92607dcba7cdb72afadc000cba264ba12f100cca935f15cbaedc67",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/grow/overview",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:20.531073+00:00",
+      "final_url": "https://www.youtube.com/grow/overview",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-aLhM5YreXQLmRElM1NB8-g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "37fbeec16cd3e92b83afce40e9e05073f5289f58935e5ee98b6a07331b9a0e04",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/new",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:21.505891+00:00",
+      "final_url": "https://www.youtube.com/new",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-8YPrscxZZeiPxeYAnHEWRQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 941068,
+      "truncated": false,
+      "body_sha256": "b909202cf2e63cfc7ebb64e06a39ab851434149ad8d6da6d405ac3a119e1c1c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Labs page for YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/earn/overview",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:21.671371+00:00",
+      "final_url": "https://www.youtube.com/earn/overview",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Q1L9lu7wK31BBXevKul9-Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1184693,
+      "truncated": false,
+      "body_sha256": "5c81330806c7b5658f13b1fe51149cc7af41f40d643f76f5c3786db43ba5ddc8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SaverLife - YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/howyoutubeworks/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:22.286808+00:00",
+      "final_url": "https://www.youtube.com/howyoutubeworks/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-dBCFbp8gkaQmY9v0QD82Vg' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 159761,
+      "truncated": false,
+      "body_sha256": "ce0e431971e10ef65d594013c57a5821049d0402061a622e0a76c9710d699cf9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How YouTube Works - Homepage - How YouTube Works",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/premium/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/howyoutubeworks/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:22.612071+00:00",
+      "final_url": "https://www.youtube.com/premium/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-Vap4lD2yHlplTPkwr_YXow' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1045883,
+      "truncated": false,
+      "body_sha256": "554d0a7689545bb9ff33194a114e149365774465a298e7f2ea4c9b26f0e493f3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube Premium",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/jobs/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:23.320039+00:00",
+      "final_url": "https://www.youtube.com/jobs/",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/jobs/",
+          "status": 301,
+          "location": "https://www.google.com/about/careers/applications/youtube/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/trends/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:23.619582+00:00",
+      "final_url": "https://www.youtube.com/trends/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-4ztSXZZNZpmUNqaZI9NkNg' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 108441,
+      "truncated": false,
+      "body_sha256": "cb90e80ae7288073ee26ec7b7cd4a8b2f2fea37cfe30eda7b583bcf80fca274d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube Culture & Trends - Data and Cultural Analysis for You",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/kids/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:24.802126+00:00",
+      "final_url": "https://www.youtube.com/myfamily/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-E_XHs2XajL9NKlc-XAU3zw' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 168463,
+      "truncated": false,
+      "body_sha256": "0234046166fc1343aa3bf02fcb84363886bd765407564446521837affb425a78",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/kids/",
+          "status": 302,
+          "location": "https://www.youtube.com/myfamily/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "More Choices for Kids and Teens from YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/myfamily/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/myfamily/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:25.357382+00:00",
+      "final_url": "https://www.youtube.com/myfamily/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-DUXT8JzqfCZpJE8GcRjmkQ' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 168463,
+      "truncated": false,
+      "body_sha256": "6d7cf141b79f3b04dd5758c29f386de7acbbf01925f72ee207479ce6984a31c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "More Choices for Kids and Teens from YouTube",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/@SesameStreet",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/myfamily/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:25.880802+00:00",
+      "final_url": "https://www.youtube.com/@SesameStreet",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-bXwAxyDu0GX92oc52i64Gw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "034cf7836e1706162f7d1ad3dfa150ab23bbdc55f7e9482a3ae79b9fbb39adcc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/@kidzbop",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/myfamily/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:26.793063+00:00",
+      "final_url": "https://www.youtube.com/@kidzbop",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce---GqvZVWHUmeRx-KuhkDvQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "62253d5bbcc3e5cf79d7e6e696fdbb259b66cbfe59118c51ec35925feba45b9f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/@goharsguide",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/myfamily/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:27.486572+00:00",
+      "final_url": "https://www.youtube.com/@goharsguide",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-7Fn8EKfu_APmsj2QKLYw4A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1321543,
+      "truncated": false,
+      "body_sha256": "5ef7517cb0292bdb654d780172366e7e9e372db08bb736d1c70496128f4be908",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Gohar Khan - YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/musicpremium",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:27.853436+00:00",
+      "final_url": "https://www.youtube.com/musicpremium",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-0mEltBJ1ESBk_LX5hUy1hw' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 987966,
+      "truncated": false,
+      "body_sha256": "ba36b9d963dc1f4748300c8cc261758258438f2f91ca61f31c71fe47690b4814",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Music Premium",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/channel/UCqVDpXKLmKeBU_yyt_QkItQ",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:28.381978+00:00",
+      "final_url": "https://www.youtube.com/channel/UCqVDpXKLmKeBU_yyt_QkItQ",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-apSsfRGGzyrqEWD-oLc2cQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "b63c2650d15253dbc17c4b70848763fe0ce4f67b83ecc40a85afdcbc1bdd67bd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/creatorresearch/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:30.057410+00:00",
+      "final_url": "https://www.youtube.com/creators/grow/get-involved/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-MA9hlTkRpbyC_pTrTv4bcQ' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 618474,
+      "truncated": false,
+      "body_sha256": "997a2de82f8eb2e4ec59a9aa8f8bd56e3eff56a33150f24421fdaf74a0373f09",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/creatorresearch/",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/research/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/creators/research/",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/grow/get-involved",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/creators/grow/get-involved",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/grow/get-involved/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get Involved with the YouTube Community | YouTube for Creators",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/nextup/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:00:31.068520+00:00",
+      "final_url": "https://www.youtube.com/creators/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1143433,
+      "truncated": false,
+      "body_sha256": "bf6446d61ce6d3750d77bd840c46ae38aa87e56bbf0f1a1d5e25aa3c02fd254b",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/nextup/",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Create, Grow & Earn on YouTube | YouTube for Creators",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/@360/featured",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:00:31.707239+00:00",
+      "final_url": "https://www.youtube.com/@360/featured",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-O8Hf2qOuYQjrOPL3VK-x4A' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "197e8b4988174f1f9158a8430e395e9fa292a204f65f6742054446445c1f15ad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/creators-for-change/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:00:33.063499+00:00",
+      "final_url": "https://www.youtube.com/creators/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1143433,
+      "truncated": false,
+      "body_sha256": "bf6446d61ce6d3750d77bd840c46ae38aa87e56bbf0f1a1d5e25aa3c02fd254b",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/creators-for-change/",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Create, Grow & Earn on YouTube | YouTube for Creators",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/csai-match/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:00:34.097163+00:00",
+      "final_url": "https://www.youtube.com/howyoutubeworks/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-Orq_XDRYlNj2bN79U22R6g' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 159761,
+      "truncated": false,
+      "body_sha256": "8484c7bea46913ffc7dc55783726b80819c3edfdacc90ef595810336df6c8888",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/csai-match/",
+          "status": 302,
+          "location": "https://www.youtube.com/howyoutubeworks/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How YouTube Works - Homepage - How YouTube Works",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:00:34.647319+00:00",
+      "final_url": "https://www.youtube.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-ErC9SZPVMYMtkCiM336QqA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 953208,
+      "truncated": false,
+      "body_sha256": "3fc225341d558c0a52138630579f52ac742d13edfecb6d38cd816f9ae1cc9d45",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/howyoutubeworks/ai/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/howyoutubeworks/",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:00:35.337449+00:00",
+      "final_url": "https://www.youtube.com/howyoutubeworks/ai/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-32wNBO9kb0c9csuKhVBIHA' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 168802,
+      "truncated": false,
+      "body_sha256": "348be5f5a149729b94cca5be52b7f51f4a80206459b30f5c4c824dbd3af3f9bd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How Creators Use AI for Content Creation - How YouTube Works - How YouTube Works",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/JadeBeason",
+      "depth": 4,
+      "parent_url": "https://www.youtube.com/howyoutubeworks/ai/",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:00:35.751631+00:00",
+      "final_url": "https://www.youtube.com/JadeBeason",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-HemtkOWymFnj4JCU8I4R6Q' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "77fb25d2819a011247c54508802e518ebabb61216bdab82b4413dc79637866b5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/about/press/",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:00:36.715201+00:00",
+      "final_url": "https://www.youtube.com/about/press/",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/about/press/",
+          "status": 301,
+          "location": "https://blog.youtube/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/creators/podcasts/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/howyoutubeworks/",
+      "attempt": 32,
+      "timestamp": "2026-12-06T02:00:37.785668+00:00",
+      "final_url": "https://www.youtube.com/creators/create/podcasts/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1186753,
+      "truncated": false,
+      "body_sha256": "8a6ce1861a96f504d1eab401aa02f7084f40202e1d72bcbf78862a425bc3874e",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/creators/podcasts/",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/create/podcasts",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/creators/create/podcasts",
+          "status": 301,
+          "location": "https://www.youtube.com/creators/create/podcasts/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Start Your Podcast on YouTube | YouTube for Creators",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/podcasts",
+      "depth": 4,
+      "parent_url": "https://www.youtube.com/creators/create/podcasts/",
+      "attempt": 33,
+      "timestamp": "2026-12-06T02:00:38.586045+00:00",
+      "final_url": "https://www.youtube.com/podcasts",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "require-trusted-types-for 'script'",
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-eoMKf2TZQCFwwLb0EnIkig' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "75f2773d449722060f1b7ab54f1c93c4e27f7de623e2f3b814b446e31af80433",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/t/terms",
+      "depth": 1,
+      "parent_url": "https://www.youtube.com/",
+      "attempt": 34,
+      "timestamp": "2026-12-06T02:00:39.561318+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.youtube.com/t/terms",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/trends/report/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/trends/",
+      "attempt": 35,
+      "timestamp": "2026-12-06T02:00:39.562487+00:00",
+      "final_url": "https://www.youtube.com/trends/report/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-nQMT92h0GxCOLljekg6clw' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 180011,
+      "truncated": false,
+      "body_sha256": "cf8d6c09c8dbdd1d09de9800d6ae72c4b440855d92fa1c8882f2fd7fb9200416",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube Culture & Trends - Trends Report - YouTube Trends",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/myfamily/ https:/www.instagram.com/youtube/",
+      "depth": 3,
+      "parent_url": "https://www.youtube.com/myfamily/",
+      "attempt": 36,
+      "timestamp": "2026-12-06T02:00:39.959125+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/myfamily/ https:/www.instagram.com/youtube/' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/yt/jobs",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/t/contact_us/",
+      "attempt": 37,
+      "timestamp": "2026-12-06T02:00:40.614047+00:00",
+      "final_url": "https://www.youtube.com/jobs",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.youtube.com/yt/jobs",
+          "status": 301,
+          "location": "https://www.youtube.com/jobs",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.youtube.com/jobs",
+          "status": 301,
+          "location": "https://www.google.com/about/careers/applications/youtube/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/create/youtube-create-app",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 38,
+      "timestamp": "2026-12-06T02:00:41.108889+00:00",
+      "final_url": "https://www.youtube.com/create/youtube-create-app",
+      "status": 500,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-f1OwxS25FYuYnp4AS654qA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 7046,
+      "truncated": false,
+      "body_sha256": "c7b93f23eca08341e0019f540c01daae8d8f79050cad2352b67bb67b887e1ebc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/grow/understand-your-audience",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 39,
+      "timestamp": "2026-12-06T02:00:41.667666+00:00",
+      "final_url": "https://www.youtube.com/grow/understand-your-audience",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-jG9myr4ptTmeo9zDYYys7g' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "e947476101927e546a40ab6843016edd23d6dfd5563aef410571f8678cae94fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/earn/youtube-partner-program",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 40,
+      "timestamp": "2026-12-06T02:00:42.479896+00:00",
+      "final_url": "https://www.youtube.com/earn/youtube-partner-program",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-ieR_WWPB-tITl97gPqb-XQ' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1185129,
+      "truncated": false,
+      "body_sha256": "e650ad360491f811f12432cecf9ebb927ee0b36be10c2d5784138aa5433b3dc3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SaverLife - YouTube",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/premium",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 41,
+      "timestamp": "2026-12-06T02:00:42.769518+00:00",
+      "final_url": "https://www.youtube.com/premium",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'self';object-src 'none';script-src 'report-sample' 'nonce-hQaF_7OqCunrR8Ko1OG4SA' 'unsafe-inline' 'strict-dynamic' https: http: 'unsafe-eval';report-uri https://csp.withgoogle.com/csp/youtube_main/strict",
+          "require-trusted-types-for 'script'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1046123,
+      "truncated": false,
+      "body_sha256": "3f7adf03e2719989c0c7a1676ebff035434ff868801bb0780bf0da531d3cd318",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "YouTube Premium",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/ads/how-it-works/set-up-a-campaign/youtube-select/",
+      "depth": 2,
+      "parent_url": "https://www.youtube.com/creators/",
+      "attempt": 42,
+      "timestamp": "2026-12-06T02:00:43.567096+00:00",
+      "final_url": "https://www.youtube.com/ads/how-it-works/set-up-a-campaign/youtube-select/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "script-src 'nonce-41n0w46hlRbC-g0Z8nLUdQ' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/yt-ce-dev; base-uri 'none'"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 294,
+      "truncated": false,
+      "body_sha256": "79ab8f0841220ed932d9a28d66f48cd6e5fd50fbea7eae340e71bd3da716fee5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "10",
+      "domain": "youtube.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.youtube.com/howyoutubeworks/ai/empowering-creators/",
+      "depth": 4,
+      "parent_url": "https://www.youtube.com/howyoutubeworks/ai/",
+      "attempt": 43,
+      "timestamp": "2026-12-06T02:00:43.679369+00:00",
+      "final_url": "https://www.youtube.com/howyoutubeworks/ai/empowering-creators/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "script-src  'nonce-cXpbMfOnaFUh4DVU0iLLBw' 'report-sample' 'strict-dynamic' 'unsafe-eval' 'unsafe-hashes' 'unsafe-inline' http: https:; object-src 'none'; report-uri https://csp.withgoogle.com/csp/youtube-marketing; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 128804,
+      "truncated": false,
+      "body_sha256": "703234151ebf5e834fc353c1a8244bd731e414ba3bbdaade0af067a251d5ad81",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI for content creation - How YouTube Works",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://youtube.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:15.446735+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.youtube.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://youtube.com/robots.txt",
+          "status": 301,
+          "location": "https://www.youtube.com/robots.txt"
+        }
+      ],
+      "body_sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "body": "# robots.txt file for YouTube\n# Created in the distant future (the year 2000) after\n# the robotic uprising of the mid 90's which wiped out all humans.\n\nUser-agent: Mediapartners-Google*\nDisallow:\n\nUser-agent: *\nDisallow: /api/\nDisallow: /channel_picker\nDisallow: /comment\nDisallow: /feeds/videos.xml\nDisallow: /file_download\nDisallow: /get_video\nDisallow: /get_video_info\nDisallow: /get_midroll_info\nDisallow: /live_chat\nDisallow: /login\nDisallow: /qr\nDisallow: /results\nDisallow: /signup\nDisallow: /t/terms\nDisallow: /timedtext_video\nDisallow: /verify_age\nDisallow: /watch_ajax\nDisallow: /watch_fragments_ajax\nDisallow: /watch_popup\nDisallow: /watch_queue_ajax\nDisallow: /youtubei/\n\nSitemap: https://www.youtube.com/sitemaps/sitemap.xml\nSitemap: https://www.youtube.com/product/sitemap.xml\n\n"
+    },
+    {
+      "url": "https://www.youtube.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:15.943640+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.youtube.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "body": "# robots.txt file for YouTube\n# Created in the distant future (the year 2000) after\n# the robotic uprising of the mid 90's which wiped out all humans.\n\nUser-agent: Mediapartners-Google*\nDisallow:\n\nUser-agent: *\nDisallow: /api/\nDisallow: /channel_picker\nDisallow: /comment\nDisallow: /feeds/videos.xml\nDisallow: /file_download\nDisallow: /get_video\nDisallow: /get_video_info\nDisallow: /get_midroll_info\nDisallow: /live_chat\nDisallow: /login\nDisallow: /qr\nDisallow: /results\nDisallow: /signup\nDisallow: /t/terms\nDisallow: /timedtext_video\nDisallow: /verify_age\nDisallow: /watch_ajax\nDisallow: /watch_fragments_ajax\nDisallow: /watch_popup\nDisallow: /watch_queue_ajax\nDisallow: /youtubei/\n\nSitemap: https://www.youtube.com/sitemaps/sitemap.xml\nSitemap: https://www.youtube.com/product/sitemap.xml\n\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.youtube.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 29.33
+}

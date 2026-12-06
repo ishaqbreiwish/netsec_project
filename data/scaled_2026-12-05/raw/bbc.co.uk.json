@@ -1,0 +1,706 @@
+{
+  "site": {
+    "rank": "243",
+    "domain": "bbc.co.uk",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://bbc.co.uk/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:39.616423+00:00",
+      "final_url": "https://www.bbc.co.uk/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-WIF2UK+hlBy3rYkaFSAX9pb763VYno1BIAvA0epa5rUopAqCjN' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 755069,
+      "truncated": false,
+      "body_sha256": "618f379039b15c6de0981c210abfb3545eb950482fda4e72a256e232fc3f49e6",
+      "redirect_chain": [
+        {
+          "url": "https://bbc.co.uk/",
+          "status": 301,
+          "location": "https://www.bbc.co.uk/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC - Home",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/accessibility/",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:40.393575+00:00",
+      "final_url": "https://www.bbc.co.uk/accessibility/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 117966,
+      "truncated": false,
+      "body_sha256": "31f907cd8b89de66070f571b34f47dfe91dc50c2f096fc7b332cf4e6d8ad9ca0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accessibility - BBC",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/notifications",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:40.650454+00:00",
+      "final_url": "https://www.bbc.co.uk/notifications",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 32428,
+      "truncated": false,
+      "body_sha256": "1d76e54236d324a5855ecc22ec9b25267ddcef008983b3e4773bc89172e5d24f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/schedules/p00fzl9m",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:41.119325+00:00",
+      "final_url": "https://www.bbc.co.uk/schedules/p00fzl9m",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 327728,
+      "truncated": false,
+      "body_sha256": "d47ea9d0b51b59e627368a34f1da871e298abd3106deb166c164df71adb27a1e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC News North America - Schedules",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/iplayer",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:41.711178+00:00",
+      "final_url": "https://www.bbc.co.uk/iplayer",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 814539,
+      "truncated": false,
+      "body_sha256": "d99c9396c85b2aee99920bb76627f30208014fb1df6de7a17dc70be0f9b8f18c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC iPlayer - Home",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/bbcone",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/iplayer",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:42.246807+00:00",
+      "final_url": "https://www.bbc.co.uk/bbcone",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 474230,
+      "truncated": false,
+      "body_sha256": "6b27008ee2f29d66185e65df03261d211896a5c664437bbfc9960d3b4494b2d5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC One - BBC iPlayer",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/programmes/m000m3ds",
+      "depth": 4,
+      "parent_url": "https://www.bbc.co.uk/bbcone",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:42.738604+00:00",
+      "final_url": "https://www.bbc.co.uk/programmes/m000m3ds",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 139034,
+      "truncated": false,
+      "body_sha256": "9112e2c80acc6c3719592bf2aac7fe28f9782ae4887ee3bd19177bafbcd8541c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC News - BBC News",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/bbctwo",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/iplayer",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:43.219542+00:00",
+      "final_url": "https://www.bbc.co.uk/bbctwo",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 471383,
+      "truncated": false,
+      "body_sha256": "d041bc03f33039bbc456b336abad0580cfc2621a266d914789947ad3ddb5b4b0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Two - BBC iPlayer",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/sounds",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:43.742279+00:00",
+      "final_url": "https://www.bbc.co.uk/sounds",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 541323,
+      "truncated": false,
+      "body_sha256": "667f70d8a04a23874222932eea286bd0ea6fb4f7d1750d6963a22cf5d5846553",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Sounds - Music. Radio. Podcasts",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/bitesize",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:44.278850+00:00",
+      "final_url": "https://www.bbc.co.uk/bitesize",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-jGSBf8ZX6RHlQEogirufYFKTF9Od9H2KJzw58zE6GeArCZcA2D' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 636447,
+      "truncated": false,
+      "body_sha256": "4849ec603b7327242a5acaf340ddad87ace450dc436e23230ece62f4ebed8887",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - BBC Bitesize",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/tv/bbcthree",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/iplayer",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:44.775208+00:00",
+      "final_url": "https://www.bbc.co.uk/tv/bbcthree",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 471057,
+      "truncated": false,
+      "body_sha256": "b48086a44aa67045bcc1c05fbfb4289ce0fefc4ffd894f508a42eda2892edab7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Three - BBC iPlayer",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/news",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:45.255270+00:00",
+      "final_url": "https://www.bbc.co.uk/news",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-cTgV2byxWtMabunJDPUtz7FkeAV0IoKmAeGemAC3PsvZL4Am2T' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 844596,
+      "truncated": false,
+      "body_sha256": "2ec49ac97fbb890f0bc4a2e2e880fae3d3e14b0e5c16b9d69657b310b4e7e027",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - BBC News",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/cbeebies",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:45.824090+00:00",
+      "final_url": "https://www.bbc.co.uk/cbeebies",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-Xr9+V1NPn4bxZCP8zDFTuDftFYY8iQFFv+kQL3wIIz6W3Ed+qL' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 723206,
+      "truncated": false,
+      "body_sha256": "b8c870237a2ab6bb6bda974ba55e883351b1b26d5578c2fe0cbea04c157df335",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "CBeebies \u2013 free games, videos and shows for under 6s",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/bbcfour",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/iplayer",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:46.356868+00:00",
+      "final_url": "https://www.bbc.co.uk/bbcfour",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 468090,
+      "truncated": false,
+      "body_sha256": "a4c35cc7cd58dc27faa44e1dd561a5f3ef73190bd69aaa7b2f631423569599ba",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BBC Four - BBC iPlayer",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:46.843815+00:00",
+      "final_url": "https://www.bbc.co.uk/sport/football/live/cwvg2mj2n88yt",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-AppfRFzLYpTRJ+SQwDtv8DDG7Bi4Vpn0rDhODh8rPTb+AgwgZA' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 1553542,
+      "truncated": false,
+      "body_sha256": "3d5fa514840047561a6ba20a0b41708a1498e35ea3a83672c55031c43060df75",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Man Utd 3-1 Coventry: Hosts overcome 95-minute delay to secure much-needed victory - BBC SportDiagram of half a football pitch showing the home team formation.Diagram of half a football pitch showing the away team formation.Diagram of half a football pitch showing the home team formation.Diagram of ",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/cbbc",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:47.425444+00:00",
+      "final_url": "https://www.bbc.co.uk/cbbc",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-oSTDYSqH0IQ0O+kDfhbzb7s02ojLLrp08Vo2jU0TYKd3fss8yE' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 626452,
+      "truncated": false,
+      "body_sha256": "7d14c40ec8e12906a210a9b78a1bc285841b9cb1a6f6042baddd81efe6862747",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "CBBC \u2013 free games, quizzes and videos for kids",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/teach",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/bitesize",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:47.902016+00:00",
+      "final_url": "https://www.bbc.co.uk/teach",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-tH1xiYaVoDIlp47576RLF3VYzDxiTW6iYmbmARYAPlnxk4qvij' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 438633,
+      "truncated": false,
+      "body_sha256": "f64d4237507bd25a5b5800c81d8b12277d0198d9a03664b91831715d762d20a5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - Bitesize for Teachers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/mediacentre/articles/2026/strictly-come-dancing-2026",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:48.395298+00:00",
+      "final_url": "https://www.bbc.co.uk/mediacentre/articles/2026/strictly-come-dancing-2026",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 433483,
+      "truncated": false,
+      "body_sha256": "0300b3bbdabdc1930fbfc85592941e1c754f23024ffd3a674b06630a7aa1917b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Strictly Come Dancing 2026 - Everything you need to know about the series",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/showsandtours/questions/accessibility-information",
+      "depth": 2,
+      "parent_url": "https://www.bbc.co.uk/accessibility/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:48.967324+00:00",
+      "final_url": "https://www.bbc.co.uk/showsandtours/questions/accessibility-information",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 122941,
+      "truncated": false,
+      "body_sha256": "f749aab504f139dc60fe3539e328b7ca865a9791d3bcdc724b9629ce725a3c15",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accessibility information | Shows and tours",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/send/u224958619",
+      "depth": 3,
+      "parent_url": "https://www.bbc.co.uk/bitesize",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:49.826539+00:00",
+      "final_url": "https://www.bbc.co.uk/send/u224958619",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-MHL7nKr3xC7bIdhUkYRw7SbONHC4com7tMA0EqqaVrmQIXRyUd' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 74456,
+      "truncated": false,
+      "body_sha256": "a845a2a67ebce517500a468ce77e18ae55840e215ce57dd9b20ac1178cf1709e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Are you a student, parent or guardian, or teacher? - Bitesize - Send - BBC",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "243",
+      "domain": "bbc.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bbc.co.uk/articles/c19kvk2w3nro",
+      "depth": 1,
+      "parent_url": "https://www.bbc.co.uk/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:49.956882+00:00",
+      "final_url": "https://www.bbc.co.uk/articles/c19kvk2w3nro",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'strict-dynamic' 'nonce-1UOZQYets8Nq2DiYK0EcwcVl5+y4HAom7rk+0tGmURPQZT3KeK' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 220964,
+      "truncated": false,
+      "body_sha256": "38e6fa62fc821ae1c9931da067879f816254147c169fa5070e5c3103d354b4cd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Archive Quiz: Which came first? - BBC",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bbc.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:00:39.100699+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bbc.co.uk/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://bbc.co.uk/robots.txt",
+          "status": 301,
+          "location": "https://www.bbc.co.uk/robots.txt"
+        }
+      ],
+      "body_sha256": "aca81fd64179153b40a54d2d3bf9519bcee14bcac15c7ba03bb64efdc65899cf",
+      "body": "\n# version: 2323e66fcb22a9568be0b7ab535fafcd2bf666ad\n# The BBC's Terms of Use: https://www.bbc.co.uk/terms\n# - Explain the rules for using our services\n# - Tell you what you can do with our content\n#\n# In short: Please use our site like a human, not a robot.\n# That means:\n# - No scraping, crawling, or systematic extraction of content \n# - No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\n# - No retrieval-augmented generation (RAG), AI-powered search, agentic AI or grounding using BBC content\n# - No creating datasets from BBC content\n# - No text and data mining (TDM) under Article 4 of the EU Directive on Copyright in the Digital Single Market\n# - No using BBC content to create summaries for your own use\n# - No business use without permission (details: https://www.bbc.co.uk/usingthebbc/terms/can-i-use-bbc-content-for-my-business/)\n# - The BBC reserves all rights in its content and expressly opts out of any statutory exceptions in any jurisdiction for text and data mining, as permitted by law\n \n# TL;DR: Browse, read, watch, enjoy - like a human.\n#\n\n# HTTPS www.bbc.co.uk\n\nUser-agent: *\nSitemap: https://www.bbc.co.uk/sitemap.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-archive.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-news.xml\nSitemap: https://www.bbc.co.uk/food/sitemap.xml\nSitemap: https://www.bbc.co.uk/bitesize/sitemap/sitemapindex.xml\nSitemap: https://www.bbc.co.uk/teach/sitemap/sitemapindex.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-archive_video.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-video.xml\nSitemap: https://www.bbc.co.uk/sitemaps/sitemap-uk-ws-topics.xml\nSitemap: https://www.bbc.co.uk/sport/sitemap.xml\nSitemap: https://www.bbc.co.uk/sitemaps/sitemap-uk-topics.xml\nSitemap: https://www.bbc.co.uk/ideas/sitemap.xml\nSitemap: https://www.bbc.co.uk/tiny-happy-people/sitemap/sitemapindex.xml\n\nDisallow: /asset/\nDisallow: /backstage/bbc-login-help/\nDisallow: /backstage/bbc-login-help$\nDisallow: /bitesize/search$\nDisallow: /bitesize/search/\nDisallow: /bitesize/search?\nDisallow: /cbbc/search$\nDisallow: /cbbc/search/\nDisallow: /cbbc/search?\nDisallow: /cbeebies/search$\nDisallow: /cbeebies/search/\nDisallow: /cbeebies/search?\nDisallow: /chwilio/\nDisallow: /chwilio$\nDisallow: /chwilio?\nDisallow: /iplayer/bigscreen/\nDisallow: /iplayer/cbbc/episodes/\nDisallow: /iplayer/cbbc/search\nDisallow: /iplayer/cbeebies/episodes/\nDisallow: /iplayer/cbeebies/search\nDisallow: /iplayer/search\nDisallow: /indepthtoolkit/smallprox$\nDisallow: /indepthtoolkit/smallprox/\nDisallow: /moderation/reports/\nDisallow: /modules/musicnav/language/\nDisallow: /news/0\nDisallow: /radio/aod/\nDisallow: /radio/aod$\nDisallow: /radio/imda\nDisallow: /radio/player/\nDisallow: /radio/player$\nDisallow: /search/\nDisallow: /search$\nDisallow: /search?\nDisallow: /sport/alpha/\nDisallow: /sounds/player/\nDisallow: /sounds/player$\nDisallow: /ugc$\nDisallow: /ugc/\nDisallow: /ugcsupport$\nDisallow: /ugcsupport/\nDisallow: /userinfo/\nDisallow: /userinfo\nDisallow: /food/favourites\nDisallow: /food/menus/*/shopping-list\nDisallow: /food/recipes/*/shopping-list\nDisallow: /food/search*?*\nDisallow: /sounds/search$\nDisallow: /sounds/search/\nDisallow: /sounds/search?\nDisallow: /ws/includes\nDisallow: /rd/search$\nDisallow: /rd/search/\nDisallow: /rd/search?\nDisallow: /things/search$\nDisallow: /things/search/\nDisallow: /things/search?\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: omgili\nDisallow: /\n \nUser-Agent: omgilibot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n \nUser-agent: Claude-Web\nDisallow: /\n \nUser-agent: anthropic-ai\nDisallow: /\n \nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow:/\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.bbc.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:00:39.615807+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bbc.co.uk/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "aca81fd64179153b40a54d2d3bf9519bcee14bcac15c7ba03bb64efdc65899cf",
+      "body": "\n# version: 2323e66fcb22a9568be0b7ab535fafcd2bf666ad\n# The BBC's Terms of Use: https://www.bbc.co.uk/terms\n# - Explain the rules for using our services\n# - Tell you what you can do with our content\n#\n# In short: Please use our site like a human, not a robot.\n# That means:\n# - No scraping, crawling, or systematic extraction of content \n# - No use of BBC content for training or fine-tuning AI models, including large language models (LLMs)\n# - No retrieval-augmented generation (RAG), AI-powered search, agentic AI or grounding using BBC content\n# - No creating datasets from BBC content\n# - No text and data mining (TDM) under Article 4 of the EU Directive on Copyright in the Digital Single Market\n# - No using BBC content to create summaries for your own use\n# - No business use without permission (details: https://www.bbc.co.uk/usingthebbc/terms/can-i-use-bbc-content-for-my-business/)\n# - The BBC reserves all rights in its content and expressly opts out of any statutory exceptions in any jurisdiction for text and data mining, as permitted by law\n \n# TL;DR: Browse, read, watch, enjoy - like a human.\n#\n\n# HTTPS www.bbc.co.uk\n\nUser-agent: *\nSitemap: https://www.bbc.co.uk/sitemap.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-archive.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-news.xml\nSitemap: https://www.bbc.co.uk/food/sitemap.xml\nSitemap: https://www.bbc.co.uk/bitesize/sitemap/sitemapindex.xml\nSitemap: https://www.bbc.co.uk/teach/sitemap/sitemapindex.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-archive_video.xml\nSitemap: https://www.bbc.co.uk/sitemaps/https-index-uk-video.xml\nSitemap: https://www.bbc.co.uk/sitemaps/sitemap-uk-ws-topics.xml\nSitemap: https://www.bbc.co.uk/sport/sitemap.xml\nSitemap: https://www.bbc.co.uk/sitemaps/sitemap-uk-topics.xml\nSitemap: https://www.bbc.co.uk/ideas/sitemap.xml\nSitemap: https://www.bbc.co.uk/tiny-happy-people/sitemap/sitemapindex.xml\n\nDisallow: /asset/\nDisallow: /backstage/bbc-login-help/\nDisallow: /backstage/bbc-login-help$\nDisallow: /bitesize/search$\nDisallow: /bitesize/search/\nDisallow: /bitesize/search?\nDisallow: /cbbc/search$\nDisallow: /cbbc/search/\nDisallow: /cbbc/search?\nDisallow: /cbeebies/search$\nDisallow: /cbeebies/search/\nDisallow: /cbeebies/search?\nDisallow: /chwilio/\nDisallow: /chwilio$\nDisallow: /chwilio?\nDisallow: /iplayer/bigscreen/\nDisallow: /iplayer/cbbc/episodes/\nDisallow: /iplayer/cbbc/search\nDisallow: /iplayer/cbeebies/episodes/\nDisallow: /iplayer/cbeebies/search\nDisallow: /iplayer/search\nDisallow: /indepthtoolkit/smallprox$\nDisallow: /indepthtoolkit/smallprox/\nDisallow: /moderation/reports/\nDisallow: /modules/musicnav/language/\nDisallow: /news/0\nDisallow: /radio/aod/\nDisallow: /radio/aod$\nDisallow: /radio/imda\nDisallow: /radio/player/\nDisallow: /radio/player$\nDisallow: /search/\nDisallow: /search$\nDisallow: /search?\nDisallow: /sport/alpha/\nDisallow: /sounds/player/\nDisallow: /sounds/player$\nDisallow: /ugc$\nDisallow: /ugc/\nDisallow: /ugcsupport$\nDisallow: /ugcsupport/\nDisallow: /userinfo/\nDisallow: /userinfo\nDisallow: /food/favourites\nDisallow: /food/menus/*/shopping-list\nDisallow: /food/recipes/*/shopping-list\nDisallow: /food/search*?*\nDisallow: /sounds/search$\nDisallow: /sounds/search/\nDisallow: /sounds/search?\nDisallow: /ws/includes\nDisallow: /rd/search$\nDisallow: /rd/search/\nDisallow: /rd/search?\nDisallow: /things/search$\nDisallow: /things/search/\nDisallow: /things/search?\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-Agent: omgili\nDisallow: /\n \nUser-Agent: omgilibot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n \nUser-agent: Claude-Web\nDisallow: /\n \nUser-agent: anthropic-ai\nDisallow: /\n \nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-Agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /\n\nUser-agent: YandexAdditional\nDisallow: /\n\nUser-agent: YandexAdditionalBot\nDisallow: /\n\nUser-agent: TurnitinBot\nDisallow: /\n\nUser-agent: Brightbot\nDisallow: /\n\nUser-agent: ApifyBot\nDisallow: /\n\nUser-agent: ApifyWebsiteContentCrawler\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Diffbot-User\nDisallow: /\n\nUser-agent: ExaBot\nDisallow: /\n\nUser-agent: TavilyBot\nDisallow: /\n\nUser-agent: ShapBot\nDisallow: /\n\nUser-agent: YouBot\nDisallow: /\n\nUser-agent: FirecrawlAgent\nDisallow:/\n\nUser-agent: Amzn-SearchBot\nDisallow: /\n\nUser-agent: Amzn-User\nDisallow: /\n\nUser-agent: ProRataInc\nDisallow: /\n\nUser-agent: CloudflareBrowserRenderingCrawler\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: DuckAssistBot\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.bbc.co.uk",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 11.62
+}

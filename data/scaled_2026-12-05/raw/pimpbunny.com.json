@@ -1,0 +1,57 @@
+{
+  "site": {
+    "rank": "882",
+    "domain": "pimpbunny.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "882",
+      "domain": "pimpbunny.com",
+      "stratum": "101-1000",
+      "requested_url": "https://pimpbunny.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:01.456198+00:00",
+      "final_url": "https://pimpbunny.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2183,
+      "truncated": false,
+      "body_sha256": "8058877e8049e8a8a3045fa3dfc9d2be6d2aea89e03785f0e2a4052a335acfb4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://pimpbunny.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:01.456077+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://pimpbunny.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "3f7ead47f6dc051fb7a604a5dd6e28e414d15f265c244adfa1a54a90e0edd915",
+      "body": "# ============================\n# PimpBunny Robots.txt\n# ============================\n\n# Block AI data collection and content scraping\nUser-agent: OAI-SearchBot\nDisallow: /\nUser-agent: ChatGPT-User\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: Applebot-Extended\nDisallow: /\nUser-agent: Meta-ExternalAgent\nDisallow: /\nUser-agent: Meta-ExternalFetcher\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: PerplexityBot\nDisallow: /\nUser-agent: cohere-ai\nDisallow: /\nUser-agent: cohere-training-data-crawler\nDisallow: /\nUser-agent: AI2Bot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: DuckAssistBot\nDisallow: /\nUser-agent: Webzio-Extended\nDisallow: /\nUser-agent: Omgilibot\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: Kangaroo Bot\nDisallow: /\nUser-agent: PanguBot\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: YouBo\nDisallow: /\n\n# ============================\n# Allow major search engines\n# ============================\nUser-agent: Googlebot\nAllow: /\nUser-agent: Bingbot\nAllow: /\nUser-agent: DuckDuckBot\nAllow: /\nUser-agent: Yandex\nAllow: /\nUser-agent: Baiduspider\nAllow: /\nUser-agent: Bravebot\nAllow: /\n\n# ============================\n# Ahrefs\n# ============================\nUser-agent: AhrefsBot\nAllow: /\n\nUser-agent: AhrefsSiteAudit\nAllow: /\n\n# ============================\n# General crawl control\n# ============================\nUser-agent: *\nDisallow: /admin/\nCrawl-delay: 10\n\n# ============================\n# Sitemaps (helps SEO)\n# ============================\nSitemap: https://pimpbunny.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "pimpbunny.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 10.17
+}

@@ -1,0 +1,871 @@
+{
+  "site": {
+    "rank": "711",
+    "domain": "asus.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://asus.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:31.744551+00:00",
+      "final_url": "https://www.asus.com/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 453046,
+      "truncated": false,
+      "body_sha256": "e93031d33df95ccb1ad122d0eae137610f5c4ae2239ed67cb9a6c19729369b43",
+      "redirect_chain": [
+        {
+          "url": "https://asus.com/",
+          "status": 301,
+          "location": "https://www.asus.com/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: data: https://www.asus.com; img-src 'self' blob: data: https://www.asus.com; script-src 'self' blob: https://www.asus.com; style-src 'self' https://www.asus.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/content/Accessibility-Policy/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:34.132033+00:00",
+      "final_url": "https://www.asus.com/content/accessibility-policy/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 296942,
+      "truncated": false,
+      "body_sha256": "e7893b5fbbe31d7dedbc41ea971b94d52ec3a690a151072d8c27c36f2ef77647",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/content/Accessibility-Policy/",
+          "status": 301,
+          "location": "https://www.asus.com/content/accessibility-policy/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accessibility Policy\uff5cASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/proart/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:36.827933+00:00",
+      "final_url": "https://www.asus.com/proart/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 159967,
+      "truncated": false,
+      "body_sha256": "98821c5006166378763ac7cc939c2fb07418e39fa31f57c7fa3fb5360ebdefc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASUS ProArt Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/support/service-center-location",
+      "depth": 2,
+      "parent_url": "https://www.asus.com/proart/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:38.068451+00:00",
+      "final_url": "https://www.asus.com/support/service-center-location/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=5184000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 118002,
+      "truncated": false,
+      "body_sha256": "444034234d03222e19318eb95467630f681f3391b5cf3c17937329eec86d1835",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/support/service-center-location",
+          "status": 301,
+          "location": "https://www.asus.com/support/service-center-location/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Official Support | ASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/uc/general/index.aspx",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:47.360303+00:00",
+      "final_url": "https://www.asus.com/uc/general/all-series/filter/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 334558,
+      "truncated": false,
+      "body_sha256": "f63e84ea628f13d7e6217cfa1e5d13fb99505a4c405f629f0d3c12f91f8836c2",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/uc/general/index.aspx",
+          "status": 301,
+          "location": "https://www.asus.com/uc/general/index.aspx/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.asus.com/uc/general/index.aspx/",
+          "status": 301,
+          "location": "/uc/general/all-series/filter/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "All series\uff5c\uff5cASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/displays-desktops/monitors/proart/proart-display-oled-pa32ucdm/",
+      "depth": 2,
+      "parent_url": "https://www.asus.com/proart/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:52.523944+00:00",
+      "final_url": "https://www.asus.com/displays-desktops/monitors/proart/proart-display-oled-pa32ucdm/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 641183,
+      "truncated": false,
+      "body_sha256": "cba7ab8977f40a2ade0bb9ec7cb71016254ae2b71ec2faa19a165235f9ed0c9b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ProArt Display OLED PA32UCDM\uff5cMonitors\uff5cASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/au/support/service-center/australia",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:58.147474+00:00",
+      "final_url": "https://www.asus.com/au/support/service-center/australia/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=5184000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 94596,
+      "truncated": false,
+      "body_sha256": "a5e81b0368991bdcf0fc73bb38540c55f5a86a6a3d174a8d485f54aed1a963f1",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/au/support/service-center/australia",
+          "status": 301,
+          "location": "https://www.asus.com/au/support/service-center/australia/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Official Support | ASUS Australia",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/business/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:59.449080+00:00",
+      "final_url": "https://www.asus.com/business/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'none'; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 257566,
+      "truncated": false,
+      "body_sha256": "14e4ab948c667bd35af66bb9a8650d2fe5711e0a0d1c5493a227e77cad15d662",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASUS Business Global | IT Solutions",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/Microsite/csm",
+      "depth": 2,
+      "parent_url": "https://www.asus.com/business/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:00.906959+00:00",
+      "final_url": "https://www.asus.com/Microsite/csm/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 62172,
+      "truncated": false,
+      "body_sha256": "afbb809a6ffc9ad43931b96fdb73950a4d3df53dbc545755ee99cbd063c8b60f",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/Microsite/csm",
+          "status": 301,
+          "location": "https://www.asus.com/Microsite/csm/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASUS Corporate Stable Model for Mini PCs & Motherboards",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/bd/support/service-center/bangladesh",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:02.512126+00:00",
+      "final_url": "https://www.asus.com/bd/support/service-center/bangladesh/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=5184000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 95171,
+      "truncated": false,
+      "body_sha256": "86b4517c6854c1d9586d2be32364ff0950fd15c62caf2ac639d460d1180e516d",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/bd/support/service-center/bangladesh",
+          "status": 301,
+          "location": "https://www.asus.com/bd/support/service-center/bangladesh/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Official Support | ASUS Bangladesh",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/campaign/tuf-gaming/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:03.728163+00:00",
+      "final_url": "https://www.asus.com/campaign/tuf-gaming/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=10886400",
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 91,
+      "truncated": false,
+      "body_sha256": "dd0529d27ec7b8f56c26b638e37d81cc54f9b16834286f3be84f2f28bfbe6000",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/kh/support/service-center/cambodia",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:05.135263+00:00",
+      "final_url": "https://www.asus.com/kh/support/service-center/cambodia/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=5184000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 84449,
+      "truncated": false,
+      "body_sha256": "1483457b7ae3b7c6b4e2e9ff1d9ea7df878fe51c10724c1ff66dd7e80a5ea190",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/kh/support/service-center/cambodia",
+          "status": 301,
+          "location": "https://www.asus.com/kh/support/service-center/cambodia/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Official Support | ASUS Cambodia",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/us/",
+      "depth": 4,
+      "parent_url": "https://www.asus.com/kh/support/service-center/cambodia/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:05.946155+00:00",
+      "final_url": "https://www.asus.com/us/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 509291,
+      "truncated": false,
+      "body_sha256": "0c2d2623aac079877af26c1e6f44452cf860c0aaef3fa421f5d87ee652fcbe4f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ASUS USA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/microsite/solutions-for-micro-business/us/",
+      "depth": 5,
+      "parent_url": "https://www.asus.com/us/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:13.256651+00:00",
+      "final_url": "https://www.asus.com/us/microsite/solutions-for-micro-business/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 75612,
+      "truncated": false,
+      "body_sha256": "0a597b2b7bcb56aeb400e86a862ed7f5bbf3e861d5cc02383c53fa99160dcc23",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/microsite/solutions-for-micro-business/us/",
+          "status": 301,
+          "location": "https://www.asus.com/us/microsite/solutions-for-micro-business/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Unlock business laptop deals for SMB | ASUS Store US",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/events/promotions/us/rate-your-gear-us",
+      "depth": 5,
+      "parent_url": "https://www.asus.com/us/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:13.322399+00:00",
+      "final_url": "https://www.asus.com/events/promotions/us/rate-your-gear-us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.asus.com *.azurewebsites.net https: blob: data:; style-src 'self' *.asus.com *.azurewebsites.net 'unsafe-inline' fonts.googleapis.com netdna.bootstrapcdn.com; object-src *.asus.com; script-src 'self' *.asus.com ajax.googleapis.com cdnjs.cloudflare.com *.azurewebsites.net https: 'nonce-selfserver' blob:; img-src 'self' https: data:; font-src 'self' netdna.bootstrapcdn.com; frame-ancestors 'self' *.asus.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 391638,
+      "truncated": false,
+      "body_sha256": "e50af3b1660b6d6e7a35a8667b2b4153cd8a722cdcb26932f08b93c1683f210e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "RATE YOUR GEAR - End User Review Program\uff5cASUS USA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/laptops/for-creators/proart/proart-p16-h7607/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:15.772674+00:00",
+      "final_url": "https://www.asus.com/laptops/for-creators/proart/proart-p16-h7607/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 712938,
+      "truncated": false,
+      "body_sha256": "fe0fee47c416699830b1cfb7fecff680b256b7c9d1b110a7cba78637bdf4b3d7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ProArt P16 (H7607)\uff5cLaptops For Creators\uff5cASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/ProArt/ProArt-Creator-Hub/",
+      "depth": 2,
+      "parent_url": "https://www.asus.com/laptops/for-creators/proart/proart-p16-h7607/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:24.045890+00:00",
+      "final_url": "https://www.asus.com/proart/software-solutions/proart-creator-hub/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 80159,
+      "truncated": false,
+      "body_sha256": "ee337c60d5e21d486ed5d323d88bc886861e62bf8e177cfe105719de085b7fcc",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/ProArt/ProArt-Creator-Hub/",
+          "status": 301,
+          "location": "/proart/proart-creator-hub/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.asus.com/proart/proart-creator-hub/",
+          "status": 301,
+          "location": "https://www.asus.com/proart/software-solutions/proart-creator-hub/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ProArt Creator Hub",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/hk/support/service-center/hong kong",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:24.209633+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/hk/support/service-center/hong kong' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/blog/first-look-new-asus-laptops-at-ces-2026/",
+      "depth": 1,
+      "parent_url": "https://www.asus.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:24.552229+00:00",
+      "final_url": "https://www.asus.com/blog/first-look-new-asus-laptops-at-ces-2026/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' *.asus.com; object-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; style-src 'self' https: 'unsafe-inline' 'unsafe-eval' blob: data:; script-src 'self' https: *.asus.com *.asus.com.cn 'unsafe-inline' 'unsafe-eval' blob: data:; default-src 'self' https: *.asus.com *.asus.com.cn *.freshworksapi.com http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: ws:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 406934,
+      "truncated": false,
+      "body_sha256": "bba37b2c9756e04f8ec0c57cfd112d89d57693fd06d28693e0dba53a28693379",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "First Look: Latest ASUS Laptops at CES 2026\uff5cASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/event/ces/",
+      "depth": 2,
+      "parent_url": "https://www.asus.com/blog/first-look-new-asus-laptops-at-ces-2026/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:27.143573+00:00",
+      "final_url": "https://www.asus.com/event/ces/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 95187,
+      "truncated": false,
+      "body_sha256": "e239e21f4874e965dd38fa2299729dba1a4a741f1c0352cfbbffe09c22aa3cbf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ubiquitous AI, Incredible Possibilities | CES 2027 ASUS | ASUS Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "711",
+      "domain": "asus.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.asus.com/in/support/service-center/india",
+      "depth": 3,
+      "parent_url": "https://www.asus.com/support/service-center-location/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:28.411416+00:00",
+      "final_url": "https://www.asus.com/in/microsite/service-center-locator/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 74658,
+      "truncated": false,
+      "body_sha256": "4f133daf78352a91be469bf150275a2c4d0aac1250b8d8d73ca88dc79acb0bb8",
+      "redirect_chain": [
+        {
+          "url": "https://www.asus.com/in/support/service-center/india",
+          "status": 301,
+          "location": "https://www.asus.com/in/support/service-center/india/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.asus.com/in/support/service-center/india/",
+          "status": 301,
+          "location": "https://www.asus.com/in/microsite/service-center-locator/",
+          "headers": {
+            "content-security-policy": [
+              "default-src *.asus.com *.asus.com.cn http://127.0.0.1:24830 http://127.0.0.1:24831 http://127.0.0.1:24832 https: 'unsafe-inline' 'unsafe-eval' blob: data: asus-support:; frame-ancestors 'self' *.asus.com *.asus.com.cn ;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=5184000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Explore All ASUS Service Centre Near You | ASUS India",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://asus.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:30.747820+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.asus.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://asus.com/robots.txt",
+          "status": 301,
+          "location": "https://www.asus.com/robots.txt"
+        }
+      ],
+      "body_sha256": "ab9948183b688e5d0bd9e7e4aa92c063288e360a7d08972fa660cb0ef0356811",
+      "body": "User-agent: *\r\n\r\nDisallow: /*SearchKey\r\nDisallow: /*searchKey\r\n\r\nDisallow: /*Knowledge-Search\r\nDisallow: /*knowledge-search\r\nDisallow: /*Product-Search\r\nDisallow: /*product-search\r\n\r\nDisallow: /*overviewpath=*\r\nDisallow: /*SubSeries=*,*\r\nDisallow: /*Spec=*,*\r\nDisallow: /*Series=*,*\r\nDisallow: /*Category=*,*\r\nDisallow: /*SubSpec=*,*\r\n\r\nSitemap: https://www.asus.com/sitemap.xml\r\nSitemap: https://www.asus.com/business/sitemap.xml\r\nSitemap: https://www.asus.com/proart/sitemap.xml"
+    },
+    {
+      "url": "https://www.asus.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:31.744436+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.asus.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "ab9948183b688e5d0bd9e7e4aa92c063288e360a7d08972fa660cb0ef0356811",
+      "body": "User-agent: *\r\n\r\nDisallow: /*SearchKey\r\nDisallow: /*searchKey\r\n\r\nDisallow: /*Knowledge-Search\r\nDisallow: /*knowledge-search\r\nDisallow: /*Product-Search\r\nDisallow: /*product-search\r\n\r\nDisallow: /*overviewpath=*\r\nDisallow: /*SubSeries=*,*\r\nDisallow: /*Spec=*,*\r\nDisallow: /*Series=*,*\r\nDisallow: /*Category=*,*\r\nDisallow: /*SubSpec=*,*\r\n\r\nSitemap: https://www.asus.com/sitemap.xml\r\nSitemap: https://www.asus.com/business/sitemap.xml\r\nSitemap: https://www.asus.com/proart/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.asus.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 60.12
+}

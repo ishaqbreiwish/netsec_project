@@ -1,0 +1,53 @@
+{
+  "site": {
+    "rank": "590",
+    "domain": "rakuten.co.jp",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "590",
+      "domain": "rakuten.co.jp",
+      "stratum": "101-1000",
+      "requested_url": "https://rakuten.co.jp/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:41.998168+00:00",
+      "error": "timeout: The read operation timed out",
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://rakuten.co.jp/robots.txt",
+      "timestamp": "2026-12-06T02:01:43.526338+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rakuten.co.jp/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://rakuten.co.jp/robots.txt",
+          "status": 301,
+          "location": "https://www.rakuten.co.jp/robots.txt"
+        }
+      ],
+      "body_sha256": "10c0ca813e13339bc5ef5c67077a04c41cfb21dd44bff629644d2e03e9b760f4",
+      "body": "User-Agent: *\nDisallow: /com/\nDisallow: /images/\nDisallow: /backup/\nDisallow: /cgi-bin/\nDisallow: /shops/\nDisallow: /shop/ascosing/\nDisallow: /shop/egs-g/\nDisallow: /shop/tripleo-shop/\nDisallow: /shop/fooody/\nDisallow: /shop/kira-con02/\nDisallow: /*/lightbox_*.html\nDisallow: /aboutus/am/maint/\nAllow: /com/img/home/logo/touch_google.png\nAllow: /com/assets/domain-resources/favicon.ico\n\nUser-Agent: AdsBot-Google\nDisallow: /com/\n\nUser-agent: Googlebot\nDisallow: /*?lang=\nDisallow: /*&lang=\n"
+    },
+    {
+      "url": "https://www.rakuten.co.jp/robots.txt",
+      "timestamp": "2026-12-06T02:01:44.553515+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rakuten.co.jp/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "10c0ca813e13339bc5ef5c67077a04c41cfb21dd44bff629644d2e03e9b760f4",
+      "body": "User-Agent: *\nDisallow: /com/\nDisallow: /images/\nDisallow: /backup/\nDisallow: /cgi-bin/\nDisallow: /shops/\nDisallow: /shop/ascosing/\nDisallow: /shop/egs-g/\nDisallow: /shop/tripleo-shop/\nDisallow: /shop/fooody/\nDisallow: /shop/kira-con02/\nDisallow: /*/lightbox_*.html\nDisallow: /aboutus/am/maint/\nAllow: /com/img/home/logo/touch_google.png\nAllow: /com/assets/domain-resources/favicon.ico\n\nUser-Agent: AdsBot-Google\nDisallow: /com/\n\nUser-agent: Googlebot\nDisallow: /*?lang=\nDisallow: /*&lang=\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 12.91
+}

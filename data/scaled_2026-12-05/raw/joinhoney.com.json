@@ -1,0 +1,531 @@
+{
+  "site": {
+    "rank": "6772",
+    "domain": "joinhoney.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://joinhoney.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:19.443862+00:00",
+      "final_url": "https://www.joinhoney.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 98956,
+      "truncated": false,
+      "body_sha256": "7c8a658a3ed6219194dd210f503cf476133b3496dc28316d5cbf8c27c4500077",
+      "redirect_chain": [
+        {
+          "url": "https://joinhoney.com/",
+          "status": 301,
+          "location": "https://www.joinhoney.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Automatic Coupons, Promo Codes, and Deals | Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/shop/madewell",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:07:19.997167+00:00",
+      "final_url": "https://www.joinhoney.com/shop/madewell",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 78155,
+      "truncated": false,
+      "body_sha256": "9b1182546d3d77b658a4b1b609426470642c8fa00f73e051aed662bf03a73d91",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/about",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:07:20.553074+00:00",
+      "final_url": "https://www.joinhoney.com/about",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.joinhoney.com/about",
+          "status": 302,
+          "location": "https://newsroom.paypal-corp.com/news-honey",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/careers",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:07:20.968417+00:00",
+      "final_url": "https://www.joinhoney.com/careers",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.joinhoney.com/careers",
+          "status": 302,
+          "location": "https://paypal.eightfold.ai/careers?Brand=honey",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/news",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:07:21.503757+00:00",
+      "final_url": "https://www.joinhoney.com/news",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.joinhoney.com/news",
+          "status": 302,
+          "location": "https://newsroom.paypal-corp.com/news-honey",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/blog",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:07:22.018474+00:00",
+      "final_url": "https://www.joinhoney.com/blog",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 536768,
+      "truncated": false,
+      "body_sha256": "b4ede0dcb2b2ad73755448b5f875fc1240e807788680c47eb828b62b1bd9c28d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Milk + Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/privacy",
+      "depth": 2,
+      "parent_url": "https://www.joinhoney.com/blog",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:07:23.065074+00:00",
+      "final_url": "https://www.joinhoney.com/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 21182,
+      "truncated": false,
+      "body_sha256": "5992ba1856b62c64934cf4a79782ed26a988fd43cdf53539a268938049d0228a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/press/media",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:07:23.146522+00:00",
+      "final_url": "https://www.joinhoney.com/press/media",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.joinhoney.com/press/media",
+          "status": 302,
+          "location": "https://newsroom.paypal-corp.com/news-honey",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/features/droplist",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:07:23.624269+00:00",
+      "final_url": "https://www.joinhoney.com/features/droplist",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 126310,
+      "truncated": false,
+      "body_sha256": "89c81953a2707f96edaa6466b73919c15cfed6a5ef264822f6956f8ea5e8d114",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Droplist | Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/business",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:07:24.287359+00:00",
+      "final_url": "https://www.joinhoney.com/business",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 63167,
+      "truncated": false,
+      "body_sha256": "4ade48a1dca585efd5d79e657cea24eed290f4682d821ae117f878a113a6721f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Partner with Honey | Honey for Business",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/copyright",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:07:24.756807+00:00",
+      "final_url": "https://www.joinhoney.com/copyright",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 79963,
+      "truncated": false,
+      "body_sha256": "745fdd44297541952e3008dd427ba3435a5d0b8c5ce32088ffd1a1ad1f62294a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Copyright Dispute Policy | Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/invite",
+      "depth": 2,
+      "parent_url": "https://www.joinhoney.com/copyright",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:07:25.205958+00:00",
+      "final_url": "https://www.joinhoney.com/invite",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 117454,
+      "truncated": false,
+      "body_sha256": "dc6d68a8c2bee150d175287da24204472e8e7927a7f10454fca05f70b8ae13b7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Invite | Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/patents",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:07:25.759863+00:00",
+      "final_url": "https://www.joinhoney.com/patents",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 68349,
+      "truncated": false,
+      "body_sha256": "413a40af8fcafb9568aeb43b55d52ab57a05dce6b653f5f8aec97a28ab635ea4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Patents | Honey",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "6772",
+      "domain": "joinhoney.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.joinhoney.com/terms",
+      "depth": 1,
+      "parent_url": "https://www.joinhoney.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:07:26.244309+00:00",
+      "final_url": "https://www.joinhoney.com/terms",
+      "status": 429,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 142,
+      "truncated": false,
+      "body_sha256": "6ff059e12183cc1b0cea42b12c922ecedd2c6400fc4948d4e257b9fcbb152515",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false,
+      "stop_reason": "rate_limited"
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://joinhoney.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:18.959702+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.joinhoney.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://joinhoney.com/robots.txt",
+          "status": 301,
+          "location": "https://www.joinhoney.com/robots.txt"
+        }
+      ],
+      "body_sha256": "451a5013c1575a46969ee981e3354176938223dff8170a1ab2e190cd43c9d56d",
+      "body": "\n    User-Agent: *\n    Disallow: /g/\n    Disallow: /g-blog/\n    Disallow: /page/\n    Disallow: /mobile/complete\n    Disallow: /mobile/complete/\n    Disallow: /product-lp/\n    Disallow: /recapture\n    Disallow: /search$\n    Disallow: /search?\n    Disallow: /shop/*/p/\n    Disallow: /uninstall\n    Disallow: /uninstall/\n    Disallow: /wallet_email_auth\n    Disallow: /welcome\n    Disallow: /welcome/\n    User-Agent: AdsBot-Google\n    Disallow:\n  "
+    },
+    {
+      "url": "https://www.joinhoney.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:19.443733+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.joinhoney.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "451a5013c1575a46969ee981e3354176938223dff8170a1ab2e190cd43c9d56d",
+      "body": "\n    User-Agent: *\n    Disallow: /g/\n    Disallow: /g-blog/\n    Disallow: /page/\n    Disallow: /mobile/complete\n    Disallow: /mobile/complete/\n    Disallow: /product-lp/\n    Disallow: /recapture\n    Disallow: /search$\n    Disallow: /search?\n    Disallow: /shop/*/p/\n    Disallow: /uninstall\n    Disallow: /uninstall/\n    Disallow: /wallet_email_auth\n    Disallow: /welcome\n    Disallow: /welcome/\n    User-Agent: AdsBot-Google\n    Disallow:\n  "
+    }
+  ],
+  "eligible_pages": 8,
+  "canonical_origin": [
+    "https",
+    "www.joinhoney.com",
+    443
+  ],
+  "stop_reason": "rate_limited",
+  "elapsed_seconds": 8.18
+}

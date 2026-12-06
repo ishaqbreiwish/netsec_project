@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "sampled_domains": 1000,
+  "retained_domains": 200,
+  "excluded_domains": 800,
+  "eligible_page_rows": 3943,
+  "minimum_pages_per_retained_site": 12,
+  "completed_domain_records": 855,
+  "domains_without_completed_record": 145,
+  "qualifying_domains_before_site_cap": 247,
+  "checks": [
+    "raw results are members of the planned sample; unfinished domains explicitly counted",
+    "fixed-seed selection of exactly 200 qualifying domains",
+    "threshold after review and homepage requirement",
+    "distinct final URLs and one homepage per retained site",
+    "raw header and timestamp correspondence",
+    "CSV and JSON equality",
+    "summary denominators and header counts",
+    "fixed 20-page cohort and 1/5/6/10/12/20 prefix results",
+    "raw input manifest and archived source hashes"
+  ]
+}

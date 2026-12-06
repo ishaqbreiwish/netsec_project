@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "225",
+    "domain": "oracle.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "225",
+      "domain": "oracle.com",
+      "stratum": "101-1000",
+      "requested_url": "https://oracle.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:36.220475+00:00",
+      "final_url": "https://www.oracle.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://www.oracle.eu https://oracle.eu https://my.oracle.com https://eeho.fa.us2.oraclecloud.com https://blogs.oracle.com *.khapps.com *.khapps.jp *.lsapps.oracle.com *.lsapps.oracle.jp *.dev-lsapps.oracle.com https://oraclesso.sharepoint.com https://oracle.sharepoint.com https://partners.oracle.com https://partners-stage.oracle.com https://partners-test.oracle.com https://partners-sit.oracle.com https://partners-dev.oracle.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 3987,
+      "truncated": false,
+      "body_sha256": "cd3923103308d4b03d1f95f3e4a7e6fb415b6cd3e2e5375a66c0233da34c570b",
+      "redirect_chain": [
+        {
+          "url": "https://oracle.com/",
+          "status": 301,
+          "location": "https://www.oracle.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://oracle.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:35.708655+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.oracle.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://oracle.com/robots.txt",
+          "status": 301,
+          "location": "https://www.oracle.com/robots.txt"
+        }
+      ],
+      "body_sha256": "ce2fb919796ec17ecb2e8e928e4399beaf56c22d05e6cfd2018cb5aacf50ee71",
+      "body": "# /robots.txt for www.oracle.com\n##############################################\n# Sitemaps                                   #\n##############################################\nSitemap: https://www.oracle.com/sitemap.xml\nSitemap: https://www.oracle.com/international.xml\n\n##############################################\n# Future use for AI                          #\n##############################################\n# LLMs: https://www.oracle.com/llms.yaml\n# LLMs: https://www.oracle.com/llms.txt\n\n##############################################\n# AI Crawlers.                               #\n##############################################\nUser-agent: OAI-SearchBot     # Search (shows my webpages as links inside ChatGPT search). NOT used for model training\nUser-agent: ChatGPT-User      # User-driven browsing from ChatGPT and Custom GPTs. Acts after a human click.\nUser-agent: ChatGPT-User/2.0  # User-driven browsing from ChatGPT and Custom GPTs. Acts after a human click.\nUser-agent: GPTBot            # Model-training crawler. Opt-out here if I don\u2019t want content in GPT-4o or GPT-5.\nUser-agent: anthropic-ai      # Anthropic bulk model training\nUser-agent: ClaudeBot         # Anthropic chat citation fetch\nUser-agent: claude-web        # Anthropic web-focused crawl\nUser-agent: PerplexityBot     # Perplexity index builder\nUser-agent: Perplexity-User   # Perplexity human-triggered visit\nUser-agent: Google-Extended   # Google (Gemini)\nUser-agent: BingBot           # Microsoft Bing Copilot\nUser-agent: Applebot          # Apple\nUser-agent: Applebot-Extended # Apple\nUser-agent: LinkedInBot       # Linkedin\nUser-agent: Amazonbot         # Amazon\nDisallow: /a/ocom/docs/gated/\nDisallow: /splash/\nDisallow: /us/\nDisallow: /_qa/\nDisallow: /a/ocom/resources/\nDisallow: /financial-services/ofss/\nDisallow: /a/ocom/docs/corporate/pricing/\nDisallow: /assets/managed-cloud-services-sd-4738082.pdf\nDisallow: /us/corporate/contracts/mcs-iaas-service-desc-3014939.pdf\nDisallow: /us/corporate/contracts/mcs-saas-service-desc-3762902.pdf\nAllow: /\n\n##############################################\n# Search Crawlers                            #\n##############################################\nUser-agent: *\n# Disallow: /cis/*\nDisallow: /corporate/contracts/\nDisallow: /a/ocom/docs/gated/\nDisallow: /splash/\nDisallow: /test/\nDisallow: /us\nDisallow: /_qa/\nDisallow: /a/ocom/resources/\nDisallow: /financial-services/ofss/\nDisallow: /a/ocom/docs/corporate/pricing/\nDisallow: /assets/managed-cloud-services-sd-4738082.pdf\nDisallow: /us/corporate/contracts/mcs-iaas-service-desc-3014939.pdf\nDisallow: /us/corporate/contracts/mcs-saas-service-desc-3762902.pdf\nAllow: /\n"
+    },
+    {
+      "url": "https://www.oracle.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:36.219825+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.oracle.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "ce2fb919796ec17ecb2e8e928e4399beaf56c22d05e6cfd2018cb5aacf50ee71",
+      "body": "# /robots.txt for www.oracle.com\n##############################################\n# Sitemaps                                   #\n##############################################\nSitemap: https://www.oracle.com/sitemap.xml\nSitemap: https://www.oracle.com/international.xml\n\n##############################################\n# Future use for AI                          #\n##############################################\n# LLMs: https://www.oracle.com/llms.yaml\n# LLMs: https://www.oracle.com/llms.txt\n\n##############################################\n# AI Crawlers.                               #\n##############################################\nUser-agent: OAI-SearchBot     # Search (shows my webpages as links inside ChatGPT search). NOT used for model training\nUser-agent: ChatGPT-User      # User-driven browsing from ChatGPT and Custom GPTs. Acts after a human click.\nUser-agent: ChatGPT-User/2.0  # User-driven browsing from ChatGPT and Custom GPTs. Acts after a human click.\nUser-agent: GPTBot            # Model-training crawler. Opt-out here if I don\u2019t want content in GPT-4o or GPT-5.\nUser-agent: anthropic-ai      # Anthropic bulk model training\nUser-agent: ClaudeBot         # Anthropic chat citation fetch\nUser-agent: claude-web        # Anthropic web-focused crawl\nUser-agent: PerplexityBot     # Perplexity index builder\nUser-agent: Perplexity-User   # Perplexity human-triggered visit\nUser-agent: Google-Extended   # Google (Gemini)\nUser-agent: BingBot           # Microsoft Bing Copilot\nUser-agent: Applebot          # Apple\nUser-agent: Applebot-Extended # Apple\nUser-agent: LinkedInBot       # Linkedin\nUser-agent: Amazonbot         # Amazon\nDisallow: /a/ocom/docs/gated/\nDisallow: /splash/\nDisallow: /us/\nDisallow: /_qa/\nDisallow: /a/ocom/resources/\nDisallow: /financial-services/ofss/\nDisallow: /a/ocom/docs/corporate/pricing/\nDisallow: /assets/managed-cloud-services-sd-4738082.pdf\nDisallow: /us/corporate/contracts/mcs-iaas-service-desc-3014939.pdf\nDisallow: /us/corporate/contracts/mcs-saas-service-desc-3762902.pdf\nAllow: /\n\n##############################################\n# Search Crawlers                            #\n##############################################\nUser-agent: *\n# Disallow: /cis/*\nDisallow: /corporate/contracts/\nDisallow: /a/ocom/docs/gated/\nDisallow: /splash/\nDisallow: /test/\nDisallow: /us\nDisallow: /_qa/\nDisallow: /a/ocom/resources/\nDisallow: /financial-services/ofss/\nDisallow: /a/ocom/docs/corporate/pricing/\nDisallow: /assets/managed-cloud-services-sd-4738082.pdf\nDisallow: /us/corporate/contracts/mcs-iaas-service-desc-3014939.pdf\nDisallow: /us/corporate/contracts/mcs-saas-service-desc-3762902.pdf\nAllow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.oracle.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.63
+}

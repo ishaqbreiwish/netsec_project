@@ -1,0 +1,37 @@
+{
+  "started_at": "2026-12-06T02:00:14.886983+00:00",
+  "user_agent": "HeaderConsistencyResearch/1.0 (public-page academic measurement; no login)",
+  "sample_sha256": "920b3c30a038d56846500d89f9f4c6e1c5ebe22d1e6bf4fbc2dcd58bd7e6b3f3",
+  "python_version": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "collector_source_snapshot": "data/scaled_2026-12-05/raw/source/collect.py",
+  "collector_source_snapshot_sha256": "16036e76aead2c8eb2ff84df7ba7e6099d2197f47fd43d332cb82d6be03741ac",
+  "source_sha256": {
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/package.py": "74721d4ade7d9008cd9200ff4e290af25d9dc683f5ba66958484b7bb6e7567ea",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/collect.py": "16036e76aead2c8eb2ff84df7ba7e6099d2197f47fd43d332cb82d6be03741ac",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/cohort.py": "c0120c656491b58533cc3b0d14fe01bfdd84b6a756eb923edc07aad38d259b56",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/__init__.py": "f75c37c5ce25e26aaf9ecb86faa9d6d0d7a6dde0aeb9a20b06c4513fb19d2ddd",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/review.py": "322a1bba8206c37c599ed6ce9a859110fb321db284693977a30fefab960b8654",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/validate.py": "e266051a3281d77dca043f670c97c202189899430f3a84a259c73e99344c3325",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/prepare.py": "2bda21819a61d98179bfe0b1469ded52d0d945f6974cebeb97bd48b0ebfff3a5",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/robots.py": "5b6b589b00215e13c17366c2139795a9102188c1c2f7d7e7aaec1d75d6def6a9",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/analyze.py": "548fc3238c8ba1dbb2c3b64b90e161e885a4def0e40c185ca411381b14d26d4d",
+    "/Users/ishaqbreiwish/Documents/netsec_project/netsec/inventory.py": "f63bbb6b002d5123fb3f0f32a11b147c6a52952f7c855cb5345b969d8a1f33b6"
+  },
+  "config": {
+    "sample": "data/scaled_2026-12-05/sample.csv",
+    "output": "data/scaled_2026-12-05/raw",
+    "pages": 20,
+    "max_depth": 5,
+    "max_attempts": 60,
+    "workers": 24,
+    "delay": 0.5,
+    "timeout": 10,
+    "site_seconds": 240.0,
+    "max_bytes": 2000000
+  },
+  "status": "stopped_by_user",
+  "stopped_at": "2026-12-06T02:08:25.548994+00:00",
+  "stop_reason": "User requested stopping once 200 sites were sufficient.",
+  "planned_domains": 1000,
+  "completed_domain_records": 855
+}

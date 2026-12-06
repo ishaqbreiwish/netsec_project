@@ -1,0 +1,784 @@
+{
+  "site": {
+    "rank": "579",
+    "domain": "dailymail.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://dailymail.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:39.752511+00:00",
+      "final_url": "https://www.dailymail.com/ushome/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1117420,
+      "truncated": false,
+      "body_sha256": "1135ef5e2b406e23074b2fc6e67e9557623e39c0c9cd378018b9406557764d51",
+      "redirect_chain": [
+        {
+          "url": "https://dailymail.com/",
+          "status": 301,
+          "location": "https://www.dailymail.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.dailymail.com/",
+          "status": 301,
+          "location": "https://www.dailymail.com/ushome/index.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+            ],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "US Home | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/ushome/index.html",
+      "depth": 1,
+      "parent_url": "https://www.dailymail.com/ushome/index.html",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:40.998469+00:00",
+      "final_url": "https://www.dailymail.com/ushome/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1117421,
+      "truncated": false,
+      "body_sha256": "e49d1af6eb1df1a575c13cd46343fed4e8322236f2a534bf22a85442ba3947ce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "US Home | Daily Mail Online",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/usshowbiz/index.html",
+      "depth": 1,
+      "parent_url": "https://www.dailymail.com/ushome/index.html",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:42.340129+00:00",
+      "final_url": "https://www.dailymail.com/usshowbiz/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 733109,
+      "truncated": false,
+      "body_sha256": "da97263fd376811314efd40d4c3ab326fed0250f96cb6a92065360cb856bd259",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "US Entertainment News | Celebrity News & Gossip | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/tvshowbiz/article-16346165/Chi-McBrides-family-no-foul-play-sudden-death-65.html",
+      "depth": 2,
+      "parent_url": "https://www.dailymail.com/usshowbiz/index.html",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:43.031336+00:00",
+      "final_url": "https://www.dailymail.com/tvshowbiz/article-16346165/Chi-McBrides-family-no-foul-play-sudden-death-65.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 905737,
+      "truncated": false,
+      "body_sha256": "55db762bdd4fbc6b7ed6570571a305e59ad5d5d3bb1ba8d38ba92b0529b466d1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Chi McBride's family says there is no foul play suspected in his sudden death at age 65 | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/profile-3503/ashleigh-gray.html",
+      "depth": 3,
+      "parent_url": "https://www.dailymail.com/tvshowbiz/article-16346165/Chi-McBrides-family-no-foul-play-sudden-death-65.html",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:43.868188+00:00",
+      "final_url": "https://www.dailymail.com/profile-3503/ashleigh-gray.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 710654,
+      "truncated": false,
+      "body_sha256": "b14b4f1c07c6ac0d9d4c9f55ae6443ac86ad47a0ba570869f84257c16f5048c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ashleigh Gray: All their latest coverage | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/sciencetech/article-16335473/Which-icks-overlook-test-dater-accept.html",
+      "depth": 3,
+      "parent_url": "https://www.dailymail.com/tvshowbiz/article-16346165/Chi-McBrides-family-no-foul-play-sudden-death-65.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:44.449749+00:00",
+      "final_url": "https://www.dailymail.com/sciencetech/article-16335473/Which-icks-overlook-test-dater-accept.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 884645,
+      "truncated": false,
+      "body_sha256": "90e2b9021b8ad9c3fe24ac75556c5b07de1f9b8bbb76c4558eecd34077f2bd0f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Which 'icks' can you overlook? Take the test - as research reveals the average dater is willing to accept just THREE | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/profile-1750/xantha-leatham.html",
+      "depth": 4,
+      "parent_url": "https://www.dailymail.com/sciencetech/article-16335473/Which-icks-overlook-test-dater-accept.html",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:46.515093+00:00",
+      "final_url": "https://www.dailymail.com/profile-1750/xantha-leatham.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 702302,
+      "truncated": false,
+      "body_sha256": "b53a012263e352bc51b82b9b75cc447259f33e627c2bc8fa9d0b5b248461c665",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Xantha Leatham: All their latest coverage | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/health/dementia/",
+      "depth": 5,
+      "parent_url": "https://www.dailymail.com/profile-1750/xantha-leatham.html",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:48.314214+00:00",
+      "final_url": "https://www.dailymail.com/dementia/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 779400,
+      "truncated": false,
+      "body_sha256": "851e12f552106386a04875e47ce342038e38ba69a30524066d8a1c87f5a271ec",
+      "redirect_chain": [
+        {
+          "url": "https://www.dailymail.com/health/dementia/",
+          "status": 301,
+          "location": "/dementia/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+            ],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.dailymail.com/dementia/",
+          "status": 301,
+          "location": "/dementia/index.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+            ],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "DCT | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/news/tiktok/index.html",
+      "depth": 4,
+      "parent_url": "https://www.dailymail.com/sciencetech/article-16335473/Which-icks-overlook-test-dater-accept.html",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:50.184481+00:00",
+      "final_url": "https://www.dailymail.com/news/tiktok/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1109067,
+      "truncated": false,
+      "body_sha256": "84f80899a9f9b7773a821c17658617a16e348d252b1a2ce24f0afa1e32c3454c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "TikTok - Latest News and Updates | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/snapchat/article-16344015/Harry-Styles-stops-Melbourne-concert-twice-help-fans-struggling-heat-exhaustion-tour.html",
+      "depth": 5,
+      "parent_url": "https://www.dailymail.com/news/tiktok/index.html",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:51.379246+00:00",
+      "final_url": "https://www.dailymail.com/snapchat/article-16344015/Harry-Styles-stops-Melbourne-concert-twice-help-fans-struggling-heat-exhaustion-tour.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 851288,
+      "truncated": false,
+      "body_sha256": "f075d5d7f0a912b959add4e3ba8f2d540eaeb4a41762e144cb0399fd8644c6d3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Harry Styles stops Melbourne concert twice to help fans struggling with heat exhaustion during tour | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/sport/us/index.html",
+      "depth": 1,
+      "parent_url": "https://www.dailymail.com/ushome/index.html",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:52.321121+00:00",
+      "final_url": "https://www.dailymail.com/sport/us/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1086645,
+      "truncated": false,
+      "body_sha256": "4cb76170294ae07a4d617eb2862373c7ab5dbb0ae6dc3c7f553b9d0245f4c85a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "US Sport News: Soccer, Boxing, UFC and more | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/crime-desk/article-16297737/missing-football-coach-travis-turner-virginia-wife-interview.html",
+      "depth": 2,
+      "parent_url": "https://www.dailymail.com/sport/us/index.html",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:53.838967+00:00",
+      "final_url": "https://www.dailymail.com/crime-desk/article-16297737/missing-football-coach-travis-turner-virginia-wife-interview.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 698371,
+      "truncated": false,
+      "body_sha256": "b85988117143642bc1f431443eb34eea0d601aa17c6ddbf3bb1b644273018cd7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Fugitive football coach Travis Turner vanished into the Appalachian mountains. The world thinks he's dead. But we uncover his town's secret 'Good Old Boys' network who 'make people disappear'... and a broken wife finally telling the awful truth | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/lifestyle/article-16338599/P-Louise-advent-calendar-shoppers-complain-broken.html",
+      "depth": 5,
+      "parent_url": "https://www.dailymail.com/news/tiktok/index.html",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:54.406986+00:00",
+      "final_url": "https://www.dailymail.com/lifestyle/article-16338599/P-Louise-advent-calendar-shoppers-complain-broken.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 898756,
+      "truncated": false,
+      "body_sha256": "6ad239fad0291f4e69e5a85d0572d3043531542a15ddd3d23624ac3546ddb80b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Shoppers demand refunds for P.Louise's 'disappointing' \u00a3250 advent calendar that arrived 'broken and dirty'... and it's not the only brand that left customers fuming on 1st December | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/opinion/us/index.html",
+      "depth": 1,
+      "parent_url": "https://www.dailymail.com/ushome/index.html",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:54.968604+00:00",
+      "final_url": "https://www.dailymail.com/opinion/us/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 600360,
+      "truncated": false,
+      "body_sha256": "2ec20c93f313d45d0d12fad5845ed0d6584d90a2dea196b51d8e5937edd118c0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "US Opinion, Commentary & Columnists | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/travel/article-16338431/world-Harry-Potter-Christmas-market-Munich-queues.html",
+      "depth": 5,
+      "parent_url": "https://www.dailymail.com/news/tiktok/index.html",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:55.926038+00:00",
+      "final_url": "https://www.dailymail.com/travel/article-16338431/world-Harry-Potter-Christmas-market-Munich-queues.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 845879,
+      "truncated": false,
+      "body_sha256": "2136c657ab71f8a17b8f7be150d10da30402e0a982420d4c033af01f32e27d03",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Fans queue THREE HOURS for world-first Harry Potter Christmas market in Munich - but brand it a 'fail' with limited themed food, music or immersive experiences to enjoy | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/home/index.html",
+      "depth": 1,
+      "parent_url": "https://www.dailymail.com/ushome/index.html",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:57.501134+00:00",
+      "final_url": "https://www.dailymail.com/home/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1358368,
+      "truncated": false,
+      "body_sha256": "b62ae262609e4c497f43ce7ef1744f3fb437583a42376356f1829737177cd644",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "UK Home | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/money/article-16345703/survive-cash-stockpile-notes-cyber-attacks-banks-turmoil-TOBY-WALNE.html",
+      "depth": 2,
+      "parent_url": "https://www.dailymail.com/home/index.html",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:58.674678+00:00",
+      "final_url": "https://www.dailymail.com/money/article-16345703/survive-cash-stockpile-notes-cyber-attacks-banks-turmoil-TOBY-WALNE.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 699388,
+      "truncated": false,
+      "body_sha256": "6fb5d0fd657f58abc15f9d45f22999948f07316a4bd6df5e630d6e42bc92ed87",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Can you really survive on cash today? As we're advised to stockpile notes in case cyber attacks or rogue AI send banks into turmoil, TOBY WALNE spends a week with a fistful of \u00a320s and without a single digital payment | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/debate/",
+      "depth": 2,
+      "parent_url": "https://www.dailymail.com/home/index.html",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:59.868612+00:00",
+      "final_url": "https://www.dailymail.com/opinion/uk/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 712731,
+      "truncated": false,
+      "body_sha256": "9a59d27dc19a0bbdcd5a0c7132cf21d3270f070a048f22e63e0a2106582a74d6",
+      "redirect_chain": [
+        {
+          "url": "https://www.dailymail.com/debate/",
+          "status": 301,
+          "location": "/opinion/uk/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+            ],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.dailymail.com/opinion/uk/",
+          "status": 301,
+          "location": "/opinion/uk/index.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+            ],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Opinion | Daily Mail Online | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/vertical-galleries/article-16346205/Opinion-heart-sank-listening-David-Jason-Im-deeply-concerned.html",
+      "depth": 3,
+      "parent_url": "https://www.dailymail.com/opinion/uk/index.html",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:00.915917+00:00",
+      "final_url": "https://www.dailymail.com/vertical-galleries/article-16346205/Opinion-heart-sank-listening-David-Jason-Im-deeply-concerned.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 851549,
+      "truncated": false,
+      "body_sha256": "a58b047fc016f0459401907dd2296a725108945dacdc4208dfc1fa9855bdff1c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Opinion: My heart sank listening to David Jason. I'm deeply concerned | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/profile-2064/amanda-platell.html",
+      "depth": 4,
+      "parent_url": "https://www.dailymail.com/vertical-galleries/article-16346205/Opinion-heart-sank-listening-David-Jason-Im-deeply-concerned.html",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:02.278608+00:00",
+      "final_url": "https://www.dailymail.com/profile-2064/amanda-platell.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 711138,
+      "truncated": false,
+      "body_sha256": "b712458876c0188b330e863979a64e60e3cb149a1e608b705a913b1ccec976b1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Amanda Platell: All their latest coverage | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "579",
+      "domain": "dailymail.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.dailymail.com/games/index.html",
+      "depth": 2,
+      "parent_url": "https://www.dailymail.com/home/index.html",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:03.425700+00:00",
+      "final_url": "https://www.dailymail.com/games/index.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "block-all-mixed-content; report-uri https://dmgm.report-uri.com/r/t/csp/reportOnly"
+        ],
+        "strict-transport-security": []
+      },
+      "body_bytes": 258745,
+      "truncated": false,
+      "body_sha256": "e3fcd2368be17062a2383d9c6391338be8d58f52aa16f1712d68cd80709dea32",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [
+        "block-all-mixed-content"
+      ],
+      "title": "Free Online Games, Puzzles & Crosswords | Daily Mail Online",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://dailymail.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:38.863212+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.dailymail.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://dailymail.com/robots.txt",
+          "status": 301,
+          "location": "https://www.dailymail.com/robots.txt"
+        }
+      ],
+      "body_sha256": "38d53b2cce3710db11b266a6883a2af705b5e07c95f76e0e5cfcc1ff54d223c5",
+      "body": "# Robots.txt for https://www.dailymail.com/ updated 30/11/2026\n#\n#\n# Daily Mail content is made available for your personal and non-commercial\n# use subject to our Terms and Conditions of use:\n# https://www.dailymail.com/terms\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# DMG MEDIA LIMITED.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# For any licensing queries please contact partnerships@dmgmedia.co.uk.\n#\n#\n# All Robots\nUser-agent: *\n#\n# Begin Standard Rules\nDisallow: /*readcommentshtml*\nDisallow: /*login?redirectPath=\nDisallow: /*logout?redirectPath=\nDisallow: /*nextThread.html\nDisallow: /*previousThread.html\nDisallow: /*questionId*\nDisallow: /*selectedImage*\nDisallow: /*threadIndex=*\nDisallow: /*topGallery*\nDisallow: /ce/item.cms*\nDisallow: /guide/*\nDisallow: /registration/*\nDisallow: /best-buys/clickout/*\nDisallow: /best-buys/m/clickout/*\nDisallow: /weather.html?latitude=*\nDisallow: /weather.html?old=*\nDisallow: /home/search.html*\nDisallow: /best-buys/mercury/out*\nDisallow: /api/infinite-list.html\nDisallow: /mobileapps/*\n\n#\n# Disallow Money for Google News\nUser-agent: Googlebot-News\nDisallow: /tmoney/*\n#\n# Allow Adsense\nUser-agent: Mediapartners-Google\nDisallow:\n#\n#\nUser-agent: CrystalSemanticsBot\nDisallow: /\n#\nUser-agent: archive-it.org\nUser-agent: archive.org_bot\nUser-agent: ArchiveBot\nUser-agent: Arquivo-web-crawler\nUser-agent: Authory\nUser-agent: babel\nUser-agent: bl.uk_ldfc_bot\nUser-agent: bl.uk_ldfc_renderbot\nUser-agent: bne.es_bot\nUser-agent: bnf.fr_bot\nUser-agent: ecoresearch\nUser-agent: ecoresearchCrawler\nUser-agent: Europarchive.org\nUser-agent: kb.dk_bot\nUser-agent: Kulturarw3\nUser-agent: LivelapBot\nUser-agent: mediacloud\nUser-agent: mirrorweb\nUser-agent: MSIECrawler\nUser-agent: nationalarchives.gov.uk\nUser-agent: netarkivet.dk\nUser-agent: netEstate NE Crawler\nUser-agent: Nicecrawler\nUser-agent: nl-israel_iaharvester2026\nUser-agent: nlnbot\nUser-agent: nlncrawler\nUser-agent: PageFreezer\nUser-agent: SafeDNS\nUser-agent: SmarshBot\nUser-agent: special_archiver\nUser-agent: tkl.iis.u-tokyo.ac.jp\nUser-agent: TurnitinBot\nUser-agent: webarchiv.cz\nUser-agent: WordPress.com mShots\nUser-agent: XY-Archive-Compliance-Archiver\nUser-agent: XY-Archive-Compliance-Crawler\nDisallow: /\n#\nUser-agent: AhrefsBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: amazon-bedrock-knowledgebase\nUser-agent: amazon-kendra-\nUser-agent: amazon-Quick\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Apify\nUser-agent: ApifyBot\nUser-agent: ApifyWebsiteContentCrawler\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bravebot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: CloudflareBrowserRenderingCrawler\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: CohereBot\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: Doubaobot\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: ElevenlabsBot\nUser-agent: ElevenlabsCrawler\nUser-agent: ERNIEBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: FacebookBot\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: Gemini-Deep-Research\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: GPTBot-Search\nUser-agent: Grok\nUser-agent: Hunyuan\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KeenableBot\nUser-agent: KimiBot\nUser-agent: KimiCrawler\nUser-agent: KunatoCrawler\nUser-agent: LinerBot\nUser-agent: Linkup-User\nUser-agent: LinkupBot\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: Meta-WebIndexer\nUser-agent: MistralAI-Training\nUser-agent: MistralAI-User\nUser-agent: MistralBot\nUser-agent: Newscatcher\nUser-agent: NewscatcherBot\nUser-agent: OAI-Operator\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: QwenBot\nUser-agent: rednote-websearch-bot\nUser-agent: Reflectionbot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: ShapBot\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligent Bot\nUser-agent: TavilyBot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: wpbot\nUser-agent: WRTNBot\nUser-agent: xAI-SearchBot\nUser-agent: YiBot\nUser-agent: YouBot\nAllow: /*_.html\nAllow: /llms.txt\nDisallow: /\n#\n#Allow Google sandbox privacy testing\nUser-agent: GoogleOther\nAllow: /.well-known/privacy-sandbox-attestations.json\nDisallow: /\n#\n# Sitemap Files\nSitemap: https://www.dailymail.com/google-news-sitemap.xml\nSitemap: https://www.dailymail.com/video-new-sitemap.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2026.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2026.xml\n"
+    },
+    {
+      "url": "https://www.dailymail.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:39.238517+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.dailymail.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "38d53b2cce3710db11b266a6883a2af705b5e07c95f76e0e5cfcc1ff54d223c5",
+      "body": "# Robots.txt for https://www.dailymail.com/ updated 30/11/2026\n#\n#\n# Daily Mail content is made available for your personal and non-commercial\n# use subject to our Terms and Conditions of use:\n# https://www.dailymail.com/terms\n# Use of any device, tool, or process designed to data mine or scrape the content\n# using automated means is prohibited without prior written permission from\n# DMG MEDIA LIMITED.  Prohibited uses include but are not limited to:\n# (1) text and data mining activities under Art. 4 of the EU Directive on Copyright in\n# the Digital Single Market;\n# (2) the development of any software, machine learning, artificial intelligence (AI),\n# and/or large language models (LLMs);\n# (3) creating or providing archived or cached data sets containing our content to others; and/or\n# (4) any commercial purposes.\n# For any licensing queries please contact partnerships@dmgmedia.co.uk.\n#\n#\n# All Robots\nUser-agent: *\n#\n# Begin Standard Rules\nDisallow: /*readcommentshtml*\nDisallow: /*login?redirectPath=\nDisallow: /*logout?redirectPath=\nDisallow: /*nextThread.html\nDisallow: /*previousThread.html\nDisallow: /*questionId*\nDisallow: /*selectedImage*\nDisallow: /*threadIndex=*\nDisallow: /*topGallery*\nDisallow: /ce/item.cms*\nDisallow: /guide/*\nDisallow: /registration/*\nDisallow: /best-buys/clickout/*\nDisallow: /best-buys/m/clickout/*\nDisallow: /weather.html?latitude=*\nDisallow: /weather.html?old=*\nDisallow: /home/search.html*\nDisallow: /best-buys/mercury/out*\nDisallow: /api/infinite-list.html\nDisallow: /mobileapps/*\n\n#\n# Disallow Money for Google News\nUser-agent: Googlebot-News\nDisallow: /tmoney/*\n#\n# Allow Adsense\nUser-agent: Mediapartners-Google\nDisallow:\n#\n#\nUser-agent: CrystalSemanticsBot\nDisallow: /\n#\nUser-agent: archive-it.org\nUser-agent: archive.org_bot\nUser-agent: ArchiveBot\nUser-agent: Arquivo-web-crawler\nUser-agent: Authory\nUser-agent: babel\nUser-agent: bl.uk_ldfc_bot\nUser-agent: bl.uk_ldfc_renderbot\nUser-agent: bne.es_bot\nUser-agent: bnf.fr_bot\nUser-agent: ecoresearch\nUser-agent: ecoresearchCrawler\nUser-agent: Europarchive.org\nUser-agent: kb.dk_bot\nUser-agent: Kulturarw3\nUser-agent: LivelapBot\nUser-agent: mediacloud\nUser-agent: mirrorweb\nUser-agent: MSIECrawler\nUser-agent: nationalarchives.gov.uk\nUser-agent: netarkivet.dk\nUser-agent: netEstate NE Crawler\nUser-agent: Nicecrawler\nUser-agent: nl-israel_iaharvester2026\nUser-agent: nlnbot\nUser-agent: nlncrawler\nUser-agent: PageFreezer\nUser-agent: SafeDNS\nUser-agent: SmarshBot\nUser-agent: special_archiver\nUser-agent: tkl.iis.u-tokyo.ac.jp\nUser-agent: TurnitinBot\nUser-agent: webarchiv.cz\nUser-agent: WordPress.com mShots\nUser-agent: XY-Archive-Compliance-Archiver\nUser-agent: XY-Archive-Compliance-Crawler\nDisallow: /\n#\nUser-agent: AhrefsBot\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: amazon-bedrock-knowledgebase\nUser-agent: amazon-kendra-\nUser-agent: amazon-Quick\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Apify\nUser-agent: ApifyBot\nUser-agent: ApifyWebsiteContentCrawler\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bravebot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: Claude-Web\nUser-agent: ClaudeBot\nUser-agent: CloudflareBrowserRenderingCrawler\nUser-agent: cohere-ai\nUser-agent: cohere-training-data-crawler\nUser-agent: CohereBot\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: Doubaobot\nUser-agent: DuckAssistBot\nUser-agent: EchoboxBot\nUser-agent: ElevenlabsBot\nUser-agent: ElevenlabsCrawler\nUser-agent: ERNIEBot\nUser-agent: ExaBot\nUser-agent: ExaSearchBot\nUser-agent: FacebookBot\nUser-agent: FirecrawlAgent\nUser-agent: FriendlyCrawler\nUser-agent: Gemini-Deep-Research\nUser-agent: Google-CloudVertexBot\nUser-agent: Google-Extended\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: GPTBot-Search\nUser-agent: Grok\nUser-agent: Hunyuan\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KeenableBot\nUser-agent: KimiBot\nUser-agent: KimiCrawler\nUser-agent: KunatoCrawler\nUser-agent: LinerBot\nUser-agent: Linkup-User\nUser-agent: LinkupBot\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: Meta-ExternalFetcher\nUser-agent: Meta-WebIndexer\nUser-agent: MistralAI-Training\nUser-agent: MistralAI-User\nUser-agent: MistralBot\nUser-agent: Newscatcher\nUser-agent: NewscatcherBot\nUser-agent: OAI-Operator\nUser-agent: OAI-SearchBot\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: Perplexity-User\nUser-agent: PerplexityBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: QwenBot\nUser-agent: rednote-websearch-bot\nUser-agent: Reflectionbot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: ShapBot\nUser-agent: Sidetrade indexer bot\nUser-agent: TaraGroup Intelligent Bot\nUser-agent: TavilyBot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: wpbot\nUser-agent: WRTNBot\nUser-agent: xAI-SearchBot\nUser-agent: YiBot\nUser-agent: YouBot\nAllow: /*_.html\nAllow: /llms.txt\nDisallow: /\n#\n#Allow Google sandbox privacy testing\nUser-agent: GoogleOther\nAllow: /.well-known/privacy-sandbox-attestations.json\nDisallow: /\n#\n# Sitemap Files\nSitemap: https://www.dailymail.com/google-news-sitemap.xml\nSitemap: https://www.dailymail.com/video-new-sitemap.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-articles-year~2026.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2021.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2022.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2023.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2024.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2025.xml\nSitemap: https://www.dailymail.com/sitemap-videos-year~2026.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.dailymail.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 26.04
+}

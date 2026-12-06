@@ -1,0 +1,90 @@
+{
+  "site": {
+    "rank": "804",
+    "domain": "rakuten.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "804",
+      "domain": "rakuten.com",
+      "stratum": "101-1000",
+      "requested_url": "https://rakuten.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:42.382411+00:00",
+      "final_url": "https://www.rakuten.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15768000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "50d0d84bcb66a70cff0152b7f64bb1a94742192053bd7a71ca7a6aeec80424bc",
+      "redirect_chain": [
+        {
+          "url": "https://rakuten.com/",
+          "status": 301,
+          "location": "https://www.rakuten.com/",
+          "headers": {
+            "content-security-policy": [
+              "script-src 'none'; object-src 'none'; default-src 'none'; base-uri 'none'; form-action 'none'; report-to csp-endpoint;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://rakuten.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:41.862850+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rakuten.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://rakuten.com/robots.txt",
+          "status": 301,
+          "location": "https://www.rakuten.com/robots.txt"
+        }
+      ],
+      "body_sha256": "8bccbc078da0f012742040175fe4dfabddedf46303e466ff0ec112aa8eeaab56",
+      "body": "User-agent: *\nDisallow: *disallow=1*\nDisallow: /.well-known/\nDisallow: /*-xfas\nDisallow: /*-xfcat\nDisallow: /product/\nDisallow: /prod-cats/\nDisallow: /editUserInfos.do\nDisallow: /utilities/\nDisallow: /landing_merchant.jsp\nDisallow: /2010.htm\nDisallow: /compare/\nDisallow: /searchproducts.htm\nDisallow: /searchproducts_all.htm\nDisallow: /searchcomparison.htm\nDisallow: /search/special.htm\nDisallow: /search/all.htm\nDisallow: /search/stores.htm\nDisallow: /myus/\nDisallow: /account-info.htm\nDisallow: /whitelist/\nDisallow: /*?referrerid\nDisallow: /*&campaign_entity_id\nDisallow: /*&sourceName\nDisallow: /*&eeid\nDisallow: /*&sourceId\nDisallow: /*&src\nDisallow: /*&utm_source\nDisallow: /*&utm_medium\nDisallow: /*&utm_campaign\nDisallow: /*&AutoLoginID\nDisallow: /*&mpl_id\nDisallow: /*&referrid\nDisallow: /*&referrerdid\nDisallow: /*&referrer\nDisallow: /unifiedSearch/\nDisallow: /refer-a-friend/\nDisallow: /frontendEvents.do\nDisallow: /button/\nDisallow: /giveaway_rules/\nDisallow: /wp-json/\nDisallow: /feed/merchant-feed.xml\nDisallow: /feed/offer-feed.xml\nDisallow: /customer/feed/offer-feed.xml\nDisallow: /customer/feed/merchant-feed.xml\nDisallow: /logonUserServicesStartupAction.do\nDisallow: /myaccount/\nDisallow: /pending-cash-back.htm\nDisallow: /sem/\nDisallow: /ebatesCaptcha.do\nDisallow: /mobile/\nDisallow: /cgi-bin/\nDisallow: /blog-preview/\nDisallow: /blog/wp-includes/\nDisallow: /blog/wp-login.php\nDisallow: /blog/wp-admin/*\nDisallow: /blog/wp-register.php\nDisallow: /blog/search/*\nDisallow: /email/\nDisallow: /account/\nDisallow: /ajax/\nDisallow: /auth/getLogonForm.do\nDisallow: /zh/index.htm\nDisallow: /kr/index.htm\nDisallow: /sg/index.htm\nDisallow: /sem2015/\nDisallow: /ad-scans/\nDisallow: /_stores/\nDisallow: /hotels/search-results.htm\nDisallow: /hotels/verify.htm\nDisallow: /hotels/reservation-management.htm\nDisallow: /hotels/reservation-payment.htm\nDisallow: /hotels/reservation-confirmation.htm\nDisallow: /kr/\nDisallow: /blog1/\nDisallow: *bvstate=\nDisallow: *maxp=\nDisallow: *minp=\nDisallow: *rtg=\nDisallow: *po_c=\nDisallow: *bo=\nDisallow: *queryId=\nDisallow: *querySubId=\nDisallow: /*.vm\nDisallow: /sorting/\nDisallow: /m/\nDisallow: /shop/search/\nDisallow: /shop/*/search/\nDisallow: /shop/member/\nDisallow: /shop/order/\nDisallow: /shop/messages/\nDisallow: /shop/wishlist/\nDisallow: /shop/mycoupons/\nDisallow: /shop/browsing_history/\nDisallow: /shop/preference-center-rmail/\nDisallow: /amexblue/\n\nUser-agent: naverbot\nAllow: /kr/\nUser-agent: yeti\nAllow: /kr/\nUser-agent: grapeshot\nAllow: /shop/search/\n\nSitemap: https://www.rakuten.com/sitemap-index.xml\nSitemap: https://www.rakuten.com/products/product_sitemap.xml\n"
+    },
+    {
+      "url": "https://www.rakuten.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:42.381627+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rakuten.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8bccbc078da0f012742040175fe4dfabddedf46303e466ff0ec112aa8eeaab56",
+      "body": "User-agent: *\nDisallow: *disallow=1*\nDisallow: /.well-known/\nDisallow: /*-xfas\nDisallow: /*-xfcat\nDisallow: /product/\nDisallow: /prod-cats/\nDisallow: /editUserInfos.do\nDisallow: /utilities/\nDisallow: /landing_merchant.jsp\nDisallow: /2010.htm\nDisallow: /compare/\nDisallow: /searchproducts.htm\nDisallow: /searchproducts_all.htm\nDisallow: /searchcomparison.htm\nDisallow: /search/special.htm\nDisallow: /search/all.htm\nDisallow: /search/stores.htm\nDisallow: /myus/\nDisallow: /account-info.htm\nDisallow: /whitelist/\nDisallow: /*?referrerid\nDisallow: /*&campaign_entity_id\nDisallow: /*&sourceName\nDisallow: /*&eeid\nDisallow: /*&sourceId\nDisallow: /*&src\nDisallow: /*&utm_source\nDisallow: /*&utm_medium\nDisallow: /*&utm_campaign\nDisallow: /*&AutoLoginID\nDisallow: /*&mpl_id\nDisallow: /*&referrid\nDisallow: /*&referrerdid\nDisallow: /*&referrer\nDisallow: /unifiedSearch/\nDisallow: /refer-a-friend/\nDisallow: /frontendEvents.do\nDisallow: /button/\nDisallow: /giveaway_rules/\nDisallow: /wp-json/\nDisallow: /feed/merchant-feed.xml\nDisallow: /feed/offer-feed.xml\nDisallow: /customer/feed/offer-feed.xml\nDisallow: /customer/feed/merchant-feed.xml\nDisallow: /logonUserServicesStartupAction.do\nDisallow: /myaccount/\nDisallow: /pending-cash-back.htm\nDisallow: /sem/\nDisallow: /ebatesCaptcha.do\nDisallow: /mobile/\nDisallow: /cgi-bin/\nDisallow: /blog-preview/\nDisallow: /blog/wp-includes/\nDisallow: /blog/wp-login.php\nDisallow: /blog/wp-admin/*\nDisallow: /blog/wp-register.php\nDisallow: /blog/search/*\nDisallow: /email/\nDisallow: /account/\nDisallow: /ajax/\nDisallow: /auth/getLogonForm.do\nDisallow: /zh/index.htm\nDisallow: /kr/index.htm\nDisallow: /sg/index.htm\nDisallow: /sem2015/\nDisallow: /ad-scans/\nDisallow: /_stores/\nDisallow: /hotels/search-results.htm\nDisallow: /hotels/verify.htm\nDisallow: /hotels/reservation-management.htm\nDisallow: /hotels/reservation-payment.htm\nDisallow: /hotels/reservation-confirmation.htm\nDisallow: /kr/\nDisallow: /blog1/\nDisallow: *bvstate=\nDisallow: *maxp=\nDisallow: *minp=\nDisallow: *rtg=\nDisallow: *po_c=\nDisallow: *bo=\nDisallow: *queryId=\nDisallow: *querySubId=\nDisallow: /*.vm\nDisallow: /sorting/\nDisallow: /m/\nDisallow: /shop/search/\nDisallow: /shop/*/search/\nDisallow: /shop/member/\nDisallow: /shop/order/\nDisallow: /shop/messages/\nDisallow: /shop/wishlist/\nDisallow: /shop/mycoupons/\nDisallow: /shop/browsing_history/\nDisallow: /shop/preference-center-rmail/\nDisallow: /amexblue/\n\nUser-agent: naverbot\nAllow: /kr/\nUser-agent: yeti\nAllow: /kr/\nUser-agent: grapeshot\nAllow: /shop/search/\n\nSitemap: https://www.rakuten.com/sitemap-index.xml\nSitemap: https://www.rakuten.com/products/product_sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.rakuten.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.69
+}

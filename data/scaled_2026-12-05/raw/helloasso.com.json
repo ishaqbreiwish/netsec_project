@@ -1,0 +1,90 @@
+{
+  "site": {
+    "rank": "7353",
+    "domain": "helloasso.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7353",
+      "domain": "helloasso.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://helloasso.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:43.842679+00:00",
+      "final_url": "https://www.helloasso.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=0; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 53201,
+      "truncated": false,
+      "body_sha256": "04d27122fe3576aff18ba6ddcf0ec0c7f3ef0ff891f6ae580756ac2eef3eb199",
+      "redirect_chain": [
+        {
+          "url": "https://helloasso.com/",
+          "status": 301,
+          "location": "https://www.helloasso.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [
+              "base-uri *.helloasso.com; connect-src https://cdp-eu.customer.io https://static.axept.io api.axept.io client.axept.io events.eu1.segmentapis.com cdn.segment.com *.in.applicationinsights.azure.com https://browser-intake-datadoghq.eu/api/v2/rum www.helloasso.com sr-client-cfg.eu.amplitude.com api.lab.eu.amplitude.com rpc.screeb.app api.helloasso.com admin.helloasso.com auth.helloasso.com https://helloadmin.helloasso.com wss://helloadmin.helloasso.com https://journal-officiel-datadila.opendatasoft.com https://data.geopf.fr https://admin.helloasso.com https://browser-intake-datadoghq.eu https://www.helloassopay.com https://payment.direct.worldline-solutions.com https://t.screeb.app wss://centipede.screeb.app https://cdn.helloasso.com https://api-adresse.data.gouv.fr https://www.wiris.net/demo/plugins/app/configurationjs https://www.helloasso.com https://maps.helloasso.com https://tiles.helloasso.com https://google.com/pay https://pay.google.com/about https://pay.google.com/gp https://toolbox.helloasso.com connect.helloasso.com blob: https://connect2.helloasso.com admin.paiement.helloassopay.net https://consumer.cloud.gist.build cdp-eu.customer.io cloud.gist.build https://realtime.cloud.gist.build https://px.ads.linkedin.com https://www.google.com https://bat.bing.com https://d3-36c34dc0877246a0b32c4f4e24be6ce8.ecs.us-east-1.on.aws https://ad.doubleclick.net https://*.clarity.ms https://googleads.g.doubleclick.net https://www.googleadservices.com https://api-gateway.app.smart-tribune.com https://www.facebook.com https://analytics.tiktok.com https://sslwidget.criteo.com; font-src 'unsafe-inline' 'self' fonts.axept.io helloasso.com *.helloasso.com data: fonts.gstatic.com maxcdn.bootstrapcdn.com https://t.screeb.app blob: https://applepay.cdn-apple.com https://fonts.axept.io https://ka-p.fontawesome.com; frame-src https://www.googletagmanager.com https://www.dailymotion.com https://youtube.com 'self' *.youtube.com vimeo.com player.vimeo.com https://www.player.vimeo.com https://js.stripe.com https://www.helloassopay.com https://payment.direct.worldline-solutions.com https://static.screeb.app https://helloasso.my.salesforce.com https://sdkweb.idcheck.ariadnext.io blob: https://pay.google.com https://applepay.cdn-apple.com https://helloasso.cobbai.com https://renderer.gist.build https://code.gist.build https://gum.criteo.com https://www.facebook.com; img-src 'unsafe-inline' 'self' data: axeptio.imgix.net helloasso.com *.helloasso.com cdn.helloasso.com https://admin.helloasso.com blob: https://emoji.screeb.app https://www.gstatic.com https://www.facebook.com https://c.clarity.ms https://www.google.com https://www.google.fr https://px.ads.linkedin.com https://ad.doubleclick.net https://googleads.g.doubleclick.net https://www.googletagmanager.com https://favicons.axept.io; script-src https://helloasso.cobbai.com js.monitor.azure.com www.googletagmanager.com www.helloasso.com admin.helloasso.com auth.helloasso.com helloasso.my.salesforce.com salesforceliveagent.com *.salesforceliveagent.com cdn.segment.com t.screeb.app 'self' 'unsafe-inline' https://fast.appcues.com https://www.helloassopay.com https://payment.direct.worldline-solutions.com https://js.stripe.com https://maps.helloasso.com https://admin.paiement.helloassopay.net https://pay.google.com https://applepay.cdn-apple.com *.axept.io static.axept.io *.static.axept.io https://cdn.jsdelivr.net admin.paiement.helloassopay.net https://googleads.g.doubleclick.net https://sslwidget.criteo.com https://bat.bing.com https://connect.facebook.net https://snap.licdn.com https://static.criteo.net https://www.clarity.ms https://scripts.clarity.ms https://unpkg.com; style-src 'unsafe-inline' 'self' unpkg.com https://helloasso.my.salesforce.com https://fonts.googleapis.com https://fonts.axept.io https://maxcdn.bootstrapcdn.com; worker-src 'self' 'unsafe-inline' blob:; manifest-src www.helloasso.com; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=PnPrKzFnpZVzUziJSMv7034UfOxhOM.IhQJyDXbDujE-1796522863.760683-1.0.1.1-sY13hoRtJuy.OsaegTO0XSm4HmrCKKXvV18fX_MKXoGlT2sflsQwFWEDfAs9vaAs7Peoo15J5TK1khNhsOT1guDa3MNNr0uk8GTF60pxU7vX0z4.DwHAYixahOoMsLNr.NtueXZYWvni2QNug0Goqg0SGftU4dc4gXnQQONwx.Fo0Xc8XW6.x7YFMo52NF6v; report-to cf-lyqxqstvtovjzooa"
+            ],
+            "strict-transport-security": [
+              "max-age=0; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://helloasso.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:33.936087+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.helloasso.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://helloasso.com/robots.txt",
+          "status": 301,
+          "location": "https://www.helloasso.com/robots.txt"
+        }
+      ],
+      "body_sha256": "e58ce3b7b8a9954171c431e6f785e8a8d69907d5a20f301b5db1353d8057065c",
+      "body": "#robots.txt for helloasso.com\r\n#\r\n# Please note: There are a lot of pages on this site, and there are\r\n# some misbehaved spiders out there that go _way_ too fast. If you're\r\n# irresponsible, your access to the site may be blocked.\r\n#\r\n# Please obey robots.txt.\r\n\r\n# Crawlers linked to search engines that serve France\r\nUser-agent: Googlebot\r\nUser-agent: Bingbot\r\nUser-agent: DuckDuckBot\r\nUser-agent: Timpibot\r\nUser-agent: Qwantify\r\nUser-agent: SemrushBot\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/recherche\r\nDisallow:/e/widget\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/algolia\r\n\r\n# Other friendly crawlers\r\nUser-agent: AdsBot-Google\r\nUser-agent: AdsBot-Google-Mobile\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/associations/\r\nDisallow:/algolia\r\n\r\n\r\n# Crawlers limited because too intrusive\r\nUser-agent: AhrefsBot  \r\ncrawl-delay: 10\r\nUser-agent: RankurBot  \r\ncrawl-delay: 10\r\nUser-agent: dataforseo-bot  \r\ncrawl-delay: 10\r\nUser-agent: DotBot  \r\ncrawl-delay: 10\r\nUser-agent: MJ12bot  \r\ncrawl-delay: 10\r\nUser-agent: BLEXBot  \r\ncrawl-delay: 10\r\nUser-agent: Dataprovider Spider  \r\ncrawl-delay: 10\r\nUser-agent: Awario crawler  \r\ncrawl-delay: 10\r\nUser-agent: SISTRIX Optimizer  \r\ncrawl-delay: 10\r\nUser-agent: SentiBot  \r\ncrawl-delay: 10\r\nUser-agent: brandwatch  \r\ncrawl-delay: 10\r\nUser-agent: GPTBot  \r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/associations/\r\n\r\n\r\n# Crawlers stopped because they were too intrusive SEARCH ENGINE\r\nUser-agent: 360Spider  \r\nDisallow:/\r\nUser-agent: Baiduspider  \r\nDisallow:/\r\nUser-agent: Bytespider  \r\nDisallow:/\r\nUser-agent: cincraw  \r\nDisallow:/\r\nUser-agent: CirrusExplorer  \r\nDisallow:/\r\nUser-agent: coccocbot  \r\nDisallow:/\r\nUser-agent: coccocbot-web  \r\nDisallow:/\r\nUser-agent: crincrawdata  \r\nDisallow:/\r\nUser-agent: FemtosearchBot  \r\nDisallow:/\r\nUser-agent: FreeU  \r\nDisallow:/\r\nUser-agent: GozleBot  \r\nDisallow:/\r\nUser-agent: HeadlessChrome  \r\nDisallow:/\r\nUser-agent: Jooblebot  \r\nDisallow:/\r\nUser-agent: mail.ru bot  \r\nDisallow:/\r\nUser-agent: mojeekbot  \r\nDisallow:/\r\nUser-agent: Naver Scrap  \r\nDisallow:/\r\nUser-agent: Neevabot  \r\nDisallow:/\r\nUser-agent: omgilibot  \r\nDisallow:/\r\nUser-agent: parsijoo-bot  \r\nDisallow:/\r\nUser-agent: PetalBot  \r\nDisallow:/\r\nUser-agent: PetalBot mobile  \r\nDisallow:/\r\nUser-agent: PickyBot  \r\nDisallow:/\r\nUser-agent: searchenginesindex  \r\nDisallow:/\r\nUser-agent: SeekportBot  \r\nDisallow:/\r\nUser-agent: SeznamBot  \r\nDisallow:/\r\nUser-agent: MB200  \r\nDisallow:/\r\nUser-agent: Sogou web spider  \r\nDisallow:/\r\nUser-agent: Sosospider  \r\nDisallow:/\r\nUser-agent: startpage bot  \r\nDisallow:/\r\nUser-agent: TinEye  \r\nDisallow:/\r\nUser-agent: yacybot  \r\nDisallow:/\r\nUser-agent: YandexBot  \r\nDisallow:/\r\nUser-agent: YioopBot  \r\nDisallow:/\r\nUser-agent: YisouSpider  \r\nDisallow:/\r\n\r\n\r\n# Crawlers stopped because they were too intrusive SCRAPERS\r\nUser-agent: Monibot  \r\nDisallow:/\r\nUser-agent: Fake bot  \r\nDisallow:/\r\nUser-agent: Orbbot  \r\nDisallow:/\r\nUser-agent: ClaudeBot  \r\nDisallow:/\r\nUser-agent: keys-so-bot  \r\nDisallow:/\r\nUser-agent: Mozilla  \r\nDisallow:/\r\nUser-agent: Magellan  \r\nDisallow:/\r\nUser-agent: FriendlyCrawler  \r\nDisallow:/\r\nUser-agent: nbertaupete95  \r\nDisallow:/\r\nUser-agent: Scrapy  \r\nDisallow:/\r\nUser-agent: HawaiiBot  \r\nDisallow:/\r\nUser-agent: ALittle Client  \r\nDisallow:/\r\nUser-agent: Hello World  \r\nDisallow:/\r\nUser-agent: wpbot  \r\nDisallow:/\r\nUser-agent: BotPoke  \r\nDisallow:/\r\nUser-agent: Headless Edge  \r\nDisallow:/\r\nUser-agent: BrightBot  \r\nDisallow:/\r\n\r\n\r\n# Crawlers limited \r\nUser-agent: *\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/mot-de-passe\r\nDisallow:/e/widget/\r\nDisallow:/e/\r\nDisallow:/algolia\r\nDisallow:/documents\r\nDisallow:/associations/*/checkout/"
+    },
+    {
+      "url": "https://www.helloasso.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:43.841911+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.helloasso.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e58ce3b7b8a9954171c431e6f785e8a8d69907d5a20f301b5db1353d8057065c",
+      "body": "#robots.txt for helloasso.com\r\n#\r\n# Please note: There are a lot of pages on this site, and there are\r\n# some misbehaved spiders out there that go _way_ too fast. If you're\r\n# irresponsible, your access to the site may be blocked.\r\n#\r\n# Please obey robots.txt.\r\n\r\n# Crawlers linked to search engines that serve France\r\nUser-agent: Googlebot\r\nUser-agent: Bingbot\r\nUser-agent: DuckDuckBot\r\nUser-agent: Timpibot\r\nUser-agent: Qwantify\r\nUser-agent: SemrushBot\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/recherche\r\nDisallow:/e/widget\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/algolia\r\n\r\n# Other friendly crawlers\r\nUser-agent: AdsBot-Google\r\nUser-agent: AdsBot-Google-Mobile\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/associations/\r\nDisallow:/algolia\r\n\r\n\r\n# Crawlers limited because too intrusive\r\nUser-agent: AhrefsBot  \r\ncrawl-delay: 10\r\nUser-agent: RankurBot  \r\ncrawl-delay: 10\r\nUser-agent: dataforseo-bot  \r\ncrawl-delay: 10\r\nUser-agent: DotBot  \r\ncrawl-delay: 10\r\nUser-agent: MJ12bot  \r\ncrawl-delay: 10\r\nUser-agent: BLEXBot  \r\ncrawl-delay: 10\r\nUser-agent: Dataprovider Spider  \r\ncrawl-delay: 10\r\nUser-agent: Awario crawler  \r\ncrawl-delay: 10\r\nUser-agent: SISTRIX Optimizer  \r\ncrawl-delay: 10\r\nUser-agent: SentiBot  \r\ncrawl-delay: 10\r\nUser-agent: brandwatch  \r\ncrawl-delay: 10\r\nUser-agent: GPTBot  \r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/e/\r\nDisallow:/mot-de-passe\r\nDisallow:/utilisateur\r\nDisallow:/associations/\r\n\r\n\r\n# Crawlers stopped because they were too intrusive SEARCH ENGINE\r\nUser-agent: 360Spider  \r\nDisallow:/\r\nUser-agent: Baiduspider  \r\nDisallow:/\r\nUser-agent: Bytespider  \r\nDisallow:/\r\nUser-agent: cincraw  \r\nDisallow:/\r\nUser-agent: CirrusExplorer  \r\nDisallow:/\r\nUser-agent: coccocbot  \r\nDisallow:/\r\nUser-agent: coccocbot-web  \r\nDisallow:/\r\nUser-agent: crincrawdata  \r\nDisallow:/\r\nUser-agent: FemtosearchBot  \r\nDisallow:/\r\nUser-agent: FreeU  \r\nDisallow:/\r\nUser-agent: GozleBot  \r\nDisallow:/\r\nUser-agent: HeadlessChrome  \r\nDisallow:/\r\nUser-agent: Jooblebot  \r\nDisallow:/\r\nUser-agent: mail.ru bot  \r\nDisallow:/\r\nUser-agent: mojeekbot  \r\nDisallow:/\r\nUser-agent: Naver Scrap  \r\nDisallow:/\r\nUser-agent: Neevabot  \r\nDisallow:/\r\nUser-agent: omgilibot  \r\nDisallow:/\r\nUser-agent: parsijoo-bot  \r\nDisallow:/\r\nUser-agent: PetalBot  \r\nDisallow:/\r\nUser-agent: PetalBot mobile  \r\nDisallow:/\r\nUser-agent: PickyBot  \r\nDisallow:/\r\nUser-agent: searchenginesindex  \r\nDisallow:/\r\nUser-agent: SeekportBot  \r\nDisallow:/\r\nUser-agent: SeznamBot  \r\nDisallow:/\r\nUser-agent: MB200  \r\nDisallow:/\r\nUser-agent: Sogou web spider  \r\nDisallow:/\r\nUser-agent: Sosospider  \r\nDisallow:/\r\nUser-agent: startpage bot  \r\nDisallow:/\r\nUser-agent: TinEye  \r\nDisallow:/\r\nUser-agent: yacybot  \r\nDisallow:/\r\nUser-agent: YandexBot  \r\nDisallow:/\r\nUser-agent: YioopBot  \r\nDisallow:/\r\nUser-agent: YisouSpider  \r\nDisallow:/\r\n\r\n\r\n# Crawlers stopped because they were too intrusive SCRAPERS\r\nUser-agent: Monibot  \r\nDisallow:/\r\nUser-agent: Fake bot  \r\nDisallow:/\r\nUser-agent: Orbbot  \r\nDisallow:/\r\nUser-agent: ClaudeBot  \r\nDisallow:/\r\nUser-agent: keys-so-bot  \r\nDisallow:/\r\nUser-agent: Mozilla  \r\nDisallow:/\r\nUser-agent: Magellan  \r\nDisallow:/\r\nUser-agent: FriendlyCrawler  \r\nDisallow:/\r\nUser-agent: nbertaupete95  \r\nDisallow:/\r\nUser-agent: Scrapy  \r\nDisallow:/\r\nUser-agent: HawaiiBot  \r\nDisallow:/\r\nUser-agent: ALittle Client  \r\nDisallow:/\r\nUser-agent: Hello World  \r\nDisallow:/\r\nUser-agent: wpbot  \r\nDisallow:/\r\nUser-agent: BotPoke  \r\nDisallow:/\r\nUser-agent: Headless Edge  \r\nDisallow:/\r\nUser-agent: BrightBot  \r\nDisallow:/\r\n\r\n\r\n# Crawlers limited \r\nUser-agent: *\r\nDisallow:/Services/\r\nDisallow:/get-fisc.aspx\r\nDisallow:/associationmap/\r\nDisallow:/Areas/HelloAsso/js/site.js\r\nDisallow:/mot-de-passe\r\nDisallow:/e/widget/\r\nDisallow:/e/\r\nDisallow:/algolia\r\nDisallow:/documents\r\nDisallow:/associations/*/checkout/"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.helloasso.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 20.76
+}

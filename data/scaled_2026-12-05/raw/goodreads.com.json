@@ -1,0 +1,690 @@
+{
+  "site": {
+    "rank": "482",
+    "domain": "goodreads.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://goodreads.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:23.061838+00:00",
+      "final_url": "https://www.goodreads.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 55262,
+      "truncated": false,
+      "body_sha256": "e359a409087f06c40f38c5261ca776b7e21c1e33d42f8db574ef593738c35af6",
+      "redirect_chain": [
+        {
+          "url": "https://goodreads.com/",
+          "status": 301,
+          "location": "https://www.goodreads.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=47474747; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Goodreads | Meet your next favorite book",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/about/terms",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:28.394500+00:00",
+      "final_url": "https://www.goodreads.com/about/terms",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 74845,
+      "truncated": false,
+      "body_sha256": "cd398566ae738fbeef93ddae38191581b77fbb5e5e6bf665674740227b1aede2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Terms of Use",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/user/sign_up",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:33.328302+00:00",
+      "final_url": "https://www.goodreads.com/user/sign_up",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 12060,
+      "truncated": false,
+      "body_sha256": "e2baa23cf1dd06d1c5517b032741ea78deb77a0f9d83d68ddcc5d9f16bfd75c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sign Up",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/book/show/56769575-stiff",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:38.196052+00:00",
+      "final_url": "https://www.goodreads.com/book/show/56769575-stiff",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 802609,
+      "truncated": false,
+      "body_sha256": "0f48548b14ea20d63fbf4ef16a0a91e8551321de5c48da5415edcf84a68c0ecf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Stiff: The Curious Lives of Human Cadavers by Mary Roach | GoodreadsLoading...Loading...",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/ebooks/terms",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:44.478411+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.goodreads.com/ebooks/terms",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/genres/art",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:44.479611+00:00",
+      "final_url": "https://www.goodreads.com/genres/art",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 263611,
+      "truncated": false,
+      "body_sha256": "70130816b53408daf31c469f6d1ed79665a058d0e3d0e3b3d6400ded22688f1c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Art Books",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/community/guidelines",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:49.107553+00:00",
+      "final_url": "https://www.goodreads.com/community/guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 58994,
+      "truncated": false,
+      "body_sha256": "5943bb4dec74a384142520353d40972de094cccf321057f7e41168713ce039c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Community Guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/author/show/3565.Oscar_Wilde",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:53.247297+00:00",
+      "final_url": "https://www.goodreads.com/author/show/3565.Oscar_Wilde",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 160208,
+      "truncated": false,
+      "body_sha256": "bf2f48e3e77dd98703093d2692481323dc58a10623f9ad8ff375342e878b8bf1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Oscar Wilde (Author of The Picture of Dorian Gray)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/review/guidelines",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:58.181786+00:00",
+      "final_url": "https://www.goodreads.com/review/guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 61067,
+      "truncated": false,
+      "body_sha256": "0eeb2e42741f2ef8e3e6cc1f4f08dbce19b3c7cfa958ee6696478e22f2adba12",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rating and Review Guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/work/quotes/3046572",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:08.139357+00:00",
+      "final_url": "https://www.goodreads.com/work/quotes/3046572-harry-potter-and-the-goblet-of-fire",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 102165,
+      "truncated": false,
+      "body_sha256": "00d6f6ae0d5b7c02e08bb17ad21fa06bb7d0018d60f4aab430cac4832ce45b64",
+      "redirect_chain": [
+        {
+          "url": "https://www.goodreads.com/work/quotes/3046572",
+          "status": 301,
+          "location": "https://www.goodreads.com/work/quotes/3046572-harry-potter-and-the-goblet-of-fire",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Harry Potter and the Goblet of Fire Quotes by J.K. Rowling",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/questions/guidelines",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:13.547557+00:00",
+      "final_url": "https://www.goodreads.com/questions/guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 57499,
+      "truncated": false,
+      "body_sha256": "482706e22b3e8c28c954b4a91e025a454b82fb78fc46ef47a8bdbaec7f59850b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Q&A Guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/quotes",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:18.408706+00:00",
+      "final_url": "https://www.goodreads.com/quotes",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 160191,
+      "truncated": false,
+      "body_sha256": "14be9288aee3516aac0d93e5ea63b880734257240d68df98cee0f8611637e344",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Popular Quotes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/group/moderator_guidelines",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:23.687873+00:00",
+      "final_url": "https://www.goodreads.com/group/moderator_guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 60609,
+      "truncated": false,
+      "body_sha256": "bc0ffea4d5e5fafc72766276cedbfab8d688bf6ccc5c94f3688f80ace940950c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Group Moderator Guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/choiceawards/best-books-2026",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:28.366706+00:00",
+      "final_url": "https://www.goodreads.com/choiceawards/best-books-2026",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 115510,
+      "truncated": false,
+      "body_sha256": "a4369682c7fb9b28148dcf615bb77a7ce82550bdb4814bcdfb1202c5c56bfe1b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Readers' Favorite Books 2026 \u2014 Goodreads Choice Awards",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/catalog/guidelines",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:33.769111+00:00",
+      "final_url": "https://www.goodreads.com/catalog/guidelines",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 56986,
+      "truncated": false,
+      "body_sha256": "168844f0cbd9466383d48157b0aebbfdde53cbc11e72723b3700aa18b8195651",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Catalog Guidelines",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/list/show/11.Best_Crime_Mystery_Books",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:38.252557+00:00",
+      "final_url": "https://www.goodreads.com/list/show/11.Best_Crime_Mystery_Books",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 784727,
+      "truncated": false,
+      "body_sha256": "4ca4a19dd470251796b2e443ec39af6a8353fd69d50035b5a6c9984008bc91cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Crime & Mystery Books (7587 books)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/giveaway/terms",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/about/terms",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:43.355027+00:00",
+      "final_url": "https://www.goodreads.com/giveaway/terms",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 70974,
+      "truncated": false,
+      "body_sha256": "c81f2def1395eac87bfd078a6f2d21e98fd9b93945ab9149877a2bfe1cc106c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Giveaway Terms & Conditions",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/advertisers",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:48.300264+00:00",
+      "final_url": "https://www.goodreads.com/advertisers",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 67892,
+      "truncated": false,
+      "body_sha256": "01e01f67ce4c339cc3895b51e37050adbd8dc64093fb411d11239ab19bf8e281",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Advertise With Us",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/topic/list_book/56769575",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/book/show/56769575-stiff",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:53.341323+00:00",
+      "final_url": "https://www.goodreads.com/topic/list_book/56769575",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 70478,
+      "truncated": false,
+      "body_sha256": "2b94020c4aa89651696d2e63d1208f534a7e226437313205710aaedd89007b9f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Stiff: The Curious Lives of Human Cadavers (Paperback) Book Discussion",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/jobs",
+      "depth": 1,
+      "parent_url": "https://www.goodreads.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:58.995406+00:00",
+      "final_url": "https://www.goodreads.com/jobs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 71455,
+      "truncated": false,
+      "body_sha256": "37cf501c1d89c71561f6b0115c2af779a979115d8c043d853e8d5161a63853dd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Careers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "482",
+      "domain": "goodreads.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.goodreads.com/shelf/show/art",
+      "depth": 2,
+      "parent_url": "https://www.goodreads.com/genres/art",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:03.350169+00:00",
+      "final_url": "https://www.goodreads.com/shelf/show/art",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 281805,
+      "truncated": false,
+      "body_sha256": "6b841d80e02a2d1139572b7d0c5b56726053bd81836167b70ef856d78a3e04d8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Art Books",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://goodreads.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:18.269904+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.goodreads.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://goodreads.com/robots.txt",
+          "status": 301,
+          "location": "https://www.goodreads.com/robots.txt"
+        }
+      ],
+      "body_sha256": "e1738b2f727969388be5a47f0186c2a50203292e26f4ec0186f4393d4694cab9",
+      "body": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n\nUser-agent: bingbot\nCrawl-delay: 5\n\nUser-agent: EtaoSpider\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: AmazonAdBot\nAllow: /book/show\nAllow: /ebooks\nAllow: /photo/group/\nAllow: /search\nAllow: /user/year_in_books\nAllow: /videos\n\nUser-agent: facebookexternalhit\nAllow: /user/year_in_books\n\nUser-agent: Mediapartners-Google\nDisallow: /about/team_member/\nDisallow: /admin\nDisallow: /api\nDisallow: /blog/list_rss\nDisallow: /book/reviews/\nDisallow: /book_link/follow/\nDisallow: /buy_buttons/\nDisallow: /ebooks\nDisallow: /friend/add_as_friend\nDisallow: /home/index_rss\nDisallow: /oggiPlayerLoader.htm\nDisallow: /photo/group/\nDisallow: /quotes/list_rss\nDisallow: /review/list\nDisallow: /review/list_rss\nDisallow: /review/rate\nDisallow: /shelf/user_shelves\nDisallow: /tooltips\nDisallow: /track\nDisallow: /trivia/answer\nDisallow: /user/updates_rss\nDisallow: /*reviewFilters\n\nUser-agent: *\nAllow: /work/editions\nAllow: /work/quotes\nDisallow: /about/team_member/\nDisallow: /admin\nDisallow: /api\nDisallow: /blog/list_rss\nDisallow: /book/reviews/\nDisallow: /book_link/follow/\nDisallow: /buy_buttons/\nDisallow: /ebooks\nDisallow: /friend/add_as_friend\nDisallow: /home/index_rss\nDisallow: /oggiPlayerLoader.htm\nDisallow: /photo/group/\nDisallow: /quotes/list_rss\nDisallow: /review/list\nDisallow: /review/list_rss\nDisallow: /review/rate\nDisallow: /review/show\nDisallow: /search\nDisallow: /shelf/user_shelves\nDisallow: /tooltips\nDisallow: /track\nDisallow: /trivia/answer\nDisallow: /user/updates_rss\nDisallow: /user/year_in_books\nDisallow: /videos/\nDisallow: /work\nDisallow: /*reviewFilters\n\nSitemap: https://www.goodreads.com/siteindex.author.xml\nSitemap: https://www.goodreads.com/siteindex.author_community_question.xml\nSitemap: https://www.goodreads.com/siteindex.award.xml\nSitemap: https://www.goodreads.com/siteindex.blog.xml\nSitemap: https://www.goodreads.com/siteindex.book_community_question.xml\nSitemap: https://www.goodreads.com/siteindex.genre.xml\nSitemap: https://www.goodreads.com/siteindex.giveaway.xml\nSitemap: https://www.goodreads.com/siteindex.group.xml\nSitemap: https://www.goodreads.com/siteindex.index.xml\nSitemap: https://www.goodreads.com/siteindex.interview.xml\nSitemap: https://www.goodreads.com/siteindex.list.xml\nSitemap: https://www.goodreads.com/siteindex.quote.xml\nSitemap: https://www.goodreads.com/siteindex.quote_tag.xml\nSitemap: https://www.goodreads.com/siteindex.related_work.xml\nSitemap: https://www.goodreads.com/siteindex.topic.xml\nSitemap: https://www.goodreads.com/siteindex.user.xml\n"
+    },
+    {
+      "url": "https://www.goodreads.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:23.061310+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.goodreads.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e1738b2f727969388be5a47f0186c2a50203292e26f4ec0186f4393d4694cab9",
+      "body": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n\nUser-agent: bingbot\nCrawl-delay: 5\n\nUser-agent: EtaoSpider\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: AmazonAdBot\nAllow: /book/show\nAllow: /ebooks\nAllow: /photo/group/\nAllow: /search\nAllow: /user/year_in_books\nAllow: /videos\n\nUser-agent: facebookexternalhit\nAllow: /user/year_in_books\n\nUser-agent: Mediapartners-Google\nDisallow: /about/team_member/\nDisallow: /admin\nDisallow: /api\nDisallow: /blog/list_rss\nDisallow: /book/reviews/\nDisallow: /book_link/follow/\nDisallow: /buy_buttons/\nDisallow: /ebooks\nDisallow: /friend/add_as_friend\nDisallow: /home/index_rss\nDisallow: /oggiPlayerLoader.htm\nDisallow: /photo/group/\nDisallow: /quotes/list_rss\nDisallow: /review/list\nDisallow: /review/list_rss\nDisallow: /review/rate\nDisallow: /shelf/user_shelves\nDisallow: /tooltips\nDisallow: /track\nDisallow: /trivia/answer\nDisallow: /user/updates_rss\nDisallow: /*reviewFilters\n\nUser-agent: *\nAllow: /work/editions\nAllow: /work/quotes\nDisallow: /about/team_member/\nDisallow: /admin\nDisallow: /api\nDisallow: /blog/list_rss\nDisallow: /book/reviews/\nDisallow: /book_link/follow/\nDisallow: /buy_buttons/\nDisallow: /ebooks\nDisallow: /friend/add_as_friend\nDisallow: /home/index_rss\nDisallow: /oggiPlayerLoader.htm\nDisallow: /photo/group/\nDisallow: /quotes/list_rss\nDisallow: /review/list\nDisallow: /review/list_rss\nDisallow: /review/rate\nDisallow: /review/show\nDisallow: /search\nDisallow: /shelf/user_shelves\nDisallow: /tooltips\nDisallow: /track\nDisallow: /trivia/answer\nDisallow: /user/updates_rss\nDisallow: /user/year_in_books\nDisallow: /videos/\nDisallow: /work\nDisallow: /*reviewFilters\n\nSitemap: https://www.goodreads.com/siteindex.author.xml\nSitemap: https://www.goodreads.com/siteindex.author_community_question.xml\nSitemap: https://www.goodreads.com/siteindex.award.xml\nSitemap: https://www.goodreads.com/siteindex.blog.xml\nSitemap: https://www.goodreads.com/siteindex.book_community_question.xml\nSitemap: https://www.goodreads.com/siteindex.genre.xml\nSitemap: https://www.goodreads.com/siteindex.giveaway.xml\nSitemap: https://www.goodreads.com/siteindex.group.xml\nSitemap: https://www.goodreads.com/siteindex.index.xml\nSitemap: https://www.goodreads.com/siteindex.interview.xml\nSitemap: https://www.goodreads.com/siteindex.list.xml\nSitemap: https://www.goodreads.com/siteindex.quote.xml\nSitemap: https://www.goodreads.com/siteindex.quote_tag.xml\nSitemap: https://www.goodreads.com/siteindex.related_work.xml\nSitemap: https://www.goodreads.com/siteindex.topic.xml\nSitemap: https://www.goodreads.com/siteindex.user.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.goodreads.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 111.7
+}

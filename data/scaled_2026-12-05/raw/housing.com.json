@@ -1,0 +1,57 @@
+{
+  "site": {
+    "rank": "6942",
+    "domain": "housing.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6942",
+      "domain": "housing.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://housing.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:27.046398+00:00",
+      "final_url": "https://housing.com/",
+      "status": 406,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 3652,
+      "truncated": false,
+      "body_sha256": "c51f9c50958d4bbf43a24855457810703287851ae668b003aae68b8932ef84fa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://housing.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:27.044615+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://housing.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "24edcea33630b08bbf40eb876e5325a359277b46620b17aea3dc5bd4340712ce",
+      "body": "# See http://www.robotstxt.org/wc/norobots.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-Agent: *\n# Disallow: /\n\nUser-Agent: *\nDisallow: /*/*/search*\nDisallow: /agents/tiles*\nDisallow: /rent/search-*\nDisallow: /paying-guests/search-*\nDisallow: /in/buy/agent/*\nDisallow: /agents/search-*\nDisallow: /international/*\nDisallow: /international?*\nDisallow: /international\nDisallow: /inspire/*\nDisallow: /inspire\nDisallow: /inspire?*\nDisallow: /my-listings/*\nDisallow: /external-ads/*\nDisallow: /store/*\nDisallow: /in/home-loans/check-eligibility/customize-offers*\nDisallow: /developer/*\nDisallow: /webAnalytics*\nDisallow: /paying-guests/pgs-in-*\nDisallow: /rent/recommendations/*\nDisallow: /in/buy/recommendations/*\nDisallow: /rent/shortlist*\nDisallow: /buy/shortlist*\nDisallow: /rent/recommended*\nDisallow: /buy/recommended*\nDisallow: /user-profile*\nDisallow: /profile*\nDisallow: /emailer/*\nDisallow: /microsite/*\nDisallow: /mr/*\nDisallow: /ta/*\nDisallow: /te/*\nDisallow: /kn/*\nDisallow: /bn/*\nDisallow: /test-hi/*\nDisallow: /news/home-loan/*\nDisallow: /in/buy/plots*\nDisallow: /buy/collections-*\nDisallow: /rent/collections-*\nDisallow: /edge/home-inspection*\nDisallow: /edge/rental-furniture*\nDisallow: /edge/legal-services*\nDisallow: /review/*\nDisallow: /new-reco/*\nDisallow: /buy-property-by-*\nDisallow: /community*\nDisallow: /*-overview-*/reviews\nDisallow: /reco/*\nDisallow: /transaction/*\nDisallow: /in/buy/project-search/*\nDisallow: /in/buy/real-estate-india\nDisallow: /rent/property-for-rent-in-india\nDisallow: /in/buy/projects-in-india\nDisallow: /commercial/commercial-real-estate-in-india\nDisallow: /in/buy/plots-in-india\nDisallow: /paying-guests/pgs-in-india\n\nUser-agent: bingbot\nDisallow: /news*?*s=\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "housing.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.97
+}

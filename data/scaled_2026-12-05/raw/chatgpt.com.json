@@ -1,0 +1,131 @@
+{
+  "site": {
+    "rank": "107",
+    "domain": "chatgpt.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "107",
+      "domain": "chatgpt.com",
+      "stratum": "101-1000",
+      "requested_url": "https://chatgpt.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:19.666528+00:00",
+      "final_url": "https://chatgpt.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+        ],
+        "content-security-policy-report-only": [
+          "script-src 'nonce-3BOEvXTfOfEbtPi6jHvhB4E2cX7/ddX9' 'nonce-WmecEKXJvHuIFTFAK0kJ6bq+crf7ZKJK' 'wasm-unsafe-eval'; script-src-attr 'none'; worker-src 'self' blob:; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token",
+          "form-action 'self'; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 389346,
+      "truncated": false,
+      "body_sha256": "9ded99e1150794171fb098dbabcb0fb82109ec3370c65912be5f08a6814dccfd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ChatGPT: Chat, Work, Create & Code with AI",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "107",
+      "domain": "chatgpt.com",
+      "stratum": "101-1000",
+      "requested_url": "https://chatgpt.com/images",
+      "depth": 1,
+      "parent_url": "https://chatgpt.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:20.989928+00:00",
+      "final_url": "https://chatgpt.com/images/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; object-src 'none'; frame-ancestors 'self' chrome-extension://lfkehkpjohcoelkpembgemeipeppanef chrome-extension://hehggadaopoacecdllhhajmbjkdcmajg chrome-extension://odlomjlbamekndcpllcnffbgeohgkmjh"
+        ],
+        "content-security-policy-report-only": [
+          "script-src 'nonce-VqZ1nmkQ8goWEdSlvZRyqONgH1/DJSul' 'nonce-cCDcEGc2SbOv3++83F7/GNrseMszZ9Kv' 'wasm-unsafe-eval'; script-src-attr 'none'; worker-src 'self' blob:; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token",
+          "form-action 'self'; report-uri https://chatgpt.com/ces/v1/telemetry/intake?ddsource=csp-report&dd-api-key=dummy-token"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 350708,
+      "truncated": false,
+      "body_sha256": "4b3c6a44f87de6d1bf755299d5c0c055878119fd5a2aea6ab02ed2b5647ebc4b",
+      "redirect_chain": [
+        {
+          "url": "https://chatgpt.com/images",
+          "status": 301,
+          "location": "https://chatgpt.com/images/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Image Generator - ChatGPT Images",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "107",
+      "domain": "chatgpt.com",
+      "stratum": "101-1000",
+      "requested_url": "https://chatgpt.com/settings",
+      "depth": 1,
+      "parent_url": "https://chatgpt.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:21.340750+00:00",
+      "error": "robots_denied",
+      "final_url": "https://chatgpt.com/settings",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://chatgpt.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:19.663619+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://chatgpt.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9cb98db88d3a9866bddac5124009898db2dec55108a5066745e5ea767d6574a4",
+      "body": "# https://www.robotstxt.org/robotstxt.html\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: img2dataset\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\n# Prevent shared pages and GPTs from being used as Google Ads destinations\nUser-agent: AdsBot-Google\nUser-agent: AdsBot-Google-Mobile\nDisallow: /s/\nDisallow: /g/\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Omgilibot\nDisallow: /\n\nUser-agent: Omgili\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity\u2011User\nDisallow: /\n\n# General rules for all other bots\nUser-agent: *\n# Allow Googlebot to render the indexable homepage; production CSS and JavaScript live here.\nAllow: /unauth-mweb/assets/\n\n# Place allows first to avoid bots skipping after Disallow: /\n# Allow exactly the homepage\nAllow: /$\n# Allow the homepage with any query parameters\nAllow: /?*\nAllow: /api/share/og/\nAllow: /g/\nAllow: /s/\nAllow: /gg/v/\nAllow: /m/\nAllow: /share/\nAllow: /maps$\nAllow: /maps/\nAllow: /*/maps$\nAllow: /*/maps/\nAllow: /canvas/shared/\nAllow: /*/images\nAllow: /images\nAllow: /*/library\nAllow: /library\nAllow: /favicon.ico\nAllow: /assets/favicon\nAllow: /cdn/assets/favicon\nAllow: /cdn/assets/\nAllow: /auth/\nAllow: /gpts$\nAllow: /codex\nAllow: /*/codex\nAllow: /search$\nAllow: /backend-anon/\nAllow: /public-api/\nAllow: /sitemap.xml\nAllow: /marketing-sitemap.xml\nAllow: /writing-tools-sitemap.xml\nAllow: /100chats\nAllow: /api/public_content/\nAllow: /backend-api/public_content/\nAllow: /?ref=dotcom\n# Static Landing Pages\nAllow: /overview\nAllow: /*/overview\nAllow: /features\nAllow: /*/features\nAllow: /redeem$\nAllow: /redeem/\nAllow: /redeem?\nAllow: /health$\nAllow: /health/$\nAllow: /*/health$\nAllow: /*/health/$\nAllow: /voice$\nAllow: /voice/$\nAllow: /*/voice$\nAllow: /*/voice/$\nAllow: /apps\nAllow: /*/apps\nAllow: /finances\nAllow: /*/finances\nAllow: /shopping\nAllow: /*/shopping\nAllow: /use-cases\nAllow: /*/use-cases\nAllow: /learn\nAllow: /*/learn\nAllow: /business\nAllow: /*/business\nAllow: /business-hub\nAllow: /business-hub/\nAllow: /*/business-hub\nAllow: /pricing\nAllow: /*/pricing\nAllow: /download\nAllow: /*/download\nAllow: /students\nAllow: /students/2026\nAllow: /*/college-students\nAllow: /college-students\nAllow: /contact-sales\nAllow: /*/contact-sales\nAllow: /100chats-project\nAllow: /*/100chats-project\nAllow: /merchants\nAllow: /*/merchants\nAllow: /parent-resources\nAllow: /*/parent-resources\nAllow: /plans\nAllow: /*/plans\nAllow: /plugins\nAllow: /translate\nAllow: /*/translate\nAllow: /writing\nAllow: /*/writing\nAllow: /ask/\nAllow: /*/ask\nAllow: /futures\nAllow: /*/futures\nAllow: /football\nAllow: /*/football\nAllow: /remote\nAllow: /*/remote\nAllow: /work\nAllow: /*/work\n# Allow crawlers to read the campaign page's noindex directive.\nAllow: /get-dot$\nAllow: /get-dot/$\nAllow: /get-dot?\nAllow: /get-dot/?\nAllow: /*/get-dot$\nAllow: /*/get-dot/$\nAllow: /*/get-dot?\nAllow: /*/get-dot/?\nAllow: /dots\nAllow: /*/dots\nAllow: /sites\nAllow: /*/sites\nAllow: /space\nAllow: /*/space\nAllow: /import-to-chatgpt\nAllow: /*/import-to-chatgpt\n# Exact locale specific homepages\nAllow: /am/$\nAllow: /ar/$\nAllow: /bg-BG/$\nAllow: /bn-BD/$\nAllow: /bs-BA/$\nAllow: /ca-ES/$\nAllow: /cs-CZ/$\nAllow: /da-DK/$\nAllow: /de-DE/$\nAllow: /el-GR/$\nAllow: /es-ES/$\nAllow: /es-419/$\nAllow: /et-EE/$\nAllow: /fa-IR/$\nAllow: /fi-FI/$\nAllow: /fr-FR/$\nAllow: /fr-CA/$\nAllow: /gu-IN/$\nAllow: /he-IL/$\nAllow: /hi-IN/$\nAllow: /hr-HR/$\nAllow: /hu-HU/$\nAllow: /hy-AM/$\nAllow: /id-ID/$\nAllow: /is-IS/$\nAllow: /it-IT/$\nAllow: /ja-JP/$\nAllow: /ka-GE/$\nAllow: /kk/$\nAllow: /kn-IN/$\nAllow: /ko-KR/$\nAllow: /lt/$\nAllow: /lv-LV/$\nAllow: /mk-MK/$\nAllow: /ml/$\nAllow: /mn/$\nAllow: /mr-IN/$\nAllow: /ms-MY/$\nAllow: /my-MM/$\nAllow: /nb-NO/$\nAllow: /nl-NL/$\nAllow: /pa/$\nAllow: /pl-PL/$\nAllow: /pt-BR/$\nAllow: /pt-PT/$\nAllow: /ro-RO/$\nAllow: /ru-RU/$\nAllow: /sk-SK/$\nAllow: /sl-SI/$\nAllow: /so-SO/$\nAllow: /sq-AL/$\nAllow: /sr-RS/$\nAllow: /sv-SE/$\nAllow: /sw-TZ/$\nAllow: /ta-IN/$\nAllow: /te-IN/$\nAllow: /th-TH/$\nAllow: /tl/$\nAllow: /tr-TR/$\nAllow: /uk-UA/$\nAllow: /ur/$\nAllow: /vi-VN/$\nAllow: /zh-CN/$\nAllow: /zh-TW/$\nAllow: /zh-HK/$\n\n# Now block everything else\nDisallow: /\n\n# Specific disallows (redundant for some bots, but still useful for those that respect precedence)\nDisallow: /auth/logout\nDisallow: /auth/login?*\nDisallow: /backend-anon/sentinel/*\nDisallow: /backend-anon/conversation$\nDisallow: /account-link/*\n\nSitemap: https://chatgpt.com/sitemap.xml\nSitemap: https://chatgpt.com/marketing-sitemap.xml\nSitemap: https://chatgpt.com/writing-tools-sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 2,
+  "canonical_origin": [
+    "https",
+    "chatgpt.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.79
+}

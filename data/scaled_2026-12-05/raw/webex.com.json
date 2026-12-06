@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "119",
+    "domain": "webex.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "119",
+      "domain": "webex.com",
+      "stratum": "101-1000",
+      "requested_url": "https://webex.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:23.691079+00:00",
+      "final_url": "https://www.webex.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 367,
+      "truncated": false,
+      "body_sha256": "ec18419356250b03a406ef9488604e6171051f87a2c602f21a990ded96919075",
+      "redirect_chain": [
+        {
+          "url": "https://webex.com/",
+          "status": 302,
+          "location": "https://www.webex.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://webex.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:23.142438+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.webex.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://webex.com/robots.txt",
+          "status": 302,
+          "location": "https://www.webex.com/robots.txt"
+        }
+      ],
+      "body_sha256": "e3ac7fb45733967b53a0d50be18a9efcf1be411629e71c7123761a7222f6438b",
+      "body": "User-agent: *\n\nDisallow: /components/ \nDisallow: /css/\nDisallow: /cwms_1_5/ \nDisallow: /cwms_2_0/ \nDisallow: /cwms_2_5/\nDisallow: /files/\nDisallow: /ft/\nDisallow: /Global/ \nDisallow: /images/\nDisallow: /includes/\nDisallow: /javascript/\nDisallow: /inc-nocdn/\nDisallow: /pdf/\nDisallow: /projectsquared/ \nDisallow: /quicktour/ \nDisallow: /samsung/\nDisallow: /samsung_qa/\nDisallow: /squared/\nDisallow: /video/\nDisallow: /webexconnect/ \nDisallow: /webexmeetings/\nDisallow: /wrf/\nDisallow: /downloadplayerpopup/\nDisallow: /ciscospark/\nDisallow: /lp/\nDisallow: /EOL/\nDisallow: /about/\nDisallow: /stand-alone/ \nDisallow: /wx-survey/ \nDisallow: /legal/\nDisallow: /login/\nDisallow: /m/\nDisallow: /quicktour_eventcenter/ \nDisallow: /quicktour_meetingcenter/\nDisallow: /quicktour_sales/\nDisallow: /quicktour_supportcenter/\nDisallow: /quicktour_trainingcenter/\nDisallow: /media/\nDisallow: /eol/\nDisallow: /lpintl/\nDisallow: /dam/\nDisallow: /content/dam/wbx/en/gated/\nDisallow: /content/dam/wbx/de/gated/\nDisallow: /content/dam/wbx/it/gated/\nDisallow: /content/dam/wbx/fr/gated/\nDisallow: /content/dam/wbx/es/gated/\nDisallow: /content/dam/wbx/ja/gated/\nDisallow: /content/dam/wbx/ko/gated/\nDisallow: /content/dam/wbx/pt/gated/\nDisallow: /content/dam/wbx/zh-tw/gated/\nDisallow: /library/gated_form/gated_thankyou.html \nDisallow: /downloads/downloads-thank-you.html \nDisallow: /downloads/downloads-thank-you-jabber.html \nDisallow: /downloads/client.html\nDisallow: /trybuy.html\nDisallow: /library/gated_form/gated_thankyou.html\nDisallow: /downloads/downloads-thank-you.html\nDisallow: /downloads/downloads-thank-you-jabber.html\nDisallow: /downloads/client.html\nDisallow: /home3.html \nDisallow: /us/en/webexone/2023/index.html\nDisallow: /us/en/webexone/2023/venue.html\nDisallow: /us/en/webexone/2023/awards.html\nDisallow: /us/en/webexone/2023/tickets.html\nDisallow: /us/en/webexone/2023/faqs.html\nDisallow: /webexone-wire-2022.html \nDisallow: /us/en/webexone/2024/index.html\nDisallow: /us/en/webexone/2024/awards.html\nDisallow: /us/en/webexone/2024/speaker-information-form.html\nDisallow: /us/en/webexone/2024/speaker-information-form/thank-you.html\nDisallow: /us/en/webexone/2024/faqs.html\nDisallow: /us/en/webexone/2024/venue.html\nDisallow: /whats-new/2023/summer-release.html\nDisallow: /us/en/dg/espresso-product-launch.html\nDisallow: /us/en/live-events/cisco-ai-summit/ai-virtual-summit.html\nDisallow: /us/en/live-events/cisco-ai-summit/analyst-registration.html\nDisallow: /us/en/live-events/cisco-ai-summit/registration.html\nDisallow: /us/en/live-events/cisco-ai-summit.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/closing-remarks.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/thank-you.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-security.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/capital-markets-ai-david-solomon-goldman-sachs.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/governance-ai-navrina-singh-credo-ai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/security-for-ai-cisco-ai-defense.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-foundation-models-brad-lightcap-openai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-3d-fei-fei-li-world-labs.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/venture-ai-sarah-guo-conviction.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/marketing-ai-abhay-parasnis-typeface.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/health-ai-arianna-huffington-thrive-global.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-enterprise-chuck-robbins-cisco.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/silicon-ai-jonathan-ross-groq.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/data-ai-alexandr-wang-scale-ai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/agentic-systems-aaron-levie-box.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/coding-ai-scott-dietzen-augment-code.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/search-ai-arvind-jain-glean.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-enterprise-models-aidan-gomez-cohere.html\nDisallow: /us/en/live-events/cisco-ai-summit/virtual/login.html\nDisallow: /us/en/webexone/2026/index.html\nDisallow: /us/en/webexone/2026/sponsorships.html\nDisallow: /us/en/webexone/2026/training.html\nDisallow: /us/en/webexone/2026/venue.html\nDisallow: /us/en/webexone/2026/entertainment.html\nDisallow: /us/en/webexone/2026/faqs.html\nDisallow: /us/en/webexone/2026/tickets.html\nDisallow: /us/en/webexone/2026/awards.html\nDisallow: /us/en/webexone/2026/agenda.html\nDisallow: /us/en/webexone/2026/speakers.html\nsitemap:  https://www.webex.com/sitemap.xml\n\n\n"
+    },
+    {
+      "url": "https://www.webex.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:23.690571+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.webex.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e3ac7fb45733967b53a0d50be18a9efcf1be411629e71c7123761a7222f6438b",
+      "body": "User-agent: *\n\nDisallow: /components/ \nDisallow: /css/\nDisallow: /cwms_1_5/ \nDisallow: /cwms_2_0/ \nDisallow: /cwms_2_5/\nDisallow: /files/\nDisallow: /ft/\nDisallow: /Global/ \nDisallow: /images/\nDisallow: /includes/\nDisallow: /javascript/\nDisallow: /inc-nocdn/\nDisallow: /pdf/\nDisallow: /projectsquared/ \nDisallow: /quicktour/ \nDisallow: /samsung/\nDisallow: /samsung_qa/\nDisallow: /squared/\nDisallow: /video/\nDisallow: /webexconnect/ \nDisallow: /webexmeetings/\nDisallow: /wrf/\nDisallow: /downloadplayerpopup/\nDisallow: /ciscospark/\nDisallow: /lp/\nDisallow: /EOL/\nDisallow: /about/\nDisallow: /stand-alone/ \nDisallow: /wx-survey/ \nDisallow: /legal/\nDisallow: /login/\nDisallow: /m/\nDisallow: /quicktour_eventcenter/ \nDisallow: /quicktour_meetingcenter/\nDisallow: /quicktour_sales/\nDisallow: /quicktour_supportcenter/\nDisallow: /quicktour_trainingcenter/\nDisallow: /media/\nDisallow: /eol/\nDisallow: /lpintl/\nDisallow: /dam/\nDisallow: /content/dam/wbx/en/gated/\nDisallow: /content/dam/wbx/de/gated/\nDisallow: /content/dam/wbx/it/gated/\nDisallow: /content/dam/wbx/fr/gated/\nDisallow: /content/dam/wbx/es/gated/\nDisallow: /content/dam/wbx/ja/gated/\nDisallow: /content/dam/wbx/ko/gated/\nDisallow: /content/dam/wbx/pt/gated/\nDisallow: /content/dam/wbx/zh-tw/gated/\nDisallow: /library/gated_form/gated_thankyou.html \nDisallow: /downloads/downloads-thank-you.html \nDisallow: /downloads/downloads-thank-you-jabber.html \nDisallow: /downloads/client.html\nDisallow: /trybuy.html\nDisallow: /library/gated_form/gated_thankyou.html\nDisallow: /downloads/downloads-thank-you.html\nDisallow: /downloads/downloads-thank-you-jabber.html\nDisallow: /downloads/client.html\nDisallow: /home3.html \nDisallow: /us/en/webexone/2023/index.html\nDisallow: /us/en/webexone/2023/venue.html\nDisallow: /us/en/webexone/2023/awards.html\nDisallow: /us/en/webexone/2023/tickets.html\nDisallow: /us/en/webexone/2023/faqs.html\nDisallow: /webexone-wire-2022.html \nDisallow: /us/en/webexone/2024/index.html\nDisallow: /us/en/webexone/2024/awards.html\nDisallow: /us/en/webexone/2024/speaker-information-form.html\nDisallow: /us/en/webexone/2024/speaker-information-form/thank-you.html\nDisallow: /us/en/webexone/2024/faqs.html\nDisallow: /us/en/webexone/2024/venue.html\nDisallow: /whats-new/2023/summer-release.html\nDisallow: /us/en/dg/espresso-product-launch.html\nDisallow: /us/en/live-events/cisco-ai-summit/ai-virtual-summit.html\nDisallow: /us/en/live-events/cisco-ai-summit/analyst-registration.html\nDisallow: /us/en/live-events/cisco-ai-summit/registration.html\nDisallow: /us/en/live-events/cisco-ai-summit.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/closing-remarks.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/thank-you.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-security.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/capital-markets-ai-david-solomon-goldman-sachs.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/governance-ai-navrina-singh-credo-ai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/security-for-ai-cisco-ai-defense.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-foundation-models-brad-lightcap-openai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-3d-fei-fei-li-world-labs.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/venture-ai-sarah-guo-conviction.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/marketing-ai-abhay-parasnis-typeface.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/health-ai-arianna-huffington-thrive-global.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-enterprise-chuck-robbins-cisco.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/silicon-ai-jonathan-ross-groq.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/data-ai-alexandr-wang-scale-ai.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/agentic-systems-aaron-levie-box.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/coding-ai-scott-dietzen-augment-code.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/search-ai-arvind-jain-glean.html\nDisallow: /us/en/live-events/cisco-ai-summit/on-demand/ai-enterprise-models-aidan-gomez-cohere.html\nDisallow: /us/en/live-events/cisco-ai-summit/virtual/login.html\nDisallow: /us/en/webexone/2026/index.html\nDisallow: /us/en/webexone/2026/sponsorships.html\nDisallow: /us/en/webexone/2026/training.html\nDisallow: /us/en/webexone/2026/venue.html\nDisallow: /us/en/webexone/2026/entertainment.html\nDisallow: /us/en/webexone/2026/faqs.html\nDisallow: /us/en/webexone/2026/tickets.html\nDisallow: /us/en/webexone/2026/awards.html\nDisallow: /us/en/webexone/2026/agenda.html\nDisallow: /us/en/webexone/2026/speakers.html\nsitemap:  https://www.webex.com/sitemap.xml\n\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.webex.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.78
+}

@@ -1,0 +1,16 @@
+% Requires \usepackage{booktabs}; use table* for wide tables in two-column formats.
+\begin{table}[t]
+\centering
+\small
+\caption{Sites with at least one eligible interior page differing from the homepage, out of 200 sites. Presence differences concern whether a field is delivered. Raw differences compare ordered field-value lists. Normalized differences apply conservative text transformations. These metrics overlap and must not be added; normalized difference does not establish a security weakness.}
+\label{tab:t3_differences}
+\begin{tabular}{lrrr}
+\toprule
+Header & Presence & Raw & Normalized \\
+\midrule
+Enforced CSP & 27/200 (13.5\%) & 46/200 (23.0\%) & 45/200 (22.5\%) \\
+Report-only CSP & 13/200 (6.5\%) & 16/200 (8.0\%) & 16/200 (8.0\%) \\
+HSTS & 16/200 (8.0\%) & 26/200 (13.0\%) & 25/200 (12.5\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

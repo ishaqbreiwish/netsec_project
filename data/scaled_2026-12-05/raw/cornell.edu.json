@@ -1,0 +1,1173 @@
+{
+  "site": {
+    "rank": "539",
+    "domain": "cornell.edu",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://cornell.edu/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:38.193338+00:00",
+      "final_url": "https://www.cornell.edu/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 79722,
+      "truncated": false,
+      "body_sha256": "465d5f9e3a01ff380c9038ea91ef94bd9c1c034a53677223afee60716d2decb9",
+      "redirect_chain": [
+        {
+          "url": "https://cornell.edu/",
+          "status": 301,
+          "location": "https://www.cornell.edu/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/about",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:50.241610+00:00",
+      "final_url": "https://www.cornell.edu/about/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 88482,
+      "truncated": false,
+      "body_sha256": "0074a5d4be685f961f01c39d4643496fcb3ade3f2b4ebb4a0af3bd081c6de5fc",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/about",
+          "status": 301,
+          "location": "https://www.cornell.edu/about/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/admissions/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:56.624798+00:00",
+      "final_url": "https://www.cornell.edu/admissions/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 53455,
+      "truncated": false,
+      "body_sha256": "b2f36e3ab0aad8688c0fbd0c0a7234fc8dc3976e9dfad66f612b490bf4dbea35",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Admissions | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/academics/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:02.707237+00:00",
+      "final_url": "https://www.cornell.edu/academics/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 59751,
+      "truncated": false,
+      "body_sha256": "dbc4a0801b119a20d48e3e0506a8aa88b11384cb670a7c63aea04808e75b793a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Academics | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/j8m8f5h8",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/academics/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:08.548597+00:00",
+      "final_url": "https://www.cornell.edu/j8m8f5h8",
+      "status": 302,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/j8m8f5h8",
+          "status": 302,
+          "location": "https://plugin.3playmedia.com/host?mf=12696584&p3sdk_version=1.10.7&p=12206&pt=1125&video_id=tA6lm-wcpO0&video_target=tpm-plugin-v754h3f5-tA6lm-wcpO0",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/a6p2n8m6",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/academics/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:14.481294+00:00",
+      "final_url": "https://www.cornell.edu/a6p2n8m6",
+      "status": 302,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/a6p2n8m6",
+          "status": 302,
+          "location": "https://plugin.3playmedia.com/host?mf=12696585&p3sdk_version=1.10.7&p=12206&pt=1125&video_id=ZEaG5kr3IX8&video_target=tpm-plugin-2qn8ywv2-ZEaG5kr3IX8",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/research",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:26.530596+00:00",
+      "final_url": "https://www.cornell.edu/research/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 85482,
+      "truncated": false,
+      "body_sha256": "d6cafe04621f225bbe26d684af7109a5e25ac3f58413dfcf9328e802ef8c9c9e",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/research",
+          "status": 301,
+          "location": "https://www.cornell.edu/research/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Research | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/engagement/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:32.737397+00:00",
+      "final_url": "https://www.cornell.edu/engagement/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 70638,
+      "truncated": false,
+      "body_sha256": "78b3b233ec2466c31a9393a63f97a9ad9e2e33abb567b703c35a717f016bd137",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Public Engagement | Cornell",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/indigenous/",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/engagement/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:38.609747+00:00",
+      "final_url": "https://www.cornell.edu/indigenous/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 65049,
+      "truncated": false,
+      "body_sha256": "027ea32a4a0abf5e552a83a701398ab172473156505ca150ef9089551006b578",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Commitment to Indigenous Communities and Nations in North America | Cornell",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/life-at-cornell/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:44.448256+00:00",
+      "final_url": "https://www.cornell.edu/life-at-cornell/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 48745,
+      "truncated": false,
+      "body_sha256": "dc02cd44e459f73e5b2a606dd9ba67564f8ef265624671d05fc71bc7b465e8fb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Life at Cornell | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/visit",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:56.317835+00:00",
+      "final_url": "https://www.cornell.edu/visit/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 78583,
+      "truncated": false,
+      "body_sha256": "118a1c53a20e47908d32b4d614f61d5ae727c6170f4c51419589a0bddd5c0ec1",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/visit",
+          "status": 301,
+          "location": "https://www.cornell.edu/visit/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Visit | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/student-life/",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/visit/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:08.502173+00:00",
+      "final_url": "https://www.cornell.edu/life-at-cornell/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 48745,
+      "truncated": false,
+      "body_sha256": "3a064f02483f226c1ca8f7108329ce4c8e7555be67a76556387bf059756c968d",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/student-life/",
+          "status": 301,
+          "location": "https://www.cornell.edu/life-at-cornell/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Life at Cornell | Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/weather/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:14.641652+00:00",
+      "final_url": "https://www.cornell.edu/weather/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 40776,
+      "truncated": false,
+      "body_sha256": "3e3b763fbfb4c8ee88e0e2a84e40b7d789ecb4ac94aaef3528a267377c3bdffd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cornell University | Weather",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/search/people.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:20.648940+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.cornell.edu/search/people.cfm",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/live-view/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:20.649332+00:00",
+      "final_url": "https://www.cornell.edu/live-view/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 39530,
+      "truncated": false,
+      "body_sha256": "308c52817e3ed8b140db65265c452177097c7349a8051f21997267ce2e96bad9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Live View | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/accessibility-assistance.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:26.477405+00:00",
+      "final_url": "https://www.cornell.edu/accessibility-assistance.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 37051,
+      "truncated": false,
+      "body_sha256": "4cd8c950172b76610976f8eaa2fa7b39034eb98bc5f2d40e42c6c166b8088fdf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web Accessibility Assistance | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/copyright.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:32.663414+00:00",
+      "final_url": "https://www.cornell.edu/copyright.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 40144,
+      "truncated": false,
+      "body_sha256": "3abf3a7237fb586d586717b797dd403593a884cfaaf91c258e2c0f2f16b26f23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Copyright | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/site-info.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:38.620465+00:00",
+      "final_url": "https://www.cornell.edu/site-info.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 38618,
+      "truncated": false,
+      "body_sha256": "1c8762545f5efc867e25f8bb337a3802cad0ccc970ff2655e98072c4f19b0b7c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Site Information | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/contact",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:50.421724+00:00",
+      "final_url": "https://www.cornell.edu/contact/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 38648,
+      "truncated": false,
+      "body_sha256": "584bd3c33d77a67dd37b9caaca841cf5a375f8c2fa95b76fea4fc597ba912219",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/contact",
+          "status": 301,
+          "location": "https://www.cornell.edu/contact/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/about/index.cfm",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/about/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:56.594350+00:00",
+      "final_url": "https://www.cornell.edu/about/index.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 88482,
+      "truncated": false,
+      "body_sha256": "7b7edd6e0c5ef1ef5a642ee5e243c81aade3f5221d022bc88b0945fa81f4ac8f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/admissions/ https:/scl.cornell.edu/residential-life/housing",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/admissions/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:04:02.829350+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/admissions/ https:/scl.cornell.edu/residential-life/housing' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/academics/index.cfm",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/academics/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:04:08.186143+00:00",
+      "final_url": "https://www.cornell.edu/academics/index.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 59751,
+      "truncated": false,
+      "body_sha256": "8a96f7a15a401212f4e0884756d4f3b8ecce965117c3560a30f30a5329c2be04",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Academics | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/visit/plan/compare/",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/visit/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:04:14.589922+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.cornell.edu/visit/plan/compare/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/contact/",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/contact/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:04:14.590285+00:00",
+      "final_url": "https://www.cornell.edu/contact/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 38648,
+      "truncated": false,
+      "body_sha256": "584bd3c33d77a67dd37b9caaca841cf5a375f8c2fa95b76fea4fc597ba912219",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact | Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:04:20.384071+00:00",
+      "final_url": "https://www.cornell.edu/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 79722,
+      "truncated": false,
+      "body_sha256": "d1c5634f9b051fce7a11f5150ece5ef5d35071a2d09a20f0aee3f9d3a14c130c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/life-at-cornell/athletics.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:04:26.474914+00:00",
+      "final_url": "https://www.cornell.edu/life-at-cornell/athletics.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 39628,
+      "truncated": false,
+      "body_sha256": "dfd4c2569ebf5d5fe7130ba0e4b1ba104ee3eaaeedb4a4227f5d87b3fab11970",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": " Athletics & Recreation | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/research/",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:04:32.669836+00:00",
+      "final_url": "https://www.cornell.edu/research/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 85482,
+      "truncated": false,
+      "body_sha256": "d6cafe04621f225bbe26d684af7109a5e25ac3f58413dfcf9328e802ef8c9c9e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Research | Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/about/ithaca.cfm",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/about/",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:04:44.503694+00:00",
+      "final_url": "https://www.cornell.edu/about/locations/ithaca/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 60334,
+      "truncated": false,
+      "body_sha256": "021781aee7790e1bd2c664a29f99aec3f46a4d8a9af68518c16b2bea04961e63",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/about/ithaca.cfm",
+          "status": 301,
+          "location": "https://www.cornell.edu/about/locations/ithaca/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Ithaca | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/visit/plan/activities/",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/visit/",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:04:50.584826+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.cornell.edu/visit/plan/activities/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/admissions",
+      "depth": 2,
+      "parent_url": "https://www.cornell.edu/visit/",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:04:56.497300+00:00",
+      "final_url": "https://www.cornell.edu/admissions/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 53455,
+      "truncated": false,
+      "body_sha256": "b6c9afc3f79b63aba36c3f86dce90cd74c650d9f87dc37b3a187e1f28f4b7d19",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/admissions",
+          "status": 301,
+          "location": "https://www.cornell.edu/admissions/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Admissions | Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/academics",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:05:08.491124+00:00",
+      "final_url": "https://www.cornell.edu/academics/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 59743,
+      "truncated": false,
+      "body_sha256": "a64d2285663f7b7bb7f8889d116cce5487f938aa8622c71ee874ffe25dd5a751",
+      "redirect_chain": [
+        {
+          "url": "https://www.cornell.edu/academics",
+          "status": 301,
+          "location": "https://www.cornell.edu/academics/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Academics | Cornell University",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "539",
+      "domain": "cornell.edu",
+      "stratum": "101-1000",
+      "requested_url": "https://www.cornell.edu/life-at-cornell/arts.cfm",
+      "depth": 1,
+      "parent_url": "https://www.cornell.edu/",
+      "attempt": 32,
+      "timestamp": "2026-12-06T02:05:14.632217+00:00",
+      "final_url": "https://www.cornell.edu/life-at-cornell/arts.cfm",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 39955,
+      "truncated": false,
+      "body_sha256": "8f7d00b83185e2bc905692f353cd89337d8f88769c05b39ce1f320abc5a28a03",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Arts & Culture | Cornell University",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cornell.edu/robots.txt",
+      "timestamp": "2026-12-06T02:01:32.417416+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cornell.edu/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cornell.edu/robots.txt",
+          "status": 301,
+          "location": "https://www.cornell.edu/robots.txt"
+        }
+      ],
+      "body_sha256": "baada4216bf732573f67f021a8ee420f1f8b53d202d0fa546913556ea39298ee",
+      "body": "User-agent: *\r\nCrawl-Delay: 6\r\nDisallow: /_dynamic_files/\r\nDisallow: /_tasks/\r\nDisallow: /test/\r\nDisallow: /tools/\r\nDisallow: /template/\r\nDisallow: /search/\r\nDisallow: /visit/plan/\r\nDisallow: /video/kaltura/\r\nDisallow: /video/tasks/\r\nDisallow: /server-health-check/\r\n\r\n\r\n# SiteImprove should ignore these page particularly because they aren't actually used, but are still linked for historical reasons\r\nUser-agent: Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.1; Trident/6.0) SiteCheck-sitecrawl by Siteimprove.com\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.1; Trident/6.0) LinkCheck by Siteimprove.com\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: HTML validator: Siteimprove_W3C_Validator/1.3\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: CSS Validator: Jigsaw/2.3.0 W3C_CSS_Validator_JFouffa/2.0\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm "
+    },
+    {
+      "url": "https://www.cornell.edu/robots.txt",
+      "timestamp": "2026-12-06T02:01:38.192987+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cornell.edu/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "baada4216bf732573f67f021a8ee420f1f8b53d202d0fa546913556ea39298ee",
+      "body": "User-agent: *\r\nCrawl-Delay: 6\r\nDisallow: /_dynamic_files/\r\nDisallow: /_tasks/\r\nDisallow: /test/\r\nDisallow: /tools/\r\nDisallow: /template/\r\nDisallow: /search/\r\nDisallow: /visit/plan/\r\nDisallow: /video/kaltura/\r\nDisallow: /video/tasks/\r\nDisallow: /server-health-check/\r\n\r\n\r\n# SiteImprove should ignore these page particularly because they aren't actually used, but are still linked for historical reasons\r\nUser-agent: Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.1; Trident/6.0) SiteCheck-sitecrawl by Siteimprove.com\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: Mozilla/5.0 (compatible; MSIE 10.0; Windows NT 6.1; Trident/6.0) LinkCheck by Siteimprove.com\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: HTML validator: Siteimprove_W3C_Validator/1.3\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm\r\n\r\nUser-agent: CSS Validator: Jigsaw/2.3.0 W3C_CSS_Validator_JFouffa/2.0\r\nDisallow: /cuinfo/specialconditions/\r\nDisallow: /_includes/header.cfm "
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.cornell.edu",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 228.89
+}

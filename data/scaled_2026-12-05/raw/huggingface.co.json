@@ -1,0 +1,655 @@
+{
+  "site": {
+    "rank": "957",
+    "domain": "huggingface.co",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:25.646630+00:00",
+      "final_url": "https://huggingface.co/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 180689,
+      "truncated": false,
+      "body_sha256": "3969e743043980550afcde7704e3644cc8a94e3ccd70af9b5c82d6b00fa7e5c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hugging Face \u2013 The AI community building the future.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/models",
+      "depth": 1,
+      "parent_url": "https://huggingface.co/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:26.116870+00:00",
+      "final_url": "https://huggingface.co/models",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 390867,
+      "truncated": false,
+      "body_sha256": "0ed3d917457f1431f2af04d36cecb85efc8a5b52089a5e1d246d39ab912a1558",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Models \u2013 Hugging Facegoogle-tensorflow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/settings/hardware",
+      "depth": 2,
+      "parent_url": "https://huggingface.co/models",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:27.132032+00:00",
+      "final_url": "https://huggingface.co/login?next=%2Fsettings%2Fhardware",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 53865,
+      "truncated": false,
+      "body_sha256": "3b43b651b6f2eadcbdaa62dd44500e4d9bde68ff1a03dc573201f9ae4b263da7",
+      "redirect_chain": [
+        {
+          "url": "https://huggingface.co/settings/hardware",
+          "status": 302,
+          "location": "/login?next=%2Fsettings%2Fhardware",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hugging Face \u2013 The AI community building the future.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/password_reset",
+      "depth": 3,
+      "parent_url": "https://huggingface.co/login?next=%2Fsettings%2Fhardware",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:27.686362+00:00",
+      "final_url": "https://huggingface.co/password_reset",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 52476,
+      "truncated": false,
+      "body_sha256": "df5753d3ac75dc12dccff4aa9fef3134df69c1f5fbf69e7b57b6d116154f0050",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hugging Face \u2013 The AI community building the future.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/datasets",
+      "depth": 1,
+      "parent_url": "https://huggingface.co/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:28.204000+00:00",
+      "final_url": "https://huggingface.co/datasets",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 258024,
+      "truncated": false,
+      "body_sha256": "4163089fffcb46496d82355526997ffa64fc1342d6817340f119f82bd065bdf2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Datasets \u2013 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "depth": 2,
+      "parent_url": "https://huggingface.co/models",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:29.209025+00:00",
+      "final_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 342252,
+      "truncated": false,
+      "body_sha256": "1f7907d8a1caf57347c637aa12ce77c8618a6155fb0a004c30b9be9bcc9140e8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/docs/hub/enterprise-sso",
+      "depth": 3,
+      "parent_url": "https://huggingface.co/login?next=%2Fsettings%2Fhardware",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:29.341639+00:00",
+      "final_url": "https://huggingface.co/docs/hub/enterprise-sso",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 208701,
+      "truncated": false,
+      "body_sha256": "8467f8a8b3471d6da1690da4b248f0ce30d9aa17868b0b3b717ae33b895f9af1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Single Sign-On (SSO) \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/spaces/huggingface/openapi",
+      "depth": 4,
+      "parent_url": "https://huggingface.co/docs/hub/enterprise-sso",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:29.859911+00:00",
+      "final_url": "https://huggingface.co/spaces/huggingface/openapi",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 34794,
+      "truncated": false,
+      "body_sha256": "43833ca7e8d5b218cbe2cec52c55c0f2b6fe75b7913358e561c31b23dbf73495",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "OpenAPI - a Hugging Face Space by huggingface",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/storage",
+      "depth": 1,
+      "parent_url": "https://huggingface.co/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:30.294760+00:00",
+      "final_url": "https://huggingface.co/storage",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 161610,
+      "truncated": false,
+      "body_sha256": "20813efc9c37884bbd86a9e36b1f6f8ee00413ba5ed3dfa9aa94ffac906f84e4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Storage - Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "depth": 2,
+      "parent_url": "https://huggingface.co/models",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:30.819897+00:00",
+      "final_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 352368,
+      "truncated": false,
+      "body_sha256": "1b739d20886db05af21b5deced895ea824714be9356978012e4fddae5f7b346e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "ibm-granite/granite-docling-v2-2b \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/tasks/text-generation",
+      "depth": 3,
+      "parent_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:31.437688+00:00",
+      "final_url": "https://huggingface.co/tasks/text-generation",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 201792,
+      "truncated": false,
+      "body_sha256": "5aaa0227a8438cb8ad3e7f9f9b4242320df28b9247fdea7f34686772f6bbd675",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What is Text Generation? - Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+      "depth": 4,
+      "parent_url": "https://huggingface.co/tasks/text-generation",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:35.667171+00:00",
+      "final_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 347917,
+      "truncated": false,
+      "body_sha256": "506078b58150f9706829b9ece1b8ee657c39ac8c4e3406ff79ee1669f9395b7d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "meta-llama/Llama-2-7b-chat-hf \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/collections/meta-llama/llama-2-family",
+      "depth": 5,
+      "parent_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:35.799169+00:00",
+      "final_url": "https://huggingface.co/collections/meta-llama/llama-2-family",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 171528,
+      "truncated": false,
+      "body_sha256": "10d5a8d58af3ab79b2c59c6dceccd0a6faa0f0cc48b7a6c94e67a562b87ca432",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Llama 2 Family - a meta-llama Collection",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/papers/2307.09288",
+      "depth": 5,
+      "parent_url": "https://huggingface.co/meta-llama/Llama-2-7b-chat-hf",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:36.270551+00:00",
+      "final_url": "https://huggingface.co/papers/2307.09288",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 447389,
+      "truncated": false,
+      "body_sha256": "38d8108530f1f8c748b12ffb92c2c74c638c0c4127e61bcc2c49e6330baf518e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Paper page - Llama 2: Open Foundation and Fine-Tuned Chat Models",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/google/flan-t5-xxl",
+      "depth": 4,
+      "parent_url": "https://huggingface.co/tasks/text-generation",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:36.859010+00:00",
+      "final_url": "https://huggingface.co/google/flan-t5-xxl",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 286939,
+      "truncated": false,
+      "body_sha256": "0eb4517bee6ae63ef5cbbb06fe74462975aa0c7b9a8b8f7003ca22f1f08ef0b6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "google/flan-t5-xxl \u00b7 Hugging Facegoogle-tensorflow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/t5-large",
+      "depth": 5,
+      "parent_url": "https://huggingface.co/google/flan-t5-xxl",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:37.770727+00:00",
+      "final_url": "https://huggingface.co/google-t5/t5-large",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 265326,
+      "truncated": false,
+      "body_sha256": "85c78d1783d5d87270c5687df9dfc21d3139ed29f934b12a81d687e79ee6096b",
+      "redirect_chain": [
+        {
+          "url": "https://huggingface.co/t5-large",
+          "status": 302,
+          "location": "/google-t5/t5-large",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "google-t5/t5-large \u00b7 Hugging Facegoogle-tensorflow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/enterprise",
+      "depth": 1,
+      "parent_url": "https://huggingface.co/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:38.326343+00:00",
+      "final_url": "https://huggingface.co/enterprise",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 275745,
+      "truncated": false,
+      "body_sha256": "8d77c509998e4104370588470205a2acdd1b208de28161788d0627308df0d15d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Team & Enterprise Plans - Hugging FaceScanning live Hub activity",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "depth": 2,
+      "parent_url": "https://huggingface.co/models",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:38.881869+00:00",
+      "final_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 162921,
+      "truncated": false,
+      "body_sha256": "bc80dff6a3cce24f8f4af649bded4e47dd46e375b30f02f6f8b94fe88ba9c34d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0 \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/docling-project/SmolDocling-256M-preview",
+      "depth": 3,
+      "parent_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:39.296419+00:00",
+      "final_url": "https://huggingface.co/docling-project/SmolDocling-256M-preview",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 269990,
+      "truncated": false,
+      "body_sha256": "f00945bdf063c373735a693142f2fb34ddfcb3ca46bb51a7e83249ffd579ce6c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "docling-project/SmolDocling-256M-preview \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "957",
+      "domain": "huggingface.co",
+      "stratum": "101-1000",
+      "requested_url": "https://huggingface.co/mistralai/Mistral-7B-v0.3",
+      "depth": 4,
+      "parent_url": "https://huggingface.co/tasks/text-generation",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:39.822525+00:00",
+      "final_url": "https://huggingface.co/mistralai/Mistral-7B-v0.3",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 157494,
+      "truncated": false,
+      "body_sha256": "b0638b88efc2a1e761a8332fd3785cca7be61ec00fb95e0e69ffb0ad4c364a4a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "mistralai/Mistral-7B-v0.3 \u00b7 Hugging Face",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://huggingface.co/robots.txt",
+      "timestamp": "2026-12-06T02:03:25.646593+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://huggingface.co/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "045c12bc2b5f1820752a5c149d2c96030ecfb8f32c42dd034cead715be277193",
+      "body": "User-agent: *\nAllow: /\n\nSitemap: https://huggingface.co/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "huggingface.co",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 14.8
+}

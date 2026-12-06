@@ -1,0 +1,43 @@
+{
+  "site": {
+    "rank": "4506",
+    "domain": "qualys.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4506",
+      "domain": "qualys.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://qualys.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:00.539108+00:00",
+      "error": "SiteBudgetExceeded: required request delay exceeds remaining site budget",
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://qualys.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:00.884761+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.qualys.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://qualys.com/robots.txt",
+          "status": 301,
+          "location": "https://www.qualys.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6dbbc7ffb96c346311134ce42f2bdf71a809cdf787d8ff6a66642f5c513cb010",
+      "body": "User-Agent: SemrushBot\nAllow: /\nDisallow: /platform-login-ui/\nDisallow: /data/\nDisallow: /2020/vmdr-live/access/\nDisallow: /2020/vmdr-live2/\nDisallow: /2024/04/16/strategic-advisory-board/\nDisallow: /2024/10/11/strategic-advisory-board/\nDisallow: /community/\nDisallow: /docs/2019/qsc/las-vegas/\nDisallow: /docs/azure-stack-scan-report/\nDisallow: /docs/qualys-2023-trurisk-threat-research-report.pdf\nDisallow: /docs/version/\nDisallow: /docs/whitepapers\nDisallow: /lib/phpfastcache/\nDisallow: /lp/2-second-visibility/\nDisallow: /lp/2018/\nDisallow: /lp/consolidate-your-security-stack-single-platform/\nDisallow: /lp/crw/\nDisallow: /lp/csam-1/\nDisallow: /lp/csam-2/\nDisallow: /lp/csam-3/\nDisallow: /lp/dont-try-glue-siloed-security-solutions/\nDisallow: /lp/end-to-end-security-less-vendors-complexity/\nDisallow: /lp/free-trial/\nDisallow: /lp/get-more-security/\nDisallow: /lp/switch-single-vm-platform-cloud-on-prem-iot-ot/\nDisallow: /partners/portal/\nDisallow: /qsc/2020/virtual/agenda/\nDisallow: */confirm/\nDisallow: /whitepapers/2023-totalcloud-security-insights/\nDisallow: /2019/analysts-investors/livestream/\nCrawl-delay: 20\n\nUser-Agent: Serpstat\nAllow: /\nDisallow: /platform-login-ui/\nDisallow: /data/\nDisallow: /2020/vmdr-live/access/\nDisallow: /2020/vmdr-live2/\nDisallow: /2024/04/16/strategic-advisory-board/\nDisallow: /2024/10/11/strategic-advisory-board/\nDisallow: /community/\nDisallow: /docs/2019/qsc/las-vegas/\nDisallow: /docs/azure-stack-scan-report/\nDisallow: /docs/qualys-2023-trurisk-threat-research-report.pdf\nDisallow: /docs/version/\nDisallow: /docs/whitepapers\nDisallow: /lib/phpfastcache/\nDisallow: /lp/2-second-visibility/\nDisallow: /lp/2018/\nDisallow: /lp/consolidate-your-security-stack-single-platform/\nDisallow: /lp/crw/\nDisallow: /lp/csam-1/\nDisallow: /lp/csam-2/\nDisallow: /lp/csam-3/\nDisallow: /lp/dont-try-glue-siloed-security-solutions/\nDisallow: /lp/end-to-end-security-less-vendors-complexity/\nDisallow: /lp/free-trial/\nDisallow: /lp/get-more-security/\nDisallow: /lp/switch-single-vm-platform-cloud-on-prem-iot-ot/\nDisallow: /partners/portal/\nDisallow: /qsc/2020/virtual/agenda/\nDisallow: */confirm/\nDisallow: /whitepapers/2023-totalcloud-security-insights/\nDisallow: /2019/analysts-investors/livestream/\nCrawl-delay: 20\n\nUser-Agent: meta-externalagent\nAllow: /\nDisallow: /platform-login-ui/\nDisallow: /data/\nDisallow: /2020/vmdr-live/access/\nDisallow: /2020/vmdr-live2/\nDisallow: /2024/04/16/strategic-advisory-board/\nDisallow: /2024/10/11/strategic-advisory-board/\nDisallow: /community/\nDisallow: /docs/2019/qsc/las-vegas/\nDisallow: /docs/azure-stack-scan-report/\nDisallow: /docs/qualys-2023-trurisk-threat-research-report.pdf\nDisallow: /docs/version/\nDisallow: /docs/whitepapers\nDisallow: /lib/phpfastcache/\nDisallow: /lp/2-second-visibility/\nDisallow: /lp/2018/\nDisallow: /lp/consolidate-your-security-stack-single-platform/\nDisallow: /lp/crw/\nDisallow: /lp/csam-1/\nDisallow: /lp/csam-2/\nDisallow: /lp/csam-3/\nDisallow: /lp/dont-try-glue-siloed-security-solutions/\nDisallow: /lp/end-to-end-security-less-vendors-complexity/\nDisallow: /lp/free-trial/\nDisallow: /lp/get-more-security/\nDisallow: /lp/switch-single-vm-platform-cloud-on-prem-iot-ot/\nDisallow: /partners/portal/\nDisallow: /qsc/2020/virtual/agenda/\nDisallow: */confirm/\nDisallow: /whitepapers/2023-totalcloud-security-insights/\nDisallow: /2019/analysts-investors/livestream/\nCrawl-delay: 600\n\nUser-Agent: ExaSearchBot\nDisallow: /\n\nUser-Agent: *\nAllow: /\nDisallow: /platform-login-ui/\nDisallow: /data/\nDisallow: /2020/vmdr-live/access/\nDisallow: /2020/vmdr-live2/\nDisallow: /2024/04/16/strategic-advisory-board/\nDisallow: /2024/10/11/strategic-advisory-board/\nDisallow: /community/\nDisallow: /docs/2019/qsc/las-vegas/\nDisallow: /docs/azure-stack-scan-report/\nDisallow: /docs/qualys-2023-trurisk-threat-research-report.pdf\nDisallow: /docs/version/\nDisallow: /docs/whitepapers\nDisallow: /lib/phpfastcache/\nDisallow: /lp/2-second-visibility/\nDisallow: /lp/2018/\nDisallow: /lp/consolidate-your-security-stack-single-platform/\nDisallow: /lp/crw/\nDisallow: /lp/csam-1/\nDisallow: /lp/csam-2/\nDisallow: /lp/csam-3/\nDisallow: /lp/dont-try-glue-siloed-security-solutions/\nDisallow: /lp/end-to-end-security-less-vendors-complexity/\nDisallow: /lp/free-trial/\nDisallow: /lp/get-more-security/\nDisallow: /lp/switch-single-vm-platform-cloud-on-prem-iot-ot/\nDisallow: /partners/portal/\nDisallow: /qsc/2020/virtual/agenda/\nDisallow: */confirm/\nDisallow: /whitepapers/2023-totalcloud-security-insights/\nDisallow: /2019/analysts-investors/livestream/\n\nSitemap: https://www.qualys.com/sitemap.xml\nSitemap: https://www.qualys.com/sitemap-product-help.xml\nSitemap: https://www.qualys.com/sitemap-docs.xml\nSitemap: https://www.qualys.com/sitemap-release-notes.xml\nSitemap: https://www.qualys.com/sitemap-release-notes-pdf.xml\nSitemap: https://www.qualys.com/sitemap-training.xml\nSitemap: https://community.qualys.com/sitemap.xml\nSitemap: https://www.qualys.com/sitemap-blog.xml\nSitemap: https://notifications.qualys.com/sitemap.xml\nSitemap: https://success.qualys.com/support/s/sitemap.xml\nSitemap: https://success.qualys.com/discussions/s/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "time_budget",
+  "elapsed_seconds": 0.35
+}

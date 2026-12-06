@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "885",
+    "domain": "ssa.gov",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "885",
+      "domain": "ssa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://ssa.gov/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:05.925784+00:00",
+      "final_url": "https://www.ssa.gov/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 365,
+      "truncated": false,
+      "body_sha256": "0b02679f54f4b7e88cd27a37b8a2d816642bea9da589bcc5f2e95cdf6e509750",
+      "redirect_chain": [
+        {
+          "url": "https://ssa.gov/",
+          "status": 301,
+          "location": "https://www.ssa.gov/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ssa.gov/robots.txt",
+      "timestamp": "2026-12-06T02:03:05.450728+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ssa.gov/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ssa.gov/robots.txt",
+          "status": 301,
+          "location": "https://www.ssa.gov/robots.txt"
+        }
+      ],
+      "body_sha256": "8ec36a98c107f445fdf747b7bafb1c2916174b424ce83486bd8b799dcf346b06",
+      "body": "# www.ssa.gov robots.txt\n# 08/07/18\n# 08/06/19 added second sitemap\n# 09/25/20 added 2019 contingency plan PDF + html\n# Wayne Whitten\n# 11/08/22 added search-gov, and /menu/ for Beta launch\n# 5/5/23 added 2023-psrw-letter.pdf per Jira ticket\n# EMB\n# 8/4/25 added coss-letter-to-senator-warren.pdf per JIRA OWDS-26542\n# 8/14/25 added COSS-Open-Letter-90th-Anniversary.pdf per JIRA OWDS-26639\n\nUser-Agent: *\n\nDisallow: /admin/\n# Disallow: /agency/shutdown/\nDisallow: /agency/commissioner/assets/materials/coss-letter-to-senator-warren.pdf\nDisallow: /agency/commissioner/assets/materials/COSS-Open-Letter-90th-Anniversary.pdf\nDisallow: /cgi-bin/\nDisallow: /dev/\nDisallow: /hlp/\nDisallow: /info/\nDisallow: /javascript/\nDisallow: /myaccount/help/\nDisallow: /myaccount/materials/pdfs/SSA-7004.pdf\nDisallow: /onlineservices/eservices/\nDisallow: /ssaexpress/\nDisallow: /w3c/\nDisallow: /agency/shutdown/materials/contingency-plan-08-05-19.pdf\nDisallow: /agency/shutdown/materials/contingency-plan-08-05-19.html\nDisallow: /news/mip/\nDisallow: /menu/\nDisallow: /news/materials/pdfs/2023-psrw-letter.pdf\n\nSitemap: https://www.ssa.gov/sitemap.xml\nSitemap: https://www.ssa.gov/sitemap1.xml\nSitemap: https://www.ssa.gov/search-gov/sitemap.xml"
+    },
+    {
+      "url": "https://www.ssa.gov/robots.txt",
+      "timestamp": "2026-12-06T02:03:05.925554+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ssa.gov/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8ec36a98c107f445fdf747b7bafb1c2916174b424ce83486bd8b799dcf346b06",
+      "body": "# www.ssa.gov robots.txt\n# 08/07/18\n# 08/06/19 added second sitemap\n# 09/25/20 added 2019 contingency plan PDF + html\n# Wayne Whitten\n# 11/08/22 added search-gov, and /menu/ for Beta launch\n# 5/5/23 added 2023-psrw-letter.pdf per Jira ticket\n# EMB\n# 8/4/25 added coss-letter-to-senator-warren.pdf per JIRA OWDS-26542\n# 8/14/25 added COSS-Open-Letter-90th-Anniversary.pdf per JIRA OWDS-26639\n\nUser-Agent: *\n\nDisallow: /admin/\n# Disallow: /agency/shutdown/\nDisallow: /agency/commissioner/assets/materials/coss-letter-to-senator-warren.pdf\nDisallow: /agency/commissioner/assets/materials/COSS-Open-Letter-90th-Anniversary.pdf\nDisallow: /cgi-bin/\nDisallow: /dev/\nDisallow: /hlp/\nDisallow: /info/\nDisallow: /javascript/\nDisallow: /myaccount/help/\nDisallow: /myaccount/materials/pdfs/SSA-7004.pdf\nDisallow: /onlineservices/eservices/\nDisallow: /ssaexpress/\nDisallow: /w3c/\nDisallow: /agency/shutdown/materials/contingency-plan-08-05-19.pdf\nDisallow: /agency/shutdown/materials/contingency-plan-08-05-19.html\nDisallow: /news/mip/\nDisallow: /menu/\nDisallow: /news/materials/pdfs/2023-psrw-letter.pdf\n\nSitemap: https://www.ssa.gov/sitemap.xml\nSitemap: https://www.ssa.gov/sitemap1.xml\nSitemap: https://www.ssa.gov/search-gov/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.ssa.gov",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.65
+}

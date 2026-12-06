@@ -1,0 +1,718 @@
+{
+  "site": {
+    "rank": "450",
+    "domain": "aol.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://aol.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:13.710331+00:00",
+      "final_url": "https://www.aol.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1991575,
+      "truncated": false,
+      "body_sha256": "9be7f3711f08b5771921a1625d478f6c86be95b8359ff8695fdc5795bfae07fb",
+      "redirect_chain": [
+        {
+          "url": "https://aol.com/",
+          "status": 301,
+          "location": "https://www.aol.com:443/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "News, Politics, Sports, Mail & Latest Headlines - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/local/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:14.730006+00:00",
+      "final_url": "https://www.aol.com/local/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 600754,
+      "truncated": false,
+      "body_sha256": "d6f4cdcb5dd063b9b6e2dd02059d3a637d57da5d079842991a4e4bffcf94895a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "News, Politics, Sports, Mail & Latest Headlines - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/weather",
+      "depth": 2,
+      "parent_url": "https://www.aol.com/local/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:15.484200+00:00",
+      "final_url": "https://www.aol.com/weather/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 809156,
+      "truncated": false,
+      "body_sha256": "fa81a0873ce647f1aefb3d43a8b69a9973cf18e290470c30f9a7794498ab9460",
+      "redirect_chain": [
+        {
+          "url": "https://www.aol.com/weather",
+          "status": 301,
+          "location": "https://www.aol.com/weather/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Weather Forecasts & Local Weather - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/shopping/style/",
+      "depth": 3,
+      "parent_url": "https://www.aol.com/weather/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:16.084295+00:00",
+      "final_url": "https://www.aol.com/shopping/style/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 728058,
+      "truncated": false,
+      "body_sha256": "3ed5596b27f467e36b81bb88e4cd601b818151a14523d6125c5d801f7045fde2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Shop the latest Trends and Deals - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/lifestyle/best-digital-photo-frames-160536895.html",
+      "depth": 4,
+      "parent_url": "https://www.aol.com/shopping/style/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:16.741458+00:00",
+      "final_url": "https://www.aol.com/lifestyle/best-digital-photo-frames-160536895.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 695066,
+      "truncated": false,
+      "body_sha256": "8272c4b13443c42fb43d7ec5c4d67b11f9cabdf80396da5e7e28f19d9f9793a7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The best digital photo frames of 2025 - AOL",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/author/rick-broida/",
+      "depth": 5,
+      "parent_url": "https://www.aol.com/lifestyle/best-digital-photo-frames-160536895.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:17.123055+00:00",
+      "final_url": "https://www.aol.com/author/rick-broida/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 601828,
+      "truncated": false,
+      "body_sha256": "592faf9a87f8cfbd575de6735220165f97987b6a3528ab0fbb80e94345c4e412",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rick Broida - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/animals/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:17.645665+00:00",
+      "final_url": "https://www.aol.com/animals/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 759908,
+      "truncated": false,
+      "body_sha256": "674d00f5b3c34d17c50f5f464af4f2082b380892f9fd58709fa22e834681c0f5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Animal Stories, Videos, Photos and Heroics - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/article/m/sec-championship-game-live-updates-fa9d37ff-96b6-501c-9d1f-9cfada27b772.html",
+      "depth": 2,
+      "parent_url": "https://www.aol.com/local/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:18.183671+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.aol.com/article/m/sec-championship-game-live-updates-fa9d37ff-96b6-501c-9d1f-9cfada27b772.html",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/articles/magnitude-3-3-quake-hits-153949000.html",
+      "depth": 3,
+      "parent_url": "https://www.aol.com/weather/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:18.184701+00:00",
+      "final_url": "https://www.aol.com/articles/magnitude-3-3-quake-hits-153949000.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 631455,
+      "truncated": false,
+      "body_sha256": "9ac73ec72e09cbfecbd2e364276257399ea5576bde66d419bfdde0b0238c412e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Two earthquakes hit near Manhattan Beach within two hours - AOL",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/best-otc-hearing-aids-160946201.html",
+      "depth": 4,
+      "parent_url": "https://www.aol.com/shopping/style/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:18.695535+00:00",
+      "final_url": "https://www.aol.com/best-otc-hearing-aids-160946201.html",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 915,
+      "truncated": false,
+      "body_sha256": "c3c999f745b6c218669612a67ab689e9b59fc33b1a8a2f4441df94a75b31412a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/entertainment/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:18.974315+00:00",
+      "final_url": "https://www.aol.com/entertainment/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 849223,
+      "truncated": false,
+      "body_sha256": "1f45a342083a6f55158996e919cac8bdd2714bcd855806eae6096264585419db",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Entertainment News & Latest Celebrity Headlines - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/food/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:19.757552+00:00",
+      "final_url": "https://www.aol.com/food/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 776904,
+      "truncated": false,
+      "body_sha256": "bee1cae8c507f4f570b0ce96b308e64982673e8c1301176bad76cc43c192760e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cooking, Recipes and Entertaining Food Stories - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/games/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:20.306305+00:00",
+      "final_url": "https://www.aol.com/games/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 590490,
+      "truncated": false,
+      "body_sha256": "da5e9c8a0ea61927dd5cd7125461684714755d8817d88829372a8a1f59d27b1f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Free Online Games: Play board games, card games, casino games, puzzle games and more with others in real-time. - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/health/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:20.792059+00:00",
+      "final_url": "https://www.aol.com/health/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 729035,
+      "truncated": false,
+      "body_sha256": "8b3313e881619f6a7d42e870151324542d1f3a8862e5dedb0d499521b490c5be",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get Healthy and Well with Wellness News, Trends and Advice - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/home-garden/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:21.272693+00:00",
+      "final_url": "https://www.aol.com/home-garden/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 725981,
+      "truncated": false,
+      "body_sha256": "167de8e4c0ab14e68b173a934bed30ecba863a83cc6d84c413cd1a49edf85c39",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home & Garden Articles & Tips - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/style/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:21.799223+00:00",
+      "final_url": "https://www.aol.com/style/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 756024,
+      "truncated": false,
+      "body_sha256": "84b463fbd9b1795c51715bc0650afc5ce4fc6cefd601e3a55259b26bb66d6de7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AOL Style News, Trends and Advice - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/travel/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:22.135568+00:00",
+      "final_url": "https://www.aol.com/travel/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 726391,
+      "truncated": false,
+      "body_sha256": "fa19d9bc1f8aa28a0abb5729c2fde6b8d6587b78ce5c03ad572fc7e31e4ff312",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AOL Travel - Deals, Discounts and Things to Do - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/true-crime/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:22.885192+00:00",
+      "final_url": "https://www.aol.com/true-crime/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 733993,
+      "truncated": false,
+      "body_sha256": "d89398ba8319a5970f8bbdbb818e89d77c7951ed54408ffaeee49ca5a6130268",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "True Crime Stories & News - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/finance/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:23.195301+00:00",
+      "final_url": "https://www.aol.com/finance/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 764136,
+      "truncated": false,
+      "body_sha256": "9ed02d92ae83146d2f7b4515f9f9f27ccef7446dc341544307373b3209ac8f7e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AOL Finance - Stock Market, Personal Finance & Business News - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/news/business/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:23.904347+00:00",
+      "final_url": "https://www.aol.com/news/business/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 793441,
+      "truncated": false,
+      "body_sha256": "655ebed674819a46f8aa359aa3e6d229fc45c5a58f1a67774287bcaa2021912f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business News - Latest Corporate, Economy & Market Headlines - AOL.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/horoscopes/daily/sagittarius/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:24.429133+00:00",
+      "final_url": "https://www.aol.com/horoscopes/daily/sagittarius/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 534212,
+      "truncated": false,
+      "body_sha256": "b2e92d5ccded612dc01e08ff1e95fa9a70b2f87b84387efb5389b2e8df8f0774",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Read Your Free Sagittarius Daily Horoscope for December 6th, 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "450",
+      "domain": "aol.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.aol.com/about-us/",
+      "depth": 1,
+      "parent_url": "https://www.aol.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:01:24.684845+00:00",
+      "final_url": "https://www.aol.com/about-us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 124593,
+      "truncated": false,
+      "body_sha256": "9acd8c4ff7b227d234da29cf00476cf5539baafc2eed93ec81f1632e3d5a1388",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About \u2014 AOL",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://aol.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.433033+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.aol.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://aol.com/robots.txt",
+          "status": 301,
+          "location": "https://www.aol.com/robots.txt"
+        }
+      ],
+      "body_sha256": "25f13d669345b3ffaacdab4cf339da6424045ac37b4186846482dd6270b93b8f",
+      "body": "User-agent: *\nAllow: /author/\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: ADmantX\nDisallow: /\nUser-agent: AlphaBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: AwarioRssBot\nDisallow: /\nUser-agent: AwarioSmartBot\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: Buzzbot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: claritybot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: cohere-ai\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: huggingface\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: img2dataset\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: Meltwater\nDisallow: /\nUser-agent: Neevabot\nDisallow: /\nUser-agent: news-please\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: Nutch\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: omgilibot\nDisallow: /\nUser-agent: panscient.com\nDisallow: /\nUser-agent: Perplexity-ai\nDisallow: /\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: PetalBot\nDisallow: /\nUser-agent: PiplBot\nDisallow: /\nUser-agent: scoop.it\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: Seekr\nDisallow: /\nUser-agent: SentiBot\nDisallow: /\nUser-agent: SeznamBot\nDisallow: /\nUser-agent: TurnitinBot\nDisallow: /\nUser-agent: YouBot\nDisallow: /\nUser-agent: ZumBot\nDisallow: /\nSitemap: https://www.aol.com/products/sitemap.xml\nSitemap: https://www.aol.com/editorial/experience-manager/us/channel_xml/sitemap.xml\nSitemap: https://www.aol.com/sitemaps/us/sitemap-index.xml.gz\nSitemap: https://www.aol.com/sitemaps/us/news-sitemap-index.xml.gz\n"
+    },
+    {
+      "url": "https://www.aol.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.710178+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.aol.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "25f13d669345b3ffaacdab4cf339da6424045ac37b4186846482dd6270b93b8f",
+      "body": "User-agent: *\nAllow: /author/\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: ADmantX\nDisallow: /\nUser-agent: AlphaBot\nDisallow: /\nUser-agent: anthropic-ai\nDisallow: /\nUser-agent: AwarioRssBot\nDisallow: /\nUser-agent: AwarioSmartBot\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: Buzzbot\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: claritybot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: cohere-ai\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: huggingface\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: img2dataset\nDisallow: /\nUser-agent: magpie-crawler\nDisallow: /\nUser-agent: Meltwater\nDisallow: /\nUser-agent: Neevabot\nDisallow: /\nUser-agent: news-please\nDisallow: /\nUser-agent: NewsNow\nDisallow: /\nUser-agent: Nutch\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: omgilibot\nDisallow: /\nUser-agent: panscient.com\nDisallow: /\nUser-agent: Perplexity-ai\nDisallow: /\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /forward\nDisallow: /traffic\nDisallow: /mm_track\nDisallow: /dl_track\nDisallow: /_uac/adpage.html\nDisallow: /api/\nDisallow: /amp-proxy/\nDisallow: /auth\nDisallow: /login\nDisallow: /logout\nDisallow: /config\nDisallow: /_/authenticate/\nDisallow: /video/play/\nDisallow: /m/\nDisallow: /article/m/\nDisallow: /metrics/pageView\nDisallow: /game/playUpdate\nUser-agent: PetalBot\nDisallow: /\nUser-agent: PiplBot\nDisallow: /\nUser-agent: scoop.it\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: Seekr\nDisallow: /\nUser-agent: SentiBot\nDisallow: /\nUser-agent: SeznamBot\nDisallow: /\nUser-agent: TurnitinBot\nDisallow: /\nUser-agent: YouBot\nDisallow: /\nUser-agent: ZumBot\nDisallow: /\nSitemap: https://www.aol.com/products/sitemap.xml\nSitemap: https://www.aol.com/editorial/experience-manager/us/channel_xml/sitemap.xml\nSitemap: https://www.aol.com/sitemaps/us/sitemap-index.xml.gz\nSitemap: https://www.aol.com/sitemaps/us/news-sitemap-index.xml.gz\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.aol.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.2
+}

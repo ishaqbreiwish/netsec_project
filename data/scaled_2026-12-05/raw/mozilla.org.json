@@ -1,0 +1,948 @@
+{
+  "site": {
+    "rank": "95",
+    "domain": "mozilla.org",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://mozilla.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:18.648134+00:00",
+      "final_url": "https://www.mozilla.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; default-src 'self' *.mozilla.org; base-uri 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org; object-src 'none'; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 48533,
+      "truncated": false,
+      "body_sha256": "2ad00012880d43410697d24f8d28c226f99830bee9b36dcff2d04716822ef8c5",
+      "redirect_chain": [
+        {
+          "url": "https://mozilla.org/",
+          "status": 301,
+          "location": "https://www.mozilla.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=60; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internet for people, not profit \u2014 Mozilla Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/en-US/privacy/websites/cookie-settings/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:19.188209+00:00",
+      "final_url": "https://www.mozilla.org/en-US/privacy/websites/cookie-settings/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; object-src 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; default-src 'self' *.mozilla.org; upgrade-insecure-requests; font-src 'self' www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 49573,
+      "truncated": false,
+      "body_sha256": "3f557c26b20694c4f2ca342e6fc5e4e99e37d78f01e19e79bc914b714679a720",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cookie settings \u2014 Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/locales/",
+      "depth": 2,
+      "parent_url": "https://www.mozilla.org/en-US/privacy/websites/cookie-settings/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:20.233868+00:00",
+      "final_url": "https://www.mozilla.org/locales/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; base-uri 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; default-src 'self' *.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; upgrade-insecure-requests; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; style-src 'self' 'unsafe-inline' www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 44883,
+      "truncated": false,
+      "body_sha256": "32b3595642ff178205750e834ed0cb39ed9839c4507a4bada55fa4e90e7e27de",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Choose your language or locale to browse Mozilla.org \u2014 Mozilla",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/azz/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:21.331277+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; upgrade-insecure-requests; object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; font-src 'self' www.mozilla.org; base-uri 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/azz/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; upgrade-insecure-requests; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; object-src 'none'; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; font-src 'self' www.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; default-src 'self' *.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ach/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:22.126396+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; upgrade-insecure-requests; font-src 'self' www.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; default-src 'self' *.mozilla.org; base-uri 'none'; object-src 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/ach/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' *.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; upgrade-insecure-requests; object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; font-src 'self' www.mozilla.org; base-uri 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/bn/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:22.784692+00:00",
+      "final_url": "https://www.mozilla.org/bn/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; default-src 'self' *.mozilla.org; base-uri 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org; object-src 'none'; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 84511,
+      "truncated": false,
+      "body_sha256": "e06a4de638a9e2f65ce8f6c396023b7a5b57b61d19242fc1836bbfb0216d50ef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u099c\u09a8\u0997\u09a3\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u0987\u09a8\u09cd\u099f\u09be\u09b0\u09a8\u09c7\u099f, \u09ae\u09c1\u09a8\u09be\u09ab\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09a8\u09df \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ar/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:24.282681+00:00",
+      "final_url": "https://www.mozilla.org/ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; default-src 'self' *.mozilla.org; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; upgrade-insecure-requests; object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; font-src 'self' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 115915,
+      "truncated": false,
+      "body_sha256": "823fa2f461f6b650b8a956ec81a013632e203a86409c8902776063d7c1d116bc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla \u2014 \u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0644\u0644\u0646\u0627\u0633 \u0648\u0644\u064a\u0633 \u0644\u062a\u062d\u0642\u064a\u0642 \u0627\u0644\u0623\u0631\u0628\u0627\u062d\u0639\u064e\u0644\u064e\u0645\u064c \u0623\u062e\u0636\u0631\u064c \u0645\u0635\u0645\u0645\u064c \u0628\u0637\u0631\u064a\u0642\u0629 \u0645\u064f\u0645\u064a\u0632\u0629 \u0639\u0644\u0649 \u062e\u0644\u0641\u064a\u0629 \u0633\u0648\u062f\u0627\u0621\u060c \u0645\u0646 \u062d\u0631\u0641 \"M\" \u0641\u064a Mozilla \u0648\u0628\u0643\u0633\u0644 \u062a\u0645 \u062a\u062d\u0631\u064a\u0643\u064f\u0647\u0627 \u0645\u0646 \u0645\u0643\u0627\u0646\u0647\u0627 \u0644\u0644\u0625\u0634\u0627\u0631\u0629 \u0625\u0644\u0649 \u0634\u0639\u0627\u0631 \u0627\u0644\u062f\u064a\u0646\u0627\u0635\u0648\u0631 \u0627\u0644\u0623\u0635\u0644\u064a.\u0639\u064e\u0644\u064e\u0645\u064c \u0623\u062e\u0636\u0631\u064c \u0645\u0635\u0645\u0645\u064c \u0628\u0637\u0631\u064a\u0642\u0629 \u0645\u064f\u0645\u064a\u0632\u0629 \u0639\u0644\u0649 \u062e\u0644\u0641\u064a\u0629 \u0633\u0648\u062f\u0627\u0621\u060c \u0645\u0646 \u062d\u0631\u0641 \"M\" \u0641\u064a Mozilla \u0648\u0628\u0643\u0633\u0644 \u062a\u0645 \u062a\u062d\u0631\u064a\u0643\u064f\u0647\u0627 \u0645\u0646 \u0645\u0643\u0627\u0646\u0647\u0627 \u0644\u0644\u0625\u0634\u0627\u0631\u0629 \u0625\u0644\u0649 \u0634\u0639\u0627\u0631 \u0627\u0644\u062f\u064a\u0646",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/gu-IN/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:24.948056+00:00",
+      "final_url": "https://www.mozilla.org/gu-IN/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "font-src 'self' www.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; default-src 'self' *.mozilla.org; base-uri 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org; object-src 'none'; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 84149,
+      "truncated": false,
+      "body_sha256": "09f85637be102a204e9d400324037751ae6c3086318b6766abdb697388a070f5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0ab2\u0acb\u0a95\u0acb \u0aae\u0abe\u0a9f\u0ac7 \u0a88\u0aa8\u0acd\u0a9f\u0ab0\u0aa8\u0ac7\u0a9f, \u0aa8\u0aab\u0abe \u0aae\u0abe\u0a9f\u0ac7 \u0aa8\u0ab9\u0ac0\u0a82 \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ast/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:25.818351+00:00",
+      "final_url": "https://www.mozilla.org/ast/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; object-src 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; upgrade-insecure-requests; base-uri 'none'; default-src 'self' *.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 75922,
+      "truncated": false,
+      "body_sha256": "fcb775ac69c77464b49e8dd9f1d7c3d420fcffba13a0cae7c2e973986b57b14e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internet pa la xente, non pal porg\u00fceyu \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/kn/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:26.898593+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "style-src 'self' 'unsafe-inline' www.mozilla.org; upgrade-insecure-requests; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; default-src 'self' *.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; font-src 'self' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/kn/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "object-src 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; style-src 'self' 'unsafe-inline' www.mozilla.org; default-src 'self' *.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/be/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:27.291782+00:00",
+      "final_url": "https://www.mozilla.org/be/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; object-src 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; base-uri 'none'; default-src 'self' *.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; upgrade-insecure-requests; font-src 'self' www.mozilla.org; frame-ancestors 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 80797,
+      "truncated": false,
+      "body_sha256": "de9a0a464227af6bc00db60f857e27697be034d00e2c19d8ee343f7a90bc1a37",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0406\u043d\u0442\u044d\u0440\u043d\u044d\u0442 \u0434\u043b\u044f \u043b\u044e\u0434\u0437\u0435\u0439, \u0430 \u043d\u0435 \u0434\u043b\u044f \u043f\u0440\u044b\u0431\u044b\u0442\u043a\u0443Sending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/mr/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:28.100342+00:00",
+      "final_url": "https://www.mozilla.org/mr/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; object-src 'none'; default-src 'self' *.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; font-src 'self' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; upgrade-insecure-requests; report-uri https://o1069899.ingest.us.sentry.io/api/4508129260666880/security/?sentry_key=cf05e43cb242aa5a4151de32993d1afa"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 84055,
+      "truncated": false,
+      "body_sha256": "1bcedfb2c89e8b06336fd661da0be4fb7ca252b6abc325c0ee15ff7a60bb8cdf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0932\u094b\u0915\u093e\u0902\u0938\u093e\u0920\u0940 \u0907\u0902\u091f\u0930\u0928\u0947\u091f, \u092b\u093e\u092f\u0926\u094d\u092f\u093e\u0938\u093e\u0920\u0940 \u0928\u093e\u0939\u0940 \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/bg/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:28.475874+00:00",
+      "final_url": "https://www.mozilla.org/bg/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; base-uri 'none'; upgrade-insecure-requests; default-src 'self' *.mozilla.org; font-src 'self' www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; object-src 'none'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 81286,
+      "truncated": false,
+      "body_sha256": "cc45d2fe369e83877ca90ff097af49414c7ca71030a92daa1369c31418ea2217",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442 \u0437\u0430 \u0445\u043e\u0440\u0430\u0442\u0430, \u043d\u0435 \u0437\u0430 \u0438\u0437\u0433\u043e\u0434\u0430 \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ne-NP/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:29.647577+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "style-src 'self' 'unsafe-inline' www.mozilla.org; upgrade-insecure-requests; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; default-src 'self' *.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; font-src 'self' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/ne-NP/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; upgrade-insecure-requests; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; object-src 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; frame-ancestors 'none'; default-src 'self' *.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/br/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:30.656154+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "object-src 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; style-src 'self' 'unsafe-inline' www.mozilla.org; default-src 'self' *.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/br/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; upgrade-insecure-requests; object-src 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' *.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; font-src 'self' www.mozilla.org; base-uri 'none'; frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ta/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:30.926004+00:00",
+      "final_url": "https://www.mozilla.org/ta/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; base-uri 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; object-src 'none'; upgrade-insecure-requests; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 87068,
+      "truncated": false,
+      "body_sha256": "c6321205424cf3b0ee0f0ee3195ecf44667858b54d76c5c688c9d0d4d4d517ac",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0b87\u0ba3\u0bc8\u0baf\u0bae\u0bcd \u0bae\u0b95\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0ba4\u0bbe\u0ba9\u0bcd \u0b87\u0bb2\u0bbe\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0bcd\u0b95\u0bbe\u0b95 \u0b85\u0bb2\u0bcd\u0bb2 \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/bs/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:32.023080+00:00",
+      "final_url": "https://www.mozilla.org/bs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'none'; style-src 'self' 'unsafe-inline' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; default-src 'self' *.mozilla.org; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; upgrade-insecure-requests; object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; font-src 'self' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 107255,
+      "truncated": false,
+      "body_sha256": "ec04c5f5a892776d81b58afa81559b843ffa1dec99cba29826420812dff3aa61",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla \u2014 Internet za ljude, a ne za profitStilizirana zelena zastava na crnoj pozadini, napravljena od 'M' za Mozilla i piksel koji je pomaknut da referencira njegov originalni logo dinosaura.Stilizirana zelena zastava na crnoj pozadini, napravljena od 'M' za Mozilla i piksel koji je pomaknut da re",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/te/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:32.780273+00:00",
+      "final_url": "https://www.mozilla.org/en-US/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "style-src 'self' 'unsafe-inline' www.mozilla.org; upgrade-insecure-requests; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; default-src 'self' *.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; font-src 'self' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 113346,
+      "truncated": false,
+      "body_sha256": "6afe56034238db45af4e09134704eeea6b5ab02a112948f35b7c31bb62ab763f",
+      "redirect_chain": [
+        {
+          "url": "https://www.mozilla.org/te/",
+          "status": 302,
+          "location": "/en-US/",
+          "headers": {
+            "content-security-policy": [
+              "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; object-src 'none'; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; upgrade-insecure-requests; base-uri 'none'; default-src 'self' *.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla - Internet for people, not profit (US)A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to reference its original dinosaur logo.A stylized green flag on a black background, built from the \u2018M\u2019 for Mozilla and a pixel that is displaced to",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ca/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:33.319392+00:00",
+      "final_url": "https://www.mozilla.org/ca/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; upgrade-insecure-requests; font-src 'self' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; default-src 'self' *.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; frame-ancestors 'none'; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 76955,
+      "truncated": false,
+      "body_sha256": "1060c2c08dc51b921d654b7777811413beced570b31c8dde468fdc7513252eef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internet per a la gent, sense afany de lucre \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/ur/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:34.127967+00:00",
+      "final_url": "https://www.mozilla.org/ur/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; upgrade-insecure-requests; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; object-src 'none'; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; font-src 'self' www.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; default-src 'self' *.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 79801,
+      "truncated": false,
+      "body_sha256": "6d83449e09ec541cd86fff18976c7fb9a2796b82c7a5b79ffd9a932f77aaf8a0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0627\u0646\u0679\u0631\u0646\u06cc\u0679 \u0639\u0648\u0627\u0645 \u06a9\u06d2 \u0644\u06cc\u0626\u06d2\u060c \u0645\u0646\u0627\u0641\u0639 \u06a9\u06d2 \u0644\u06cc\u0626\u06d2 \u0646\u06c1\u06cc\u06ba \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/cak/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:34.771028+00:00",
+      "final_url": "https://www.mozilla.org/cak/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; style-src 'self' 'unsafe-inline' www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; default-src 'self' *.mozilla.org; upgrade-insecure-requests; font-src 'self' www.mozilla.org; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; object-src 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; frame-ancestors 'none'; base-uri 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 77225,
+      "truncated": false,
+      "body_sha256": "07fc5f5b5c654694f7946b492f916bd2d359e48f6ae05fc9a3bf6e7a62d29ffe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "K'amaya'l kichin winaqi', man richin ta ch'akoj \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/an/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:35.357319+00:00",
+      "final_url": "https://www.mozilla.org/an/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; default-src 'self' *.mozilla.org; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; upgrade-insecure-requests; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; object-src 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; frame-ancestors 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; base-uri 'none'; font-src 'self' www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; style-src 'self' 'unsafe-inline' www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 76202,
+      "truncated": false,
+      "body_sha256": "e39992ef88250ce618eae175ba677737d0e5084be76240361589fe49e16c083c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internet pa la chent, sin animo de lucro \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/cs/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:36.174466+00:00",
+      "final_url": "https://www.mozilla.org/cs/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; base-uri 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; upgrade-insecure-requests; frame-ancestors 'none'; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org; font-src 'self' www.mozilla.org; object-src 'none'; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; style-src 'self' 'unsafe-inline' www.mozilla.org; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 110219,
+      "truncated": false,
+      "body_sha256": "a170c33ff2f57ccc88b80a3a00d76e729996d3a81936ff45a1507afa6b5b6cbe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla \u2014 Internet pro lidi, ne pro pen\u00edzeStylizovan\u00e1 zelen\u00e1 vlajka na \u010dern\u00e9m pozad\u00ed vytvo\u0159en\u00e1 z p\u00edsmene \"M\" pro Mozilla a pixelu, kter\u00fd je posunut\u00fd a odkazuje na p\u016fvodn\u00ed logo dinosaura.Stylizovan\u00e1 zelen\u00e1 vlajka na \u010dern\u00e9m pozad\u00ed vytvo\u0159en\u00e1 z p\u00edsmene \"M\" pro Mozilla a pixelu, kter\u00fd je posunut\u00fd a odkaz",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/et/",
+      "depth": 3,
+      "parent_url": "https://www.mozilla.org/locales/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:00:36.875269+00:00",
+      "final_url": "https://www.mozilla.org/et/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; style-src 'self' 'unsafe-inline' www.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; object-src 'none'; frame-ancestors 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; font-src 'self' www.mozilla.org; default-src 'self' *.mozilla.org; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 75844,
+      "truncated": false,
+      "body_sha256": "0c51368900d116c909610d49b60a47469de4aad5aab418c4fdb11603a70375ef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Internet inimeste h\u00fcvanguks, mitte tulu eesm\u00e4rgil \u2014 MozillaSending",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "95",
+      "domain": "mozilla.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.mozilla.org/cy/",
+      "depth": 1,
+      "parent_url": "https://www.mozilla.org/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:00:37.365651+00:00",
+      "final_url": "https://www.mozilla.org/cy/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "object-src 'none'; script-src 'self' 'unsafe-eval' 'unsafe-inline' *.google-analytics.com *.googletagmanager.com google-analytics.com googletagmanager.com https://gtm.mozilla.org js.stripe.com s.ytimg.com tagmanager.google.com www.mozilla.org www.youtube.com; img-src 'self' blog.mozilla.org data: https://gtm.mozilla.org images.ctfassets.net www.google-analytics.com www.googletagmanager.com www.mozilla.org; font-src 'self' www.mozilla.org; frame-src 'self' accounts.firefox.com gtm.mozilla.org https://gtm.mozilla.org js.stripe.com www.google-analytics.com www.googletagmanager.com www.youtube.com; style-src 'self' 'unsafe-inline' www.mozilla.org; default-src 'self' *.mozilla.org; form-action 'self' https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org; frame-ancestors 'none'; connect-src 'self' *.analytics.google.com *.google-analytics.com *.googletagmanager.com analytics.google.com google-analytics.com googletagmanager.com gtm.mozilla.org https://abdri3ttkb.execute-api.us-east-2.amazonaws.com https://accounts.firefox.com/ https://basket.mozilla.org https://gtm.mozilla.org o1069899.ingest.sentry.io o1069899.sentry.io region1.google-analytics.com; base-uri 'none'; upgrade-insecure-requests; media-src 'self' assets.mozilla.net videos.cdn.mozilla.net www.mozilla.org"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 108985,
+      "truncated": false,
+      "body_sha256": "e987b469fae3a2439c3755f4b4783b592942582816369e1815d93893a0d7a05e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mozilla \u2014 Rhyngrwyd i bobl, nid elwBaner werdd wedi'i steilio ar gefndir du, wedi\u2019i hadeiladu o\u2019r \u2018M\u2019 ar gyfer Mozilla a phicsel sy\u2019n cael ei ddadleoli i gyfeirio at ei logo dinosor gwreiddiol.Baner werdd wedi'i steilio ar gefndir du, wedi\u2019i hadeiladu o\u2019r \u2018M\u2019 ar gyfer Mozilla a phicsel sy\u2019n cael ei ",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mozilla.org/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.148947+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mozilla.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://mozilla.org/robots.txt",
+          "status": 301,
+          "location": "https://www.mozilla.org/robots.txt"
+        }
+      ],
+      "body_sha256": "cf0fd2842659297b0d6fce407bed86bf424ae6666051b881dbd72e871d687fe3",
+      "body": "user-agent: *\ndisallow: /*/newsletter/existing/\ndisallow: /*/etc/\n"
+    },
+    {
+      "url": "https://www.mozilla.org/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.648090+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mozilla.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "cf0fd2842659297b0d6fce407bed86bf424ae6666051b881dbd72e871d687fe3",
+      "body": "user-agent: *\ndisallow: /*/newsletter/existing/\ndisallow: /*/etc/\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.mozilla.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 20.96
+}

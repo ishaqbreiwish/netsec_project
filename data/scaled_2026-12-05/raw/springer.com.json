@@ -1,0 +1,91 @@
+{
+  "site": {
+    "rank": "308",
+    "domain": "springer.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "308",
+      "domain": "springer.com",
+      "stratum": "101-1000",
+      "requested_url": "https://springer.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:50.573734+00:00",
+      "final_url": "https://www.springer.com/",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://springer.com/",
+          "status": 301,
+          "location": "https://www.springer.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.springer.com/",
+          "status": 301,
+          "location": "https://link.springer.com/brands/springer",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://springer.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:50.026344+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.springer.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://springer.com/robots.txt",
+          "status": 301,
+          "location": "https://www.springer.com/robots.txt"
+        }
+      ],
+      "body_sha256": "9deaa339bbddb3b20c37c05b7537188f86204eb966c6fd98b8eac31cd406e696",
+      "body": "User-agent: *\nAllow: /\nAllow: /$\nDisallow: */product-search*\nDisallow: */search*\nDisallow: */product-marketing-tool/*\nDisallow: */booksellers/forthcoming-titles-alert*\nDisallow: */1000$\nDisallow: *wicket:interface*\n\nSitemap: https://www.springer.com/legacy-sitemaps/springer-sitemap.xml"
+    },
+    {
+      "url": "https://www.springer.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:50.573520+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.springer.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9deaa339bbddb3b20c37c05b7537188f86204eb966c6fd98b8eac31cd406e696",
+      "body": "User-agent: *\nAllow: /\nAllow: /$\nDisallow: */product-search*\nDisallow: */search*\nDisallow: */product-marketing-tool/*\nDisallow: */booksellers/forthcoming-titles-alert*\nDisallow: */1000$\nDisallow: *wicket:interface*\n\nSitemap: https://www.springer.com/legacy-sitemaps/springer-sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.33
+}

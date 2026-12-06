@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "403",
+    "domain": "go.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "403",
+      "domain": "go.com",
+      "stratum": "101-1000",
+      "requested_url": "https://go.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:07.869798+00:00",
+      "final_url": "https://www.go.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 360412,
+      "truncated": false,
+      "body_sha256": "c1257cbedd975872fcdd409a34dc308e2fe22a76d7af6f806d1b997d93a3105f",
+      "redirect_chain": [
+        {
+          "url": "https://go.com/",
+          "status": 301,
+          "location": "https://www.go.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Go.com | The Walt Disney Company\u00a0",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://go.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:07.396244+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.go.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://go.com/robots.txt",
+          "status": 301,
+          "location": "https://www.go.com/robots.txt"
+        }
+      ],
+      "body_sha256": "14a7f27ad6aa72167f654474ca38730ea407cdaebfa259907028002b9937a417",
+      "body": "User-Agent: *\nDisallow: /7046/\nDisallow: /*?\nDisallow: /products/\nDisallow: /_xd/\nDisallow: /_did/\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: https://www.go.com/sitemap.xml\n\nUser-agent: Google-Extended\nDisallow: /"
+    },
+    {
+      "url": "https://www.go.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:07.869702+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.go.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "14a7f27ad6aa72167f654474ca38730ea407cdaebfa259907028002b9937a417",
+      "body": "User-Agent: *\nDisallow: /7046/\nDisallow: /*?\nDisallow: /products/\nDisallow: /_xd/\nDisallow: /_did/\n\nUser-agent: GPTBot\nDisallow: /\n\nSitemap: https://www.go.com/sitemap.xml\n\nUser-agent: Google-Extended\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.go.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.51
+}

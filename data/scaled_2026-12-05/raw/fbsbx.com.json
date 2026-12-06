@@ -1,0 +1,63 @@
+{
+  "site": {
+    "rank": "795",
+    "domain": "fbsbx.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "795",
+      "domain": "fbsbx.com",
+      "stratum": "101-1000",
+      "requested_url": "https://fbsbx.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:39.021471+00:00",
+      "final_url": "https://fbsbx.com/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;script-src *.facebook.com static.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'unsafe-inline' 'unsafe-eval' blob: data: 'self' https://*.google-analytics.com *.google.com;style-src data: blob: 'unsafe-inline' *.fbcdn.net *.facebook.com *.fbsbx.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' *.fbsbx.com https://*.google-analytics.com *.doubleclick.net;font-src *.fbsbx.com fbsbx.com *.fbcdn.net data: https://fonts.gstatic.com;img-src *.facebook.com *.fbsbx.com *.fbcdn.net data: blob: https://*.google-analytics.com;media-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;child-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;frame-src *.instagram.com *.facebook.com https://*.youtube.com *.twitter.com;manifest-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;object-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;worker-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;"
+        ],
+        "content-security-policy-report-only": [
+          "default-src blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;script-src *.facebook.com static.facebook.com *.fbcdn.net *.facebook.net 127.0.0.1:* 'unsafe-inline' 'unsafe-eval' blob: data: 'self' https://*.google-analytics.com *.google.com;style-src data: blob: 'unsafe-inline' *.fbcdn.net *.facebook.com *.fbsbx.com;connect-src *.facebook.com facebook.com *.fbcdn.net *.facebook.net wss://*.facebook.com:* attachment.fbsbx.com ws://localhost:* blob: *.cdninstagram.com 'self' *.fbsbx.com https://*.google-analytics.com *.doubleclick.net;font-src *.fbsbx.com fbsbx.com *.fbcdn.net data: https://fonts.gstatic.com;img-src *.facebook.com *.fbsbx.com *.fbcdn.net data: blob: https://*.google-analytics.com;media-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;child-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;frame-src *.instagram.com *.facebook.com https://*.youtube.com *.twitter.com;manifest-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;object-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;worker-src data: blob: *.fbcdn.net *.facebook.com *.fbsbx.com connect.facebook.net;report-uri https://www.facebook.com/csp/reporting/?m=tr_exp&minimize=0;"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 126,
+      "truncated": false,
+      "body_sha256": "5a5e6fcc42e2ddddb4b338526b9b600b008dc3a7c2aee42140fc48cbef6e5de3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://fbsbx.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:39.021464+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://fbsbx.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "5a5e6fcc42e2ddddb4b338526b9b600b008dc3a7c2aee42140fc48cbef6e5de3",
+      "body": "<!DOCTYPE html><html><head><title>Not Found</title></head><body> The requested URL was not found on this server </body></html>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "fbsbx.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.6
+}

@@ -1,0 +1,850 @@
+{
+  "site": {
+    "rank": "392",
+    "domain": "plesk.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://plesk.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:06.846404+00:00",
+      "final_url": "https://www.plesk.com/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 777491,
+      "truncated": false,
+      "body_sha256": "7db2251449fe80da26cd9131ef604b4c3c4267c8206a6a6425a16cb1d80fa532",
+      "redirect_chain": [
+        {
+          "url": "https://plesk.com/",
+          "status": 301,
+          "location": "https://www.plesk.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web Hosting & Server Management Platform | Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/developers/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:07.656442+00:00",
+      "final_url": "https://www.plesk.com/developers/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 606560,
+      "truncated": false,
+      "body_sha256": "20890b7f66e28211f62361443efa985a34c59125bca773667ebaf8dd52340686",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk for Developers. Online Development Platform",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/editions",
+      "depth": 2,
+      "parent_url": "https://www.plesk.com/developers/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:08.446927+00:00",
+      "final_url": "https://www.plesk.com/editions/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 574860,
+      "truncated": false,
+      "body_sha256": "2e4cf7bb96acb21b50ec73d872d55a82ff91fe3369b69e5c2a150055eea5de24",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/editions",
+          "status": 301,
+          "location": "https://www.plesk.com/editions/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Editions - Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/extensions/developer-pack/",
+      "depth": 3,
+      "parent_url": "https://www.plesk.com/editions/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:08.998762+00:00",
+      "final_url": "https://www.plesk.com/extensions/developer-pack/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 618173,
+      "truncated": false,
+      "body_sha256": "c6a1ddb1b947e71710d314d823dc58ae99a78df9d11952628b08621f16dfbead",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Developer Pack extension - Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/content-managers/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:09.520864+00:00",
+      "final_url": "https://www.plesk.com/content-managers/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 583338,
+      "truncated": false,
+      "body_sha256": "82483c68c4d7814713c893c9797f1c93c9665c7784b4e509256c91697f96e674",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk for Content Manager",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/pricing",
+      "depth": 2,
+      "parent_url": "https://www.plesk.com/developers/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:10.406236+00:00",
+      "final_url": "https://www.plesk.com/pricing/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 776991,
+      "truncated": false,
+      "body_sha256": "0ef2ed06e1d89bab723fa0c58722bbb4904710f2d1dd08a8a7c3d0f75910b5af",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/pricing",
+          "status": 301,
+          "location": "https://www.plesk.com/pricing/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Pricing | Flexible Plans for Hosting & Server Management",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/customer-licensing-guide/",
+      "depth": 3,
+      "parent_url": "https://www.plesk.com/pricing/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:11.047441+00:00",
+      "final_url": "https://www.plesk.com/customer-licensing-guide/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 464011,
+      "truncated": false,
+      "body_sha256": "d32442ab933f8df8b47987bc8db164ef015e1c4da30003a5a00037ab20e6ff94",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Customer Licensing Guide 2027 - Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/agencies/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:11.536484+00:00",
+      "final_url": "https://www.plesk.com/agencies/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 627362,
+      "truncated": false,
+      "body_sha256": "d631c60641e0185d1d57820c8a5d638f0c81f66475e308f21d2b5190e1b51a4c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Control Panel And Hosting For Digital Agencies",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/partners/use/",
+      "depth": 2,
+      "parent_url": "https://www.plesk.com/agencies/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:12.104537+00:00",
+      "final_url": "https://www.plesk.com/partners/use/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 488954,
+      "truncated": false,
+      "body_sha256": "a84292c3c14e3599a3e3942bf9fbae75f042671b1d3da4a7b1a95adb3145a6c2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Partner Program - Use Plesk and Experience Full Scalability",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/freetrial",
+      "depth": 3,
+      "parent_url": "https://www.plesk.com/pricing/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:13.515748+00:00",
+      "final_url": "https://www.plesk.com/plesk-free-download/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 593608,
+      "truncated": false,
+      "body_sha256": "6d909647702ff28ab7dbe33237ef4b344af61575beb8d98affd8e4d3f7409847",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/freetrial",
+          "status": 301,
+          "location": "/plesk-onyx-free-download/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'; default-src https: *.crazyegg.com blob:; frame-src https: 'self' 'unsafe-inline' 'unsafe-eval'; script-src https: 'self' 'unsafe-inline' 'unsafe-eval' *.crazyegg.com blob:; connect-src 'self' https: wss: *.crazyegg.com; img-src https: 'self' data: *.crazyegg.com; style-src https: 'unsafe-inline'; font-src https: 'unsafe-inline' data:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        },
+        {
+          "url": "https://www.plesk.com/plesk-onyx-free-download/",
+          "status": 301,
+          "location": "/plesk-free-download/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'; default-src https: *.crazyegg.com blob:; frame-src https: 'self' 'unsafe-inline' 'unsafe-eval'; script-src https: 'self' 'unsafe-inline' 'unsafe-eval' *.crazyegg.com blob:; connect-src 'self' https: wss: *.crazyegg.com; img-src https: 'self' data: *.crazyegg.com; style-src https: 'unsafe-inline'; font-src https: 'unsafe-inline' data:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Free Trial | Plesk License For Free Webhosting",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/careers/praktikum-hr/",
+      "depth": 4,
+      "parent_url": "https://www.plesk.com/plesk-free-download/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:14.167480+00:00",
+      "final_url": "https://www.plesk.com/careers/praktikum-hr/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 457164,
+      "truncated": false,
+      "body_sha256": "5f604a7d34f7267395390c3b70a7ff4927435e2b084cc925a2b9232ab1103b7f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Praktikant/Werkstudent Human Resources (m/w/d) - Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/it-admins/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:14.746313+00:00",
+      "final_url": "https://www.plesk.com/it-admins/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 570146,
+      "truncated": false,
+      "body_sha256": "9e281af31d88f99dc68b168f20fb15d6cd5dc374691565aa62193fd76a645b17",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk for IT Admins and WebOps",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/contact-us",
+      "depth": 3,
+      "parent_url": "https://www.plesk.com/pricing/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:15.609277+00:00",
+      "final_url": "https://www.plesk.com/contact-us/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 537315,
+      "truncated": false,
+      "body_sha256": "030ac4a84e961c6e369196b9ba68ee939137fce6d492fa1d8794d459c9b53eed",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/contact-us",
+          "status": 301,
+          "location": "https://www.plesk.com/contact-us/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Us - Plesk Support Will Help",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/contact-support/",
+      "depth": 4,
+      "parent_url": "https://www.plesk.com/contact-us/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:16.190382+00:00",
+      "final_url": "https://www.plesk.com/contact-support/",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'; default-src https: *.crazyegg.com blob:; frame-src https: 'self' 'unsafe-inline' 'unsafe-eval'; script-src https: 'self' 'unsafe-inline' 'unsafe-eval' *.crazyegg.com blob:; connect-src 'self' https: wss: *.crazyegg.com; img-src https: 'self' data: *.crazyegg.com; style-src https: 'unsafe-inline'; font-src https: 'unsafe-inline' data:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/contact-support/",
+          "status": 301,
+          "location": "https://support.plesk.com/hc/en-us",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'; default-src https: *.crazyegg.com blob:; frame-src https: 'self' 'unsafe-inline' 'unsafe-eval'; script-src https: 'self' 'unsafe-inline' 'unsafe-eval' *.crazyegg.com blob:; connect-src 'self' https: wss: *.crazyegg.com; img-src https: 'self' data: *.crazyegg.com; style-src https: 'unsafe-inline'; font-src https: 'unsafe-inline' data:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/infrastructure-providers/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:16.757361+00:00",
+      "final_url": "https://www.plesk.com/infrastructure-providers/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 543930,
+      "truncated": false,
+      "body_sha256": "b7352000731865af0a2d670cd79747e4439000eecf6dc3d6c345393a11728ccf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk for Hosting Infrastructure Providers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/solusvm/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:17.181380+00:00",
+      "final_url": "https://www.plesk.com/solusvm/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 1181661,
+      "truncated": false,
+      "body_sha256": "5471047faeb10d2b595ce1080952b870cd0503d8e231874b329338a53d036fa6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Solusvm \u2014 Infrastructure Management Platform",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/features/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:17.827633+00:00",
+      "final_url": "https://www.plesk.com/features/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 861202,
+      "truncated": false,
+      "body_sha256": "ffdb5e159d06cfe33b79ceb58b9e7275508081507caae3b664ab3da925d46017",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Project Dashboard Features - Plesk",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/lifecycle-policy/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:18.269372+00:00",
+      "final_url": "https://www.plesk.com/lifecycle-policy/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 534163,
+      "truncated": false,
+      "body_sha256": "e9c4b24705b401a371164b1298d4ae6991bbb6f856e61174ae7def267ad2f5ba",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Plesk Version Lifecycle Policy",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/blog/various/extended-life-support-oses-update/",
+      "depth": 2,
+      "parent_url": "https://www.plesk.com/lifecycle-policy/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:19.153643+00:00",
+      "final_url": "https://www.plesk.com/blog/various/extended-lifecycle-support-oses-update/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 624315,
+      "truncated": false,
+      "body_sha256": "533fd4dd51df6ab698350a0d6b1ab794e545901178ed6f8e24240b4133bfb76c",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/blog/various/extended-life-support-oses-update/",
+          "status": 301,
+          "location": "/blog/various/extended-lifecycle-support-oses-update/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'; default-src https: *.crazyegg.com blob:; frame-src https: 'self' 'unsafe-inline' 'unsafe-eval'; script-src https: 'self' 'unsafe-inline' 'unsafe-eval' *.crazyegg.com blob:; connect-src 'self' https: wss: *.crazyegg.com; img-src https: 'self' data: *.crazyegg.com; style-src https: 'unsafe-inline'; font-src https: 'unsafe-inline' data:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Extended Lifecycle Support OSes Update",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/professional-services",
+      "depth": 2,
+      "parent_url": "https://www.plesk.com/lifecycle-policy/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:20.050663+00:00",
+      "final_url": "https://www.plesk.com/professional-services/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 480770,
+      "truncated": false,
+      "body_sha256": "b768bda34c372e98418a6fe35e0d5e802434501871e3a5f029e7f00d1a043424",
+      "redirect_chain": [
+        {
+          "url": "https://www.plesk.com/professional-services",
+          "status": 301,
+          "location": "https://www.plesk.com/professional-services/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self';"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Professional Services - Plesk migration, setup and configuration",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "392",
+      "domain": "plesk.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.plesk.com/socialbee/",
+      "depth": 1,
+      "parent_url": "https://www.plesk.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:20.840815+00:00",
+      "final_url": "https://www.plesk.com/socialbee/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 590819,
+      "truncated": false,
+      "body_sha256": "fea053d9b9f4ddb32d0ecbc6e7fc29a03059f94d58f8bebb9acf4b36337e94ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SocialBee \u2014 Social Media Management Tool",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://plesk.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:06.341169+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.plesk.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://plesk.com/robots.txt",
+          "status": 301,
+          "location": "https://www.plesk.com/robots.txt"
+        }
+      ],
+      "body_sha256": "4be359500e94ab7012a02835ef4a6c40bac5f07fc02a86f40ea72f21ff81c3e8",
+      "body": "User-agent: *\r\nDisallow: /wp-admin\r\nDisallow: /*?\r\n\r\nSitemap: https://www.plesk.com/sitemap_index.xml"
+    },
+    {
+      "url": "https://www.plesk.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:06.846371+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.plesk.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "4be359500e94ab7012a02835ef4a6c40bac5f07fc02a86f40ea72f21ff81c3e8",
+      "body": "User-agent: *\r\nDisallow: /wp-admin\r\nDisallow: /*?\r\n\r\nSitemap: https://www.plesk.com/sitemap_index.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.plesk.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 15.38
+}

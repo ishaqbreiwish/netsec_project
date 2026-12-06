@@ -1,0 +1,73 @@
+{
+  "site": {
+    "rank": "64",
+    "domain": "wa.me",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "64",
+      "domain": "wa.me",
+      "stratum": "1-100",
+      "requested_url": "https://wa.me/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:16.076725+00:00",
+      "final_url": "https://wa.me/",
+      "status": 302,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: *.whatsapp.net *.whatsapp.com *.fbcdn.net *.facebook.com *.facebook.net;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-0TldPR5A' 'self' blob: *.fbcdn.net;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' blob: *.fbcdn.net *.facebook.net;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net 'self' data: blob:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net static.xx.fbcdn.net 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' blob: whatsapp:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-0TldPR5A' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://wa.me/",
+          "status": 302,
+          "location": "https://api.whatsapp.com/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' blob: *.whatsapp.net *.whatsapp.com *.fbcdn.net *.facebook.com *.facebook.net;script-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-0TldPR5A' 'self' blob: *.fbcdn.net;style-src *.whatsapp.com *.whatsapp.net 'unsafe-inline' *.facebook.com 'self' blob: *.fbcdn.net *.facebook.net;connect-src *.whatsapp.com *.whatsapp.net wss://*.facebook.com:* *.fbcdn.net 'self' data: blob:;font-src *.whatsapp.com *.whatsapp.net *.facebook.com static.xx.fbcdn.net 'self' data: blob:;img-src *.whatsapp.com *.whatsapp.net *.facebook.com *.fbcdn.net static.xx.fbcdn.net 'self' data: blob:;media-src *.fbcdn.net 'self' data: blob:;child-src 'self' data: blob:;frame-src *.facebook.com *.whatsapp.com 'self' blob: whatsapp:;manifest-src 'self' data: blob:;object-src 'self' data: blob:;worker-src *.whatsapp.com *.whatsapp.net *.facebook.com *.facebook.net 'nonce-0TldPR5A' 'self' data: blob:;block-all-mixed-content;upgrade-insecure-requests;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://wa.me/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.075907+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://wa.me/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6ceebd7d44206c973321a46e46b94102a8edcc37eea87394b2dd94ffe713df8d",
+      "body": "# Notice: Collection of data on WhatsApp through automated means is prohibited\n# See: https://www.whatsapp.com/legal/terms-of-service\nuser-agent: *\ndisallow: /usephone/\ndisallow: /message/\ndisallow: /qr/\ndisallow: /pay/\ndisallow: /stickerpack/\ndisallow: /biztools/\ndisallow: /settings/\ndisallow: /disappearing_messages/\ndisallow: /download/\ndisallow: /archive_settings/\ndisallow: /tos/\ndisallow: /support/\ndisallow: /bizsearch/\ndisallow: /directory/\ndisallow: /guia/\ndisallow: /profile/\ndisallow: /status/\ndisallow: /premium/\ndisallow: /community/\ndisallow: /advertise/\ndisallow: /biztab/\ndisallow: /biz-edit-profile/\ndisallow: /biz-edit-description/\ndisallow: /biz-edit-catalog/\ndisallow: /biz-location/\ndisallow: /biz-hours/\ndisallow: /biz-linked-accounts/\ndisallow: /privacy/\ndisallow: /biz-website/\ndisallow: /proxy/\ndisallow: /biz-price-tier/\ndisallow: /chat-transfer/\ndisallow: /calling/\ndisallow: /ais/\ndisallow: /marketing-message/\ndisallow: /invite/\ndisallow: /contacts/\ndisallow: /edit-profile-picture/\ndisallow: /wabai/\ndisallow: /notifications/\ndisallow: /favorites/\ndisallow: /meta_verified/\ndisallow: /biz-agents-onboarding/\ndisallow: /subscription_hub/\ndisallow: /share-whatsapp-web/\ndisallow: /biz-ai-learning-summary/\ndisallow: /waffle/\ndisallow: /family/\ndisallow: /daily-ads-summary/\ndisallow: /tools/\ndisallow: /join_nova_waitlist/\ndisallow: /man/\ndisallow: /hatch/\ndisallow: /subscriptions/\ndisallow: /biz-broadcast-home/\ndisallow: /business-broadcast/\nsitemap: https://wa.me/smp/wa_smb_custom_url.xml.gz"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.81
+}

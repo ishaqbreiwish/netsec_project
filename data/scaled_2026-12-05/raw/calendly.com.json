@@ -1,0 +1,682 @@
+{
+  "site": {
+    "rank": "416",
+    "domain": "calendly.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:08.665257+00:00",
+      "final_url": "https://calendly.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self' https:; base-uri 'self'; object-src 'none'; script-src 'self' https: 'report-sample'; style-src 'self' https: 'report-sample'; img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self' https: wss:; report-uri /csp-reporting; report-to csp-reporting"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 952543,
+      "truncated": false,
+      "body_sha256": "c5ada509caba72631e21f478d7105f54f8ab292c45110c4328befcc73ee5565f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meeting Scheduling Software and AI Meeting Tools | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/pricing",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:09.397430+00:00",
+      "final_url": "https://calendly.com/pricing",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1196898,
+      "truncated": false,
+      "body_sha256": "9d50f2bec05650dd64bcc17d3a756153ddcff63be138796025a1fde7ca5eafc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pricing | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/contact",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:09.878991+00:00",
+      "final_url": "https://calendly.com/contact",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 211348,
+      "truncated": false,
+      "body_sha256": "f670195089d6c7bda87fd999e1b4f10cbc8de8e4e43a14d8b565da6d8b820c9f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Sales | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/event_types/user/me",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:10.330151+00:00",
+      "error": "robots_denied",
+      "final_url": "https://calendly.com/app/login",
+      "redirect_chain": [
+        {
+          "url": "https://calendly.com/event_types/user/me",
+          "status": 302,
+          "location": "https://calendly.com/app/login",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/scheduling",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:10.580512+00:00",
+      "final_url": "https://calendly.com/scheduling",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 424815,
+      "truncated": false,
+      "body_sha256": "6126f386783f6e6223d583c2aae30aad6df3dd54bf098609ab6c3bc1a37ec0ff",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Automated scheduling software | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/ai-assistant",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:11.445431+00:00",
+      "final_url": "https://calendly.com/ai-assistant",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 431063,
+      "truncated": false,
+      "body_sha256": "72bc852f7d0afe545f67e25fb1446e8d3ebd546137d0ee8d324daa6245913c56",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Assistant | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/notetaker",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:11.850330+00:00",
+      "final_url": "https://calendly.com/notetaker",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 432111,
+      "truncated": false,
+      "body_sha256": "327c2979da41eed235de0b9bab5b38fef2ce7a3af6063dc14a4ae86035691148",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Meeting Notetaker | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/customers/kitty-of-angels",
+      "depth": 2,
+      "parent_url": "https://calendly.com/notetaker",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:12.410678+00:00",
+      "final_url": "https://calendly.com/customers/kitty-of-angels",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 275828,
+      "truncated": false,
+      "body_sha256": "cf1313d4541b478770a224c5fed08a7aac8917c8d69b74689410a6de1d4155d0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kitty of Angels stays organized with Notetaker | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/blog/notetaker-etiquette",
+      "depth": 3,
+      "parent_url": "https://calendly.com/customers/kitty-of-angels",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:12.889678+00:00",
+      "final_url": "https://calendly.com/blog/notetaker-etiquette",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 324361,
+      "truncated": false,
+      "body_sha256": "0a3dea711f3da79f31f910663cabe10ac7779262f02878cdb164a092582db7c0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI notetaker etiquette guide | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/app/external_tracked_meeting/sample",
+      "depth": 3,
+      "parent_url": "https://calendly.com/customers/kitty-of-angels",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:13.401166+00:00",
+      "error": "robots_denied",
+      "final_url": "https://calendly.com/app/external_tracked_meeting/sample",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/contacts",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:13.401551+00:00",
+      "final_url": "https://calendly.com/contacts",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 360012,
+      "truncated": false,
+      "body_sha256": "4091458e825d15a40aacd61dbc8c910a8d30f911fbc747623acadd56d26abfd6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact management without the busywork | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/payments",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:13.709600+00:00",
+      "final_url": "https://calendly.com/payments",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 350551,
+      "truncated": false,
+      "body_sha256": "5f03d14288955e30cdca8711ffb6c3f777c087aea2a652d0f0e63816c9d6ca66",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get paid for your services | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/integration",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:14.213492+00:00",
+      "final_url": "https://calendly.com/integration",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 704488,
+      "truncated": false,
+      "body_sha256": "9c1e690fe6252645fd0066d04183bba28d34b2957188c91de8db456080049bca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Integrations | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/security",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:14.787309+00:00",
+      "final_url": "https://calendly.com/security",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 607280,
+      "truncated": false,
+      "body_sha256": "8bb1a0270ae4f4ff644681a974fca87c27cb22511a0f6392561626fc46e58da2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/help/calendly-platform-security-and-compliance",
+      "depth": 2,
+      "parent_url": "https://calendly.com/security",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:15.257580+00:00",
+      "final_url": "https://calendly.com/help/calendly-platform-security-and-compliance",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 695770,
+      "truncated": false,
+      "body_sha256": "5e33cc79bc0f70bb7a05a94ceb5e1c7f51e7427c3a4e2c9922bef02035d92a61",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Calendly Platform Security and Compliance | Calendly Help",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/learn/it-teams",
+      "depth": 3,
+      "parent_url": "https://calendly.com/help/calendly-platform-security-and-compliance",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:15.863650+00:00",
+      "final_url": "https://calendly.com/learn/it-teams",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 598925,
+      "truncated": false,
+      "body_sha256": "01d26320da9ff521c8a159c712be83604df6639070685fd2acaf9982c9236bcb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "IT Teams | Calendly Learn",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/features/mobile-apps",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:16.563817+00:00",
+      "final_url": "https://calendly.com/features/mobile-apps",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 530579,
+      "truncated": false,
+      "body_sha256": "c7cc5511c535ec1c567f3a1d8eff8fb5d35e02f4e1fe0db0a75bbe076e9236be",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mobile Apps | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/solutions/individuals",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:16.839266+00:00",
+      "final_url": "https://calendly.com/solutions/individuals",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 784088,
+      "truncated": false,
+      "body_sha256": "c06ce4e72c5fd6e8598baf4677f4f4f4a43ce160262e7767531936b826458676",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Scheduling and AI Meeting Management for Entrepreneurs | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/demo",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:17.339154+00:00",
+      "final_url": "https://calendly.com/demo",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 242095,
+      "truncated": false,
+      "body_sha256": "9025fe7ac91fc187592c0229dd64ffd013b6a1133ec67ee092a5bca8c632707c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get a Calendly Demo | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/resources",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:17.840553+00:00",
+      "final_url": "https://calendly.com/resources",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 797804,
+      "truncated": false,
+      "body_sha256": "4c6127bcbbf8cd01d9b85aaaca22fbf317f3b31581edd37359d42d44c2af6ad0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Resources | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/about",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:18.399653+00:00",
+      "final_url": "https://calendly.com/about",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 591724,
+      "truncated": false,
+      "body_sha256": "c83a483dab011eb8c748648d32ac93660b35761b8789c5f4a10b2e0cdf7e51e0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Us | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "416",
+      "domain": "calendly.com",
+      "stratum": "101-1000",
+      "requested_url": "https://calendly.com/release-notes",
+      "depth": 1,
+      "parent_url": "https://calendly.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:01:18.863517+00:00",
+      "final_url": "https://calendly.com/release-notes",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 380618,
+      "truncated": false,
+      "body_sha256": "d88240331e40677a46493528ccb1f2b01cfe6107e3b6afb426befa49c62a5717",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Release notes | Calendly",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://calendly.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:08.665073+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://calendly.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0bc39da8943d0ba14995453d49ea18216195b036f97c135bd17a52aa9410ba2d",
+      "body": "User-Agent: *\nAllow: /llms.txt\nAllow: /pricing\nDisallow: /abuse_reports/new\nDisallow: /*?*\nDisallow: /app/\n\nUser-Agent: ia_archiver\nAllow: /$\nAllow: /llms.txt\nAllow: /pricing\nDisallow: /\n\nUser-Agent: CCBot\nAllow: /llms.txt\nAllow: /pricing\nDisallow: /\n\nHost: https://calendly.com\nSitemap: https://calendly.com/marketing-site/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "calendly.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 11.01
+}

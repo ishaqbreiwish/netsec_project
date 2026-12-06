@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "755",
+    "domain": "homedepot.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "755",
+      "domain": "homedepot.com",
+      "stratum": "101-1000",
+      "requested_url": "https://homedepot.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:36.910304+00:00",
+      "final_url": "https://www.homedepot.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 371,
+      "truncated": false,
+      "body_sha256": "fb24236756518deff73c43a156930811db6a16f6f89e5696de7b8ba4e4424e8f",
+      "redirect_chain": [
+        {
+          "url": "https://homedepot.com/",
+          "status": 301,
+          "location": "https://www.homedepot.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://homedepot.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:36.423833+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.homedepot.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://homedepot.com/robots.txt",
+          "status": 301,
+          "location": "https://www.homedepot.com/robots.txt"
+        }
+      ],
+      "body_sha256": "74c50c533fb5af97bf237e6ff65f94823fb90d9b5447b2e40a55166215e0c232",
+      "body": "# robots.txt for https://www.homedepot.com/\nUser-agent: *\nDisallow: /*SiteMapView*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=List*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=A*\nDisallow: /*CheckoutSignIn*\nDisallow: /*OrderItemUpdate*\nDisallow: /*THDLogon*\nDisallow: /*ShippingMethod*\nDisallow: /*OrderItemDisplayViewShiptoAssoc*\nDisallow: /*DeliveryCalendar*\nDisallow: /*OrderItemAdd*\nDisallow: /*MoreViewsPage*\nDisallow: /*Search?*\nDisallow: /*NCNI-5*\nDisallow: /*recordCompareList*\nDisallow: /*PLP_Overlay*\nDisallow: /*Ntt-*\nDisallow: /*Ntk-*\nDisallow: /*AjaxNavigation*\nDisallow: /*Fragments/\nDisallow: /s/\nDisallow: /p/qv/\nDisallow: /*OnlineAccount*\nDisallow: /*mycart*\nDisallow: /*mycheckout*\nDisallow: /*usebeta*\nDisallow: /canvas/\nDisallow: /pep/\nDisallow: /auth/view/signin?redirect=*\nDisallow: /auth/view/createaccount?redirect=*\nDisallow: /clickstream-producer/v1/publish\nDisallow: /l/search/*\nDisallow: /l/detail/*\nDisallow: /b/Featured-Products*\nDisallow: /compare?*\nDisallow: /schedule-a-measure/\nDisallow: /services/*/reviews/page/*\nAllow: /services/*/reviews/page/1$ \nDisallow: /e/\nDisallow: /custom-blinds/Configurator*\nDisallow: /cart$ \nDisallow: /cart/\nDisallow: /cart*\nDisallow: /checkout*\nDisallow: /order-confirmation*\nDisallow: /customer/account/v1/citi/renderFormParameters\nDisallow: /list/view/details/*\n\n\nSitemap: https://www.homedepot.com/sitemap/main.xml"
+    },
+    {
+      "url": "https://www.homedepot.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:36.910079+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.homedepot.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "74c50c533fb5af97bf237e6ff65f94823fb90d9b5447b2e40a55166215e0c232",
+      "body": "# robots.txt for https://www.homedepot.com/\nUser-agent: *\nDisallow: /*SiteMapView*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=List*\nDisallow: /*Navigation?Ns=P_Topseller_Sort|style=A*\nDisallow: /*CheckoutSignIn*\nDisallow: /*OrderItemUpdate*\nDisallow: /*THDLogon*\nDisallow: /*ShippingMethod*\nDisallow: /*OrderItemDisplayViewShiptoAssoc*\nDisallow: /*DeliveryCalendar*\nDisallow: /*OrderItemAdd*\nDisallow: /*MoreViewsPage*\nDisallow: /*Search?*\nDisallow: /*NCNI-5*\nDisallow: /*recordCompareList*\nDisallow: /*PLP_Overlay*\nDisallow: /*Ntt-*\nDisallow: /*Ntk-*\nDisallow: /*AjaxNavigation*\nDisallow: /*Fragments/\nDisallow: /s/\nDisallow: /p/qv/\nDisallow: /*OnlineAccount*\nDisallow: /*mycart*\nDisallow: /*mycheckout*\nDisallow: /*usebeta*\nDisallow: /canvas/\nDisallow: /pep/\nDisallow: /auth/view/signin?redirect=*\nDisallow: /auth/view/createaccount?redirect=*\nDisallow: /clickstream-producer/v1/publish\nDisallow: /l/search/*\nDisallow: /l/detail/*\nDisallow: /b/Featured-Products*\nDisallow: /compare?*\nDisallow: /schedule-a-measure/\nDisallow: /services/*/reviews/page/*\nAllow: /services/*/reviews/page/1$ \nDisallow: /e/\nDisallow: /custom-blinds/Configurator*\nDisallow: /cart$ \nDisallow: /cart/\nDisallow: /cart*\nDisallow: /checkout*\nDisallow: /order-confirmation*\nDisallow: /customer/account/v1/citi/renderFormParameters\nDisallow: /list/view/details/*\n\n\nSitemap: https://www.homedepot.com/sitemap/main.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.homedepot.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.45
+}

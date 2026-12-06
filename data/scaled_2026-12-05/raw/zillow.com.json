@@ -1,0 +1,693 @@
+{
+  "site": {
+    "rank": "789",
+    "domain": "zillow.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://zillow.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:39.696576+00:00",
+      "final_url": "https://www.zillow.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 490140,
+      "truncated": false,
+      "body_sha256": "7a0f08a954e89e833c66969ca7781295196e813c1c94257fa168da7bac5ac3b3",
+      "redirect_chain": [
+        {
+          "url": "https://zillow.com/",
+          "status": 301,
+          "location": "https://www.zillow.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/homes/for_sale/",
+      "depth": 1,
+      "parent_url": "https://www.zillow.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:41.249044+00:00",
+      "final_url": "https://www.zillow.com/homes/for_sale/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 693097,
+      "truncated": false,
+      "body_sha256": "34be952f74244a70bb288560098a36471fdfe51398ec0bc05d07d65735da7e16",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Atlanta GA Real Estate - Atlanta GA Homes For Sale | ZillowLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "depth": 2,
+      "parent_url": "https://www.zillow.com/homes/for_sale/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:42.144963+00:00",
+      "final_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 928518,
+      "truncated": false,
+      "body_sha256": "7b4da2362a9df73aa0d2a20ec7d1fc9dee5c171a7b289d0e0fab9e0f20bd1290",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2965 Pharr Court South NW APT 416, Atlanta, GA 30305 | MLS #10898922 | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/learn/category/buying/",
+      "depth": 3,
+      "parent_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:43.159303+00:00",
+      "final_url": "https://www.zillow.com/learn/category/buying/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 475446,
+      "truncated": false,
+      "body_sha256": "389f3850ffd1c5475a2546503f2f29daeb01196af374fde429eeb9611470333b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home Buying Guide: A Complete Guide to Purchasing a House | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/sell/",
+      "depth": 1,
+      "parent_url": "https://www.zillow.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:43.927403+00:00",
+      "final_url": "https://www.zillow.com/sell/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 749908,
+      "truncated": false,
+      "body_sha256": "4cfa5146f7171767c48c23811be3df309bbbaeea981d4ed97b77d611b80bc7ca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sell Your Home: 4 House Selling Options | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/myzillow/yourhome",
+      "depth": 2,
+      "parent_url": "https://www.zillow.com/sell/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:44.921487+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.zillow.com/myzillow/yourhome",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/rent-affordability-calculator",
+      "depth": 3,
+      "parent_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:44.928745+00:00",
+      "final_url": "https://www.zillow.com/rent-affordability-calculator",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 407002,
+      "truncated": false,
+      "body_sha256": "40f527704802ac42877dfdb3daf5677124194d2d7aa9d602f16865792f173448",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How Much Rent Can I Afford? - Rent Affordability Calculator | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/los-angeles-ca/apartments/",
+      "depth": 4,
+      "parent_url": "https://www.zillow.com/rent-affordability-calculator",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:45.948693+00:00",
+      "final_url": "https://www.zillow.com/los-angeles-ca/apartments/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 729660,
+      "truncated": false,
+      "body_sha256": "985630c478b3adc4d25b77a0cd0df42f8811217f20b46b64228d68a11383cfcf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apartments For Rent in Los Angeles CA - 27112 Rentals | ZillowLoadingLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/apartments/los-angeles-ca/habitat-residences/CqCBdd/",
+      "depth": 5,
+      "parent_url": "https://www.zillow.com/los-angeles-ca/apartments/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:47.293527+00:00",
+      "final_url": "https://www.zillow.com/apartments/los-angeles-ca/habitat-residences/CqCBdd/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1420216,
+      "truncated": false,
+      "body_sha256": "4d518e37224b832eae9b861c7ae015788ae9dae9d2257bb573d33900d0c46bd4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Habitat Residences - 3411 S La Cienega Blvd Los Angeles CA (63 units available) | ZillowZillow logoInformationLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/san-diego-ca/apartments/",
+      "depth": 4,
+      "parent_url": "https://www.zillow.com/rent-affordability-calculator",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:48.491000+00:00",
+      "final_url": "https://www.zillow.com/san-diego-ca/apartments/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 736322,
+      "truncated": false,
+      "body_sha256": "eb7037eaa3175dc2ed384733ff23500dbd41b42cebf12a2c2f5c7a94aff103d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apartments For Rent in San Diego CA - 10216 Rentals | ZillowLoadingLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/homeloans/",
+      "depth": 1,
+      "parent_url": "https://www.zillow.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:49.393313+00:00",
+      "final_url": "https://www.zillow.com/homeloans/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1691785,
+      "truncated": false,
+      "body_sha256": "80178969b4380db84179b3d4dda00ebfef59caa758774f6fea4f95c784576a09",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mortgage Loans for Buying & Refinancing | Zillow Home Loans",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/home-sale-calculator/",
+      "depth": 2,
+      "parent_url": "https://www.zillow.com/sell/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:49.959536+00:00",
+      "final_url": "https://www.zillow.com/home-sale-calculator/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 447236,
+      "truncated": false,
+      "body_sha256": "d6340edac073a8c58d5db7500c613e016cc7e1317106535b4b00396f9da0f7b4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home Sale Calculator: Free Home Proceeds Estimate | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/renter-hub/applications/",
+      "depth": 3,
+      "parent_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:50.988997+00:00",
+      "final_url": "https://www.zillow.com/renter-hub/applications/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 16307,
+      "truncated": false,
+      "body_sha256": "e865381612de4da6d560be8cd57d182688834d55c8c434d30b2506f79d337ba8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rental applications | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/toronto-on/apartments/",
+      "depth": 4,
+      "parent_url": "https://www.zillow.com/rent-affordability-calculator",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:52.010141+00:00",
+      "final_url": "https://www.zillow.com/toronto-on/apartments/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 611363,
+      "truncated": false,
+      "body_sha256": "78026668f1ff76820929de7605edad401d86ef6e896584cac8e4916a566a75d2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apartments For Rent in Toronto ON - 10164 Rentals | ZillowLoadingLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/b/3-concord-cityplace-way-toronto-on-CmdfMC/",
+      "depth": 5,
+      "parent_url": "https://www.zillow.com/toronto-on/apartments/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:53.362709+00:00",
+      "final_url": "https://www.zillow.com/b/3-concord-cityplace-way-toronto-on-CmdfMC/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 787149,
+      "truncated": false,
+      "body_sha256": "f6dc79f20f41cab42d9cfd4d03d99baec339467106dc259d9e056b133c0f402f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "3 Concord Cityplace Way Toronto ON | ZillowZillow logoLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/professionals/real-estate-agent-reviews/",
+      "depth": 1,
+      "parent_url": "https://www.zillow.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:54.206155+00:00",
+      "final_url": "https://www.zillow.com/professionals/real-estate-agent-reviews/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 309323,
+      "truncated": false,
+      "body_sha256": "56b18e32215a841c4d3d59a93a8f728247bef064e14a5c72628af5a1349ab979",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Atlanta, GA Realtor & Real Estate Agent Reviews | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/lender-profile/ZillowHomeLoans/",
+      "depth": 2,
+      "parent_url": "https://www.zillow.com/homeloans/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:55.745739+00:00",
+      "final_url": "https://www.zillow.com/lender-profile/ZillowHomeLoans/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 18120,
+      "truncated": false,
+      "body_sha256": "a05600b388476672168dda8b92afa3cc1698fc314bc4551ae0e111cd2578c5ef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/rent/rent-reporting/",
+      "depth": 3,
+      "parent_url": "https://www.zillow.com/homedetails/2965-Pharr-Court-South-NW-APT-416-Atlanta-GA-30305/35894625_zpid/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:56.161631+00:00",
+      "final_url": "https://www.zillow.com/rent/rent-reporting/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 568146,
+      "truncated": false,
+      "body_sha256": "aea391337855e1f7f3807542a19129dabc534ff3ea3ea4ed2f24bb99a70444f2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Build Credit Faster with Rent Reporting by Credit Climb | Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/nashville-tn/apartments/",
+      "depth": 4,
+      "parent_url": "https://www.zillow.com/rent-affordability-calculator",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:57.209411+00:00",
+      "final_url": "https://www.zillow.com/nashville-tn/apartments/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors none"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 745254,
+      "truncated": false,
+      "body_sha256": "d6295423d8c7f348bf2bb233022f59da7c26b6ac247237c3f18edb065d2a6293",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apartments For Rent in Nashville TN - 10116 Rentals | ZillowLoadingLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/partners/advertise/",
+      "depth": 1,
+      "parent_url": "https://www.zillow.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:58.473415+00:00",
+      "final_url": "https://www.zillow.com/partners/advertise/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 427622,
+      "truncated": false,
+      "body_sha256": "6a2495703c66e92fdea4efc4bb8c710c778c3ea5747889fb3ec34ebd59110e9e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Build Your Business with Zillow",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "789",
+      "domain": "zillow.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.zillow.com/profile/Justin%20Landis",
+      "depth": 2,
+      "parent_url": "https://www.zillow.com/professionals/real-estate-agent-reviews/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:59.013013+00:00",
+      "final_url": "https://www.zillow.com/profile/Justin%20Landis",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 672541,
+      "truncated": false,
+      "body_sha256": "938422253581994ff35c52851f5af3f55d57e2e73a205c8c55f0eb50024e1049",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Justin Landis Group - Real Estate Agent in Atlanta, GA - Reviews | ZillowLoadingLoadingLoadingLoadingLoadingLoading",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://zillow.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:38.905238+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.zillow.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://zillow.com/robots.txt",
+          "status": 301,
+          "location": "https://www.zillow.com/robots.txt"
+        }
+      ],
+      "body_sha256": "05decdd1a4e1248402ba80d7fc4fb1ca0bb94d0a01a2e882b7201d60d6c23a78",
+      "body": "# Access to and use of Zillow.com is governed by our Terms of Use. See https://www.zillow.com/corp/Terms.htm\n\nUser-agent: *\n\nAllow: /homes/for_sale/$\nAllow: /homes/for_sale/fore_lt/$\nAllow: /homes/fsbo/$\nAllow: /homes/for_sale/1_open/$\nAllow: /homes/new_homes/$\nAllow: /homes/coming_soon/$\nAllow: /homes/for_rent/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/$\nAllow: /homes/for_rent/house,townhouse_type/$\nAllow: /homes/recently_sold/$\nAllow: /homes/apartment-communities/$\n\nAllow: /homes/for_sale/*_p/$\nAllow: /homes/for_sale/fore_lt/*_p/$\nAllow: /homes/fsbo/*_p/$\nAllow: /homes/for_sale/1_open/*_p/$\nAllow: /homes/new_homes/*_p/$\nAllow: /homes/coming_soon/*_p/$\nAllow: /homes/for_rent/*_p/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/*_p/$\nAllow: /homes/for_rent/house,townhouse_type/*_p/$\nAllow: /homes/recently_sold/*_p/$\nAllow: /homes/apartment-communities/*_p/$\n\nAllow: /homes/apartments-pet-friendly/$\nAllow: /homes/apartments-1-bedrooms/$\nAllow: /homes/apartments-2-bedrooms/$\nAllow: /homes/apartments-under-1500/$\nAllow: /homes/apartments-under-2000/$\nAllow: /homes/apartments-3-bedrooms/$\nAllow: /homes/pet-friendly/$\nAllow: /homes/rooms-for-rent/$\nAllow: /homes/apartments-with-washer-dryer/$\n\nAllow: /homes/apartments-pet-friendly/*_p/$\nAllow: /homes/apartments-1-bedrooms/*_p/$\nAllow: /homes/apartments-2-bedrooms/*_p/$\nAllow: /homes/apartments-under-1500/*_p/$\nAllow: /homes/apartments-under-2000/*_p/$\nAllow: /homes/apartments-3-bedrooms/*_p/$\nAllow: /homes/pet-friendly/*_p/$\nAllow: /homes/rooms-for-rent/*_p/$\nAllow: /homes/apartments-with-washer-dryer/*_p/$\n\nDisallow: /api/\nDisallow: /homes/\nDisallow: /?url=\nDisallow: /*_rect\nDisallow: /*_rect/\nDisallow: /*_rid\nDisallow: /*_sort/\nDisallow: /*.sdirect\nDisallow: /*1_fs/\nDisallow: /*3ab9b0d/\nDisallow: /*3bec89b\nDisallow: /*/_type/\nDisallow: /*/0-0_beds/\nDisallow: /*/admin-ajax.php\nDisallow: /*/apartments-are_att/\nDisallow: /*/apartments-madden_att/\nDisallow: /*/apartments-offers_att/\nDisallow: /*/apartments-rent_att/\nDisallow: /*cbpartner=\nDisallow: /*/CountyAssessorPage.htm?*\nDisallow: /*/duplex-apartments_att/\nDisallow: /*/floor-map-annotator/*\nDisallow: /*/foreclosure--\nDisallow: /*/foreclosed/*\nDisallow: /*/GetResults.htm*\nDisallow: /*/house_type/\nDisallow: /*/house,apartment_duplex_type/\nDisallow: /*/house,mobile_type/\nDisallow: /*/house,mobile,land_type/\nDisallow: /*/house,mobile,townhouse_type/\nDisallow: /*/loft-apartments_att/\nDisallow: /*/mostrecentchange_sort/\nDisallow: /*/node_modules/.bin/\nDisallow: /*/plus/\nDisallow: /*/rent-house_att/\nDisallow: /*/rino-_att/\nDisallow: /*/qc/\nDisallow: /*-qc/\nDisallow: /*-qc-*\nDisallow: /*/townhome_att/\nDisallow: /*/u1_sch/\nDisallow: /*/z/internet-tv-deals-saver/?z*\nDisallow: /*/z/internet-tv-deals-speed/?z*\nDisallow: /*RentalConfirmedClaim\nDisallow: /*?searchQueryState=*\nDisallow: /ads/\nDisallow: /advice-thread/\nDisallow: /advicepages/\nDisallow: /aerial/\nDisallow: /advice/\nDisallow: /agent-websites/\nDisallow: /ajax/homedetail/CompareWithPublicFactsData.htm\nDisallow: /ajax/homedetail/HomeValueChartData.htm\nDisallow: /ajax/nav/UserNavAsync.htm?pageframe=true\nDisallow: /ajax/rentals/ClaimedRentalProperties.htm?actionType=claims\nDisallow: /ajax/ownerview/PerformSellerLeadContact.htm\nDisallow: /ajax/ownerview/SellerLeadData.htm\nDisallow: /app?\nDisallow: /b/*/rental-manager/resources/\nDisallow: /b/*bed*/\nDisallow: /b/*month*/\nDisallow: /b/*!*/\nDisallow: /b/*(*/\nDisallow: /b/*&*/\nDisallow: /b/*/*_ll/\nDisallow: /bal/impression/\nDisallow: /bal/impression/RecordImpression.htm?\nDisallow: /browse/homes/all/\nDisallow: /captcha/\nDisallow: /captchaPerimeterX/\nDisallow: /careers/apply/\nDisallow: /careers/jobs/\nDisallow: /chat/finance\nDisallow: /claiming/\nDisallow: /claiming/ClaimProperty.htm?\nDisallow: /cma-tool/create/*\nDisallow: /cms-constellation/\nDisallow: /community/error-subdivision-name-unavailable/\nDisallow: /contact/\nDisallow: /corp/Privacy.htm\nDisallow: /corp/Terms.htm\nDisallow: /CountyAssessorPage.htm\nDisallow: /del/\nDisallow: /discovery/\nDisallow: /editing/\nDisallow: /email/EnrollmentUnsubscribe.htm\nDisallow: /email/SubscriptionTypeUnsubscribe.htm\nDisallow: /email/Unsubscribe.htm\nDisallow: /for-sale-by-owner/?zpid=\nDisallow: /graphql/\nDisallow: /home-improvement-dueling-digs/\nDisallow: /homedetail/AuthRequired.htm\nDisallow: /homedetail/HomeDetail,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /homedetails/*view=owner\nDisallow: /homedetails/*/rental-manager/resources/\nDisallow: /homedetails/*/*/?altId\nDisallow: /homeimprovement/EmbeddedProfile.htm\nDisallow: /homepage/HomepageVideoMetrics.htm\nDisallow: /howto/GoodNeighborPolicy.htm\nDisallow: /HYx10rg3/*\nDisallow: /IMAGE\nDisallow: /imf-fetch-message/api/v1/request/fetch-message/MOBILE_APP_UPSELL\nDisallow: /instant-offers/version/\nDisallow: /jmp/questionnaire-eligibility-check\nDisallow: /jmp/lead-eligibility\nDisallow: /l/\nDisallow: /learnmore/\nDisallow: /license/\nDisallow: /m/\nDisallow: /make-me-move?zpid=\nDisallow: /make-me-move/?zpid=\nDisallow: /mobile/GetAdConfiguration.htm\nDisallow: /mobile/MobilePropertyDetails.htm\nDisallow: /mobile/WinmoPropertyDetails.htm\nDisallow: /mobile/WPPropertyDetails.htm\nDisallow: /mortgage/SmallMortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/MortgageCalculatorWidgetLarge.htm\nDisallow: /mortgage/MortgageRateTable.htm\nDisallow: /mortgage/widgets/AffordabilityCalculatorWidget.htm\nDisallow: /mortgage/MortgageRateTableWidget.htm\nDisallow: /mortgage/MortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/RateExplorerGraphWidget.htm\nDisallow: /myzillow/\nDisallow: /offers/request/\nDisallow: /ofr/api/v3/questionnaire\nDisallow: /pbflex/\nDisallow: /personalization/\nDisallow: /post-real-estate-listings?zpid=\nDisallow: /post-real-estate-listings/?zpid=\nDisallow: /post-rental-listings?zpid=\nDisallow: /postings/\nDisallow: /postings/PostForSale.htm?\nDisallow: /postings/PostMakeMeMoveStreamlined.htm?\nDisallow: /*/pre-foreclosure/*\nDisallow: /pricing/\nDisallow: /profile/*/Advice/\nDisallow: /profile/*/Reviews-Written/\nDisallow: /profile/*/photos/\nDisallow: /profiles/ProfileBorderTemplate,*myzillow*MyListingsTabulated.*postings*owners*OwnersProfileUpsell.*DirectLink.sdirect\nDisallow: /real-estate-listings\nDisallow: /rental-manager/?source=topnav&itc=postbutton_topnav\nDisallow: /rental-manager/?zpid=\nDisallow: /rental-manager/properties?postingPath=true\nDisallow: /rental-manager/properties/?source=*\nDisallow: /rental-manager/r/\nDisallow: /rentals/\nDisallow: /rentalsrevenue/\nDisallow: /rentalsrevenue/resume/UpdatePasswordInline*\nDisallow: /research/monthly-reports/\nDisallow: /reviews/write?s=\nDisallow: /reviews/write/?s=\nDisallow: /routing/email/\nDisallow: /s/\nDisallow: /savedhomes/\nDisallow: /schools/TestHistoryAsync.htm\nDisallow: /search/browse/HDPTree,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /search/HDPMapResults.htm\nDisallow: /search/SavedSearchLightboxContent.htm\nDisallow: /sell/?*\nDisallow: /sell/options/\nDisallow: /showcase/Click.htm?\nDisallow: /sitemap/catalog/\nDisallow: /sitemap/rss/\nDisallow: /sitemap/crawl-monitor/\nDisallow: /trk/\nDisallow: /ui/\nDisallow: /url-shortner/\nDisallow: /user/account/SaveSearchOptions.htm\nDisallow: /user/account/services/\nDisallow: /user/account/services/WhoAmI.htm\nDisallow: /user/acct/login/\nDisallow: /user/InlineLogin.htm?\nDisallow: /user/Login\nDisallow: /user/Register\nDisallow: /auth/\nDisallow: /rental/capps/api/\nDisallow: /rental-manager-api/\nDisallow: /rental/z-calendar/api/\nDisallow: /rental/satellite/api/\nDisallow: /util/ClientLogger.htm\nDisallow: /videodetails/\nDisallow: /walkscore/\nDisallow: /webservice/\nDisallow: /webtools/\nDisallow: /widgets/\nDisallow: /wikipages/\nDisallow: /zg-graph/\nDisallow: /ajax/profile-broker-website\nDisallow: /agent-resources/zgwp/app/themes/paxl/assets/fonts/stargate.ttf\nDisallow: /my-agent/eligibility*\nDisallow: /jsonp/Bdp.htm?*\nDisallow: /ajax/homedetail/MarkPropertyViewed*\nDisallow: /wiki/Help*\nDisallow: /*/allunits/*\nDisallow: /reviews/batch-request/\nDisallow: /myzillow/ChangePassword.htm\nDisallow: /editing/EditHomeFacts.htm\nDisallow: /user/account/\nDisallow: /reviews/request/\nDisallow: /error/PageNotFound.htm\nDisallow: /imf-fetch-message/\nDisallow: /app$\nDisallow: /*/node_modules/.bin/jest\nDisallow: /view-3d-home\nDisallow: /b/*/*_p/\nDisallow: /rental-manager/login/?url/*\nDisallow: /homemedia/\nDisallow: /view-imx/\nDisallow: /view-skytour/\nDisallow: /view-floor-plan/\nDisallow: /homeloans/*zga_z_guid=\nDisallow: /tech/*s=\nDisallow: /async-create-search-page-state\nDisallow: /deferred\nDisallow: /shopper-platform/\n\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nAllow: /homes/*_rb/$\nAllow: /homes/*_rb$\nAllow: /homes/for_sale/$\nAllow: /homes/for_sale/fore_lt/$\nAllow: /homes/fsbo/$\nAllow: /homes/for_sale/1_open/$\nAllow: /homes/new_homes/$\nAllow: /homes/coming_soon/$\nAllow: /homes/for_rent/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/$\nAllow: /homes/for_rent/house,townhouse_type/$\nAllow: /homes/recently_sold/$\nAllow: /homes/apartment-communities/$\n\nAllow: /homes/for_sale/*_p/$\nAllow: /homes/for_sale/fore_lt/*_p/$\nAllow: /homes/fsbo/*_p/$\nAllow: /homes/for_sale/1_open/*_p/$\nAllow: /homes/new_homes/*_p/$\nAllow: /homes/coming_soon/*_p/$\nAllow: /homes/for_rent/*_p/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/*_p/$\nAllow: /homes/for_rent/house,townhouse_type/*_p/$\nAllow: /homes/recently_sold/*_p/$\nAllow: /homes/apartment-communities/*_p/$\n\nAllow: /homes/apartments-pet-friendly/$\nAllow: /homes/apartments-1-bedrooms/$\nAllow: /homes/apartments-2-bedrooms/$\nAllow: /homes/apartments-under-1500/$\nAllow: /homes/apartments-under-2000/$\nAllow: /homes/apartments-3-bedrooms/$\nAllow: /homes/pet-friendly/$\nAllow: /homes/rooms-for-rent/$\nAllow: /homes/apartments-with-washer-dryer/$\n\nAllow: /homes/apartments-pet-friendly/*_p/$\nAllow: /homes/apartments-1-bedrooms/*_p/$\nAllow: /homes/apartments-2-bedrooms/*_p/$\nAllow: /homes/apartments-under-1500/*_p/$\nAllow: /homes/apartments-under-2000/*_p/$\nAllow: /homes/apartments-3-bedrooms/*_p/$\nAllow: /homes/pet-friendly/*_p/$\nAllow: /homes/rooms-for-rent/*_p/$\nAllow: /homes/apartments-with-washer-dryer/*_p/$\n\nDisallow: /api/\nDisallow: /homes/\nDisallow: /?url=\nDisallow: /*_rect\nDisallow: /*_rect/\nDisallow: /*_rid\nDisallow: /*_sort/\nDisallow: /*.sdirect\nDisallow: /*1_fs/\nDisallow: /*3ab9b0d/\nDisallow: /*3bec89b\nDisallow: /*/_type/\nDisallow: /*/0-0_beds/\nDisallow: /*/admin-ajax.php\nDisallow: /*/apartments-are_att/\nDisallow: /*/apartments-madden_att/\nDisallow: /*/apartments-offers_att/\nDisallow: /*/apartments-rent_att/\nDisallow: /*cbpartner=\nDisallow: /*/CountyAssessorPage.htm?*\nDisallow: /*/duplex-apartments_att/\nDisallow: /*/floor-map-annotator/*\nDisallow: /*/foreclosure--\nDisallow: /*/foreclosed/*\nDisallow: /*/GetResults.htm*\nDisallow: /*/house_type/\nDisallow: /*/house,apartment_duplex_type/\nDisallow: /*/house,mobile_type/\nDisallow: /*/house,mobile,land_type/\nDisallow: /*/house,mobile,townhouse_type/\nDisallow: /*/loft-apartments_att/\nDisallow: /*/mostrecentchange_sort/\nDisallow: /*/node_modules/.bin/\nDisallow: /*/plus/\nDisallow: /*/rent-house_att/\nDisallow: /*/rino-_att/\nDisallow: /*/qc/\nDisallow: /*-qc/\nDisallow: /*-qc-*\nDisallow: /*/townhome_att/\nDisallow: /*/u1_sch/\nDisallow: /*/z/internet-tv-deals-saver/?z*\nDisallow: /*/z/internet-tv-deals-speed/?z*\nDisallow: /*RentalConfirmedClaim\nDisallow: /*?searchQueryState=*\nDisallow: /ads/\nDisallow: /advice-thread/\nDisallow: /advicepages/\nDisallow: /aerial/\nDisallow: /advice/\nDisallow: /agent-websites/\nDisallow: /ajax/homedetail/CompareWithPublicFactsData.htm\nDisallow: /ajax/homedetail/HomeValueChartData.htm\nDisallow: /ajax/nav/UserNavAsync.htm?pageframe=true\nDisallow: /ajax/rentals/ClaimedRentalProperties.htm?actionType=claims\nDisallow: /ajax/ownerview/PerformSellerLeadContact.htm\nDisallow: /ajax/ownerview/SellerLeadData.htm\nDisallow: /app?\nDisallow: /b/*/rental-manager/resources/\nDisallow: /b/*bed*/\nDisallow: /b/*month*/\nDisallow: /b/*!*/\nDisallow: /b/*(*/\nDisallow: /b/*&*/\nDisallow: /b/*/*_ll/\nDisallow: /bal/impression/\nDisallow: /bal/impression/RecordImpression.htm?\nDisallow: /browse/homes/all/\nDisallow: /captcha/\nDisallow: /captchaPerimeterX/\nDisallow: /careers/apply/\nDisallow: /careers/jobs/\nDisallow: /chat/finance\nDisallow: /claiming/\nDisallow: /claiming/ClaimProperty.htm?\nDisallow: /cma-tool/create/*\nDisallow: /cms-constellation/\nDisallow: /community/error-subdivision-name-unavailable/\nDisallow: /contact/\nDisallow: /corp/Privacy.htm\nDisallow: /corp/Terms.htm\nDisallow: /CountyAssessorPage.htm\nDisallow: /del/\nDisallow: /discovery/\nDisallow: /editing/\nDisallow: /email/EnrollmentUnsubscribe.htm\nDisallow: /email/SubscriptionTypeUnsubscribe.htm\nDisallow: /email/Unsubscribe.htm\nDisallow: /for-sale-by-owner/?zpid=\nDisallow: /graphql/\nDisallow: /home-improvement-dueling-digs/\nDisallow: /homedetail/AuthRequired.htm\nDisallow: /homedetail/HomeDetail,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /homedetails/*view=owner\nDisallow: /homedetails/*/rental-manager/resources/\nDisallow: /homedetails/*/*/?altId\nDisallow: /homeimprovement/EmbeddedProfile.htm\nDisallow: /homepage/HomepageVideoMetrics.htm\nDisallow: /howto/GoodNeighborPolicy.htm\nDisallow: /HYx10rg3/*\nDisallow: /IMAGE\nDisallow: /imf-fetch-message/api/v1/request/fetch-message/MOBILE_APP_UPSELL\nDisallow: /instant-offers/version/\nDisallow: /jmp/questionnaire-eligibility-check\nDisallow: /jmp/lead-eligibility\nDisallow: /l/\nDisallow: /learnmore/\nDisallow: /license/\nDisallow: /m/\nDisallow: /make-me-move?zpid=\nDisallow: /make-me-move/?zpid=\nDisallow: /mobile/GetAdConfiguration.htm\nDisallow: /mobile/MobilePropertyDetails.htm\nDisallow: /mobile/WinmoPropertyDetails.htm\nDisallow: /mobile/WPPropertyDetails.htm\nDisallow: /mortgage/SmallMortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/MortgageCalculatorWidgetLarge.htm\nDisallow: /mortgage/MortgageRateTable.htm\nDisallow: /mortgage/widgets/AffordabilityCalculatorWidget.htm\nDisallow: /mortgage/MortgageRateTableWidget.htm\nDisallow: /mortgage/MortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/RateExplorerGraphWidget.htm\nDisallow: /myzillow/\nDisallow: /offers/request/\nDisallow: /ofr/api/v3/questionnaire\nDisallow: /pbflex/\nDisallow: /personalization/\nDisallow: /post-real-estate-listings?zpid=\nDisallow: /post-real-estate-listings/?zpid=\nDisallow: /post-rental-listings?zpid=\nDisallow: /postings/\nDisallow: /postings/PostForSale.htm?\nDisallow: /postings/PostMakeMeMoveStreamlined.htm?\nDisallow: /*/pre-foreclosure/*\nDisallow: /pricing/\nDisallow: /profile/*/Advice/\nDisallow: /profile/*/Reviews-Written/\nDisallow: /profile/*/photos/\nDisallow: /profiles/ProfileBorderTemplate,*myzillow*MyListingsTabulated.*postings*owners*OwnersProfileUpsell.*DirectLink.sdirect\nDisallow: /real-estate-listings\nDisallow: /rental-manager/?source=topnav&itc=postbutton_topnav\nDisallow: /rental-manager/?zpid=\nDisallow: /rental-manager/properties?postingPath=true\nDisallow: /rental-manager/properties/?source=*\nDisallow: /rental-manager/r/\nDisallow: /rentals/\nDisallow: /rentalsrevenue/\nDisallow: /rentalsrevenue/resume/UpdatePasswordInline*\nDisallow: /research/monthly-reports/\nDisallow: /reviews/write?s=\nDisallow: /reviews/write/?s=\nDisallow: /routing/email/\nDisallow: /s/\nDisallow: /savedhomes/\nDisallow: /schools/TestHistoryAsync.htm\nDisallow: /search/browse/HDPTree,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /search/HDPMapResults.htm\nDisallow: /search/SavedSearchLightboxContent.htm\nDisallow: /sell/?*\nDisallow: /sell/options/\nDisallow: /showcase/Click.htm?\nDisallow: /sitemap/catalog/\nDisallow: /sitemap/rss/\nDisallow: /sitemap/crawl-monitor/\nDisallow: /trk/\nDisallow: /ui/\nDisallow: /url-shortner/\nDisallow: /user/account/SaveSearchOptions.htm\nDisallow: /user/account/services/\nDisallow: /user/account/services/WhoAmI.htm\nDisallow: /user/acct/login/\nDisallow: /user/InlineLogin.htm?\nDisallow: /user/Login\nDisallow: /user/Register\nDisallow: /auth/\nDisallow: /rental/capps/api/\nDisallow: /rental-manager-api/\nDisallow: /rental/z-calendar/api/\nDisallow: /rental/satellite/api/\nDisallow: /util/ClientLogger.htm\nDisallow: /videodetails/\nDisallow: /walkscore/\nDisallow: /webservice/\nDisallow: /webtools/\nDisallow: /widgets/\nDisallow: /wikipages/\nDisallow: /zg-graph/\nDisallow: /ajax/profile-broker-website\nDisallow: /agent-resources/zgwp/app/themes/paxl/assets/fonts/stargate.ttf\nDisallow: /my-agent/eligibility*\nDisallow: /jsonp/Bdp.htm?*\nDisallow: /ajax/homedetail/MarkPropertyViewed*\nDisallow: /wiki/Help*\nDisallow: /*/allunits/*\nDisallow: /reviews/batch-request/\nDisallow: /myzillow/ChangePassword.htm\nDisallow: /editing/EditHomeFacts.htm\nDisallow: /user/account/\nDisallow: /reviews/request/\nDisallow: /error/PageNotFound.htm\nDisallow: /imf-fetch-message/\nDisallow: /app$\nDisallow: /*/node_modules/.bin/jest\nDisallow: /view-3d-home\nDisallow: /b/*/*_p/\nDisallow: /rental-manager/login/?url/*\nDisallow: /homemedia/\nDisallow: /view-imx/\nDisallow: /view-skytour/\nDisallow: /view-floor-plan/\nDisallow: /homeloans/*zga_z_guid=\nDisallow: /tech/*s=\nDisallow: /async-create-search-page-state\nDisallow: /deferred\nDisallow: /shopper-platform/\n\n\nUser-agent: facebookexternalhit\nUser-agent: LinkedInBot\nUser-agent: Twitterbot\nAllow: /view-imx/\nAllow: /view-3d-home/\n\n# Bots with limited access to CMS resources\nUser-agent: YouBot\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: amazon-kendra\nUser-agent: AI2Bot\nUser-agent: AI2Bot-DeepResearchEval\nUser-agent: Ai2Bot-Dolma\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalAgent\nAllow: /agent-resources/\nAllow: /blog/\nAllow: /data-science/\nAllow: /digs/guides/\nAllow: /engineering/\nAllow: /foreclosures/\nAllow: /home-buying-guide/\nAllow: /info/\nAllow: /lender-resources/\nAllow: /marketing/\nAllow: /mortgage-learning/\nAllow: /multifamily-knowledge-center/\nAllow: /promo/\nAllow: /public-engagement/\nAllow: /rent/guide/\nAllow: /rental-manager/resources/\nAllow: /resources/\nAllow: /research/\nAllow: /sellers-guide/\nAllow: /tech/\nAllow: /video/\nAllow: /z/\nDisallow: /\nCrawl-delay: 1\n\n# Fully Disallowed Bots\nUser-agent: ActiveComplyBot\nUser-agent: CriteoBot\nUser-agent: GumGumBot\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nSitemap: https://mortgageapi.zillow.com/sitemap.xml\n\nSitemap: https://www.zillow.com/xml/indexes/us/static.xml.gz\n\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-sale-by-agent.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-sale-by-owner.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/new-construction.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/auction.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/pending.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/recently-sold.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-rent.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/off-market.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/other.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/bdp/buildings.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/bdp/apartments.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/cdp/index.xml\n\nSitemap: https://www.zillow.com/xml/indexes/us/srp/for-sale.xml.gz\n"
+    },
+    {
+      "url": "https://www.zillow.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:39.695924+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.zillow.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "05decdd1a4e1248402ba80d7fc4fb1ca0bb94d0a01a2e882b7201d60d6c23a78",
+      "body": "# Access to and use of Zillow.com is governed by our Terms of Use. See https://www.zillow.com/corp/Terms.htm\n\nUser-agent: *\n\nAllow: /homes/for_sale/$\nAllow: /homes/for_sale/fore_lt/$\nAllow: /homes/fsbo/$\nAllow: /homes/for_sale/1_open/$\nAllow: /homes/new_homes/$\nAllow: /homes/coming_soon/$\nAllow: /homes/for_rent/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/$\nAllow: /homes/for_rent/house,townhouse_type/$\nAllow: /homes/recently_sold/$\nAllow: /homes/apartment-communities/$\n\nAllow: /homes/for_sale/*_p/$\nAllow: /homes/for_sale/fore_lt/*_p/$\nAllow: /homes/fsbo/*_p/$\nAllow: /homes/for_sale/1_open/*_p/$\nAllow: /homes/new_homes/*_p/$\nAllow: /homes/coming_soon/*_p/$\nAllow: /homes/for_rent/*_p/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/*_p/$\nAllow: /homes/for_rent/house,townhouse_type/*_p/$\nAllow: /homes/recently_sold/*_p/$\nAllow: /homes/apartment-communities/*_p/$\n\nAllow: /homes/apartments-pet-friendly/$\nAllow: /homes/apartments-1-bedrooms/$\nAllow: /homes/apartments-2-bedrooms/$\nAllow: /homes/apartments-under-1500/$\nAllow: /homes/apartments-under-2000/$\nAllow: /homes/apartments-3-bedrooms/$\nAllow: /homes/pet-friendly/$\nAllow: /homes/rooms-for-rent/$\nAllow: /homes/apartments-with-washer-dryer/$\n\nAllow: /homes/apartments-pet-friendly/*_p/$\nAllow: /homes/apartments-1-bedrooms/*_p/$\nAllow: /homes/apartments-2-bedrooms/*_p/$\nAllow: /homes/apartments-under-1500/*_p/$\nAllow: /homes/apartments-under-2000/*_p/$\nAllow: /homes/apartments-3-bedrooms/*_p/$\nAllow: /homes/pet-friendly/*_p/$\nAllow: /homes/rooms-for-rent/*_p/$\nAllow: /homes/apartments-with-washer-dryer/*_p/$\n\nDisallow: /api/\nDisallow: /homes/\nDisallow: /?url=\nDisallow: /*_rect\nDisallow: /*_rect/\nDisallow: /*_rid\nDisallow: /*_sort/\nDisallow: /*.sdirect\nDisallow: /*1_fs/\nDisallow: /*3ab9b0d/\nDisallow: /*3bec89b\nDisallow: /*/_type/\nDisallow: /*/0-0_beds/\nDisallow: /*/admin-ajax.php\nDisallow: /*/apartments-are_att/\nDisallow: /*/apartments-madden_att/\nDisallow: /*/apartments-offers_att/\nDisallow: /*/apartments-rent_att/\nDisallow: /*cbpartner=\nDisallow: /*/CountyAssessorPage.htm?*\nDisallow: /*/duplex-apartments_att/\nDisallow: /*/floor-map-annotator/*\nDisallow: /*/foreclosure--\nDisallow: /*/foreclosed/*\nDisallow: /*/GetResults.htm*\nDisallow: /*/house_type/\nDisallow: /*/house,apartment_duplex_type/\nDisallow: /*/house,mobile_type/\nDisallow: /*/house,mobile,land_type/\nDisallow: /*/house,mobile,townhouse_type/\nDisallow: /*/loft-apartments_att/\nDisallow: /*/mostrecentchange_sort/\nDisallow: /*/node_modules/.bin/\nDisallow: /*/plus/\nDisallow: /*/rent-house_att/\nDisallow: /*/rino-_att/\nDisallow: /*/qc/\nDisallow: /*-qc/\nDisallow: /*-qc-*\nDisallow: /*/townhome_att/\nDisallow: /*/u1_sch/\nDisallow: /*/z/internet-tv-deals-saver/?z*\nDisallow: /*/z/internet-tv-deals-speed/?z*\nDisallow: /*RentalConfirmedClaim\nDisallow: /*?searchQueryState=*\nDisallow: /ads/\nDisallow: /advice-thread/\nDisallow: /advicepages/\nDisallow: /aerial/\nDisallow: /advice/\nDisallow: /agent-websites/\nDisallow: /ajax/homedetail/CompareWithPublicFactsData.htm\nDisallow: /ajax/homedetail/HomeValueChartData.htm\nDisallow: /ajax/nav/UserNavAsync.htm?pageframe=true\nDisallow: /ajax/rentals/ClaimedRentalProperties.htm?actionType=claims\nDisallow: /ajax/ownerview/PerformSellerLeadContact.htm\nDisallow: /ajax/ownerview/SellerLeadData.htm\nDisallow: /app?\nDisallow: /b/*/rental-manager/resources/\nDisallow: /b/*bed*/\nDisallow: /b/*month*/\nDisallow: /b/*!*/\nDisallow: /b/*(*/\nDisallow: /b/*&*/\nDisallow: /b/*/*_ll/\nDisallow: /bal/impression/\nDisallow: /bal/impression/RecordImpression.htm?\nDisallow: /browse/homes/all/\nDisallow: /captcha/\nDisallow: /captchaPerimeterX/\nDisallow: /careers/apply/\nDisallow: /careers/jobs/\nDisallow: /chat/finance\nDisallow: /claiming/\nDisallow: /claiming/ClaimProperty.htm?\nDisallow: /cma-tool/create/*\nDisallow: /cms-constellation/\nDisallow: /community/error-subdivision-name-unavailable/\nDisallow: /contact/\nDisallow: /corp/Privacy.htm\nDisallow: /corp/Terms.htm\nDisallow: /CountyAssessorPage.htm\nDisallow: /del/\nDisallow: /discovery/\nDisallow: /editing/\nDisallow: /email/EnrollmentUnsubscribe.htm\nDisallow: /email/SubscriptionTypeUnsubscribe.htm\nDisallow: /email/Unsubscribe.htm\nDisallow: /for-sale-by-owner/?zpid=\nDisallow: /graphql/\nDisallow: /home-improvement-dueling-digs/\nDisallow: /homedetail/AuthRequired.htm\nDisallow: /homedetail/HomeDetail,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /homedetails/*view=owner\nDisallow: /homedetails/*/rental-manager/resources/\nDisallow: /homedetails/*/*/?altId\nDisallow: /homeimprovement/EmbeddedProfile.htm\nDisallow: /homepage/HomepageVideoMetrics.htm\nDisallow: /howto/GoodNeighborPolicy.htm\nDisallow: /HYx10rg3/*\nDisallow: /IMAGE\nDisallow: /imf-fetch-message/api/v1/request/fetch-message/MOBILE_APP_UPSELL\nDisallow: /instant-offers/version/\nDisallow: /jmp/questionnaire-eligibility-check\nDisallow: /jmp/lead-eligibility\nDisallow: /l/\nDisallow: /learnmore/\nDisallow: /license/\nDisallow: /m/\nDisallow: /make-me-move?zpid=\nDisallow: /make-me-move/?zpid=\nDisallow: /mobile/GetAdConfiguration.htm\nDisallow: /mobile/MobilePropertyDetails.htm\nDisallow: /mobile/WinmoPropertyDetails.htm\nDisallow: /mobile/WPPropertyDetails.htm\nDisallow: /mortgage/SmallMortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/MortgageCalculatorWidgetLarge.htm\nDisallow: /mortgage/MortgageRateTable.htm\nDisallow: /mortgage/widgets/AffordabilityCalculatorWidget.htm\nDisallow: /mortgage/MortgageRateTableWidget.htm\nDisallow: /mortgage/MortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/RateExplorerGraphWidget.htm\nDisallow: /myzillow/\nDisallow: /offers/request/\nDisallow: /ofr/api/v3/questionnaire\nDisallow: /pbflex/\nDisallow: /personalization/\nDisallow: /post-real-estate-listings?zpid=\nDisallow: /post-real-estate-listings/?zpid=\nDisallow: /post-rental-listings?zpid=\nDisallow: /postings/\nDisallow: /postings/PostForSale.htm?\nDisallow: /postings/PostMakeMeMoveStreamlined.htm?\nDisallow: /*/pre-foreclosure/*\nDisallow: /pricing/\nDisallow: /profile/*/Advice/\nDisallow: /profile/*/Reviews-Written/\nDisallow: /profile/*/photos/\nDisallow: /profiles/ProfileBorderTemplate,*myzillow*MyListingsTabulated.*postings*owners*OwnersProfileUpsell.*DirectLink.sdirect\nDisallow: /real-estate-listings\nDisallow: /rental-manager/?source=topnav&itc=postbutton_topnav\nDisallow: /rental-manager/?zpid=\nDisallow: /rental-manager/properties?postingPath=true\nDisallow: /rental-manager/properties/?source=*\nDisallow: /rental-manager/r/\nDisallow: /rentals/\nDisallow: /rentalsrevenue/\nDisallow: /rentalsrevenue/resume/UpdatePasswordInline*\nDisallow: /research/monthly-reports/\nDisallow: /reviews/write?s=\nDisallow: /reviews/write/?s=\nDisallow: /routing/email/\nDisallow: /s/\nDisallow: /savedhomes/\nDisallow: /schools/TestHistoryAsync.htm\nDisallow: /search/browse/HDPTree,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /search/HDPMapResults.htm\nDisallow: /search/SavedSearchLightboxContent.htm\nDisallow: /sell/?*\nDisallow: /sell/options/\nDisallow: /showcase/Click.htm?\nDisallow: /sitemap/catalog/\nDisallow: /sitemap/rss/\nDisallow: /sitemap/crawl-monitor/\nDisallow: /trk/\nDisallow: /ui/\nDisallow: /url-shortner/\nDisallow: /user/account/SaveSearchOptions.htm\nDisallow: /user/account/services/\nDisallow: /user/account/services/WhoAmI.htm\nDisallow: /user/acct/login/\nDisallow: /user/InlineLogin.htm?\nDisallow: /user/Login\nDisallow: /user/Register\nDisallow: /auth/\nDisallow: /rental/capps/api/\nDisallow: /rental-manager-api/\nDisallow: /rental/z-calendar/api/\nDisallow: /rental/satellite/api/\nDisallow: /util/ClientLogger.htm\nDisallow: /videodetails/\nDisallow: /walkscore/\nDisallow: /webservice/\nDisallow: /webtools/\nDisallow: /widgets/\nDisallow: /wikipages/\nDisallow: /zg-graph/\nDisallow: /ajax/profile-broker-website\nDisallow: /agent-resources/zgwp/app/themes/paxl/assets/fonts/stargate.ttf\nDisallow: /my-agent/eligibility*\nDisallow: /jsonp/Bdp.htm?*\nDisallow: /ajax/homedetail/MarkPropertyViewed*\nDisallow: /wiki/Help*\nDisallow: /*/allunits/*\nDisallow: /reviews/batch-request/\nDisallow: /myzillow/ChangePassword.htm\nDisallow: /editing/EditHomeFacts.htm\nDisallow: /user/account/\nDisallow: /reviews/request/\nDisallow: /error/PageNotFound.htm\nDisallow: /imf-fetch-message/\nDisallow: /app$\nDisallow: /*/node_modules/.bin/jest\nDisallow: /view-3d-home\nDisallow: /b/*/*_p/\nDisallow: /rental-manager/login/?url/*\nDisallow: /homemedia/\nDisallow: /view-imx/\nDisallow: /view-skytour/\nDisallow: /view-floor-plan/\nDisallow: /homeloans/*zga_z_guid=\nDisallow: /tech/*s=\nDisallow: /async-create-search-page-state\nDisallow: /deferred\nDisallow: /shopper-platform/\n\nUser-agent: Claude-User\nUser-agent: ClaudeBot\nUser-agent: Claude-SearchBot\nAllow: /homes/*_rb/$\nAllow: /homes/*_rb$\nAllow: /homes/for_sale/$\nAllow: /homes/for_sale/fore_lt/$\nAllow: /homes/fsbo/$\nAllow: /homes/for_sale/1_open/$\nAllow: /homes/new_homes/$\nAllow: /homes/coming_soon/$\nAllow: /homes/for_rent/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/$\nAllow: /homes/for_rent/house,townhouse_type/$\nAllow: /homes/recently_sold/$\nAllow: /homes/apartment-communities/$\n\nAllow: /homes/for_sale/*_p/$\nAllow: /homes/for_sale/fore_lt/*_p/$\nAllow: /homes/fsbo/*_p/$\nAllow: /homes/for_sale/1_open/*_p/$\nAllow: /homes/new_homes/*_p/$\nAllow: /homes/coming_soon/*_p/$\nAllow: /homes/for_rent/*_p/$\nAllow: /homes/for_rent/condo,apartment_duplex_type/*_p/$\nAllow: /homes/for_rent/house,townhouse_type/*_p/$\nAllow: /homes/recently_sold/*_p/$\nAllow: /homes/apartment-communities/*_p/$\n\nAllow: /homes/apartments-pet-friendly/$\nAllow: /homes/apartments-1-bedrooms/$\nAllow: /homes/apartments-2-bedrooms/$\nAllow: /homes/apartments-under-1500/$\nAllow: /homes/apartments-under-2000/$\nAllow: /homes/apartments-3-bedrooms/$\nAllow: /homes/pet-friendly/$\nAllow: /homes/rooms-for-rent/$\nAllow: /homes/apartments-with-washer-dryer/$\n\nAllow: /homes/apartments-pet-friendly/*_p/$\nAllow: /homes/apartments-1-bedrooms/*_p/$\nAllow: /homes/apartments-2-bedrooms/*_p/$\nAllow: /homes/apartments-under-1500/*_p/$\nAllow: /homes/apartments-under-2000/*_p/$\nAllow: /homes/apartments-3-bedrooms/*_p/$\nAllow: /homes/pet-friendly/*_p/$\nAllow: /homes/rooms-for-rent/*_p/$\nAllow: /homes/apartments-with-washer-dryer/*_p/$\n\nDisallow: /api/\nDisallow: /homes/\nDisallow: /?url=\nDisallow: /*_rect\nDisallow: /*_rect/\nDisallow: /*_rid\nDisallow: /*_sort/\nDisallow: /*.sdirect\nDisallow: /*1_fs/\nDisallow: /*3ab9b0d/\nDisallow: /*3bec89b\nDisallow: /*/_type/\nDisallow: /*/0-0_beds/\nDisallow: /*/admin-ajax.php\nDisallow: /*/apartments-are_att/\nDisallow: /*/apartments-madden_att/\nDisallow: /*/apartments-offers_att/\nDisallow: /*/apartments-rent_att/\nDisallow: /*cbpartner=\nDisallow: /*/CountyAssessorPage.htm?*\nDisallow: /*/duplex-apartments_att/\nDisallow: /*/floor-map-annotator/*\nDisallow: /*/foreclosure--\nDisallow: /*/foreclosed/*\nDisallow: /*/GetResults.htm*\nDisallow: /*/house_type/\nDisallow: /*/house,apartment_duplex_type/\nDisallow: /*/house,mobile_type/\nDisallow: /*/house,mobile,land_type/\nDisallow: /*/house,mobile,townhouse_type/\nDisallow: /*/loft-apartments_att/\nDisallow: /*/mostrecentchange_sort/\nDisallow: /*/node_modules/.bin/\nDisallow: /*/plus/\nDisallow: /*/rent-house_att/\nDisallow: /*/rino-_att/\nDisallow: /*/qc/\nDisallow: /*-qc/\nDisallow: /*-qc-*\nDisallow: /*/townhome_att/\nDisallow: /*/u1_sch/\nDisallow: /*/z/internet-tv-deals-saver/?z*\nDisallow: /*/z/internet-tv-deals-speed/?z*\nDisallow: /*RentalConfirmedClaim\nDisallow: /*?searchQueryState=*\nDisallow: /ads/\nDisallow: /advice-thread/\nDisallow: /advicepages/\nDisallow: /aerial/\nDisallow: /advice/\nDisallow: /agent-websites/\nDisallow: /ajax/homedetail/CompareWithPublicFactsData.htm\nDisallow: /ajax/homedetail/HomeValueChartData.htm\nDisallow: /ajax/nav/UserNavAsync.htm?pageframe=true\nDisallow: /ajax/rentals/ClaimedRentalProperties.htm?actionType=claims\nDisallow: /ajax/ownerview/PerformSellerLeadContact.htm\nDisallow: /ajax/ownerview/SellerLeadData.htm\nDisallow: /app?\nDisallow: /b/*/rental-manager/resources/\nDisallow: /b/*bed*/\nDisallow: /b/*month*/\nDisallow: /b/*!*/\nDisallow: /b/*(*/\nDisallow: /b/*&*/\nDisallow: /b/*/*_ll/\nDisallow: /bal/impression/\nDisallow: /bal/impression/RecordImpression.htm?\nDisallow: /browse/homes/all/\nDisallow: /captcha/\nDisallow: /captchaPerimeterX/\nDisallow: /careers/apply/\nDisallow: /careers/jobs/\nDisallow: /chat/finance\nDisallow: /claiming/\nDisallow: /claiming/ClaimProperty.htm?\nDisallow: /cma-tool/create/*\nDisallow: /cms-constellation/\nDisallow: /community/error-subdivision-name-unavailable/\nDisallow: /contact/\nDisallow: /corp/Privacy.htm\nDisallow: /corp/Terms.htm\nDisallow: /CountyAssessorPage.htm\nDisallow: /del/\nDisallow: /discovery/\nDisallow: /editing/\nDisallow: /email/EnrollmentUnsubscribe.htm\nDisallow: /email/SubscriptionTypeUnsubscribe.htm\nDisallow: /email/Unsubscribe.htm\nDisallow: /for-sale-by-owner/?zpid=\nDisallow: /graphql/\nDisallow: /home-improvement-dueling-digs/\nDisallow: /homedetail/AuthRequired.htm\nDisallow: /homedetail/HomeDetail,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /homedetails/*view=owner\nDisallow: /homedetails/*/rental-manager/resources/\nDisallow: /homedetails/*/*/?altId\nDisallow: /homeimprovement/EmbeddedProfile.htm\nDisallow: /homepage/HomepageVideoMetrics.htm\nDisallow: /howto/GoodNeighborPolicy.htm\nDisallow: /HYx10rg3/*\nDisallow: /IMAGE\nDisallow: /imf-fetch-message/api/v1/request/fetch-message/MOBILE_APP_UPSELL\nDisallow: /instant-offers/version/\nDisallow: /jmp/questionnaire-eligibility-check\nDisallow: /jmp/lead-eligibility\nDisallow: /l/\nDisallow: /learnmore/\nDisallow: /license/\nDisallow: /m/\nDisallow: /make-me-move?zpid=\nDisallow: /make-me-move/?zpid=\nDisallow: /mobile/GetAdConfiguration.htm\nDisallow: /mobile/MobilePropertyDetails.htm\nDisallow: /mobile/WinmoPropertyDetails.htm\nDisallow: /mobile/WPPropertyDetails.htm\nDisallow: /mortgage/SmallMortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/MortgageCalculatorWidgetLarge.htm\nDisallow: /mortgage/MortgageRateTable.htm\nDisallow: /mortgage/widgets/AffordabilityCalculatorWidget.htm\nDisallow: /mortgage/MortgageRateTableWidget.htm\nDisallow: /mortgage/MortgageLoanCalculatorWidget.htm\nDisallow: /mortgage/RateExplorerGraphWidget.htm\nDisallow: /myzillow/\nDisallow: /offers/request/\nDisallow: /ofr/api/v3/questionnaire\nDisallow: /pbflex/\nDisallow: /personalization/\nDisallow: /post-real-estate-listings?zpid=\nDisallow: /post-real-estate-listings/?zpid=\nDisallow: /post-rental-listings?zpid=\nDisallow: /postings/\nDisallow: /postings/PostForSale.htm?\nDisallow: /postings/PostMakeMeMoveStreamlined.htm?\nDisallow: /*/pre-foreclosure/*\nDisallow: /pricing/\nDisallow: /profile/*/Advice/\nDisallow: /profile/*/Reviews-Written/\nDisallow: /profile/*/photos/\nDisallow: /profiles/ProfileBorderTemplate,*myzillow*MyListingsTabulated.*postings*owners*OwnersProfileUpsell.*DirectLink.sdirect\nDisallow: /real-estate-listings\nDisallow: /rental-manager/?source=topnav&itc=postbutton_topnav\nDisallow: /rental-manager/?zpid=\nDisallow: /rental-manager/properties?postingPath=true\nDisallow: /rental-manager/properties/?source=*\nDisallow: /rental-manager/r/\nDisallow: /rentals/\nDisallow: /rentalsrevenue/\nDisallow: /rentalsrevenue/resume/UpdatePasswordInline*\nDisallow: /research/monthly-reports/\nDisallow: /reviews/write?s=\nDisallow: /reviews/write/?s=\nDisallow: /routing/email/\nDisallow: /s/\nDisallow: /savedhomes/\nDisallow: /schools/TestHistoryAsync.htm\nDisallow: /search/browse/HDPTree,*Border.*debug*DebugBar.*InspectorButton.link.sdirect\nDisallow: /search/HDPMapResults.htm\nDisallow: /search/SavedSearchLightboxContent.htm\nDisallow: /sell/?*\nDisallow: /sell/options/\nDisallow: /showcase/Click.htm?\nDisallow: /sitemap/catalog/\nDisallow: /sitemap/rss/\nDisallow: /sitemap/crawl-monitor/\nDisallow: /trk/\nDisallow: /ui/\nDisallow: /url-shortner/\nDisallow: /user/account/SaveSearchOptions.htm\nDisallow: /user/account/services/\nDisallow: /user/account/services/WhoAmI.htm\nDisallow: /user/acct/login/\nDisallow: /user/InlineLogin.htm?\nDisallow: /user/Login\nDisallow: /user/Register\nDisallow: /auth/\nDisallow: /rental/capps/api/\nDisallow: /rental-manager-api/\nDisallow: /rental/z-calendar/api/\nDisallow: /rental/satellite/api/\nDisallow: /util/ClientLogger.htm\nDisallow: /videodetails/\nDisallow: /walkscore/\nDisallow: /webservice/\nDisallow: /webtools/\nDisallow: /widgets/\nDisallow: /wikipages/\nDisallow: /zg-graph/\nDisallow: /ajax/profile-broker-website\nDisallow: /agent-resources/zgwp/app/themes/paxl/assets/fonts/stargate.ttf\nDisallow: /my-agent/eligibility*\nDisallow: /jsonp/Bdp.htm?*\nDisallow: /ajax/homedetail/MarkPropertyViewed*\nDisallow: /wiki/Help*\nDisallow: /*/allunits/*\nDisallow: /reviews/batch-request/\nDisallow: /myzillow/ChangePassword.htm\nDisallow: /editing/EditHomeFacts.htm\nDisallow: /user/account/\nDisallow: /reviews/request/\nDisallow: /error/PageNotFound.htm\nDisallow: /imf-fetch-message/\nDisallow: /app$\nDisallow: /*/node_modules/.bin/jest\nDisallow: /view-3d-home\nDisallow: /b/*/*_p/\nDisallow: /rental-manager/login/?url/*\nDisallow: /homemedia/\nDisallow: /view-imx/\nDisallow: /view-skytour/\nDisallow: /view-floor-plan/\nDisallow: /homeloans/*zga_z_guid=\nDisallow: /tech/*s=\nDisallow: /async-create-search-page-state\nDisallow: /deferred\nDisallow: /shopper-platform/\n\n\nUser-agent: facebookexternalhit\nUser-agent: LinkedInBot\nUser-agent: Twitterbot\nAllow: /view-imx/\nAllow: /view-3d-home/\n\n# Bots with limited access to CMS resources\nUser-agent: YouBot\nUser-agent: YandexAdditional\nUser-agent: YandexAdditionalBot\nUser-agent: Applebot-Extended\nUser-agent: Amazonbot\nUser-agent: amazon-kendra\nUser-agent: AI2Bot\nUser-agent: AI2Bot-DeepResearchEval\nUser-agent: Ai2Bot-Dolma\nUser-agent: meta-externalagent\nUser-agent: Meta-ExternalAgent\nAllow: /agent-resources/\nAllow: /blog/\nAllow: /data-science/\nAllow: /digs/guides/\nAllow: /engineering/\nAllow: /foreclosures/\nAllow: /home-buying-guide/\nAllow: /info/\nAllow: /lender-resources/\nAllow: /marketing/\nAllow: /mortgage-learning/\nAllow: /multifamily-knowledge-center/\nAllow: /promo/\nAllow: /public-engagement/\nAllow: /rent/guide/\nAllow: /rental-manager/resources/\nAllow: /resources/\nAllow: /research/\nAllow: /sellers-guide/\nAllow: /tech/\nAllow: /video/\nAllow: /z/\nDisallow: /\nCrawl-delay: 1\n\n# Fully Disallowed Bots\nUser-agent: ActiveComplyBot\nUser-agent: CriteoBot\nUser-agent: GumGumBot\nUser-agent: TaraGroup Intelligent Bot\nDisallow: /\n\nSitemap: https://mortgageapi.zillow.com/sitemap.xml\n\nSitemap: https://www.zillow.com/xml/indexes/us/static.xml.gz\n\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-sale-by-agent.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-sale-by-owner.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/new-construction.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/auction.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/pending.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/recently-sold.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/for-rent.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/off-market.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/hdp/other.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/bdp/buildings.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/bdp/apartments.xml.gz\nSitemap: https://www.zillow.com/xml/indexes/us/cdp/index.xml\n\nSitemap: https://www.zillow.com/xml/indexes/us/srp/for-sale.xml.gz\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.zillow.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 22.2
+}

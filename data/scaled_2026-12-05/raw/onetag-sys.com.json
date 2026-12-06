@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "877",
+    "domain": "onetag-sys.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "877",
+      "domain": "onetag-sys.com",
+      "stratum": "101-1000",
+      "requested_url": "https://onetag-sys.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:00.430487+00:00",
+      "final_url": "https://onetag-sys.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 923,
+      "truncated": false,
+      "body_sha256": "8636b148f7f30b577172d0bea8065e399cad8c51e01ac50e275272d184c2b74b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "OneTag Advertising System",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://onetag-sys.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:00.430428+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://onetag-sys.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8636b148f7f30b577172d0bea8065e399cad8c51e01ac50e275272d184c2b74b",
+      "body": "<!DOCTYPE html>\n<html>\n<head>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\">\n    <title>OneTag Advertising System</title>\n    <style>\n        body {\n            margin: 0px;\n            padding: 0px;\n            font-family: Arial, Helvetica, sans-serif;\n            text-align: center;\n        }\n        h1 {\n            color: white;\n            font-size: 36px;\n            margin: 60px;\n        }\n    </style>\n</head>\n<body>\n<div style=\"background:#04172c; height:400px; width:100%; padding-top: 80px;\"><img src=\"https://onetag-cdn.com/media/1810ab0f-23f9-4cc9-bcf6-3436c65530ed.png\" style=\"height:80px;\" alt=\"OneTag Company Logo\">\n    <h1>This is the OneTag Advertising System</h1>\n</div>\n<br><br>\n<a href=\"http://www.onetag.com/\">Click here for the OneTag homepage</a>\n<br><br>\n<a href=\"http://www.onetag.com/privacy/\">Click here for our privacy policy</a>\n</body>\n</html>\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "onetag-sys.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.7
+}

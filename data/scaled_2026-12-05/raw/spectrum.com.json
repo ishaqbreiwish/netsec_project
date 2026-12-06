@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "680",
+    "domain": "spectrum.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "680",
+      "domain": "spectrum.com",
+      "stratum": "101-1000",
+      "requested_url": "https://spectrum.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:47.109874+00:00",
+      "final_url": "https://www.spectrum.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.webapps.rr.com https://*.chartercom.com https://*.spectrum.com https://*.charter.com https://*.buyflow.spectrumflow.net https://*.spectrumflow.net;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 370,
+      "truncated": false,
+      "body_sha256": "9839f438952c8f5b3259b872d8ef5bb698beda05110f30a1532f5082cf63230e",
+      "redirect_chain": [
+        {
+          "url": "https://spectrum.com/",
+          "status": 301,
+          "location": "https://www.spectrum.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://spectrum.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:26.783363+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.spectrum.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://spectrum.com/robots.txt",
+          "status": 301,
+          "location": "https://www.spectrum.com/robots.txt"
+        }
+      ],
+      "body_sha256": "fa96650cf17ce3071750e74622b154819255c8013021c4866a9a9931e5f05a1f",
+      "body": "Sitemap: https://www.spectrum.com/sitemap-index.xml\nSitemap: https://www.globalsiteseo.com/spectrum.GSM/spectrum.gsm.index.en_super.xml\nSitemap: https://www.globalsiteseo.com/spectrum.GSM/spectrum.gsm.index.es_super.xml\n\nUser-agent: *\n\nCrawl-delay: 10\n\n\n# Allowed Paths\nAllow: /etc/clientlibs/*.css #\nAllow: /etc/designs/*.css #\nAllow: /etc/clientlibs/*.js #\nAllow: /content/*.json #\nAllow: /content/dam/*.js #\nAllow: /content/dam/*.css #\nAllow: /content/*.svg #\nAllow: /content/dam/*.png #\nAllow: /content/dam/*.jpg #\nAllow: /assets/images/*.webp #\nAllow: /ads.txt  #\nAllow: /app-ads.txt  #\n# Additional Allowed Enterprise\nAllow: /etc/cloudsettings/default/contexthub.kernel.js #\nAllow: /etc/designs/spectrum/enterprise/favicon.ico #\nAllow: /etc.clientlibs/*.css #\nAllow: /etc.clientlibs/*.js #\n\n\n# Excluded Pages\nDisallow: /content/dam/spectrum/residential/en/pdfs/policies/MutualArbitrationAgreement.pdf.html #\nDisallow: /content/dam/spectrum/residential/en/pdfs/policies/SolutionChannelDocument.pdf.html #\nDisallow: /spectrum-home-ec.html #\n# Additional Excluded Enterprise\nDisallow: /search.html #\n\n\n# Excluded Tags\n\n\n\n# Excluded Paths\nDisallow: /*cmp=sod #\nDisallow: /*cmp=sspp #\nDisallow: /*[object #\nDisallow: /content/spectrum/util/spectrum/residential/xref/ #\nDisallow: /content/spectrum/residential/fed/ #\nDisallow: /content/spectrum/residential/qa/ #\nDisallow: /browse/content/dynaTraceMonitor? #\nDisallow: /content/campaigns/* #\nDisallow: /content/campaigns/spectrum-residential/ #\nDisallow: /content/spectrum/residential/microsites/choice-tv/ #\nDisallow: /content/codered/* #\nDisallow: /content/spectrum/business/en/404 #\nDisallow: /content/spectrum/business/en/maintenance #\nDisallow: /content/spectrum/business/en/global-elements #\nDisallow: /content/spectrum/business/en/company #\nDisallow: /content/spectrum/business/en/templates #\nDisallow: /content/spectrum/business/fed #\nDisallow: /content/spectrum/business/qa-testing-sandbox #\nDisallow: /content/spectrum/business/microsites #\nDisallow: /content/campaigns/spectrum-business #\nDisallow: /homepage* #\nDisallow: /mobile/login/ #\nDisallow: /content/ #\nDisallow: /browse/ #\nDisallow: /mobile/homepage* #\nDisallow: /business/sales #\nDisallow: /test #\nDisallow: /campaign-lp/* #\nDisallow: *spectrumbusiness-home* #\n# Excluded Enterprise Paths\nDisallow: /search #\nDisallow: /content/spectrum/enterprise/en/home/resource-center #\nDisallow: /content/spectrum/enterprise/en/home/services #\nDisallow: /content/spectrum/enterprise/en/home/playground #\nDisallow: /content/spectrum/enterprise/en/home/se-internal #\nDisallow: /content/spectrum/enterprise/en/home/about-old #\nDisallow: /content/spectrum/enterprise/en/home/exp-frags #\nDisallow: /etc  #\n\n"
+    },
+    {
+      "url": "https://www.spectrum.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:47.107497+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.spectrum.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "fa96650cf17ce3071750e74622b154819255c8013021c4866a9a9931e5f05a1f",
+      "body": "Sitemap: https://www.spectrum.com/sitemap-index.xml\nSitemap: https://www.globalsiteseo.com/spectrum.GSM/spectrum.gsm.index.en_super.xml\nSitemap: https://www.globalsiteseo.com/spectrum.GSM/spectrum.gsm.index.es_super.xml\n\nUser-agent: *\n\nCrawl-delay: 10\n\n\n# Allowed Paths\nAllow: /etc/clientlibs/*.css #\nAllow: /etc/designs/*.css #\nAllow: /etc/clientlibs/*.js #\nAllow: /content/*.json #\nAllow: /content/dam/*.js #\nAllow: /content/dam/*.css #\nAllow: /content/*.svg #\nAllow: /content/dam/*.png #\nAllow: /content/dam/*.jpg #\nAllow: /assets/images/*.webp #\nAllow: /ads.txt  #\nAllow: /app-ads.txt  #\n# Additional Allowed Enterprise\nAllow: /etc/cloudsettings/default/contexthub.kernel.js #\nAllow: /etc/designs/spectrum/enterprise/favicon.ico #\nAllow: /etc.clientlibs/*.css #\nAllow: /etc.clientlibs/*.js #\n\n\n# Excluded Pages\nDisallow: /content/dam/spectrum/residential/en/pdfs/policies/MutualArbitrationAgreement.pdf.html #\nDisallow: /content/dam/spectrum/residential/en/pdfs/policies/SolutionChannelDocument.pdf.html #\nDisallow: /spectrum-home-ec.html #\n# Additional Excluded Enterprise\nDisallow: /search.html #\n\n\n# Excluded Tags\n\n\n\n# Excluded Paths\nDisallow: /*cmp=sod #\nDisallow: /*cmp=sspp #\nDisallow: /*[object #\nDisallow: /content/spectrum/util/spectrum/residential/xref/ #\nDisallow: /content/spectrum/residential/fed/ #\nDisallow: /content/spectrum/residential/qa/ #\nDisallow: /browse/content/dynaTraceMonitor? #\nDisallow: /content/campaigns/* #\nDisallow: /content/campaigns/spectrum-residential/ #\nDisallow: /content/spectrum/residential/microsites/choice-tv/ #\nDisallow: /content/codered/* #\nDisallow: /content/spectrum/business/en/404 #\nDisallow: /content/spectrum/business/en/maintenance #\nDisallow: /content/spectrum/business/en/global-elements #\nDisallow: /content/spectrum/business/en/company #\nDisallow: /content/spectrum/business/en/templates #\nDisallow: /content/spectrum/business/fed #\nDisallow: /content/spectrum/business/qa-testing-sandbox #\nDisallow: /content/spectrum/business/microsites #\nDisallow: /content/campaigns/spectrum-business #\nDisallow: /homepage* #\nDisallow: /mobile/login/ #\nDisallow: /content/ #\nDisallow: /browse/ #\nDisallow: /mobile/homepage* #\nDisallow: /business/sales #\nDisallow: /test #\nDisallow: /campaign-lp/* #\nDisallow: *spectrumbusiness-home* #\n# Excluded Enterprise Paths\nDisallow: /search #\nDisallow: /content/spectrum/enterprise/en/home/resource-center #\nDisallow: /content/spectrum/enterprise/en/home/services #\nDisallow: /content/spectrum/enterprise/en/home/playground #\nDisallow: /content/spectrum/enterprise/en/home/se-internal #\nDisallow: /content/spectrum/enterprise/en/home/about-old #\nDisallow: /content/spectrum/enterprise/en/home/exp-frags #\nDisallow: /etc  #\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.spectrum.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 41.34
+}

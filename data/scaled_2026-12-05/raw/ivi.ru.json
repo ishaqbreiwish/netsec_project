@@ -1,0 +1,91 @@
+{
+  "site": {
+    "rank": "734",
+    "domain": "ivi.ru",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "734",
+      "domain": "ivi.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://ivi.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:34.652981+00:00",
+      "final_url": "https://www.ivi.ru/",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://ivi.ru/",
+          "status": 301,
+          "location": "https://www.ivi.ru/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.ivi.ru/",
+          "status": 302,
+          "location": "https://www.ivi.tv/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ivi.ru/robots.txt",
+      "timestamp": "2026-12-06T02:02:34.124550+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ivi.ru/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ivi.ru/robots.txt",
+          "status": 301,
+          "location": "https://www.ivi.ru/robots.txt"
+        }
+      ],
+      "body_sha256": "69466a3cd1166d69c8cde489070be8aab3c9c9c345988afab1312ff2f480dfb1",
+      "body": "User-agent: Yandex\nAllow: /css/\nAllow: *.css\nAllow: /scripts/\nAllow: */feed/\nDisallow: /search*\nDisallow: /temporary/*\nDisallow: /mobileapi/*\nDisallow: /format/*\nDisallow: /speedtest/*\nDisallow: /external/*\nDisallow: /embeds/*\nDisallow: /branding/*\nDisallow: /*?*\nDisallow: /*start=\nDisallow: /*finish=\nDisallow: /survey\nDisallow: /partner/*\nDisallow: /unsubscribe/*\nDisallow: /profile*\nDisallow: /buy*\nDisallow: */filters/*\nDisallow: /collections/zhizn-po-vyizovu\nDisallow: /watch/horoshij-doktor/*\nDisallow: /watch/good-doctor/*\nDisallow: /watch/slovo-patsana-krov-na-asfalte/*\nDisallow: /watch/protiv-vseh-materialyi-ot-starta/season2*\nDisallow: /watch/zolotoe-dno/reviews/61514*\nDisallow: /watch/master-i-margarita/*\nDisallow: /watch/tsirk-priehal/*\nDisallow: /watch/478494\nDisallow: /watch/63167/*\nDisallow: /watch/pozyivnoj-staya/*\nDisallow: /watch/staya-2019/*\nDisallow: /watch/33248/*\nDisallow: /watch/blindazh/*\nDisallow: /watch/besprintsipnyie/*\nDisallow: /watch/skandal-2024/*\nDisallow: /watch/464597/*\nDisallow: /watch/gostya-2024/*\nDisallow: /watch/dikij-2009/*\nDisallow: /watch/genijfox/*\nDisallow: /watch/protivostoyanie-a/*\nDisallow: /watch/547136/*\nDisallow: /watch/kuhnya/*\nDisallow: /watch/57024/*\nDisallow: /watch/uluchshajzer-the-dumb-billionaire-heiress-in-love-part-ii*\nDisallow: /watch/uluchshajzer-cleopatra*\nDisallow: /watch/uluchshajzer-my-sister-stole-my-man*\nDisallow: /watch/uluchshajzer-sisters-have-crush-on-the-same-man*\nDisallow: /watch/uluchshajzer-tangled-in-desire*\nDisallow: /watch/uluchshajzer-on-one-condition*\nDisallow: /watch/uluchshajzer-the-billionaires-lost-love*\nDisallow: /watch/uluchshajzer-the-inheritance-game*\nDisallow: /collections/horoshie-proektyi*\nDisallow: /watch/lepila-2025/*\nDisallow: /watch/konstantinopol-2025/*\nDisallow: /watch/tajnyie-dveri-2025/*\nDisallow: /watch/kazaki-na-svo/*\nDisallow: /uz/*\nDisallow: /watch/pirogovka-2026/*\nDisallow: /watch/dom-drakona-kz/*\nDisallow: /watch/iistoriya-ego-sluzhanki-2026/*\nDisallow: /watch/okolotochnyij-2026/*\nDisallow: /watch/dvojnaya-zhizn-mi-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-rossiya/*\nDisallow: /watch/anatomiya-chuvstv-2026/*\nDisallow: /watch/kop-zvezda-2026/*\nDisallow: /watch/holod-2026/*\nDisallow: /watch/chislo-zverya-2026/*\nDisallow: /watch/holop-3-film-o-filme/*\nDisallow: /watch/vsyo-v-tvoih-rukah-2026/*\nDisallow: /watch/holod/655286\nDisallow: /collections/100-luchshih-russkih-filmov\nDisallow: /watch/neslomlennaya-2026/*\nDisallow: /watch/vse-v-tvoih-rukah-rossiya/*\nDisallow: /watch/kogda-vanya-vstretil-anyu-2026/*\nDisallow: /watch/lyubov-s-tretego-vzglyada-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-1/*\nDisallow: /watch/ne-zhili-bogato-2026/*\nDisallow: /watch/shik--/*\nDisallow: /watch/zolotoe-dno-2026/*\nDisallow: /watch/okolotochnyij-1/*\nDisallow: /watch/ogon-rannij-dostup/*\nDisallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*\nDisallow: /watch/skoraya-pomosch-2018-rannij-dostup/*\nDisallow: /watch/zheltuga-2026/*\nDisallow: /watch/hozyain-rannij-dostup/*\n\n\nClean-param: sort\nClean-param: sort&rating_part&rating_model\nClean-param: episode\nSitemap: https://www.ivi.ru/sitemap.xml\n\nUser-agent: *\nAllow: /css/\nAllow: *.css\nAllow: /scripts/\nAllow: /player/trailer*\nDisallow: /search*\nDisallow: /temporary/*\nDisallow: /mobileapi/*\nDisallow: /format/*\nDisallow: /speedtest/*\nDisallow: /external/*\nDisallow: /embeds/*\nDisallow: /branding/*\nDisallow: /*?*\nDisallow: /*start=\nDisallow: /*finish=\nDisallow: /partner/*\nDisallow: /profile*\nDisallow: /unsubscribe/*\nDisallow: /buy*\nDisallow: */filters/*\nDisallow: /watch/i-prosto-tak/comments\nDisallow: /watch/502019\nDisallow: /watch/137605*\nDisallow:/watch/perevodchik*\nDisallow: /watch/175043*\nDisallow: /watch/107450*\nDisallow: /watch/107394*\nDisallow: /watch/411800*\nDisallow: /watch/181483*\nDisallow: /watch/59503*\nDisallow: /watch/105763*\nDisallow: /watch/123559*\nDisallow: /watch/112453*\nDisallow: /watch/218450*\nDisallow: /watch/191195*\nDisallow: /watch/464425*\nDisallow: /watch/188920*\nDisallow: /watch/431983*\nDisallow: /watch/459102*\nDisallow: /watch/133980*\nDisallow: /watch/219086*\nDisallow: /watch/498064*\nDisallow: /watch/138365*\nDisallow: /watch/181636*\nDisallow: /watch/245833*\nDisallow: /watch/161416*\nDisallow: /watch/blesk2023/*\nDisallow: /watch/horoshij-doktor/*\nDisallow: /watch/nezhnost-2-2023/*\nDisallow: /watch/slovo-patsana-krov-na-asfalte/*\nDisallow: /watch/protiv-vseh-materialyi-ot-starta/season2*\nDisallow: /watch/tsirk-priehal/*\nDisallow: /watch/63167/*\nDisallow: /watch/dajte-shou-2024/*\nDisallow: /watch/pozyivnoj-staya/*\nDisallow: /watch/staya-2019/*\nDisallow: /watch/gorod-tajn-2024/*\nDisallow: /watch/33248/*\nDisallow: /watch/blindazh/*\nDisallow: /watch/besprintsipnyie/*\nDisallow: /watch/skandal-2024/*\nDisallow: /watch/13-klinicheskaya-nachalo-rossiya/*\nDisallow: /watch/13-klinicheskaya-nachalo-2024/*\nDisallow: /watch/464597/*\nDisallow: /watch/genijfox/*\nDisallow: /watch/protivostoyanie-a/*\nDisallow: /watch/547136/*\nDisallow: /watch/kuhnya/*\nDisallow: /watch/57024/*\nDisallow: /watch/uluchshajzer-the-dumb-billionaire-heiress-in-love-part-ii*\nDisallow: /watch/uluchshajzer-cleopatra*\nDisallow: /watch/uluchshajzer-my-sister-stole-my-man*\nDisallow: /watch/uluchshajzer-sisters-have-crush-on-the-same-man*\nDisallow: /watch/uluchshajzer-tangled-in-desire*\nDisallow: /watch/uluchshajzer-on-one-condition*\nDisallow: /watch/uluchshajzer-the-billionaires-lost-love*\nDisallow: /watch/uluchshajzer-the-inheritance-game*\nDisallow: /collections/horoshie-proektyi*\nDisallow: /watch/lepila-2025/*\nDisallow: /watch/konstantinopol-2025/*\nDisallow: /watch/tajnyie-dveri-2025/*\nDisallow: /watch/kazaki-na-svo/*\nDisallow: /watch/zolotoe-dno-2025/*\nDisallow: /watch/gostya-amediateka/*\nDisallow: /watch/hudozhnik-2025/*\nDisallow: /watch/strah-nad-nevoj-2026/*\nDisallow: /watch/prostokvashino-2018/*\nDisallow: /watch/iskusstvo-soblazna-2026/*\nDisallow: /watch/gornichnaya/*\nDisallow: /watch/pirogovka-2026/*\nDisallow: /watch/dom-drakona-kz/*\nDisallow: /watch/iistoriya-ego-sluzhanki-2026/*\nDisallow: /watch/okolotochnyij-2026/*\nDisallow: /watch/dvojnaya-zhizn-mi-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-rossiya/*\nDisallow: /watch/anatomiya-chuvstv-2026/*\nDisallow: /watch/chislo-zverya-2026/*\nDisallow: /watch/holop-3-film-o-filme/*\nDisallow: /watch/vsyo-v-tvoih-rukah-2026/*\nDisallow: /watch/holod/655286\nDisallow: /watch/neslomlennaya-2026/*\nDisallow: /watch/vse-v-tvoih-rukah-rossiya/*\nDisallow: /watch/kogda-vanya-vstretil-anyu-2026/*\nDisallow: /watch/lyubov-s-tretego-vzglyada-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-1/*\nDisallow: /watch/zolotoe-dno-2026/*\nDisallow: /watch/ne-zhili-bogato-2026/*\nDisallow: /watch/shik--/*\nDisallow: /watch/okolotochnyij-1/*\nDisallow: /en/watch/okolotochnyij-1*\nDisallow: /kk/watch/okolotochnyij-1*\nDisallow: /uz/watch/okolotochnyij-1*\nDisallow: /watch/ogon-rannij-dostup/*\nDisallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*\nDisallow: /watch/skoraya-pomosch-2018-rannij-dostup/*\nDisallow: /watch/zheltuga-2026/*\nDisallow: /watch/hozyain-rannij-dostup/*\n\nUser-agent: Twitterbot\nDisallow:"
+    },
+    {
+      "url": "https://www.ivi.ru/robots.txt",
+      "timestamp": "2026-12-06T02:02:34.652488+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ivi.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "69466a3cd1166d69c8cde489070be8aab3c9c9c345988afab1312ff2f480dfb1",
+      "body": "User-agent: Yandex\nAllow: /css/\nAllow: *.css\nAllow: /scripts/\nAllow: */feed/\nDisallow: /search*\nDisallow: /temporary/*\nDisallow: /mobileapi/*\nDisallow: /format/*\nDisallow: /speedtest/*\nDisallow: /external/*\nDisallow: /embeds/*\nDisallow: /branding/*\nDisallow: /*?*\nDisallow: /*start=\nDisallow: /*finish=\nDisallow: /survey\nDisallow: /partner/*\nDisallow: /unsubscribe/*\nDisallow: /profile*\nDisallow: /buy*\nDisallow: */filters/*\nDisallow: /collections/zhizn-po-vyizovu\nDisallow: /watch/horoshij-doktor/*\nDisallow: /watch/good-doctor/*\nDisallow: /watch/slovo-patsana-krov-na-asfalte/*\nDisallow: /watch/protiv-vseh-materialyi-ot-starta/season2*\nDisallow: /watch/zolotoe-dno/reviews/61514*\nDisallow: /watch/master-i-margarita/*\nDisallow: /watch/tsirk-priehal/*\nDisallow: /watch/478494\nDisallow: /watch/63167/*\nDisallow: /watch/pozyivnoj-staya/*\nDisallow: /watch/staya-2019/*\nDisallow: /watch/33248/*\nDisallow: /watch/blindazh/*\nDisallow: /watch/besprintsipnyie/*\nDisallow: /watch/skandal-2024/*\nDisallow: /watch/464597/*\nDisallow: /watch/gostya-2024/*\nDisallow: /watch/dikij-2009/*\nDisallow: /watch/genijfox/*\nDisallow: /watch/protivostoyanie-a/*\nDisallow: /watch/547136/*\nDisallow: /watch/kuhnya/*\nDisallow: /watch/57024/*\nDisallow: /watch/uluchshajzer-the-dumb-billionaire-heiress-in-love-part-ii*\nDisallow: /watch/uluchshajzer-cleopatra*\nDisallow: /watch/uluchshajzer-my-sister-stole-my-man*\nDisallow: /watch/uluchshajzer-sisters-have-crush-on-the-same-man*\nDisallow: /watch/uluchshajzer-tangled-in-desire*\nDisallow: /watch/uluchshajzer-on-one-condition*\nDisallow: /watch/uluchshajzer-the-billionaires-lost-love*\nDisallow: /watch/uluchshajzer-the-inheritance-game*\nDisallow: /collections/horoshie-proektyi*\nDisallow: /watch/lepila-2025/*\nDisallow: /watch/konstantinopol-2025/*\nDisallow: /watch/tajnyie-dveri-2025/*\nDisallow: /watch/kazaki-na-svo/*\nDisallow: /uz/*\nDisallow: /watch/pirogovka-2026/*\nDisallow: /watch/dom-drakona-kz/*\nDisallow: /watch/iistoriya-ego-sluzhanki-2026/*\nDisallow: /watch/okolotochnyij-2026/*\nDisallow: /watch/dvojnaya-zhizn-mi-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-rossiya/*\nDisallow: /watch/anatomiya-chuvstv-2026/*\nDisallow: /watch/kop-zvezda-2026/*\nDisallow: /watch/holod-2026/*\nDisallow: /watch/chislo-zverya-2026/*\nDisallow: /watch/holop-3-film-o-filme/*\nDisallow: /watch/vsyo-v-tvoih-rukah-2026/*\nDisallow: /watch/holod/655286\nDisallow: /collections/100-luchshih-russkih-filmov\nDisallow: /watch/neslomlennaya-2026/*\nDisallow: /watch/vse-v-tvoih-rukah-rossiya/*\nDisallow: /watch/kogda-vanya-vstretil-anyu-2026/*\nDisallow: /watch/lyubov-s-tretego-vzglyada-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-1/*\nDisallow: /watch/ne-zhili-bogato-2026/*\nDisallow: /watch/shik--/*\nDisallow: /watch/zolotoe-dno-2026/*\nDisallow: /watch/okolotochnyij-1/*\nDisallow: /watch/ogon-rannij-dostup/*\nDisallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*\nDisallow: /watch/skoraya-pomosch-2018-rannij-dostup/*\nDisallow: /watch/zheltuga-2026/*\nDisallow: /watch/hozyain-rannij-dostup/*\n\n\nClean-param: sort\nClean-param: sort&rating_part&rating_model\nClean-param: episode\nSitemap: https://www.ivi.ru/sitemap.xml\n\nUser-agent: *\nAllow: /css/\nAllow: *.css\nAllow: /scripts/\nAllow: /player/trailer*\nDisallow: /search*\nDisallow: /temporary/*\nDisallow: /mobileapi/*\nDisallow: /format/*\nDisallow: /speedtest/*\nDisallow: /external/*\nDisallow: /embeds/*\nDisallow: /branding/*\nDisallow: /*?*\nDisallow: /*start=\nDisallow: /*finish=\nDisallow: /partner/*\nDisallow: /profile*\nDisallow: /unsubscribe/*\nDisallow: /buy*\nDisallow: */filters/*\nDisallow: /watch/i-prosto-tak/comments\nDisallow: /watch/502019\nDisallow: /watch/137605*\nDisallow:/watch/perevodchik*\nDisallow: /watch/175043*\nDisallow: /watch/107450*\nDisallow: /watch/107394*\nDisallow: /watch/411800*\nDisallow: /watch/181483*\nDisallow: /watch/59503*\nDisallow: /watch/105763*\nDisallow: /watch/123559*\nDisallow: /watch/112453*\nDisallow: /watch/218450*\nDisallow: /watch/191195*\nDisallow: /watch/464425*\nDisallow: /watch/188920*\nDisallow: /watch/431983*\nDisallow: /watch/459102*\nDisallow: /watch/133980*\nDisallow: /watch/219086*\nDisallow: /watch/498064*\nDisallow: /watch/138365*\nDisallow: /watch/181636*\nDisallow: /watch/245833*\nDisallow: /watch/161416*\nDisallow: /watch/blesk2023/*\nDisallow: /watch/horoshij-doktor/*\nDisallow: /watch/nezhnost-2-2023/*\nDisallow: /watch/slovo-patsana-krov-na-asfalte/*\nDisallow: /watch/protiv-vseh-materialyi-ot-starta/season2*\nDisallow: /watch/tsirk-priehal/*\nDisallow: /watch/63167/*\nDisallow: /watch/dajte-shou-2024/*\nDisallow: /watch/pozyivnoj-staya/*\nDisallow: /watch/staya-2019/*\nDisallow: /watch/gorod-tajn-2024/*\nDisallow: /watch/33248/*\nDisallow: /watch/blindazh/*\nDisallow: /watch/besprintsipnyie/*\nDisallow: /watch/skandal-2024/*\nDisallow: /watch/13-klinicheskaya-nachalo-rossiya/*\nDisallow: /watch/13-klinicheskaya-nachalo-2024/*\nDisallow: /watch/464597/*\nDisallow: /watch/genijfox/*\nDisallow: /watch/protivostoyanie-a/*\nDisallow: /watch/547136/*\nDisallow: /watch/kuhnya/*\nDisallow: /watch/57024/*\nDisallow: /watch/uluchshajzer-the-dumb-billionaire-heiress-in-love-part-ii*\nDisallow: /watch/uluchshajzer-cleopatra*\nDisallow: /watch/uluchshajzer-my-sister-stole-my-man*\nDisallow: /watch/uluchshajzer-sisters-have-crush-on-the-same-man*\nDisallow: /watch/uluchshajzer-tangled-in-desire*\nDisallow: /watch/uluchshajzer-on-one-condition*\nDisallow: /watch/uluchshajzer-the-billionaires-lost-love*\nDisallow: /watch/uluchshajzer-the-inheritance-game*\nDisallow: /collections/horoshie-proektyi*\nDisallow: /watch/lepila-2025/*\nDisallow: /watch/konstantinopol-2025/*\nDisallow: /watch/tajnyie-dveri-2025/*\nDisallow: /watch/kazaki-na-svo/*\nDisallow: /watch/zolotoe-dno-2025/*\nDisallow: /watch/gostya-amediateka/*\nDisallow: /watch/hudozhnik-2025/*\nDisallow: /watch/strah-nad-nevoj-2026/*\nDisallow: /watch/prostokvashino-2018/*\nDisallow: /watch/iskusstvo-soblazna-2026/*\nDisallow: /watch/gornichnaya/*\nDisallow: /watch/pirogovka-2026/*\nDisallow: /watch/dom-drakona-kz/*\nDisallow: /watch/iistoriya-ego-sluzhanki-2026/*\nDisallow: /watch/okolotochnyij-2026/*\nDisallow: /watch/dvojnaya-zhizn-mi-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-rossiya/*\nDisallow: /watch/anatomiya-chuvstv-2026/*\nDisallow: /watch/chislo-zverya-2026/*\nDisallow: /watch/holop-3-film-o-filme/*\nDisallow: /watch/vsyo-v-tvoih-rukah-2026/*\nDisallow: /watch/holod/655286\nDisallow: /watch/neslomlennaya-2026/*\nDisallow: /watch/vse-v-tvoih-rukah-rossiya/*\nDisallow: /watch/kogda-vanya-vstretil-anyu-2026/*\nDisallow: /watch/lyubov-s-tretego-vzglyada-2026/*\nDisallow: /watch/istoriya-ego-sluzhanki-1/*\nDisallow: /watch/zolotoe-dno-2026/*\nDisallow: /watch/ne-zhili-bogato-2026/*\nDisallow: /watch/shik--/*\nDisallow: /watch/okolotochnyij-1/*\nDisallow: /en/watch/okolotochnyij-1*\nDisallow: /kk/watch/okolotochnyij-1*\nDisallow: /uz/watch/okolotochnyij-1*\nDisallow: /watch/ogon-rannij-dostup/*\nDisallow: /watch/vsyo-v-tvoih-rukah-rannij-dostup/*\nDisallow: /watch/skoraya-pomosch-2018-rannij-dostup/*\nDisallow: /watch/zheltuga-2026/*\nDisallow: /watch/hozyain-rannij-dostup/*\n\nUser-agent: Twitterbot\nDisallow:"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.59
+}

@@ -1,0 +1,717 @@
+{
+  "site": {
+    "rank": "643",
+    "domain": "meta.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://meta.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:07.154070+00:00",
+      "final_url": "https://www.meta.com/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-R4mqnNHN' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1052639,
+      "truncated": false,
+      "body_sha256": "c468029768c6bdd2e673db98240394abfd130c37989a75f93b2ca02e01215ad2",
+      "redirect_chain": [
+        {
+          "url": "https://meta.com/",
+          "status": 301,
+          "location": "https://www.meta.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; preload; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta: Shop AI Glasses, Meta Glasses & Quest Headsets",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/gift-guide/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:08.212647+00:00",
+      "final_url": "https://www.meta.com/gift-guide/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-GEe68O43' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 963881,
+      "truncated": false,
+      "body_sha256": "b1a91d3f985a49bf946c9a2192d29fb55996470bffc5f7379562b69c942f9d86",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Gift Guide 2026: Tech Gifts for Her and Him | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/ai-glasses/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:09.353068+00:00",
+      "final_url": "https://www.meta.com/ai-glasses/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-mbG50hsU' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 981818,
+      "truncated": false,
+      "body_sha256": "f6656654f558f6e34d5ea792b678484ec59a9d117d2d9b9ceead30911443f1a0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Glasses and Smart Glasses: Ray-Ban, Oakley | Meta Store",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/quest/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:11.070327+00:00",
+      "final_url": "https://www.meta.com/quest/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-TIrioWwi' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1135745,
+      "truncated": false,
+      "body_sha256": "e3676107e4c55f1e248d4a0c08847877aa214530d9aa716d434ce705f05ebeca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Quest VR Headsets and Accessories | Meta Store",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/experiences/steam-link/5841245619310585/",
+      "depth": 2,
+      "parent_url": "https://www.meta.com/quest/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:12.389505+00:00",
+      "final_url": "https://www.meta.com/experiences/steam-link/5841245619310585/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-0kzl1ypl' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1248406,
+      "truncated": false,
+      "body_sha256": "49ef726277c8ca73ac5b1003e82bc344bc6ce14fa980ec0d8c08b3375f092fa5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Steam Link on Meta Quest | Quest VR Games | Meta Store",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/vr-glasses/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:14.223662+00:00",
+      "final_url": "https://www.meta.com/vr-glasses/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-LsAjlBJ0' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1160727,
+      "truncated": false,
+      "body_sha256": "1547955c8bec937a8480ad5e9b109fc498996311f978b15c8dc66eb260f30a15",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta VR Glasses, AR Glasses & Headsets | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/muse-charm/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:15.336713+00:00",
+      "final_url": "https://www.meta.com/muse-charm/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-tRYIO7qN' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1144978,
+      "truncated": false,
+      "body_sha256": "2a5ad704d9741e0ac0094c67fd30c6c9a7150da90afc1203ca0b4777b40c5dce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Muse Charm by Meta: The Pocketable AI Agent and Notetaker | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/about/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:16.393401+00:00",
+      "final_url": "https://www.meta.com/about/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-WNWB5JZn' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 271676,
+      "truncated": false,
+      "body_sha256": "6597c967281370f21588a524c0a4251861b800bb06a65b2b81f754918c49eef7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Meta | Our Company, Mission, Apps & Products | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/technologies/",
+      "depth": 2,
+      "parent_url": "https://www.meta.com/about/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:17.639290+00:00",
+      "final_url": "https://www.meta.com/technologies/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-HWEjPvWA' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 297918,
+      "truncated": false,
+      "body_sha256": "029ea0f288345bc30280cabd0a4546a1327156674633b78a6ee1deed03ff7099",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Platforms and Technologies | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/metaverse/",
+      "depth": 3,
+      "parent_url": "https://www.meta.com/technologies/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:18.113551+00:00",
+      "final_url": "https://www.meta.com/metaverse/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-09nGaY5F' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 558540,
+      "truncated": false,
+      "body_sha256": "3888b9fac56ad91ac7273c754fdcf96a9c5474c496c3885632f7b1e952b81323",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Digital connection in the metaverse | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/community/",
+      "depth": 3,
+      "parent_url": "https://www.meta.com/technologies/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:19.111574+00:00",
+      "final_url": "https://www.meta.com/community/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-Ma2h9eAH' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 333844,
+      "truncated": false,
+      "body_sha256": "f27af3dac9240574d7c43480c9a254100ba2973ff88e6285a194658efc9a419b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Connect to what matters: Communities powered by Meta | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/actions/",
+      "depth": 2,
+      "parent_url": "https://www.meta.com/about/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:19.702686+00:00",
+      "final_url": "https://www.meta.com/actions/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-bpFDuIQd' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 253655,
+      "truncated": false,
+      "body_sha256": "81165fdfd5a5e6685292fc1e1cda0d810e7503d138b653426d59137e6f0f76c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "We\u2019re committed to keeping people safe and making a positive impact. | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/safety/",
+      "depth": 3,
+      "parent_url": "https://www.meta.com/actions/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:20.269235+00:00",
+      "final_url": "https://www.meta.com/safety/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-4JCgk0ze' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 207443,
+      "truncated": false,
+      "body_sha256": "47f5ea185ba9c5468b6efbdbed93d1c05cc809794d2a10cf0fde09db3f461e96",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Safety Center | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/help/quest/",
+      "depth": 4,
+      "parent_url": "https://www.meta.com/safety/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:21.596435+00:00",
+      "final_url": "https://www.meta.com/help/quest/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-fzd3T0jd' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/ blob:;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com https://*.decibelinsight.net https://*.decibel.com wss://*.decibelinsight.net https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/ play.vidyard.com cdn.vidyard.com https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/ *.fbsbx.com www.meta.com/common/referer_frame.php *.www.meta.com/common/referer_frame.php www.meta.com/embed_vidyard/ *.www.meta.com/embed_vidyard/ https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com https://*.site.com;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1605252,
+      "truncated": false,
+      "body_sha256": "0c34a7c3bbffebd475972cf1aa6687a8610f78810190e9b48772384056cc4ba7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Quest Help Center | Meta Help Center | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/bag/",
+      "depth": 1,
+      "parent_url": "https://www.meta.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:23.131698+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.meta.com/bag/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/help/quest/1158862918413127/",
+      "depth": 5,
+      "parent_url": "https://www.meta.com/help/quest/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:23.132609+00:00",
+      "final_url": "https://www.meta.com/help/quest/1158862918413127/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-L0aE3X3G' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/ blob:;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com https://*.decibelinsight.net https://*.decibel.com wss://*.decibelinsight.net https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/ play.vidyard.com cdn.vidyard.com https://*.force.com https://*.salesforce.com https://*.site.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/ *.fbsbx.com www.meta.com/common/referer_frame.php *.www.meta.com/common/referer_frame.php www.meta.com/embed_vidyard/ *.www.meta.com/embed_vidyard/ https://*.force.com https://*.salesforce.com https://*.salesforce-scrt.com https://*.sandbox.my.salesforce-scrt.com https://*.site.com;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1447690,
+      "truncated": false,
+      "body_sha256": "92caacc8a2fe80f6a6983efff70d06366dafd05fa2b2037495e6e733078ba37d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What to do if your Meta Quest screen is black | Quest Help | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "depth": 4,
+      "parent_url": "https://www.meta.com/community/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:24.713988+00:00",
+      "final_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-uFGoOzyY' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1211867,
+      "truncated": false,
+      "body_sha256": "2752f6513710cc195a3ea2504b4650e4e612cf03bed5a5ae7fb2a8c4359b14a1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI glasses community stories | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/meta-lab/",
+      "depth": 5,
+      "parent_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:26.087320+00:00",
+      "final_url": "https://www.meta.com/meta-lab/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-CKQD8zVa' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1033855,
+      "truncated": false,
+      "body_sha256": "7c9f94cc99a55eb6594e0f6100feedaee2629396adf23217316f57f057873916",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "See all Meta Lab locations | Demo and Purchase Meta Quest, Ray-Ban Meta and Oakley Meta glasses. | Meta Store",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/gift-cards/",
+      "depth": 5,
+      "parent_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:27.511197+00:00",
+      "final_url": "https://www.meta.com/gift-cards/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-QQ597mHZ' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1043570,
+      "truncated": false,
+      "body_sha256": "dcf528544da9699a42d1d044368c24f20b8700c8b88596221ac08e6005ed7c8f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Gift Card: Buy for VR Games, Hardware & More | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/refurbished/quest-3/",
+      "depth": 5,
+      "parent_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:28.904295+00:00",
+      "final_url": "https://www.meta.com/refurbished/quest-3/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-Pf6Jw7HX' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1005317,
+      "truncated": false,
+      "body_sha256": "18bf95c12bc2d87d4bcef6a5b390be4fb9f8a10fc57588337c99791b596b3238",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Refurbished Meta Quest 3: Mixed Reality VR Headset | Meta",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "643",
+      "domain": "meta.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.meta.com/warranty-plus/",
+      "depth": 5,
+      "parent_url": "https://www.meta.com/community/ai-glasses-community-stories/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:29.997100+00:00",
+      "final_url": "https://www.meta.com/warranty-plus/",
+      "status": 200,
+      "content_type": "text/html; charset=\"utf-8\"",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' *.facebook.com *.facebook.net;script-src 'self' 'nonce-VUlDbp96' *.fbcdn.net connect.facebook.net *.facebook.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ 'unsafe-eval' gw.conversionsapigateway.com https://*.youtube.com https://applepay.cdn-apple.com/;style-src 'self' 'unsafe-inline' data: *.fbcdn.net 'unsafe-eval' *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;connect-src blob: *.fbcdn.net www.meta.com *.www.meta.com wss://gateway.www.meta.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error connect.facebook.net/signals/wasm/ graph.facebook.com/pdl_attribution/ secure.facebook.com/payments/generate_token *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com demo-1.conversionsapigateway.com;font-src data: *.fbcdn.net *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/;img-src 'self' blob: data: *.fbcdn.net *.fbsbx.com *.oculuscdn.com *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error *.cdninstagram.com about.fb.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ gw.conversionsapigateway.com https://*.ytimg.com *.youtube.com https://applepay.cdn-apple.com/;media-src blob: data: lookaside.fbsbx.com *.fbcdn.net *.cdninstagram.com *.oculuscdn.com;child-src blob: data: *.fbcdn.net;frame-src data: *.fbcdn.net *.facebook.com/tr/ *.facebook.com/tr *.facebook.com/parallel-pxl/ *.facebook.com/parallel-pxl connect.facebook.net//log/error connect.facebook.net/log/error www.facebook.com/plugins/wearables_social_context www.facebook.com/plugins/video.php www.meta.com/common/ *.www.meta.com/common/ *.fbsbx.com/ www.meta.com/tealium/ *.www.meta.com/tealium/ www.meta.com/payments/ *.www.meta.com/payments/ *.fbthirdpartypixel.com *.oculus.com www.meta.com/3ds2/ddc/ www.meta.com/3ds2/challenge_complete/ centinelapi.cardinalcommerce.com centinelapistag.cardinalcommerce.com client.cardinaltrusted.com cas.client.cardinaltrusted.com gw.conversionsapigateway.com https://www.affirm.com https://www.affirm.ca https://sandbox.affirm.com https://osm.klarnaservices.com https://www.klarna.com https://www.payments.klarna.com https://payments.klarna.com *.klarna.com https://*.youtube.com https://applepay.cdn-apple.com/;manifest-src 'self' data:;object-src 'self' data:;worker-src blob: data: *.fbcdn.net *.meta.com/static_resources/webworker_v1/init_script/ *.meta.com/static_resources/webworker/init_script/ *.meta.com/static_resources/sharedworker/init_script/;block-all-mixed-content;upgrade-insecure-requests;report-uri https://www.facebook.com/csp/reporting/?minimize=0;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1033170,
+      "truncated": false,
+      "body_sha256": "41434e1d87fedeff7e015445379b89b508a77a8519bcb41a5e33198f0fd64fa3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Meta Warranty Plus | Enhanced Protection for Meta Quest and AI Glasses | Meta Store",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://meta.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:06.491716+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.meta.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://meta.com/robots.txt",
+          "status": 301,
+          "location": "https://www.meta.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b5c6edba7be26abed2da9000502fff57bbd0a15b4ec5a6c9d9d83f30fe5be7d5",
+      "body": "# Notice: Collection of data on Facebook through automated means is\n# prohibited unless you have express written permission from Facebook\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# See: http://www.facebook.com/apps/site_scraping_tos_terms.php\n\nUser-agent: facebookexternalhit\nAllow: *\n\nUser-agent: meta-externalads\nAllow: *\n\nUser-agent: *\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_help_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_blog_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_experiences_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_about_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_blog_news_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_zh_tw.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_de.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_es_es.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_pl_pl.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_da_dk.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_at.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_au.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_ca.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_ie.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_nz.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_sg.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fi_fi.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_be.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_ca.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_fr.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_it_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_ko_kr.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_nl_be.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_sv_se.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_it_it.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_gb.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_nl_nl.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_ja_jp.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_us.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_actions_sitemap_languages.xml.gz"
+    },
+    {
+      "url": "https://www.meta.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:07.153903+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.meta.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b5c6edba7be26abed2da9000502fff57bbd0a15b4ec5a6c9d9d83f30fe5be7d5",
+      "body": "# Notice: Collection of data on Facebook through automated means is\n# prohibited unless you have express written permission from Facebook\n# and may only be conducted for the limited purpose contained in said\n# permission.\n# See: http://www.facebook.com/apps/site_scraping_tos_terms.php\n\nUser-agent: facebookexternalhit\nAllow: *\n\nUser-agent: meta-externalads\nAllow: *\n\nUser-agent: *\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Scrapy\nDisallow: /\n\nUser-agent: uptimerobot\nDisallow: /\n\nUser-agent: viberbot\nDisallow: /\n\nUser-agent: YaK\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Yeti\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /*cursor=\nDisallow: /*fb_comment_id=\nDisallow: /ajax/\nDisallow: /tealium/\nDisallow: /intern/\nDisallow: /internal/\nDisallow: /login/\nDisallow: /oidc/callback/\nDisallow: /*.php\nDisallow: */search/\nDisallow: *help/support/\nDisallow: *help_app/\nDisallow: */rma/*\nDisallow: /a/fl?\nDisallow: /bv/upload/\nDisallow: /campaign/\nDisallow: /*?cjevent=\nDisallow: /*&cjevent=\nDisallow: /common/referer_frame.php\nDisallow: /connect/invite/\nDisallow: /device-view/\nDisallow: /*/device-view/\nDisallow: /meta-employee-store/\nDisallow: /order/\nDisallow: /return/\nDisallow: /s/\nDisallow: /survey/\nDisallow: /my/\nDisallow: /rx/\nDisallow: /cart/\nDisallow: /bag/\n\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_help_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_blog_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_experiences_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_about_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_blog_news_sitemap.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_zh_tw.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_de.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_es_es.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_pl_pl.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_da_dk.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_at.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_de_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_au.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_ca.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_ie.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_nz.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_sg.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fi_fi.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_be.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_ca.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_fr_fr.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_it_ch.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_ko_kr.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_nl_be.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_sv_se.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_it_it.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_gb.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_nl_nl.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_ja_jp.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_sitemap_en_us.xml.gz\nSitemap: https://www.meta.com/sitemap/www_meta_com_actions_sitemap_languages.xml.gz"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.meta.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 25.87
+}

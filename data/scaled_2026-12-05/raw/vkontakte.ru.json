@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "1541",
+    "domain": "vkontakte.ru",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1541",
+      "domain": "vkontakte.ru",
+      "stratum": "1001-10000",
+      "requested_url": "https://vkontakte.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:01.780650+00:00",
+      "error": "robots_denied",
+      "final_url": "https://vkontakte.ru/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://vkontakte.ru/robots.txt",
+      "timestamp": "2026-12-06T02:04:02.447549+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://vkontakte.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "d2efe58217458a8d8e6a5351dd63bb36442bd2b4f5cab94ce359f83338513888",
+      "body": "User-agent: *\nDisallow: /\nAllow: /$\nAllow: /app-ads.txt"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.67
+}

@@ -1,0 +1,783 @@
+{
+  "site": {
+    "rank": "968",
+    "domain": "change.org",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://change.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:28.057134+00:00",
+      "final_url": "https://www.change.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 421509,
+      "truncated": false,
+      "body_sha256": "3556777ce1c6ccc2f718b8be28362fdaa80ab6af5e9c1ac78255411a8951b63e",
+      "redirect_chain": [
+        {
+          "url": "https://change.org/",
+          "status": 301,
+          "location": "https://www.change.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/u/me",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:28.934381+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.change.org/u/me",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/search",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:28.940175+00:00",
+      "final_url": "https://www.change.org/search",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 173799,
+      "truncated": false,
+      "body_sha256": "bce05426d3b2042d9a167384ee49b575b81247da17814f368e7ae4c2c6c27f30",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Search \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/petition-guides/create-a-petition",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:29.446638+00:00",
+      "final_url": "https://www.change.org/petition-guides/create-a-petition",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 299163,
+      "truncated": false,
+      "body_sha256": "01f20ae795265b8f39748d82112c4d811dbf6fdbcf715e3715e320a5f01b2f83",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to create a petition \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/p/sergeant-major-of-the-army-change-the-army-s-height-weight-and-body-composition-standards",
+      "depth": 2,
+      "parent_url": "https://www.change.org/petition-guides/create-a-petition",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:30.097319+00:00",
+      "final_url": "https://www.change.org/p/sergeant-major-of-the-army-change-the-army-s-height-weight-and-body-composition-standards",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 235105,
+      "truncated": false,
+      "body_sha256": "dd068b485c19245ee1293b3c33ba38ec525011e29d6b68f1028f6c10c0dfac36",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Petition \u00b7 Change the Army's Height, Weight, and Body Composition Standards - United States \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/start-a-petition",
+      "depth": 2,
+      "parent_url": "https://www.change.org/petition-guides/create-a-petition",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:30.828242+00:00",
+      "final_url": "https://www.change.org/start-a-petition/intro",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 108968,
+      "truncated": false,
+      "body_sha256": "5ffdb0a7065a0b6a9ebbebfad59b07aa582d0172a0240bd3b32f9eec668302c1",
+      "redirect_chain": [
+        {
+          "url": "https://www.change.org/start-a-petition",
+          "status": 301,
+          "location": "https://www.change.org/start-a-petition/intro",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Start a Petition \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/l/us/research-and-fact-check-your-petition",
+      "depth": 2,
+      "parent_url": "https://www.change.org/petition-guides/create-a-petition",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:31.461134+00:00",
+      "final_url": "https://www.change.org/l/us/research-and-fact-check-your-petition",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 318104,
+      "truncated": false,
+      "body_sha256": "4de3f1d1f97fbd17c2174dec881dc1a7584445cf86daa776b10cc04e7e4a1009",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How to research and fact-check your petition for maximum impact \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/t/healthcare-en-us",
+      "depth": 3,
+      "parent_url": "https://www.change.org/l/us/research-and-fact-check-your-petition",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:32.403202+00:00",
+      "final_url": "https://www.change.org/topic/healthcare-en-us",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self' www.change.vote change-elections.dev"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 435027,
+      "truncated": false,
+      "body_sha256": "dfe1651bb02bb8fa506b0ea222b37aab442ecf268154b7ef09708a05608ab0a6",
+      "redirect_chain": [
+        {
+          "url": "https://www.change.org/t/healthcare-en-us",
+          "status": 301,
+          "location": "https://www.change.org/topic/healthcare-en-us",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15552000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Petitions about Healthcare \u2013 Support Causes & Make a Difference \u00b7 Change.org \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/member/join",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:33.416187+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.change.org/member/join",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/about",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:33.419869+00:00",
+      "final_url": "https://www.change.org/about",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 176416,
+      "truncated": false,
+      "body_sha256": "d0eccbd0fa3212cec83e04fa93a85554d21a03e353bb847faa2dfbb71362747d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Learn More About The Change.org Mission \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/policies/community",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:33.776299+00:00",
+      "final_url": "https://www.change.org/policies/community",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'report-sample' assets.change.org www.googletagmanager.com accounts.google.com www.google.com www.gstatic.com googleads.g.doubleclick.net maps.googleapis.com connect.facebook.net js.braintreegateway.com www.paypal.com c.paypal.com js.stripe.com js.dlocal.com static.dlocal.com *.px-cloud.net *.px-cdn.net js-agent.newrelic.com https://cdn.amplitude.com bat.bing.com iframely.net 'nonce-E2ShBBDYCCcombxg+3R+lQ=='; connect-src 'self' static.change.org assets.change.org change-production.s3.amazonaws.com fonts.gstatic.com accounts.google.com maps.googleapis.com places.googleapis.com www.google.com analytics.google.com region1.google-analytics.com region1.analytics.google.com www.google-analytics.com stats.g.doubleclick.net ad.doubleclick.net googleads.g.doubleclick.net pagead2.googlesyndication.com www.googleadservices.com www.googletagmanager.com www.facebook.com connect.facebook.net api.braintreegateway.com payments.braintree-api.com www.paypal.com *.px-cloud.net https://*.px-cloud.net *.px-cdn.net *.pxchk.net *.px-client.net bam.nr-data.net bam-cell.nr-data.net sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://gs.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net o4507702880894976.ingest.us.sentry.io tiles.openfreemap.org a.tile.openstreetmap.org; frame-src 'self' accounts.google.com www.google.com www.youtube.com www.youtube-nocookie.com www.facebook.com checkout.paypal.com c.paypal.com www.paypal.com js.stripe.com static.dlocal.com *.px-cloud.net player.mux.com www.tiktok.com iframely.net; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' assets.change.org fonts.googleapis.com accounts.google.com www.gstatic.com; media-src 'self' static.change.org change-production.s3.amazonaws.com *.mux.com blob:; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; report-uri https://o4507702880894976.ingest.us.sentry.io/api/4512465488838656/security/?sentry_key=e9bcd4fe1b9b1454e7356b5f881ea015&sentry_environment=production; report-to csp-report-only"
+        ],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 341263,
+      "truncated": false,
+      "body_sha256": "9ef46b41755ce8ae1468bedd0b993604dcde2869213477b3c4f976ffda7838a3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Community Guidelines \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/account_settings/manage_cookies",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:34.202508+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.change.org/account_settings/manage_cookies",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/es",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:34.207007+00:00",
+      "final_url": "https://www.change.org/es",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 263385,
+      "truncated": false,
+      "body_sha256": "45461362aedebd325cf19f1cde2d7c46bff45062ae760ba4d3c43c95550b9438",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "El cambio comienza aqu\u00ed \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/fr",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:35.132131+00:00",
+      "final_url": "https://www.change.org/fr",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 277882,
+      "truncated": false,
+      "body_sha256": "c0b75e5f422870eebe906ba86f86b49b620d761bf72981e5b68694b094039631",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Le changement commence ici \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/en-AU",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:35.495387+00:00",
+      "final_url": "https://www.change.org/en-AU",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 272676,
+      "truncated": false,
+      "body_sha256": "e12acec292e8ead0e61851545b2df7d66016ccca5e64359ec760229e22977e80",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/en-CA",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:36.029086+00:00",
+      "final_url": "https://www.change.org/en-CA",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 270447,
+      "truncated": false,
+      "body_sha256": "b267272778c5d81b1e45354fa29d78857fd29c244e9a4a1164171262918afbc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/en-GB",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:36.548139+00:00",
+      "final_url": "https://www.change.org/en-GB",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 272758,
+      "truncated": false,
+      "body_sha256": "ed8e3940398fb927c3641fe46c42e0842754fa9375f8ca6bc9bf92b5a452b731",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/en-IN",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:37.282455+00:00",
+      "final_url": "https://www.change.org/en-IN",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 278234,
+      "truncated": false,
+      "body_sha256": "5b2ef873257d53799b8ce8da1a1de5114c1a04587b2805f7f8905d44ff92115f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/en-US",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:37.692361+00:00",
+      "final_url": "https://www.change.org/en-US",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 421541,
+      "truncated": false,
+      "body_sha256": "babe0a9b607c9dfc644f017cc557a8c0b2fb384f2015c853685c4ed523a4dd6c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Change starts here \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/es-AR",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:38.305479+00:00",
+      "final_url": "https://www.change.org/es-AR",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 283758,
+      "truncated": false,
+      "body_sha256": "9f83e5251ccccf1f1d9080bb0b642f9cbf3562e75c38cb62226b869948f4940b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "El cambio comienza aqu\u00ed \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/ru",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:38.647152+00:00",
+      "final_url": "https://www.change.org/ru",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 275722,
+      "truncated": false,
+      "body_sha256": "c817cecaf8bab053e045a792ce2b69934837767523d379574219ae6be1f417c5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0418\u0437\u043c\u0435\u043d\u0435\u043d\u0438\u044f \u043d\u0430\u0447\u0438\u043d\u0430\u044e\u0442\u0441\u044f \u0437\u0434\u0435\u0441\u044c \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/pt-BR",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:03:39.330572+00:00",
+      "final_url": "https://www.change.org/pt-BR",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 270980,
+      "truncated": false,
+      "body_sha256": "115ae642817ed581ffd53e125a2db378047637e2eafa0f3ca6f88973f427e080",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "A mudan\u00e7a come\u00e7a aqui \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "968",
+      "domain": "change.org",
+      "stratum": "101-1000",
+      "requested_url": "https://www.change.org/it",
+      "depth": 1,
+      "parent_url": "https://www.change.org/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:03:39.535788+00:00",
+      "final_url": "https://www.change.org/it",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' blob: 'unsafe-inline' *.change.org change-production.s3.amazonaws.com *.google.ca *.googleadservices.com *.youtube.com *.youtube-nocookie.com *.doubleclick.net *.google.com *.googlesyndication.com maps.googleapis.com places.googleapis.com fonts.googleapis.com *.googletagmanager.com *.google-analytics.com *.gstatic.com *.facebook.com *.facebook.net *.fbcdn.net fbrpc://* fb-messenger://* *.braintreegateway.com *.paypalobjects.com *.paypal.com *.braintree-api.com *.stripe.com *.dlocal.com px-cdn.net *.px-cdn.net *.px-client.net *.px-cloud.net pxchk.net *.pxchk.net js-agent.newrelic.com bam.nr-data.net bam-cell.nr-data.net secure.everyaction.com sr-client-cfg.amplitude.com api-sr.amplitude.com api2.amplitude.com https://*.amplitude.com *.mux.com *.litix.io bat.bing.com bat.bing.net player.vimeo.com soundcloud.com *.soundcloud.com www.instagram.com www.flickr.com *.voteamerica.com *.jotform.com actionnetwork.org *.sentry.io www.tiktok.com iframely.net tiles.openfreemap.org a.tile.openstreetmap.org change.my.salesforce.com help.change.org; font-src 'self' data: *.change.org fonts.gstatic.com; img-src * blob: data:; form-action 'self' https://www.paypal.com; frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 265343,
+      "truncated": false,
+      "body_sha256": "9317bfd881cbd9768642059b8b44bc22eccaa39745dfaf09340ca665940ef676",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Il cambiamento parte da qui \u00b7 Change.org",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://change.org/robots.txt",
+      "timestamp": "2026-12-06T02:03:27.613870+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.change.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://change.org/robots.txt",
+          "status": 301,
+          "location": "https://www.change.org/robots.txt"
+        }
+      ],
+      "body_sha256": "cb0713511eea77c6b774e02f8d2be7e9e7481dd00c5db0b80cc56616d91f6204",
+      "body": "Sitemap: https://www.change.org/sitemap.xml\n\n# By default, bots can crawl most of the site, except for these pages:\nUser-agent: *\nUser-agent: Google-CloudVertexBot\nDisallow: /api-proxy/*\nDisallow: /corgi/i18n/*\nDisallow: /tweet\nDisallow: /logout\nDisallow: /u/\nDisallow: /p/*/sign$\nDisallow: /p/*/sign?*\nDisallow: /p/*/sign-now$\nDisallow: /p/*/sign-now?*\nDisallow: /p/*/feedback$\nDisallow: /p/*/feedback?*\nDisallow: /account_settings$\nDisallow: /account_settings/cancel_membership$\nDisallow: /account_settings/cancel_membership?*\nDisallow: /account_settings/change_password$\nDisallow: /account_settings/change_password?*\nDisallow: /account_settings/confirm_email/*$\nDisallow: /account_settings/confirm_email/*?*\nDisallow: /account_settings/contributions$\nDisallow: /account_settings/contributions/cancel_confirmation$\nDisallow: /account_settings/contributions/cancel_confirmation?*\nDisallow: /account_settings/contributions?*\nDisallow: /account_settings/disable_account$\nDisallow: /account_settings/disable_account?*\nDisallow: /account_settings/manage_assets$\nDisallow: /account_settings/manage_assets?*\nDisallow: /account_settings/manage_cookies$\nDisallow: /account_settings/manage_cookies?*\nDisallow: /account_settings/manage_email$\nDisallow: /account_settings/manage_email?*\nDisallow: /account_settings/petition_updates_opt_out$\nDisallow: /account_settings/petition_updates_opt_out?*\nDisallow: /account_settings/privacy$\nDisallow: /account_settings/privacy?*\nDisallow: /account_settings/profile$\nDisallow: /account_settings/profile?*\nDisallow: /account_settings/set_password$\nDisallow: /account_settings/set_password?*\nDisallow: /account_settings/set_your_password$\nDisallow: /account_settings/set_your_password?*\nDisallow: /account_settings?*\nDisallow: /ambassadors/*$\nDisallow: /ambassadors/*/start$\nDisallow: /ambassadors/*/start?*\nDisallow: /ambassadors/*?*\nDisallow: /decision-maker/*$\nDisallow: /decision-maker/*?*\nDisallow: /login_or_join$\nDisallow: /login_or_join?*\nDisallow: /member$\nDisallow: /member/confirm$\nDisallow: /member/confirm?*\nDisallow: /member/join$\nDisallow: /member/join?*\nDisallow: /member/offer$\nDisallow: /member/offer?*\nDisallow: /member/subscribe$\nDisallow: /member/subscribe?*\nDisallow: /member/thank_you$\nDisallow: /member/thank_you?*\nDisallow: /member?*\nDisallow: /nonprofit/claim/*$\nDisallow: /nonprofit/claim/*?*\nDisallow: /p/*/actions$\nDisallow: /p/*/actions?*\nDisallow: /p/*/activity$\nDisallow: /p/*/activity/*$\nDisallow: /p/*/activity/*?*\nDisallow: /p/*/activity?*\nDisallow: /p/*/advocates$\nDisallow: /p/*/advocates/confirm$\nDisallow: /p/*/advocates/confirm?*\nDisallow: /p/*/advocates?*\nDisallow: /p/*/ambassador-onboarding$\nDisallow: /p/*/ambassador-onboarding?*\nDisallow: /p/*/c/*$\nDisallow: /p/*/c/*?*\nDisallow: /p/*/d$\nDisallow: /p/*/d?*\nDisallow: /p/*/dashboard/*$\nDisallow: /p/*/dashboard/*?*\nDisallow: /p/*/dashboard/endorsements/add$\nDisallow: /p/*/dashboard/endorsements/add?*\nDisallow: /p/*/dashboard/endorsements/edit/*$\nDisallow: /p/*/dashboard/endorsements/edit/*?*\nDisallow: /p/*/dm/respond$\nDisallow: /p/*/dm/respond?*\nDisallow: /p/*/edit$\nDisallow: /p/*/edit?*\nDisallow: /p/*/feed$\nDisallow: /p/*/feed?*\nDisallow: /p/*/member/offer$\nDisallow: /p/*/member/offer?*\nDisallow: /p/*/promote$\nDisallow: /p/*/promote-async$\nDisallow: /p/*/promote-async?*\nDisallow: /p/*/promote/thank_you$\nDisallow: /p/*/promote/thank_you?*\nDisallow: /p/*/promote?*\nDisallow: /p/*/promoters$\nDisallow: /p/*/promoters?*\nDisallow: /p/*/psf/featured-petition$\nDisallow: /p/*/psf/featured-petition?*\nDisallow: /p/*/psf/membership$\nDisallow: /p/*/psf/membership-ask$\nDisallow: /p/*/psf/membership-ask?*\nDisallow: /p/*/psf/membership?*\nDisallow: /p/*/psf/promote_or_share$\nDisallow: /p/*/psf/promote_or_share?*\nDisallow: /p/*/psf/share$\nDisallow: /p/*/psf/share?*\nDisallow: /p/*/psf/social_starter$\nDisallow: /p/*/psf/social_starter?*\nDisallow: /p/*/responses/new$\nDisallow: /p/*/responses/new/complete-profile$\nDisallow: /p/*/responses/new/complete-profile?*\nDisallow: /p/*/responses/new?*\nDisallow: /p/*/signed-petition-home$\nDisallow: /p/*/signed-petition-home?*\nDisallow: /p/*/sponsors/new$\nDisallow: /p/*/sponsors/new?*\nDisallow: /p/*/start-strong/*$\nDisallow: /p/*/start-strong/*?*\nDisallow: /p/*/starter-onboarding/*$\nDisallow: /p/*/starter-onboarding/*?*\nDisallow: /p/*/u/*/edit$\nDisallow: /p/*/u/*/edit?*\nDisallow: /p/*/u/new$\nDisallow: /p/*/u/new?*\nDisallow: /p/*/unsign$\nDisallow: /p/*/unsign?*\nDisallow: /p/*/v/*$\nDisallow: /p/*/v/*?*\nDisallow: /p/*/victory$\nDisallow: /p/*/victory?*\nDisallow: /policies/dpa$\nDisallow: /policies/dpa?*\nDisallow: /policies/dsa$\nDisallow: /policies/dsa?*\nDisallow: /redirect$\nDisallow: /redirect?*\nDisallow: /s/*$\nDisallow: /s/*/post_promote_thank_you$\nDisallow: /s/*/post_promote_thank_you?*\nDisallow: /s/*?*\nDisallow: /social/*$\nDisallow: /social/*/angles$\nDisallow: /social/*/angles?*\nDisallow: /social/*?*\nDisallow: /u/*$\nDisallow: /u/*?*\nDisallow: /unsubscribe$\nDisallow: /unsubscribe?*\nDisallow: /verify_new_user$\nDisallow: /verify_new_user?*\nDisallow: /verify_your_email$\nDisallow: /verify_your_email?*\n\n# Search engines can also access the APIs needed to render pages:\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: DuckDuckBot\nUser-agent: YandexBot\nDisallow: /tweet\nDisallow: /logout\nDisallow: /u/\nDisallow: /p/*/sign$\nDisallow: /p/*/sign?*\nDisallow: /p/*/sign-now$\nDisallow: /p/*/sign-now?*\nDisallow: /p/*/feedback$\nDisallow: /p/*/feedback?*\nDisallow: /account_settings$\nDisallow: /account_settings/cancel_membership$\nDisallow: /account_settings/cancel_membership?*\nDisallow: /account_settings/change_password$\nDisallow: /account_settings/change_password?*\nDisallow: /account_settings/confirm_email/*$\nDisallow: /account_settings/confirm_email/*?*\nDisallow: /account_settings/contributions$\nDisallow: /account_settings/contributions/cancel_confirmation$\nDisallow: /account_settings/contributions/cancel_confirmation?*\nDisallow: /account_settings/contributions?*\nDisallow: /account_settings/disable_account$\nDisallow: /account_settings/disable_account?*\nDisallow: /account_settings/manage_assets$\nDisallow: /account_settings/manage_assets?*\nDisallow: /account_settings/manage_cookies$\nDisallow: /account_settings/manage_cookies?*\nDisallow: /account_settings/manage_email$\nDisallow: /account_settings/manage_email?*\nDisallow: /account_settings/petition_updates_opt_out$\nDisallow: /account_settings/petition_updates_opt_out?*\nDisallow: /account_settings/privacy$\nDisallow: /account_settings/privacy?*\nDisallow: /account_settings/profile$\nDisallow: /account_settings/profile?*\nDisallow: /account_settings/set_password$\nDisallow: /account_settings/set_password?*\nDisallow: /account_settings/set_your_password$\nDisallow: /account_settings/set_your_password?*\nDisallow: /account_settings?*\nDisallow: /ambassadors/*$\nDisallow: /ambassadors/*/start$\nDisallow: /ambassadors/*/start?*\nDisallow: /ambassadors/*?*\nDisallow: /decision-maker/*$\nDisallow: /decision-maker/*?*\nDisallow: /login_or_join$\nDisallow: /login_or_join?*\nDisallow: /member$\nDisallow: /member/confirm$\nDisallow: /member/confirm?*\nDisallow: /member/join$\nDisallow: /member/join?*\nDisallow: /member/offer$\nDisallow: /member/offer?*\nDisallow: /member/subscribe$\nDisallow: /member/subscribe?*\nDisallow: /member/thank_you$\nDisallow: /member/thank_you?*\nDisallow: /member?*\nDisallow: /nonprofit/claim/*$\nDisallow: /nonprofit/claim/*?*\nDisallow: /p/*/actions$\nDisallow: /p/*/actions?*\nDisallow: /p/*/activity$\nDisallow: /p/*/activity/*$\nDisallow: /p/*/activity/*?*\nDisallow: /p/*/activity?*\nDisallow: /p/*/advocates$\nDisallow: /p/*/advocates/confirm$\nDisallow: /p/*/advocates/confirm?*\nDisallow: /p/*/advocates?*\nDisallow: /p/*/ambassador-onboarding$\nDisallow: /p/*/ambassador-onboarding?*\nDisallow: /p/*/c/*$\nDisallow: /p/*/c/*?*\nDisallow: /p/*/d$\nDisallow: /p/*/d?*\nDisallow: /p/*/dashboard/*$\nDisallow: /p/*/dashboard/*?*\nDisallow: /p/*/dashboard/endorsements/add$\nDisallow: /p/*/dashboard/endorsements/add?*\nDisallow: /p/*/dashboard/endorsements/edit/*$\nDisallow: /p/*/dashboard/endorsements/edit/*?*\nDisallow: /p/*/dm/respond$\nDisallow: /p/*/dm/respond?*\nDisallow: /p/*/edit$\nDisallow: /p/*/edit?*\nDisallow: /p/*/feed$\nDisallow: /p/*/feed?*\nDisallow: /p/*/member/offer$\nDisallow: /p/*/member/offer?*\nDisallow: /p/*/promote$\nDisallow: /p/*/promote-async$\nDisallow: /p/*/promote-async?*\nDisallow: /p/*/promote/thank_you$\nDisallow: /p/*/promote/thank_you?*\nDisallow: /p/*/promote?*\nDisallow: /p/*/promoters$\nDisallow: /p/*/promoters?*\nDisallow: /p/*/psf/featured-petition$\nDisallow: /p/*/psf/featured-petition?*\nDisallow: /p/*/psf/membership$\nDisallow: /p/*/psf/membership-ask$\nDisallow: /p/*/psf/membership-ask?*\nDisallow: /p/*/psf/membership?*\nDisallow: /p/*/psf/promote_or_share$\nDisallow: /p/*/psf/promote_or_share?*\nDisallow: /p/*/psf/share$\nDisallow: /p/*/psf/share?*\nDisallow: /p/*/psf/social_starter$\nDisallow: /p/*/psf/social_starter?*\nDisallow: /p/*/responses/new$\nDisallow: /p/*/responses/new/complete-profile$\nDisallow: /p/*/responses/new/complete-profile?*\nDisallow: /p/*/responses/new?*\nDisallow: /p/*/signed-petition-home$\nDisallow: /p/*/signed-petition-home?*\nDisallow: /p/*/sponsors/new$\nDisallow: /p/*/sponsors/new?*\nDisallow: /p/*/start-strong/*$\nDisallow: /p/*/start-strong/*?*\nDisallow: /p/*/starter-onboarding/*$\nDisallow: /p/*/starter-onboarding/*?*\nDisallow: /p/*/u/*/edit$\nDisallow: /p/*/u/*/edit?*\nDisallow: /p/*/u/new$\nDisallow: /p/*/u/new?*\nDisallow: /p/*/unsign$\nDisallow: /p/*/unsign?*\nDisallow: /p/*/v/*$\nDisallow: /p/*/v/*?*\nDisallow: /p/*/victory$\nDisallow: /p/*/victory?*\nDisallow: /policies/dpa$\nDisallow: /policies/dpa?*\nDisallow: /policies/dsa$\nDisallow: /policies/dsa?*\nDisallow: /redirect$\nDisallow: /redirect?*\nDisallow: /s/*$\nDisallow: /s/*/post_promote_thank_you$\nDisallow: /s/*/post_promote_thank_you?*\nDisallow: /s/*?*\nDisallow: /social/*$\nDisallow: /social/*/angles$\nDisallow: /social/*/angles?*\nDisallow: /social/*?*\nDisallow: /u/*$\nDisallow: /u/*?*\nDisallow: /unsubscribe$\nDisallow: /unsubscribe?*\nDisallow: /verify_new_user$\nDisallow: /verify_new_user?*\nDisallow: /verify_your_email$\nDisallow: /verify_your_email?*\n"
+    },
+    {
+      "url": "https://www.change.org/robots.txt",
+      "timestamp": "2026-12-06T02:03:28.049340+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.change.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "cb0713511eea77c6b774e02f8d2be7e9e7481dd00c5db0b80cc56616d91f6204",
+      "body": "Sitemap: https://www.change.org/sitemap.xml\n\n# By default, bots can crawl most of the site, except for these pages:\nUser-agent: *\nUser-agent: Google-CloudVertexBot\nDisallow: /api-proxy/*\nDisallow: /corgi/i18n/*\nDisallow: /tweet\nDisallow: /logout\nDisallow: /u/\nDisallow: /p/*/sign$\nDisallow: /p/*/sign?*\nDisallow: /p/*/sign-now$\nDisallow: /p/*/sign-now?*\nDisallow: /p/*/feedback$\nDisallow: /p/*/feedback?*\nDisallow: /account_settings$\nDisallow: /account_settings/cancel_membership$\nDisallow: /account_settings/cancel_membership?*\nDisallow: /account_settings/change_password$\nDisallow: /account_settings/change_password?*\nDisallow: /account_settings/confirm_email/*$\nDisallow: /account_settings/confirm_email/*?*\nDisallow: /account_settings/contributions$\nDisallow: /account_settings/contributions/cancel_confirmation$\nDisallow: /account_settings/contributions/cancel_confirmation?*\nDisallow: /account_settings/contributions?*\nDisallow: /account_settings/disable_account$\nDisallow: /account_settings/disable_account?*\nDisallow: /account_settings/manage_assets$\nDisallow: /account_settings/manage_assets?*\nDisallow: /account_settings/manage_cookies$\nDisallow: /account_settings/manage_cookies?*\nDisallow: /account_settings/manage_email$\nDisallow: /account_settings/manage_email?*\nDisallow: /account_settings/petition_updates_opt_out$\nDisallow: /account_settings/petition_updates_opt_out?*\nDisallow: /account_settings/privacy$\nDisallow: /account_settings/privacy?*\nDisallow: /account_settings/profile$\nDisallow: /account_settings/profile?*\nDisallow: /account_settings/set_password$\nDisallow: /account_settings/set_password?*\nDisallow: /account_settings/set_your_password$\nDisallow: /account_settings/set_your_password?*\nDisallow: /account_settings?*\nDisallow: /ambassadors/*$\nDisallow: /ambassadors/*/start$\nDisallow: /ambassadors/*/start?*\nDisallow: /ambassadors/*?*\nDisallow: /decision-maker/*$\nDisallow: /decision-maker/*?*\nDisallow: /login_or_join$\nDisallow: /login_or_join?*\nDisallow: /member$\nDisallow: /member/confirm$\nDisallow: /member/confirm?*\nDisallow: /member/join$\nDisallow: /member/join?*\nDisallow: /member/offer$\nDisallow: /member/offer?*\nDisallow: /member/subscribe$\nDisallow: /member/subscribe?*\nDisallow: /member/thank_you$\nDisallow: /member/thank_you?*\nDisallow: /member?*\nDisallow: /nonprofit/claim/*$\nDisallow: /nonprofit/claim/*?*\nDisallow: /p/*/actions$\nDisallow: /p/*/actions?*\nDisallow: /p/*/activity$\nDisallow: /p/*/activity/*$\nDisallow: /p/*/activity/*?*\nDisallow: /p/*/activity?*\nDisallow: /p/*/advocates$\nDisallow: /p/*/advocates/confirm$\nDisallow: /p/*/advocates/confirm?*\nDisallow: /p/*/advocates?*\nDisallow: /p/*/ambassador-onboarding$\nDisallow: /p/*/ambassador-onboarding?*\nDisallow: /p/*/c/*$\nDisallow: /p/*/c/*?*\nDisallow: /p/*/d$\nDisallow: /p/*/d?*\nDisallow: /p/*/dashboard/*$\nDisallow: /p/*/dashboard/*?*\nDisallow: /p/*/dashboard/endorsements/add$\nDisallow: /p/*/dashboard/endorsements/add?*\nDisallow: /p/*/dashboard/endorsements/edit/*$\nDisallow: /p/*/dashboard/endorsements/edit/*?*\nDisallow: /p/*/dm/respond$\nDisallow: /p/*/dm/respond?*\nDisallow: /p/*/edit$\nDisallow: /p/*/edit?*\nDisallow: /p/*/feed$\nDisallow: /p/*/feed?*\nDisallow: /p/*/member/offer$\nDisallow: /p/*/member/offer?*\nDisallow: /p/*/promote$\nDisallow: /p/*/promote-async$\nDisallow: /p/*/promote-async?*\nDisallow: /p/*/promote/thank_you$\nDisallow: /p/*/promote/thank_you?*\nDisallow: /p/*/promote?*\nDisallow: /p/*/promoters$\nDisallow: /p/*/promoters?*\nDisallow: /p/*/psf/featured-petition$\nDisallow: /p/*/psf/featured-petition?*\nDisallow: /p/*/psf/membership$\nDisallow: /p/*/psf/membership-ask$\nDisallow: /p/*/psf/membership-ask?*\nDisallow: /p/*/psf/membership?*\nDisallow: /p/*/psf/promote_or_share$\nDisallow: /p/*/psf/promote_or_share?*\nDisallow: /p/*/psf/share$\nDisallow: /p/*/psf/share?*\nDisallow: /p/*/psf/social_starter$\nDisallow: /p/*/psf/social_starter?*\nDisallow: /p/*/responses/new$\nDisallow: /p/*/responses/new/complete-profile$\nDisallow: /p/*/responses/new/complete-profile?*\nDisallow: /p/*/responses/new?*\nDisallow: /p/*/signed-petition-home$\nDisallow: /p/*/signed-petition-home?*\nDisallow: /p/*/sponsors/new$\nDisallow: /p/*/sponsors/new?*\nDisallow: /p/*/start-strong/*$\nDisallow: /p/*/start-strong/*?*\nDisallow: /p/*/starter-onboarding/*$\nDisallow: /p/*/starter-onboarding/*?*\nDisallow: /p/*/u/*/edit$\nDisallow: /p/*/u/*/edit?*\nDisallow: /p/*/u/new$\nDisallow: /p/*/u/new?*\nDisallow: /p/*/unsign$\nDisallow: /p/*/unsign?*\nDisallow: /p/*/v/*$\nDisallow: /p/*/v/*?*\nDisallow: /p/*/victory$\nDisallow: /p/*/victory?*\nDisallow: /policies/dpa$\nDisallow: /policies/dpa?*\nDisallow: /policies/dsa$\nDisallow: /policies/dsa?*\nDisallow: /redirect$\nDisallow: /redirect?*\nDisallow: /s/*$\nDisallow: /s/*/post_promote_thank_you$\nDisallow: /s/*/post_promote_thank_you?*\nDisallow: /s/*?*\nDisallow: /social/*$\nDisallow: /social/*/angles$\nDisallow: /social/*/angles?*\nDisallow: /social/*?*\nDisallow: /u/*$\nDisallow: /u/*?*\nDisallow: /unsubscribe$\nDisallow: /unsubscribe?*\nDisallow: /verify_new_user$\nDisallow: /verify_new_user?*\nDisallow: /verify_your_email$\nDisallow: /verify_your_email?*\n\n# Search engines can also access the APIs needed to render pages:\nUser-agent: Googlebot\nUser-agent: Bingbot\nUser-agent: DuckDuckBot\nUser-agent: YandexBot\nDisallow: /tweet\nDisallow: /logout\nDisallow: /u/\nDisallow: /p/*/sign$\nDisallow: /p/*/sign?*\nDisallow: /p/*/sign-now$\nDisallow: /p/*/sign-now?*\nDisallow: /p/*/feedback$\nDisallow: /p/*/feedback?*\nDisallow: /account_settings$\nDisallow: /account_settings/cancel_membership$\nDisallow: /account_settings/cancel_membership?*\nDisallow: /account_settings/change_password$\nDisallow: /account_settings/change_password?*\nDisallow: /account_settings/confirm_email/*$\nDisallow: /account_settings/confirm_email/*?*\nDisallow: /account_settings/contributions$\nDisallow: /account_settings/contributions/cancel_confirmation$\nDisallow: /account_settings/contributions/cancel_confirmation?*\nDisallow: /account_settings/contributions?*\nDisallow: /account_settings/disable_account$\nDisallow: /account_settings/disable_account?*\nDisallow: /account_settings/manage_assets$\nDisallow: /account_settings/manage_assets?*\nDisallow: /account_settings/manage_cookies$\nDisallow: /account_settings/manage_cookies?*\nDisallow: /account_settings/manage_email$\nDisallow: /account_settings/manage_email?*\nDisallow: /account_settings/petition_updates_opt_out$\nDisallow: /account_settings/petition_updates_opt_out?*\nDisallow: /account_settings/privacy$\nDisallow: /account_settings/privacy?*\nDisallow: /account_settings/profile$\nDisallow: /account_settings/profile?*\nDisallow: /account_settings/set_password$\nDisallow: /account_settings/set_password?*\nDisallow: /account_settings/set_your_password$\nDisallow: /account_settings/set_your_password?*\nDisallow: /account_settings?*\nDisallow: /ambassadors/*$\nDisallow: /ambassadors/*/start$\nDisallow: /ambassadors/*/start?*\nDisallow: /ambassadors/*?*\nDisallow: /decision-maker/*$\nDisallow: /decision-maker/*?*\nDisallow: /login_or_join$\nDisallow: /login_or_join?*\nDisallow: /member$\nDisallow: /member/confirm$\nDisallow: /member/confirm?*\nDisallow: /member/join$\nDisallow: /member/join?*\nDisallow: /member/offer$\nDisallow: /member/offer?*\nDisallow: /member/subscribe$\nDisallow: /member/subscribe?*\nDisallow: /member/thank_you$\nDisallow: /member/thank_you?*\nDisallow: /member?*\nDisallow: /nonprofit/claim/*$\nDisallow: /nonprofit/claim/*?*\nDisallow: /p/*/actions$\nDisallow: /p/*/actions?*\nDisallow: /p/*/activity$\nDisallow: /p/*/activity/*$\nDisallow: /p/*/activity/*?*\nDisallow: /p/*/activity?*\nDisallow: /p/*/advocates$\nDisallow: /p/*/advocates/confirm$\nDisallow: /p/*/advocates/confirm?*\nDisallow: /p/*/advocates?*\nDisallow: /p/*/ambassador-onboarding$\nDisallow: /p/*/ambassador-onboarding?*\nDisallow: /p/*/c/*$\nDisallow: /p/*/c/*?*\nDisallow: /p/*/d$\nDisallow: /p/*/d?*\nDisallow: /p/*/dashboard/*$\nDisallow: /p/*/dashboard/*?*\nDisallow: /p/*/dashboard/endorsements/add$\nDisallow: /p/*/dashboard/endorsements/add?*\nDisallow: /p/*/dashboard/endorsements/edit/*$\nDisallow: /p/*/dashboard/endorsements/edit/*?*\nDisallow: /p/*/dm/respond$\nDisallow: /p/*/dm/respond?*\nDisallow: /p/*/edit$\nDisallow: /p/*/edit?*\nDisallow: /p/*/feed$\nDisallow: /p/*/feed?*\nDisallow: /p/*/member/offer$\nDisallow: /p/*/member/offer?*\nDisallow: /p/*/promote$\nDisallow: /p/*/promote-async$\nDisallow: /p/*/promote-async?*\nDisallow: /p/*/promote/thank_you$\nDisallow: /p/*/promote/thank_you?*\nDisallow: /p/*/promote?*\nDisallow: /p/*/promoters$\nDisallow: /p/*/promoters?*\nDisallow: /p/*/psf/featured-petition$\nDisallow: /p/*/psf/featured-petition?*\nDisallow: /p/*/psf/membership$\nDisallow: /p/*/psf/membership-ask$\nDisallow: /p/*/psf/membership-ask?*\nDisallow: /p/*/psf/membership?*\nDisallow: /p/*/psf/promote_or_share$\nDisallow: /p/*/psf/promote_or_share?*\nDisallow: /p/*/psf/share$\nDisallow: /p/*/psf/share?*\nDisallow: /p/*/psf/social_starter$\nDisallow: /p/*/psf/social_starter?*\nDisallow: /p/*/responses/new$\nDisallow: /p/*/responses/new/complete-profile$\nDisallow: /p/*/responses/new/complete-profile?*\nDisallow: /p/*/responses/new?*\nDisallow: /p/*/signed-petition-home$\nDisallow: /p/*/signed-petition-home?*\nDisallow: /p/*/sponsors/new$\nDisallow: /p/*/sponsors/new?*\nDisallow: /p/*/start-strong/*$\nDisallow: /p/*/start-strong/*?*\nDisallow: /p/*/starter-onboarding/*$\nDisallow: /p/*/starter-onboarding/*?*\nDisallow: /p/*/u/*/edit$\nDisallow: /p/*/u/*/edit?*\nDisallow: /p/*/u/new$\nDisallow: /p/*/u/new?*\nDisallow: /p/*/unsign$\nDisallow: /p/*/unsign?*\nDisallow: /p/*/v/*$\nDisallow: /p/*/v/*?*\nDisallow: /p/*/victory$\nDisallow: /p/*/victory?*\nDisallow: /policies/dpa$\nDisallow: /policies/dpa?*\nDisallow: /policies/dsa$\nDisallow: /policies/dsa?*\nDisallow: /redirect$\nDisallow: /redirect?*\nDisallow: /s/*$\nDisallow: /s/*/post_promote_thank_you$\nDisallow: /s/*/post_promote_thank_you?*\nDisallow: /s/*?*\nDisallow: /social/*$\nDisallow: /social/*/angles$\nDisallow: /social/*/angles?*\nDisallow: /social/*?*\nDisallow: /u/*$\nDisallow: /u/*?*\nDisallow: /unsubscribe$\nDisallow: /unsubscribe?*\nDisallow: /verify_new_user$\nDisallow: /verify_new_user?*\nDisallow: /verify_your_email$\nDisallow: /verify_your_email?*\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.change.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 13.21
+}

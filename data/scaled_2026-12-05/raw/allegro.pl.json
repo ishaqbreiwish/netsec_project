@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "846",
+    "domain": "allegro.pl",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "846",
+      "domain": "allegro.pl",
+      "stratum": "101-1000",
+      "requested_url": "https://allegro.pl/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:56.306420+00:00",
+      "final_url": "https://allegro.pl/",
+      "status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15552000"
+        ]
+      },
+      "body_bytes": 778,
+      "truncated": false,
+      "body_sha256": "f68c1d5353f909f855806c20d2288c00783514c973984af808b87f5e00088f17",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://allegro.pl/robots.txt",
+      "timestamp": "2026-12-06T02:02:56.305558+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://allegro.pl/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "881f27d95b8b02de65469d7f856bd52d1d9caf04a29786f0504d1a96e5252f4e",
+      "body": "# Sitemaps\nSitemap: https://allegro.pl/sitemap-canary.xml\n\nuser-agent: *\ndisallow: /showcase.php/\ndisallow: /SendMailToUser.php*\ndisallow: /report_item.php*\ndisallow: /events/clicks\ndisallow: /offer/\ndisallow: /ape\ndisallow: /payments\ndisallow: /recommendations/\ndisallow: /cart-aggregator/\ndisallow: /favourites/\ndisallow: /usertraits/\ndisallow: /mediation/\ndisallow: *snapshot=*\ndisallow: /language-dispatcher\ndisallow: *&source=allegro.com&welcome=1&shippingCountry=US*\ndisallow: /login/auth\ndisallow: /auth/oauth/authorize\ndisallow: /produkt/warianty/\ndisallow: /uzytkownik*&*\ndisallow: /opinie-produktowe/\ndisallow: /zglos-naruszenie/\ndisallow: /uzytkownik/*SHOP-TAG*\ndisallow: /magazyn-allegro/\ndisallow: /szukaj/multi?phrases*\ndisallow: /promowane/\ndisallow: /kampanie/*&*\ndisallow: *reco_id=*\ndisallow: *preco_id=*\ndisallow: /*?*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*=*&*\ndisallow: /kategoria/*?*=*&*=*&*=*&*=*&*=*&*=*&*\ndisallow: /moje-allegro/\ndisallow: /transakcja/\ndisallow: /z-drugiej-reki\nallow: /uzytkownik/notfound?string*\nallow: /uzytkownik/*bi_s=archiwum_allegro*\nallow: /kategoria/*bi_s=archiwum_allegro*\n\nuser-agent: Mediapartners-Google\ndisallow: *origin_url=*\ndisallow: /transakcja/\n\nUser-agent: CCBot\nAllow: /robots.txt$\nDisallow: /*robots.txt\nDisallow: /*bmatch=*\nDisallow: /*gclid=*\nDisallow: /*utm_campaign=*\nDisallow: /*bi_s=*\nDisallow: /logowanie*\nDisallow: /auth/\nDisallow: /uzytkownik/notfound*\nDisallow: /*.php*"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "allegro.pl",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.17
+}

@@ -1,0 +1,747 @@
+{
+  "site": {
+    "rank": "1276",
+    "domain": "livescore.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://livescore.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:50.405421+00:00",
+      "final_url": "https://www.livescore.com/en/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 105682,
+      "truncated": false,
+      "body_sha256": "9b2dcbb461c709e15a45254522c4d62cadcfb60521a5b6685c9e3f7412781554",
+      "redirect_chain": [
+        {
+          "url": "https://livescore.com/",
+          "status": 301,
+          "location": "https://www.livescore.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        },
+        {
+          "url": "https://www.livescore.com/",
+          "status": 301,
+          "location": "/en/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Live Football Scores, Fixtures & Results | LiveScore",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:51.358656+00:00",
+      "final_url": "https://www.livescore.com/en/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 105682,
+      "truncated": false,
+      "body_sha256": "9b2dcbb461c709e15a45254522c4d62cadcfb60521a5b6685c9e3f7412781554",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Live Football Scores, Fixtures & Results | LiveScore",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-gb/betting-sites/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:51.433085+00:00",
+      "final_url": "https://www.livescore.com/en-gb/betting-sites/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 433044,
+      "truncated": false,
+      "body_sha256": "c4a6209a517e631edfc7e07e530067ddb19f7aec3ba64958eac07cd9c8d18d31",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Betting Sites UK 2026: Top 20 Bookmakers Ranked",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-us/betting-sites/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:52.601905+00:00",
+      "final_url": "https://www.livescore.com/en-us/betting-sites/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 205227,
+      "truncated": false,
+      "body_sha256": "42e9825f73b26eab5d4d7c16a1bb52ec6ef7808894a9328ceb26336bc414c389",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Betting Sites USA December 2026: Top US Sportsbooks",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-za/betting-sites/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:52.999324+00:00",
+      "final_url": "https://www.livescore.com/en-za/betting-sites/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 304296,
+      "truncated": false,
+      "body_sha256": "1a1d945d5e810874f4771596ded8cf3c905199cec6f31dcf05f7906dafd933c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Betting Sites in South Africa December 2026 - SA Betting Sites",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ca/betting-sites/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:53.709924+00:00",
+      "final_url": "https://www.livescore.com/en-ca/betting-sites/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 234417,
+      "truncated": false,
+      "body_sha256": "134d17e3489a9120fa8443c7e2a4ba63962549d0bd264afa10df264e25371a3c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Sports Betting Sites in Canada 2026: Top Betting Offers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ie/betting-sites/",
+      "depth": 1,
+      "parent_url": "https://www.livescore.com/en/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:54.379037+00:00",
+      "final_url": "https://www.livescore.com/en-ie/betting-sites/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 355499,
+      "truncated": false,
+      "body_sha256": "6e7480825dcdf76cd4fb15da1869dab9c659ceeef8cf90f50fcbadd912234e23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Betting Sites Ireland December 2026: GRAI Bookies Rated",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-gb/betting-sites/apps/",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-gb/betting-sites/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:54.683858+00:00",
+      "final_url": "https://www.livescore.com/en-gb/betting-sites/apps/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 342759,
+      "truncated": false,
+      "body_sha256": "b016e98f405288b40ebf592130a73aee585ff05c5efc9bd710f0cb872740109c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The UK\u2019s Best Betting Apps December, 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en/news/author/jon-fisher/",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-gb/betting-sites/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:55.495084+00:00",
+      "final_url": "https://www.livescore.com/en/news/author/jon-fisher/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 102723,
+      "truncated": false,
+      "body_sha256": "b6ced30f00a2a50c9fc0327449dd22d86b284be7a1c32e3e84cdcd19e02ed7d8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "LiveScore Authors",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ie/betting-sites/virtual/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en/news/author/jon-fisher/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:56.976254+00:00",
+      "final_url": "https://www.livescore.com/en-ie/betting-sites/virtual/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 284719,
+      "truncated": false,
+      "body_sha256": "1954daa744cf27f0b4b047f2432881d258814f766c48be80b05951ce5c73dc9b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Virtual Betting Sites in Ireland 2026: Virtual Sports",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-us/prediction-markets/",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-us/betting-sites/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:57.629290+00:00",
+      "final_url": "https://www.livescore.com/en-us/prediction-markets/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 231659,
+      "truncated": false,
+      "body_sha256": "f61044be701996fdba25b8edb74ca5529284043b0f46618005e2e4828508f876",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Prediction Market Apps 2026: Top Rated Apps",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-za/betting-sites/apps/",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-za/betting-sites/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:58.126044+00:00",
+      "final_url": "https://www.livescore.com/en-za/betting-sites/apps/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 306344,
+      "truncated": false,
+      "body_sha256": "f568ea9cd8c360b6f650928dcb619c739ece1cb3816f5b247f2c641cc5ef6bb3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Best Betting App Revealed 2026 - Top Mobile Sites ZA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ca/online-casinos/1-dollar-deposit/",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-ca/betting-sites/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:58.638088+00:00",
+      "final_url": "https://www.livescore.com/en-ca/online-casinos/1-dollar-deposit/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 345146,
+      "truncated": false,
+      "body_sha256": "fad83b5e2e5659df06db0ea9c699e8dc30e227918fe11844a5a28d92eefd96b3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Best $1 Deposit Casinos Canada 2026: Low Deposit Sites for Canadian Players",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-gb/betting-sites/in-play/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en-gb/betting-sites/apps/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:59.284599+00:00",
+      "final_url": "https://www.livescore.com/en-gb/betting-sites/in-play/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 311355,
+      "truncated": false,
+      "body_sha256": "296b863542cc6c173e4f184bfcf2ea4dc98bf9ff7f9ee17b1c2c261658515919",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best In-Play Betting Sites in the UK 2026: In-Play Bookies",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ie/betting-sites/paypal/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en/news/author/jon-fisher/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:59.952925+00:00",
+      "final_url": "https://www.livescore.com/en-ie/betting-sites/paypal/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 284001,
+      "truncated": false,
+      "body_sha256": "8896f5ca14725a5a1cacb1cb0a8808fe38107d43cb4d7153a0405f2694ed9c66",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Top PayPal Betting Sites in Ireland 2026: PayPal Bonuses",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-us/prediction-markets/kalshi-review/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en-us/prediction-markets/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:04:00.384958+00:00",
+      "final_url": "https://www.livescore.com/en-us/prediction-markets/kalshi-review/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 185610,
+      "truncated": false,
+      "body_sha256": "dd1e5e59c3d026464d5e3dd48a02564871367e0116ce0ed9b49a6fa407ede0bb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kalshi Review | Trade on Events & Sports December 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-za/betting-sites/betway-app/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en-za/betting-sites/apps/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:04:00.992171+00:00",
+      "final_url": "https://www.livescore.com/en-za/betting-sites/betway-app/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 152239,
+      "truncated": false,
+      "body_sha256": "b0dcd41c78c66b5e67644623a3dcfa9814fb9d77c4d8217908ae5f1bb467c1d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Betway App Download Guide: Sign-Up Bonus & Expert Review December 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en/contact",
+      "depth": 2,
+      "parent_url": "https://www.livescore.com/en-gb/betting-sites/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:04:01.680368+00:00",
+      "final_url": "https://www.livescore.com/en/contact/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 85930,
+      "truncated": false,
+      "body_sha256": "53e8707edfa47b41bc67b69b62b59d6e1d916defe57575e8b1681d8da3bac2ab",
+      "redirect_chain": [
+        {
+          "url": "https://www.livescore.com/en/contact",
+          "status": 301,
+          "location": "/en/contact/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact page for LiveScore.com | Sport Scores and results",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ca/online-casinos/roulette/",
+      "depth": 3,
+      "parent_url": "https://www.livescore.com/en-ca/online-casinos/1-dollar-deposit/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:04:02.342310+00:00",
+      "final_url": "https://www.livescore.com/en-ca/online-casinos/roulette/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 304694,
+      "truncated": false,
+      "body_sha256": "169e7e9c492f864c1a669fcdcc0f95e2ab33d486ac5aacbf00fe37dc4e1c3cd0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Top Online Roulette Sites in Canada 2026: Real Money Games",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-ie/betting-sites/bet365-sign-up-offer/",
+      "depth": 4,
+      "parent_url": "https://www.livescore.com/en-ie/betting-sites/paypal/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:04:03.086176+00:00",
+      "final_url": "https://www.livescore.com/en-ie/betting-sites/bet365-sign-up-offer/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 137696,
+      "truncated": false,
+      "body_sha256": "516c5a885120e42a57770b49dcd235676583b03841b792e8f8e573530d9fc410",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "bet365 Sign Up Offer Ireland 2026: Bet \u20ac10 Get \u20ac30 in Free Bets",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1276",
+      "domain": "livescore.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.livescore.com/en-za/betting-sites/betway-sign-up-bonus/",
+      "depth": 4,
+      "parent_url": "https://www.livescore.com/en-za/betting-sites/betway-app/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:04:03.625094+00:00",
+      "final_url": "https://www.livescore.com/en-za/betting-sites/betway-sign-up-bonus/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://app.contentful.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 170932,
+      "truncated": false,
+      "body_sha256": "c1dbebae13eb9b64c28dd085fd97875561311ddec1a54d1e230c282799cee5a1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Betway Sign Up Bonus: Get R10 Extra Bet when you Sign Up this December",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://livescore.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:49.508221+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.livescore.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://livescore.com/robots.txt",
+          "status": 301,
+          "location": "https://www.livescore.com/robots.txt"
+        }
+      ],
+      "body_sha256": "236580a4ec30d366c59ccce37e03fcfb9eede2f8255758b9b737f4880585c0ce",
+      "body": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /*/news/*/s/\nDisallow: /serve/*\n\nHost: https://www.livescore.com\nSitemap: https://www.livescore.com/sitemap.xml\nSitemap: https://www.livescore.com/en/news/sitemap_partners.xml\n\nUser-agent: barkrowler\nDisallow: /\n\nUser-agent: SiteAuditBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /en/news/\nDisallow: /pt/noticias/\n"
+    },
+    {
+      "url": "https://www.livescore.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:49.905508+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.livescore.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "236580a4ec30d366c59ccce37e03fcfb9eede2f8255758b9b737f4880585c0ce",
+      "body": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /*/news/*/s/\nDisallow: /serve/*\n\nHost: https://www.livescore.com\nSitemap: https://www.livescore.com/sitemap.xml\nSitemap: https://www.livescore.com/en/news/sitemap_partners.xml\n\nUser-agent: barkrowler\nDisallow: /\n\nUser-agent: SiteAuditBot\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ChatGPT-User\nDisallow: /en/news/\nDisallow: /pt/noticias/\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.livescore.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 15.07
+}

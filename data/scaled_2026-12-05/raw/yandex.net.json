@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "124",
+    "domain": "yandex.net",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "124",
+      "domain": "yandex.net",
+      "stratum": "101-1000",
+      "requested_url": "https://yandex.net/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:25.150387+00:00",
+      "final_url": "https://yandex.net/",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://yandex.net/",
+          "status": 302,
+          "location": "https://ya.ru/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://yandex.net/robots.txt",
+      "timestamp": "2026-12-06T02:00:25.150356+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://yandex.net/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5",
+      "body": "Not Found"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.97
+}

@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "2145",
+    "domain": "thousandeyes.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "2145",
+      "domain": "thousandeyes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://thousandeyes.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:27.040288+00:00",
+      "final_url": "https://www.thousandeyes.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 374,
+      "truncated": false,
+      "body_sha256": "134dc8b87df44f73731550c8a226da3691a76e496eafc68debf8592eb36761b5",
+      "redirect_chain": [
+        {
+          "url": "https://thousandeyes.com/",
+          "status": 301,
+          "location": "https://www.thousandeyes.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://thousandeyes.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:26.917970+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.thousandeyes.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://thousandeyes.com/robots.txt",
+          "status": 301,
+          "location": "https://www.thousandeyes.com/robots.txt"
+        }
+      ],
+      "body_sha256": "78094c4c99c322063d245db88f23ca1494800db6ee9b700f1b2d4b38070757d3",
+      "body": "    # Production: true\n# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: *\nDisallow: /*pdf$\nDisallow: /lp/\nDisallow: /lps/\nDisallow: /lpd/\nDisallow: /lpp/\nDisallow: /lpr/\nDisallow: /soap/\n\nSitemap: https://www.thousandeyes.com/sitemap.xml\nSitemap: https://www.thousandeyes.com/video-sitemap.xml\n\nSitemap: https://www.thousandeyes.com/en-us/sitemap.xml\nSitemap: https://www.thousandeyes.com/en-us/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/de-de/sitemap.xml\nSitemap: https://www.thousandeyes.com/de-de/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/es-mx/sitemap.xml\nSitemap: https://www.thousandeyes.com/es-mx/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/es-es/sitemap.xml\nSitemap: https://www.thousandeyes.com/es-es/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-fr/sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-fr/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-ca/sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-ca/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/it-it/sitemap.xml\nSitemap: https://www.thousandeyes.com/it-it/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/ja-jp/sitemap.xml\nSitemap: https://www.thousandeyes.com/ja-jp/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/ko-kr/sitemap.xml\nSitemap: https://www.thousandeyes.com/ko-kr/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/pt-br/sitemap.xml\nSitemap: https://www.thousandeyes.com/pt-br/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/zh-cn/sitemap.xml\nSitemap: https://www.thousandeyes.com/zh-cn/video-sitemap.xml\n\n\n#                                               ThousandEyes\n#\n#                               -/+syhhs/.       -/+syhdmNNMMNNmmdyso/-`\n#                         `:oymMMMMdo-     `:oymMMMMMMMMMMMMMMMMMMMMMMMMmho:`\n#                      :odMMMMMMd+.     :sdMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMds:\n#                  `/yNMMMMMMNs.    `/hNMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNy/`\n#                :yNMMMMMMMh/     /hMMMMMMMMMMMMMMMMmdyso+////++oyhmMMMMMMMMMMMMMMMNy:\n#             `omMMMMMMMMy.    .sNMMMMMMMMMMMMMms+-`                 -/sdMMMMMMMMMMMMMmo`\n#           .sMMMMMMMMNs`    :hMMMMMMMMMMMMNs/`         :ossssso/:.      `:sNMMMMMMMMMMMMy.\n#         .yMMMMMMMMNs`    :dMMMMMMMMMMMms-              `/ymMMMMMMNds/`     -sNMMMMMMMMMMMh-\n#       .yMMMMMMMMMs`    :dMMMMMMMMMMMy:                     .+dMMMMMMMMdo-     :hMMMMMMMMMMMy.\n#      oNMMMMMMMMh.    .hMMMMMMMMMMNo`                          `+hMMMMMMMMmo.    .sNMMMMMMMMMMs`\n#    :mMMMMMMMMm:    `sMMMMMMMMMMm+            `:osys+-            `+mMMMMMMMMh:    `oNMMMMMMMMMN+\n#  `sMMMMMMMMMs`    :mMMMMMMMMMN+            `sMMMMMMMMm/             :hMMMMMMMMm/    `sNMMMMMMMMMm-\n# .mMMMMMMMMm-     sMMMMMMMMMMo`             dMMMMMMMMMMM+              -hMMMMMMMMd:    .yMMMMMMMMMMs`\n# sMMMMMMMMN`     /MMMMMMMMMMo              .MMMMMMMMMMMMd               `hMMMMMMMMM/     yMMMMMMMMMMo\n#  sMMMMMMMMm-     :NMMMMMMMMMh-             dMMMMMMMMMMM+              /mMMMMMMMMy.    :mMMMMMMMMMN:\n#   :NMMMMMMMMs`    `hMMMMMMMMMMy.           `sMMMMMMMMm/             /mMMMMMMMMh-    -hMMMMMMMMMMs`\n#    `yMMMMMMMMm:     /NMMMMMMMMMMs.           `:osys+-            .oNMMMMMMMNy-    -yMMMMMMMMMMd-\n#      -dMMMMMMMMh-    `oMMMMMMMMMMMy-                          `/hMMMMMMMMd+`    :hMMMMMMMMMMN/\n#        /mMMMMMMMMy.    .yMMMMMMMMMMMd/`                    `/yNMMMMMMNh+.    `+mMMMMMMMMMMNo`\n#          +NMMMMMMMMs.    .yMMMMMMMMMMMNy:               .+hMMMMMNdy+-      :yNMMMMMMMMMMNo`\n#            +mMMMMMMMMy.    .sNMMMMMMMMMMMNy/.         `/ooo++/-`       `/yNMMMMMMMMMMMNo`\n#              :hMMMMMMMMh:    `+mMMMMMMMMMMMMMmy+-`                `-+ymMMMMMMMMMMMMMd/\n#                .omMMMMMMMmo`    -sNMMMMMMMMMMMMMMMNdyso+////++oyhmMMMMMMMMMMMMMMMNs.\n#                   -smMMMMMMMh/     :yNMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNs:\n#                      .+hNMMMMMNy:     -ohMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMdo-\n#                          -+ydMMMMNy/`     -+ymMMMMMMMMMMMMMMMMMMMMMMMMmyo-\n#                               .:+syhdy+.       .:+syhdmNNMMNNmmdys+/-\n"
+    },
+    {
+      "url": "https://www.thousandeyes.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:27.040180+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.thousandeyes.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "78094c4c99c322063d245db88f23ca1494800db6ee9b700f1b2d4b38070757d3",
+      "body": "    # Production: true\n# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: *\nDisallow: /*pdf$\nDisallow: /lp/\nDisallow: /lps/\nDisallow: /lpd/\nDisallow: /lpp/\nDisallow: /lpr/\nDisallow: /soap/\n\nSitemap: https://www.thousandeyes.com/sitemap.xml\nSitemap: https://www.thousandeyes.com/video-sitemap.xml\n\nSitemap: https://www.thousandeyes.com/en-us/sitemap.xml\nSitemap: https://www.thousandeyes.com/en-us/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/de-de/sitemap.xml\nSitemap: https://www.thousandeyes.com/de-de/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/es-mx/sitemap.xml\nSitemap: https://www.thousandeyes.com/es-mx/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/es-es/sitemap.xml\nSitemap: https://www.thousandeyes.com/es-es/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-fr/sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-fr/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-ca/sitemap.xml\nSitemap: https://www.thousandeyes.com/fr-ca/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/it-it/sitemap.xml\nSitemap: https://www.thousandeyes.com/it-it/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/ja-jp/sitemap.xml\nSitemap: https://www.thousandeyes.com/ja-jp/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/ko-kr/sitemap.xml\nSitemap: https://www.thousandeyes.com/ko-kr/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/pt-br/sitemap.xml\nSitemap: https://www.thousandeyes.com/pt-br/video-sitemap.xml\nSitemap: https://www.thousandeyes.com/zh-cn/sitemap.xml\nSitemap: https://www.thousandeyes.com/zh-cn/video-sitemap.xml\n\n\n#                                               ThousandEyes\n#\n#                               -/+syhhs/.       -/+syhdmNNMMNNmmdyso/-`\n#                         `:oymMMMMdo-     `:oymMMMMMMMMMMMMMMMMMMMMMMMMmho:`\n#                      :odMMMMMMd+.     :sdMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMds:\n#                  `/yNMMMMMMNs.    `/hNMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNy/`\n#                :yNMMMMMMMh/     /hMMMMMMMMMMMMMMMMmdyso+////++oyhmMMMMMMMMMMMMMMMNy:\n#             `omMMMMMMMMy.    .sNMMMMMMMMMMMMMms+-`                 -/sdMMMMMMMMMMMMMmo`\n#           .sMMMMMMMMNs`    :hMMMMMMMMMMMMNs/`         :ossssso/:.      `:sNMMMMMMMMMMMMy.\n#         .yMMMMMMMMNs`    :dMMMMMMMMMMMms-              `/ymMMMMMMNds/`     -sNMMMMMMMMMMMh-\n#       .yMMMMMMMMMs`    :dMMMMMMMMMMMy:                     .+dMMMMMMMMdo-     :hMMMMMMMMMMMy.\n#      oNMMMMMMMMh.    .hMMMMMMMMMMNo`                          `+hMMMMMMMMmo.    .sNMMMMMMMMMMs`\n#    :mMMMMMMMMm:    `sMMMMMMMMMMm+            `:osys+-            `+mMMMMMMMMh:    `oNMMMMMMMMMN+\n#  `sMMMMMMMMMs`    :mMMMMMMMMMN+            `sMMMMMMMMm/             :hMMMMMMMMm/    `sNMMMMMMMMMm-\n# .mMMMMMMMMm-     sMMMMMMMMMMo`             dMMMMMMMMMMM+              -hMMMMMMMMd:    .yMMMMMMMMMMs`\n# sMMMMMMMMN`     /MMMMMMMMMMo              .MMMMMMMMMMMMd               `hMMMMMMMMM/     yMMMMMMMMMMo\n#  sMMMMMMMMm-     :NMMMMMMMMMh-             dMMMMMMMMMMM+              /mMMMMMMMMy.    :mMMMMMMMMMN:\n#   :NMMMMMMMMs`    `hMMMMMMMMMMy.           `sMMMMMMMMm/             /mMMMMMMMMh-    -hMMMMMMMMMMs`\n#    `yMMMMMMMMm:     /NMMMMMMMMMMs.           `:osys+-            .oNMMMMMMMNy-    -yMMMMMMMMMMd-\n#      -dMMMMMMMMh-    `oMMMMMMMMMMMy-                          `/hMMMMMMMMd+`    :hMMMMMMMMMMN/\n#        /mMMMMMMMMy.    .yMMMMMMMMMMMd/`                    `/yNMMMMMMNh+.    `+mMMMMMMMMMMNo`\n#          +NMMMMMMMMs.    .yMMMMMMMMMMMNy:               .+hMMMMMNdy+-      :yNMMMMMMMMMMNo`\n#            +mMMMMMMMMy.    .sNMMMMMMMMMMMNy/.         `/ooo++/-`       `/yNMMMMMMMMMMMNo`\n#              :hMMMMMMMMh:    `+mMMMMMMMMMMMMMmy+-`                `-+ymMMMMMMMMMMMMMd/\n#                .omMMMMMMMmo`    -sNMMMMMMMMMMMMMMMNdyso+////++oyhmMMMMMMMMMMMMMMMNs.\n#                   -smMMMMMMMh/     :yNMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMNs:\n#                      .+hNMMMMMNy:     -ohMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMdo-\n#                          -+ydMMMMNy/`     -+ymMMMMMMMMMMMMMMMMMMMMMMMMmyo-\n#                               .:+syhdy+.       .:+syhdmNNMMNNmmdys+/-\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.thousandeyes.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.46
+}

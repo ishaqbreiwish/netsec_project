@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "7980",
+    "domain": "lne.es",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7980",
+      "domain": "lne.es",
+      "stratum": "1001-10000",
+      "requested_url": "https://lne.es/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:58.158119+00:00",
+      "error": "robots_denied",
+      "final_url": "https://lne.es/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://lne.es/robots.txt",
+      "timestamp": "2026-12-06T02:07:59.488589+00:00",
+      "status": 406,
+      "decision": "conservative_block_status_406",
+      "final_url": "https://www.lne.es/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://lne.es/robots.txt",
+          "status": 301,
+          "location": "https://www.lne.es/robots.txt"
+        }
+      ],
+      "body_sha256": "5a8ad0adbcb2909096521b5ca6e5f8114c878b11ca9d906dadba65df683e3f52",
+      "body": "\n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>406 WAF Forbidden</title>\n  </head>\n  <body>\n    <h1>Error 406 WAF Forbidden</h1>\n    <p>WAF Forbidden</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-lga-kjfk8660024-LGA 1796522880 393531755</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.33
+}

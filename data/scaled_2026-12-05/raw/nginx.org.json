@@ -1,0 +1,672 @@
+{
+  "site": {
+    "rank": "93",
+    "domain": "nginx.org",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:18.444523+00:00",
+      "final_url": "https://nginx.org/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 7370,
+      "truncated": false,
+      "body_sha256": "e6d4809658fd83051c2057994086716294e32a5604edadc46f7d895b8b9b22df",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/ru/",
+      "depth": 1,
+      "parent_url": "https://nginx.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:19.110179+00:00",
+      "final_url": "https://nginx.org/ru/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 16218,
+      "truncated": false,
+      "body_sha256": "3360c59056c3f06be4f4bd3ffdce3511ba252dcc974cbe700cce39b93d11da17",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/news.html",
+      "depth": 1,
+      "parent_url": "https://nginx.org/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:19.916567+00:00",
+      "final_url": "https://nginx.org/news.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 16458,
+      "truncated": false,
+      "body_sha256": "188998c80ae021b4ecb93899468234ba5a1c098cb69b6dcd899f58ecf3046b4a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2026.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:20.565480+00:00",
+      "final_url": "https://nginx.org/2026.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 16477,
+      "truncated": false,
+      "body_sha256": "bae8b16424b829eeb2667b7d9bc9892d45f8fd80cd207af3d5a986eceae99d7e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2025.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:21.047266+00:00",
+      "final_url": "https://nginx.org/2025.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 10036,
+      "truncated": false,
+      "body_sha256": "42b998b0516313a429db8790b035f893010ffb66f5da7fb36c5655fc53e4319c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2025",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/en/docs/stream/ngx_stream_ssl_module.html",
+      "depth": 3,
+      "parent_url": "https://nginx.org/2025.html",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:21.213478+00:00",
+      "final_url": "https://nginx.org/en/docs/stream/ngx_stream_ssl_module.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 60598,
+      "truncated": false,
+      "body_sha256": "d63b8ffedda4e2b79cdab6649fb7a338065b9300de2d1276d33ece878dccf4fe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Module ngx_stream_ssl_module",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/LICENSE",
+      "depth": 1,
+      "parent_url": "https://nginx.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:22.541394+00:00",
+      "final_url": "https://nginx.org/LICENSE",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 1397,
+      "truncated": false,
+      "body_sha256": "84d5d5e86a65567c8310a6798ed9110c665f715b586905cdbe28f857511ae261",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2024.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:23.173821+00:00",
+      "final_url": "https://nginx.org/2024.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 9023,
+      "truncated": false,
+      "body_sha256": "1bae459e229b1662486aa8fde99a6bbd77a1c696f5d548728ff2c9b974e19fde",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2024",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2023.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:23.695186+00:00",
+      "final_url": "https://nginx.org/2023.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 8718,
+      "truncated": false,
+      "body_sha256": "e2bc8b3c722b5e96fc6e83d359583bf9e76fa0911bc0f76e0292e0e61155c837",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2023",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2022.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:24.339341+00:00",
+      "final_url": "https://nginx.org/2022.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 8052,
+      "truncated": false,
+      "body_sha256": "b7e1c901fe62569dc56b12294cc5d8c100688cb3d106fe6dc4b4397cb36b8af9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2022",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2021.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:24.861110+00:00",
+      "final_url": "https://nginx.org/2021.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 11001,
+      "truncated": false,
+      "body_sha256": "016d75bd893b88c6de8395a2cdbe1d771b9e7b9cf5c04d34bed7586bb44c809b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2021",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2020.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:25.508978+00:00",
+      "final_url": "https://nginx.org/2020.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 10904,
+      "truncated": false,
+      "body_sha256": "fc1e4fcff1aea285c17192e53cb8257b2b8769d7df438dde699ce400d75da761",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2020",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2019.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:26.212110+00:00",
+      "final_url": "https://nginx.org/2019.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 10893,
+      "truncated": false,
+      "body_sha256": "608ffa022feb4840c1495435335b6efa1228a0029e9b787f1ec468eb576ba84f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2019",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2018.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:26.733266+00:00",
+      "final_url": "https://nginx.org/2018.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 12370,
+      "truncated": false,
+      "body_sha256": "4301e9764176c4208a4bdef5a7a10bdfebeab9252d07ecb2e559eb22225f61e4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2018",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2017.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:27.362270+00:00",
+      "final_url": "https://nginx.org/2017.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 6895,
+      "truncated": false,
+      "body_sha256": "d8de5b37bd0e5d126bb95cebee9f64046b2234c00a3bffc9c31e9ad371672f49",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2017",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2016.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:27.893249+00:00",
+      "final_url": "https://nginx.org/2016.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 6520,
+      "truncated": false,
+      "body_sha256": "3145afaad7c9b12d2fbc0fcd334e490ea09ed2dec5fc618a22f98c771f573557",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2016",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2015.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:28.549137+00:00",
+      "final_url": "https://nginx.org/2015.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 6789,
+      "truncated": false,
+      "body_sha256": "0572b4704e0f6da35eef25fe4503829813b0c8ce9a7685a74507dcdf7ecfc932",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2015",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2014.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:29.066082+00:00",
+      "final_url": "https://nginx.org/2014.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 7570,
+      "truncated": false,
+      "body_sha256": "a497ba026b1dc247fe68fce0415cca76bf846df49551db07140d8e0fe5b4616b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2014",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2013.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:29.703044+00:00",
+      "final_url": "https://nginx.org/2013.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 8184,
+      "truncated": false,
+      "body_sha256": "25324596ec95356b1512f97fa36687d2e0b755c5eedbb4a9560e61cc7967186f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2013",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/2012.html",
+      "depth": 2,
+      "parent_url": "https://nginx.org/news.html",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:30.397831+00:00",
+      "final_url": "https://nginx.org/2012.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 8823,
+      "truncated": false,
+      "body_sha256": "7b6cfbf4631e76b5ac879f8d49cea7967a16a7086929cd16bfe5772c05ede65a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx news: 2012",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "93",
+      "domain": "nginx.org",
+      "stratum": "1-100",
+      "requested_url": "https://nginx.org/cn/",
+      "depth": 3,
+      "parent_url": "https://nginx.org/2012.html",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:31.568751+00:00",
+      "final_url": "https://nginx.org/en/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 12718,
+      "truncated": false,
+      "body_sha256": "8c09cf69676329364ebcade2498acd5d1a4c5175c437ae256206ffa991fbf437",
+      "redirect_chain": [
+        {
+          "url": "https://nginx.org/cn/",
+          "status": 302,
+          "location": "https://nginx.org/en/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "nginx",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nginx.org/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.444445+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://nginx.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8f5b42f5d23ca623fa42f917a5c90b8677ef8d7c9b5ffc0324bbea8e7067f26e",
+      "body": "User-Agent: *\nDisallow: /libxslt/\nSitemap: http://nginx.org/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "nginx.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 14.51
+}

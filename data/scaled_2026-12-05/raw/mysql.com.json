@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "538",
+    "domain": "mysql.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "538",
+      "domain": "mysql.com",
+      "stratum": "101-1000",
+      "requested_url": "https://mysql.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:49.338005+00:00",
+      "final_url": "https://www.mysql.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 3987,
+      "truncated": false,
+      "body_sha256": "7e02403bf27ffbad042257b2d6d11e0b3481bb6571b85d0e296c603dc23cef99",
+      "redirect_chain": [
+        {
+          "url": "https://mysql.com/",
+          "status": 301,
+          "location": "https://www.mysql.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mysql.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:29.638380+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mysql.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://mysql.com/robots.txt",
+          "status": 301,
+          "location": "https://www.mysql.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6cc119828bf339ccda83fb07889bda871954c926531e4aa15a43e5051d7c4f81",
+      "body": "## ROBOTS.TXT - http://www.robotstxt.org/ ##\n\nUser-agent: *\nDisallow: /auth/login/\nDisallow: /get/\nDisallow: /imagecache/\n\nUser-agent: msnbot\nCrawl-delay: 20\nDisallow: /doc/comment.php"
+    },
+    {
+      "url": "https://www.mysql.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:49.337908+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mysql.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6cc119828bf339ccda83fb07889bda871954c926531e4aa15a43e5051d7c4f81",
+      "body": "## ROBOTS.TXT - http://www.robotstxt.org/ ##\n\nUser-agent: *\nDisallow: /auth/login/\nDisallow: /get/\nDisallow: /imagecache/\n\nUser-agent: msnbot\nCrawl-delay: 20\nDisallow: /doc/comment.php"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.mysql.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 41.58
+}

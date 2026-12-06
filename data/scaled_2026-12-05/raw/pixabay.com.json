@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "473",
+    "domain": "pixabay.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "473",
+      "domain": "pixabay.com",
+      "stratum": "101-1000",
+      "requested_url": "https://pixabay.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:16.147951+00:00",
+      "final_url": "https://pixabay.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-hSuz6ktiNxpK0VnRXMC5QS' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5525,
+      "truncated": false,
+      "body_sha256": "2f7e5a67922e2050d04f19568e513a49ae27a135e02be6bfbecf1675f9389e0b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://pixabay.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:16.145355+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://pixabay.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "1b0d4f9b4b12b727626d632d774ce60a905c3f0c3ac73d58dbcc2f20d7d349cc",
+      "body": "User-agent: *\nAllow: /api/docs/\nAllow: /static/*.*\nAllow: /*/search/forum/\nAllow: /*/search/feeds/\nAllow: /*/search/like/\nAllow: /*/search/bootstrap/\nDisallow: *?*orientation=*\nDisallow: *?*manual_search=*\nDisallow: *?*min_width=*\nDisallow: *?*min_height=*\nDisallow: *?*date=*\nDisallow: *?*colors=*\nDisallow: *?*order=*\nDisallow: *?*animation=*\nDisallow: *?*resolution_hd=*\nDisallow: *?*genre=*\nDisallow: *?*mood=*\nDisallow: *?*movement=*\nDisallow: *?*theme=*\nDisallow: *?*cat=*\nDisallow: *?*layout=*\nDisallow: *?*per_page=*\nDisallow: *?*content_type=*\nDisallow: *?*vertex_count=*\nDisallow: *?*with_animations=*\nDisallow: *?*duration=*\nDisallow: *?*spell_check=*\nDisallow: /*\uff43\uff4f\uff4d\nDisallow: /*\uff56\uff49\uff50\nDisallow: /*\uff43\uff43\nDisallow: /*.com\nDisallow: /*.vip\nDisallow: /*.cc\nDisallow: /*\uff17\nDisallow: /*\uff16\nDisallow: /*\uff12\nDisallow: /*\uff11\nDisallow: /*\uff10\nDisallow: /*\uff18\nDisallow: /*\uff15\nDisallow: /*\uff14\nDisallow: /*\uff13\nDisallow: /*\uff19\nDisallow: /*\u3010\nDisallow: /*\ud83d\udcaf\nDisallow: /*\u2708\ufe0f\nDisallow: /*\ud83d\udcde\nDisallow: /*\u26a1\nDisallow: /*\u2728\nDisallow: /*\ud83c\udf1f\nDisallow: /*\u2665\nDisallow: /*\u2600\ufe0f\nDisallow: /*\u2744\ufe0f\nDisallow: /*\u2b50\nDisallow: /*\ud83e\ude78\nDisallow: /*\u2708\nDisallow: /*\u25b6\nDisallow: /*\ud83d\udd25\nDisallow: /*\u2714\ufe0f\nDisallow: /*\u26d4\nDisallow: /*\ud83c\udf32\nDisallow: /*\ud83c\udc04\nDisallow: /*\u3299\nDisallow: /*\u32a3\nDisallow: /*\u261e\nDisallow: /*\u270c\nDisallow: /*\u2746\nDisallow: /static/\nDisallow: /*/accounts/login/?\nDisallow: /accounts/login/?\nDisallow: /*/accounts/logout/\nDisallow: /accounts/logout/\nDisallow: /*/accounts/follow*\nDisallow: /accounts/follow*\nDisallow: /*/accounts/messages/\nDisallow: /accounts/register/*\nDisallow: /*/accounts/register/*\nDisallow: */blog/?*qs=*\nDisallow: /*/blog/comments/\nDisallow: /blog/comments/\nDisallow: /bootstrap/*\nDisallow: /*/bootstrap/*\nDisallow: /security-bootstrap/\nDisallow: /autocomplete/\nDisallow: /metrics/\nDisallow: /*/feeds/\nDisallow: /feeds/\nDisallow: /*/forum/\nDisallow: /forum/\nDisallow: /*/users/*/collections/\nDisallow: */users/search/*\nDisallow: /*/images/tools/\nDisallow: /*/images/comments/\nDisallow: /*/images/download/*\nDisallow: /*/videos/comments/\nDisallow: /*/videos/download/*\nDisallow: /newsletter/\nDisallow: /get/\nDisallow: /api/\nDisallow: /cdn-cgi/*\nDisallow: /*/waveform.json\nDisallow: /*/like/*\nDisallow: /.tw\nDisallow: /.hk\nDisallow: /.co\nDisallow: /.bet\nDisallow: /.net\nDisallow: /.bio\nDisallow: /.cyou\nDisallow: /.info\nDisallow: /.c0m\nDisallow: /*tg:\nDisallow: /*line:\nDisallow: /*telegram;\nDisallow: /*telegram@\nDisallow: /*telegram:\nDisallow: /*\u5fae\u4fe1\nDisallow: /*\u8587\u82af\nDisallow: /*\u8587\u5174\nDisallow: /*\u8587\u5fc3\nDisallow: /*\u8587\u4fe1\nDisallow: /*\u6ea6\u4fe1\nDisallow: /*\u6ea6\u5174\nDisallow: /*\u8473\u5fc3\nDisallow: /*\u7535\u62a5\nDisallow: /*\u7535\u8587\nDisallow: /*\uc624\ud53c\nDisallow: /*\ud3f0\ud305\nDisallow: /*\ud3f0\uc139\nDisallow: /*\ud154\ub808\ud1a1\nDisallow: /*\ud0a4\uc2a4\ubc29\nAllow: /\n\nUser-agent: 008\nUser-agent: AhrefsBot\nUser-agent: Applebot-Extended\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ClaudeBot\nUser-agent: dotbot\nUser-agent: Google-Extended\nUser-agent: GPTBot\nUser-agent: linguatools\nUser-agent: MJ12bot\nUser-agent: Ocelli\nUser-agent: Riddlerbot\nUser-agent: ShopWiki\nUser-agent: sistrix\nUser-agent: sitebot\nUser-agent: WBSearchBot\nUser-agent: www.integromedb.org/Crawler\nDisallow: /\n\nSitemap: https://pixabay.com/sitemap.xml.gz\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "pixabay.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.8
+}

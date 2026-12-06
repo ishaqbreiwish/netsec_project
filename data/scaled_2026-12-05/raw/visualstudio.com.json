@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "444",
+    "domain": "visualstudio.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "444",
+      "domain": "visualstudio.com",
+      "stratum": "101-1000",
+      "requested_url": "https://visualstudio.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:12.447983+00:00",
+      "error": "robots_denied",
+      "final_url": "https://visualstudio.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://visualstudio.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:12.912593+00:00",
+      "status": 301,
+      "decision": "conservative_block_status_301",
+      "final_url": "https://www.visualstudio.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://visualstudio.com/robots.txt",
+          "status": 308,
+          "location": "https://www.visualstudio.com/robots.txt"
+        }
+      ],
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body": ""
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.46
+}

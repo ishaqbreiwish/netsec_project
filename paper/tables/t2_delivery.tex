@@ -1,0 +1,16 @@
+% Requires \usepackage{booktabs}; use table* for wide tables in two-column formats.
+\begin{table}[t]
+\centering
+\small
+\caption{Header-field presence among 200 homepages and 3,943 eligible HTML pages. The page denominator includes homepages and weights sites by their observed page counts. Presence does not establish policy validity or effectiveness; report-only CSP is separate from enforced CSP.}
+\label{tab:t2_delivery}
+\begin{tabular}{lrr}
+\toprule
+Header & Homepages & Eligible pages \\
+\midrule
+Enforced CSP & 86/200 (43.0\%) & 1,642/3,943 (41.6\%) \\
+Report-only CSP & 17/200 (8.5\%) & 299/3,943 (7.6\%) \\
+HSTS & 156/200 (78.0\%) & 3,078/3,943 (78.1\%) \\
+\bottomrule
+\end{tabular}
+\end{table}

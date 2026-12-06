@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "3479",
+    "domain": "cancer.org",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3479",
+      "domain": "cancer.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://cancer.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:14.955418+00:00",
+      "final_url": "https://www.cancer.org/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31557600"
+        ]
+      },
+      "body_bytes": 47256,
+      "truncated": false,
+      "body_sha256": "259b6181251e4f087f8a8b0067eae9a9df6407db8eb465cb782bd4ebcfb4949c",
+      "redirect_chain": [
+        {
+          "url": "https://cancer.org/",
+          "status": 301,
+          "location": "https://www.cancer.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cancer.org/robots.txt",
+      "timestamp": "2026-12-06T02:05:14.444617+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cancer.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cancer.org/robots.txt",
+          "status": 301,
+          "location": "https://www.cancer.org/robots.txt"
+        }
+      ],
+      "body_sha256": "2605e1d4f917ca7f8e3c89681d5ecec2fb4e8a051789e8a1b3a423d2b2f10ee1",
+      "body": "User-agent: *\nAllow: /\nDisallow: */content/cancer/en/cancer/understanding-cancer/glossary/glossary/\nDisallow: */content/cancer/es/cancer/understanding-cancer/glossary/glossary/\nDisallow: */cancer/understanding-cancer/glossary/glossary/\nDisallow: */content/cancer/en/\nDisallow: */content/cancer-staging/\nDisallow: */content/dam/CRC/\nDisallow: */content/dam/cancer-org/images/photographs/decorative/\nDisallow: *?q=\n\nSitemap: https://www.cancer.org/sitemap.xml\nSitemap: https://www.cancer.org/es/sitemap.xml"
+    },
+    {
+      "url": "https://www.cancer.org/robots.txt",
+      "timestamp": "2026-12-06T02:05:14.955280+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cancer.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "2605e1d4f917ca7f8e3c89681d5ecec2fb4e8a051789e8a1b3a423d2b2f10ee1",
+      "body": "User-agent: *\nAllow: /\nDisallow: */content/cancer/en/cancer/understanding-cancer/glossary/glossary/\nDisallow: */content/cancer/es/cancer/understanding-cancer/glossary/glossary/\nDisallow: */cancer/understanding-cancer/glossary/glossary/\nDisallow: */content/cancer/en/\nDisallow: */content/cancer-staging/\nDisallow: */content/dam/CRC/\nDisallow: */content/dam/cancer-org/images/photographs/decorative/\nDisallow: *?q=\n\nSitemap: https://www.cancer.org/sitemap.xml\nSitemap: https://www.cancer.org/es/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.cancer.org",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.34
+}

@@ -1,0 +1,40 @@
+{
+  "site": {
+    "rank": "352",
+    "domain": "grammarly.io",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "352",
+      "domain": "grammarly.io",
+      "stratum": "101-1000",
+      "requested_url": "https://grammarly.io/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:57.780904+00:00",
+      "error": "robots_denied",
+      "final_url": "https://grammarly.io/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://grammarly.io/robots.txt",
+      "timestamp": "2026-12-06T02:00:57.781688+00:00",
+      "decision": "conservative_block_error",
+      "error": "[Errno 8] nodename nor servname provided, or not known"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.0
+}

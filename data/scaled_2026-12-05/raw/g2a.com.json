@@ -1,0 +1,53 @@
+{
+  "site": {
+    "rank": "5371",
+    "domain": "g2a.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5371",
+      "domain": "g2a.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://g2a.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:22.250167+00:00",
+      "error": "timeout: The read operation timed out",
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://g2a.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:22.756849+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.g2a.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://g2a.com/robots.txt",
+          "status": 301,
+          "location": "https://www.g2a.com/robots.txt"
+        }
+      ],
+      "body_sha256": "4f13aa0f22602a2d8e8504fb55f8f59d7f8673934a3fed6acdd67fb9e168992f",
+      "body": "User-agent: *\nDisallow: /wholesale/\nDisallow: /customer/\nDisallow: /*?___store=english&___from_store=English\nDisallow: /shop/\nDisallow: /catalogsearch/\nDisallow: /marketplace/\nDisallow: /pay/\nDisallow: /g2apay/\nDisallow: /egoods/\nDisallow: /directory/currency/\nDisallow: /news/wp-admin/\nDisallow: /new/api/\nDisallow: /canonical/\nDisallow: /payment/*\nDisallow: /_cs/*\nDisallow: /cart/*\n\n\nDisallow: /best-deals/api/*\nDisallow: /best-deals/cart-api/*\nDisallow: /best-deals/hp-api/*\nDisallow: /best-deals/pp-api/*\nDisallow: /best-deals/search-api/*\nDisallow: /best-deals/ptest-api/*\nDisallow: /best-deals/db-api/*\n\nDisallow: /*bundle-page*\nDisallow: /*bundle/*\n\nDisallow: /redirect/*\n\nUser-agent: adsbot-google\nDisallow: /customer/\nDisallow: /*?___store=english&___from_store=English\nDisallow: /shop/\nDisallow: /catalogsearch/\nDisallow: /marketplace/\nDisallow: /extcompare/compare\n\n"
+    },
+    {
+      "url": "https://www.g2a.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:23.059171+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.g2a.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "4f13aa0f22602a2d8e8504fb55f8f59d7f8673934a3fed6acdd67fb9e168992f",
+      "body": "User-agent: *\nDisallow: /wholesale/\nDisallow: /customer/\nDisallow: /*?___store=english&___from_store=English\nDisallow: /shop/\nDisallow: /catalogsearch/\nDisallow: /marketplace/\nDisallow: /pay/\nDisallow: /g2apay/\nDisallow: /egoods/\nDisallow: /directory/currency/\nDisallow: /news/wp-admin/\nDisallow: /new/api/\nDisallow: /canonical/\nDisallow: /payment/*\nDisallow: /_cs/*\nDisallow: /cart/*\n\n\nDisallow: /best-deals/api/*\nDisallow: /best-deals/cart-api/*\nDisallow: /best-deals/hp-api/*\nDisallow: /best-deals/pp-api/*\nDisallow: /best-deals/search-api/*\nDisallow: /best-deals/ptest-api/*\nDisallow: /best-deals/db-api/*\n\nDisallow: /*bundle-page*\nDisallow: /*bundle/*\n\nDisallow: /redirect/*\n\nUser-agent: adsbot-google\nDisallow: /customer/\nDisallow: /*?___store=english&___from_store=English\nDisallow: /shop/\nDisallow: /catalogsearch/\nDisallow: /marketplace/\nDisallow: /extcompare/compare\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 11.31
+}

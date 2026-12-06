@@ -1,0 +1,569 @@
+{
+  "site": {
+    "rank": "448",
+    "domain": "name.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://name.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:14.041754+00:00",
+      "final_url": "https://www.name.com/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 353747,
+      "truncated": false,
+      "body_sha256": "3e22bf534312bbd8df17003747806a82fb181758ad8e12127429a9567cba5bb6",
+      "redirect_chain": [
+        {
+          "url": "https://name.com/",
+          "status": 301,
+          "location": "https://www.name.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Domain Names, Registration, Websites & Hosting | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/names",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:14.627431+00:00",
+      "final_url": "https://www.name.com/names",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 213722,
+      "truncated": false,
+      "body_sha256": "f4436bb1bbca164ae0c90828348aab16b5b135dd59c8f5a7920e1eb4abd69d28",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Domain Names, Registration, Websites & Hosting | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/domain/search",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:15.102806+00:00",
+      "final_url": "https://www.name.com/domain/search",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 333927,
+      "truncated": false,
+      "body_sha256": "fb8fe28c41253f6d2944a2488a5367fcbbce04be29b438ebaaf51c98f17b308f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Domain Name Search - Check Domain Availability",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/aftermarket",
+      "depth": 2,
+      "parent_url": "https://www.name.com/domain/search",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:16.165977+00:00",
+      "final_url": "https://www.name.com/aftermarket",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 148720,
+      "truncated": false,
+      "body_sha256": "6f054975b9924a84d000af8eea70fbe85e73783f5a1a8ae704a8c0d6a35d749f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Premium & Expiring Domain Name Search | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/domains/io",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:16.866246+00:00",
+      "final_url": "https://www.name.com/domains/io",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 280403,
+      "truncated": false,
+      "body_sha256": "5bb5b85074418328839fee44fc54250bd4de1f1c16d0482e92b7ad5839b5d837",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Register .IO Domain Names | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/blog/how-many-domains-are-there",
+      "depth": 2,
+      "parent_url": "https://www.name.com/domain/search",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:17.191425+00:00",
+      "final_url": "https://www.name.com/blog/how-many-domains-are-there",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 238557,
+      "truncated": false,
+      "body_sha256": "c23b5f656a97aae173a828b3c394fd6f162f41479249a6580913e87e8851b2cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "How Many Domain Names Are There? | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/one-page-website-builder",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:17.762877+00:00",
+      "final_url": "https://www.name.com/one-page-website-builder",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 245871,
+      "truncated": false,
+      "body_sha256": "302e6e52f220c11d061bb1886a063e4aab07ebfe64a599cd0f1dc222133e0ddc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "One Page Website Builder | Name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/google-registry",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:18.192430+00:00",
+      "final_url": "https://www.name.com/google-registry",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 276529,
+      "truncated": false,
+      "body_sha256": "8cdccbac826a167cb17e9cf5fdd177151da64828862368cedd92333416b86df2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/sitelock",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:18.775490+00:00",
+      "final_url": "https://www.name.com/sitelock",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 86517,
+      "truncated": false,
+      "body_sha256": "3faf5f950a07fe0b011cfbf431c132d8cf0ff00414c3829d9da16cbb9df7caef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SiteLock Security - Compare Pricing & Plans | Name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/nonprofit",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:19.695700+00:00",
+      "final_url": "https://www.name.com/nonprofit",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 283587,
+      "truncated": false,
+      "body_sha256": "3d06b6b079df557b627635edde8c86817a2742a3114a7d0c1c8e9166d1313a0b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/domain-safe-pro",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:19.872062+00:00",
+      "final_url": "https://www.name.com/domain-safe-pro",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 222365,
+      "truncated": false,
+      "body_sha256": "5192c97189463a9bb94b865ce8781180d6734f78bc5931d2568f27982683c3b8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Advanced domain security",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/llc",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:20.841211+00:00",
+      "final_url": "https://www.name.com/promo/llc",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 289321,
+      "truncated": false,
+      "body_sha256": "4e8db65cca3d0a9ac1cc773eff798bff1437d7273fd9e007f3b823f14aa1c6ce",
+      "redirect_chain": [
+        {
+          "url": "https://www.name.com/llc",
+          "status": 301,
+          "location": "/promo/llc",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Domain Names, Registration, Websites & Hosting | name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/promo/llc",
+      "depth": 2,
+      "parent_url": "https://www.name.com/promo/llc",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:21.420549+00:00",
+      "final_url": "https://www.name.com/promo/llc",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 289321,
+      "truncated": false,
+      "body_sha256": "77b9a3bf7cf341e9898b94eda5a5f12e866fab9d2124ae89dcb8373e0f1f1b25",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Domain Names, Registration, Websites & Hosting | name.com",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/nameapi/contact",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:21.939861+00:00",
+      "final_url": "https://www.name.com/nameapi/contact",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 259541,
+      "truncated": false,
+      "body_sha256": "b90a75c0dbf9af1fa72fa6146d06e4deb81be2bbd6e3ee3463350fa76c00588f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Ready name.com API - Contact",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/googleworkspace",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:22.467399+00:00",
+      "final_url": "https://www.name.com/googleworkspace",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 304248,
+      "truncated": false,
+      "body_sha256": "f660ab618bb7fefc642000848167a5f0a715c97f78411b61492c419e8da05302",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Google Workspace Business Starter Plans | Name.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/account/reseller",
+      "depth": 3,
+      "parent_url": "https://www.name.com/aftermarket",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:22.990922+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.name.com/account/reseller",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "448",
+      "domain": "name.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.name.com/wix",
+      "depth": 1,
+      "parent_url": "https://www.name.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:22.991599+00:00",
+      "final_url": "https://www.name.com/wix",
+      "status": 429,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-4sHAqtoJs2ZRriIJ4yHW8g' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5479,
+      "truncated": false,
+      "body_sha256": "1ea3320ce7f1cfa25527277e6dd265665db7ca031f8a1659b40946869a3255c3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false,
+      "stop_reason": "rate_limited"
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://name.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.619480+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.name.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://name.com/robots.txt",
+          "status": 301,
+          "location": "https://www.name.com/robots.txt"
+        }
+      ],
+      "body_sha256": "c14610f5711a268dc33ecf0d3ea67f93f77050380d5df90f783259ee1a93789a",
+      "body": "User-agent: *\n\nDisallow: /*?subject=\n\nDisallow: /api$\nDisallow: /v4/\n\nDisallow: /domain/renew\nDisallow: /leaving\nDisallow: /account/credentials/claim_account\n\nDisallow: */domain/search/*\n\nDisallow: /de-de/de-de/\nDisallow: /de-de/en-us/\nDisallow: /de-de/es-la/\nDisallow: /de-de/fr-fr/\nDisallow: /de-de/pt-br/\nDisallow: /de-de/ru-ru/\nDisallow: /de-de/tr-tr/\nDisallow: /de-de/zh-cn/\nDisallow: /en-us/de-de/\nDisallow: /en-us/en-us/\nDisallow: /en-us/es-la/\nDisallow: /en-us/fr-fr/\nDisallow: /en-us/pt-br/\nDisallow: /en-us/ru-ru/\nDisallow: /en-us/tr-tr/\nDisallow: /en-us/zh-cn/\nDisallow: /es-la/de-de/\nDisallow: /es-la/en-us/\nDisallow: /es-la/es-la/\nDisallow: /es-la/fr-fr/\nDisallow: /es-la/pt-br/\nDisallow: /es-la/ru-ru/\nDisallow: /es-la/tr-tr/\nDisallow: /es-la/zh-cn/\nDisallow: /fr-fr/de-de/\nDisallow: /fr-fr/en-us/\nDisallow: /fr-fr/es-la/\nDisallow: /fr-fr/fr-fr/\nDisallow: /fr-fr/pt-br/\nDisallow: /fr-fr/ru-ru/\nDisallow: /fr-fr/tr-tr/\nDisallow: /fr-fr/zh-cn/\nDisallow: /pt-br/de-de/\nDisallow: /pt-br/en-us/\nDisallow: /pt-br/es-la/\nDisallow: /pt-br/fr-fr/\nDisallow: /pt-br/pt-br/\nDisallow: /pt-br/ru-ru/\nDisallow: /pt-br/tr-tr/\nDisallow: /pt-br/zh-cn/\nDisallow: /ru-ru/de-de/\nDisallow: /ru-ru/en-us/\nDisallow: /ru-ru/es-la/\nDisallow: /ru-ru/fr-fr/\nDisallow: /ru-ru/pt-br/\nDisallow: /ru-ru/ru-ru/\nDisallow: /ru-ru/tr-tr/\nDisallow: /ru-ru/zh-cn/\nDisallow: /tr-tr/de-de/\nDisallow: /tr-tr/en-us/\nDisallow: /tr-tr/es-la/\nDisallow: /tr-tr/fr-fr/\nDisallow: /tr-tr/pt-br/\nDisallow: /tr-tr/ru-ru/\nDisallow: /tr-tr/tr-tr/\nDisallow: /tr-tr/zh-cn/\nDisallow: /zh-cn/de-de/\nDisallow: /zh-cn/en-us/\nDisallow: /zh-cn/es-la/\nDisallow: /zh-cn/fr-fr/\nDisallow: /zh-cn/pt-br/\nDisallow: /zh-cn/ru-ru/\nDisallow: /zh-cn/tr-tr/\nDisallow: /zh-cn/zh-cn/\n\n\nDisallow: /?share=\nDisallow: /?s=\nDisallow: /blog/search/\n\nDisallow: /*?d=\n\nDisallow: /account/\nAllow: /account/login\nAllow:/account/create\n\nSitemap: https://www.name.com/sitemap.xml\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.name.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:14.041607+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.name.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c14610f5711a268dc33ecf0d3ea67f93f77050380d5df90f783259ee1a93789a",
+      "body": "User-agent: *\n\nDisallow: /*?subject=\n\nDisallow: /api$\nDisallow: /v4/\n\nDisallow: /domain/renew\nDisallow: /leaving\nDisallow: /account/credentials/claim_account\n\nDisallow: */domain/search/*\n\nDisallow: /de-de/de-de/\nDisallow: /de-de/en-us/\nDisallow: /de-de/es-la/\nDisallow: /de-de/fr-fr/\nDisallow: /de-de/pt-br/\nDisallow: /de-de/ru-ru/\nDisallow: /de-de/tr-tr/\nDisallow: /de-de/zh-cn/\nDisallow: /en-us/de-de/\nDisallow: /en-us/en-us/\nDisallow: /en-us/es-la/\nDisallow: /en-us/fr-fr/\nDisallow: /en-us/pt-br/\nDisallow: /en-us/ru-ru/\nDisallow: /en-us/tr-tr/\nDisallow: /en-us/zh-cn/\nDisallow: /es-la/de-de/\nDisallow: /es-la/en-us/\nDisallow: /es-la/es-la/\nDisallow: /es-la/fr-fr/\nDisallow: /es-la/pt-br/\nDisallow: /es-la/ru-ru/\nDisallow: /es-la/tr-tr/\nDisallow: /es-la/zh-cn/\nDisallow: /fr-fr/de-de/\nDisallow: /fr-fr/en-us/\nDisallow: /fr-fr/es-la/\nDisallow: /fr-fr/fr-fr/\nDisallow: /fr-fr/pt-br/\nDisallow: /fr-fr/ru-ru/\nDisallow: /fr-fr/tr-tr/\nDisallow: /fr-fr/zh-cn/\nDisallow: /pt-br/de-de/\nDisallow: /pt-br/en-us/\nDisallow: /pt-br/es-la/\nDisallow: /pt-br/fr-fr/\nDisallow: /pt-br/pt-br/\nDisallow: /pt-br/ru-ru/\nDisallow: /pt-br/tr-tr/\nDisallow: /pt-br/zh-cn/\nDisallow: /ru-ru/de-de/\nDisallow: /ru-ru/en-us/\nDisallow: /ru-ru/es-la/\nDisallow: /ru-ru/fr-fr/\nDisallow: /ru-ru/pt-br/\nDisallow: /ru-ru/ru-ru/\nDisallow: /ru-ru/tr-tr/\nDisallow: /ru-ru/zh-cn/\nDisallow: /tr-tr/de-de/\nDisallow: /tr-tr/en-us/\nDisallow: /tr-tr/es-la/\nDisallow: /tr-tr/fr-fr/\nDisallow: /tr-tr/pt-br/\nDisallow: /tr-tr/ru-ru/\nDisallow: /tr-tr/tr-tr/\nDisallow: /tr-tr/zh-cn/\nDisallow: /zh-cn/de-de/\nDisallow: /zh-cn/en-us/\nDisallow: /zh-cn/es-la/\nDisallow: /zh-cn/fr-fr/\nDisallow: /zh-cn/pt-br/\nDisallow: /zh-cn/ru-ru/\nDisallow: /zh-cn/tr-tr/\nDisallow: /zh-cn/zh-cn/\n\n\nDisallow: /?share=\nDisallow: /?s=\nDisallow: /blog/search/\n\nDisallow: /*?d=\n\nDisallow: /account/\nAllow: /account/login\nAllow:/account/create\n\nSitemap: https://www.name.com/sitemap.xml\n\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 14,
+  "canonical_origin": [
+    "https",
+    "www.name.com",
+    443
+  ],
+  "stop_reason": "rate_limited",
+  "elapsed_seconds": 10.71
+}

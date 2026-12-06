@@ -1,99 +1,89 @@
-# Dataset guide
+# Data dictionary for the final 200-site study
 
-These are data and implementation notes for the team's own analysis and report. There is no written research report in this repository.
+**Use [the final exports](data/scaled_2026-12-05/exports_min12/README.md).** The page table contains 3,943 eligible pages; the site table contains 200 sites. Every site has an eligible homepage and 12–20 eligible pages total.
 
-## Authoritative inputs
+## Which denominator should I use?
 
-| File | Meaning |
+| Measurement | Denominator |
+| --- | ---: |
+| Homepage delivery or overall site mismatch | 200 sites |
+| Delivery across eligible pages, including homepages | 3,943 pages |
+| Page-budget comparisons | The same 181 sites with 20 pages |
+| Home-present/interior-absent rate | Sites whose homepage delivers that particular header |
+| Home-absent/interior-present rate | Sites whose homepage lacks that particular header |
+
+The candidate sample had 1,000 domains; 855 completed records were saved before collection stopped. Of 247 qualifying domains, 200 were selected with seed 20261205. The 145 missing completed records are unknown, not zero-page failures. See [selection.csv](data/scaled_2026-12-05/selection.csv).
+
+## Page fields
+
+| Fields | Meaning |
 | --- | --- |
-| `data/tranco-original.zip` | Original top-million Tranco download. |
-| `data/sample.provenance.json` | Retrieval time, seed, sample design, archive SHA-256, and verified permanent list ID. |
-| `data/ranking_top10000.csv` | Sampling frame: rank, domain; no header. |
-| `data/sample.csv` | Selected 150 domains, ranks, and rank strata. |
-| `data/run/metadata.json` | Run configuration, start/completion times, sample hash, Python version, collection-source snapshot hash. |
-| `data/run/collector_source.py` | Exact collector source used for this run, before post-run hardening. Do not substitute the current source when describing how these observations were collected. |
-| `data/run/DOMAIN.json` | Unmodified per-site raw observations and robots evidence. |
+| `domain`, `rank`, `stratum` | Sampled domain, archived Tranco rank, rank band |
+| `requested_url`, `final_url` | Initial URL and final response URL |
+| `timestamp` | UTC page-record time; not an independent timestamp for every redirect hop |
+| `attempt` | One-based page attempt within a site; robots and redirects are not additional page attempts |
+| `is_homepage` | The initial page attempt, possibly ending at a canonical/localized URL |
+| `parent_url`, `depth` | Link-discovery source and depth; depth is not URL path length |
+| `status`, `content_type` | Final HTTP status and declared MIME type |
+| `html`, `truncated`, `duplicate_final`, `challenge_suspected` | Eligibility diagnostics |
+| `collector_eligible` | Original collector eligibility |
+| `review_exclusions` | Array of post-collection exclusion reasons |
+| `eligible` | Collector eligibility after review; true for every final page row |
+| `error` | Recorded request/processing error, if any |
+| `title`, `body_bytes`, `body_sha256` | Title excerpt, bytes read, body/prefix hash; full bodies were not saved |
+| `redirect_chain` | Recorded redirect responses, locations, and security-header arrays |
+| `meta_csp` | CSP meta-element values from initial HTML, separate from response headers |
+| `csp_headers`, `csp_report_only_headers`, `hsts_headers` | Ordered lists preserving duplicate header fields |
+| `*_present` | Whether at least one field was delivered |
+| `*_normalized` | Conservative textual signatures, described below |
+| `hsts_screen`, `hsts_max_age` | First-field syntax/value screen, not a complete RFC validator |
 
-The selected sample has equal allocation across three rank strata; percentages over this sample are descriptive and unweighted. Failed domains are retained. Collection is performed from one machine/network location, with no location-specific representativeness claim.
+Eligibility requires complete, distinct-final-URL, 2xx HTML/XHTML with no recorded error, truncation, challenge flag, or review exclusion. Distinct URLs do not guarantee distinct content.
 
-## Exported tables (`data/exports/`)
+**CSV array cells are JSON.** Parse them as JSON; do not split on commas. `[]` means absent; `[""]` means a field with an empty value was delivered. JSON exports preserve the types directly. CSV booleans are written as `True`/`False`.
 
-### `pages.csv`: one row per page attempt
+## Site fields
 
-| Columns | Meaning |
+| Fields | Meaning |
 | --- | --- |
-| `rank`, `domain`, `stratum` | Tranco selection identity. |
-| `requested_url`, `final_url` | Initial attempted page URL and final reached URL, or last decision target on failure. A denied URL may never have been sent. |
-| `timestamp` | UTC, timezone-aware page record time; generally the final response request start, or attempt start if collection failed before that point. |
-| `attempt` | One-based page-attempt index within a site. Redirects and robots requests are not additional page attempts. |
-| `depth`, `parent_url` | Link-discovery depth and source page. Depth 0 is the homepage; depth is not URL path length. |
-| `status`, `content_type` | Final response status and content type when available; blank on pre-response failures. |
-| `is_homepage` | First attempted page for the domain. May resolve to a localized or canonical path. |
-| `html`, `truncated`, `duplicate_final`, `challenge_suspected` | Eligibility diagnostics. HTML requires a declared HTML/XHTML MIME type. Challenge screening uses title heuristics, not reliable bot detection. |
-| `collector_eligible` | Original raw collector eligibility. Requires complete, distinct, 2xx HTML with no recorded error or suspected challenge. |
-| `review_exclusions` | JSON array of conservative post-collection exclusion reasons. |
-| `eligible` | Cleaned export eligibility: collector eligibility AND no review exclusion. Use this for primary analysis. |
-| `error` | Error or exclusion type, sometimes followed by diagnostic text. Empty does not imply eligibility. |
-| `title`, `body_bytes`, `body_sha256` | Truncated page title, bytes read, and SHA-256 of retained body prefix. HTML bodies are not saved. |
-| `csp_headers`, `csp_report_only_headers`, `hsts_headers` | JSON arrays preserving separate header fields in received order. `[]` means absent; `[""]` means an empty field was delivered. Never split these cells on commas. |
-| `csp_present`, `csp_report_only_present`, `hsts_present` | At least one field delivered, regardless of policy validity or usefulness. |
-| `*_normalized` | JSON arrays of conservative textual fingerprints, described below. |
-| `meta_csp` | CSP meta-element content found in initial HTML; separate from header adoption. JavaScript-created elements are not observed. |
-| `hsts_screen`, `hsts_max_age` | First-field screening labels: absent, positive_max_age, zero_max_age, invalid_or_ambiguous. Not a complete RFC grammar validator. |
-| `redirect_chain` | JSON array of received redirect responses, destinations, and their security headers. |
+| `domain`, `rank`, `stratum` | Sample identity |
+| `canonical_origin` | Locked scheme, hostname, and effective port |
+| `attempted_pages` | All recorded page attempts for this selected site |
+| `eligible_pages` | Final eligible page count |
+| `collector_eligible_pages`, `reviewed_excluded_pages` | Original eligibility and review exclusions |
+| `homepage_eligible`, `comparable` | True for all 200 retained sites |
+| `stop_reason`, `elapsed_seconds` | Per-site collection end reason and duration |
+| `max_discovery_depth`, `path_sections` | Observed link depth and first-path-section coverage |
 
-### `sites.csv`: one row per sampled domain
+For each prefix `csp`, `csp_report_only`, or `hsts`:
 
-Contains site identity, attempted and cleaned eligible page counts, raw collector eligible count, post-review exclusion count, homepage eligibility, canonical origin, depth and path-section coverage, runtime, and stop reason.
+- `*_pages_present`, `*_home_present`: delivery counts/flag.
+- `*_presence_mismatch`: at least one eligible interior page differs from the homepage in field presence.
+- `*_raw_mismatch`: at least one interior field-value list differs exactly.
+- `*_normalized_mismatch`: at least one interior normalized list differs.
+- `*_home_present_interior_absent`, `*_home_absent_interior_present`: direction of presence mismatch.
+- `*_distinct_normalized_deliveries`: distinct signatures among eligible pages, including absence.
 
-For each of `csp`, `csp_report_only`, `hsts`, it includes:
+The mismatch flags overlap; do not add them. A site without observed differences is not proven uniform beyond its sampled pages.
 
-- `*_pages_present`: cleaned eligible pages with that field.
-- `*_home_present`: field presence on an eligible homepage; blank if homepage is excluded.
-- `*_presence_mismatch`: an eligible interior page differs from homepage in field presence.
-- `*_raw_mismatch`: an eligible interior page's field array differs literally from homepage.
-- `*_normalized_mismatch`: the same comparison after conservative textual normalization.
-- `*_home_present_interior_absent` and `*_home_absent_interior_present`: direction of presence mismatch.
-- `*_distinct_normalized_deliveries`: distinct fingerprints across cleaned eligible pages, including absence.
+## Normalization
 
-`comparable=True` requires an eligible homepage and at least one eligible interior page. Mismatch fields are blank for noncomparable domains. Do not treat those blanks as observed consistency.
+CSP: collapse whitespace and replace quoted nonce-source values with a placeholder. Preserve field order, directive order, case, hashes, URLs, and reporting endpoints. Apply this separately to enforced and report-only CSP.
 
-### Other exports
+HSTS: trim directive whitespace and lowercase directive names, preserving order and values. The `hsts_screen` labels are `absent`, `positive_max_age`, `zero_max_age`, and `invalid_or_ambiguous`; only the first field is screened.
 
-| File | Meaning |
-| --- | --- |
-| `visits.csv` | Expanded page-attempt, page-redirect, and robots audit. A record is not proof of a successful fetch; check status and error. `timestamp_kind` identifies page record time or robots event time: exact per-hop request timestamps were not retained. |
-| `difference_examples.csv` | First observed homepage/interior normalized difference per domain and header, retaining raw fields. These are examples of delivery variation, not demonstrated vulnerabilities. |
-| `page_budget.csv` | Per-domain 1/5/10/20/40-page observations on the fixed cohort with 40 cleaned eligible pages. Order is actual eligible collection order. Page-budget 1 necessarily detects no interior difference. This is a paired prefix comparison, not separate random samples or a controlled BFS-vs-DFS experiment. |
-| `summary.json` | Descriptive counts with explicit denominators, exclusions, statuses, and strata. No written interpretation. |
-| `validation.json` | Independent integrity-check result and robots-pattern warnings. Passing integrity does not establish full standards compliance or prove absence of collection bias. |
-| `robots_review.csv` | Originally eligible final pages flagged by the supplemental robots-pattern audit. Additional intermediate-redirect or final account-path exclusions appear in `pages.csv`. |
-| `input_manifest.json` | SHA-256 for each raw JSON input used to generate the exports. |
+These are textual comparisons, not semantic equivalence or effectiveness tests. Missing HSTS on a response does not itself erase a browser's cached policy. Report-only CSP is not enforced. Meta CSP is not counted as header presence.
 
-CSV booleans are `True`/`False`; blank means unavailable/not applicable. Nested values are JSON encoded inside quoted CSV cells. With Python, use `csv.DictReader`, parse booleans explicitly (the string `False` is truthy), and `json.loads` for array cells.
+## Other final files
 
-## Normalization and interpretation boundaries
+- `difference_examples`: one recorded example per site/header with a normalized difference; not every differing page pair.
+- `page_budget`: one row per site/header/budget, using eligible collection-order prefixes of 1, 5, 6, 10, 12, and 20 pages. Booleans say whether any homepage-relative presence or normalized difference is detected.
+- `summary.json`: aggregate counts and cohort metadata. `attempted_pages=4584` includes failed/ineligible attempts on the selected sites, not total network requests. The legacy `domains_with_40_pages` field is zero and not used for this study.
+- `input_manifest.json`: hashes of the full raw input records used for selection and analysis.
+- `selection.csv`: all candidates; missing record counts are blank rather than zero.
 
-CSP raw comparison preserves all field values and their order. Normalized comparison collapses whitespace and replaces quoted nonce-source values with a placeholder. It preserves hashes, directive order, case, URLs, and reporting endpoints. It does not implement CSP semantic equivalence, source-list ordering equivalence, or policy-strength scoring. A normalized difference can reflect benign page customization or reporting differences; a literal difference can be nonce rotation alone. Neither proves XSS or another vulnerability. Report-only CSP is counted separately and is not an enforced policy.
+## Unfiltered and historical data
 
-HSTS normalization trims directive whitespace and lowercases directive names; it does not reorder directives or normalize values. All received fields are preserved; the screening helper looks only at the first field. Missing HSTS on a response does not clear a browser's cached host-wide HSTS state. Preload status, inherited HSTS, browser state, and exploitability were not measured. A zero-max-age label is not by itself a confirmed deactivation vulnerability.
+[Raw records](data/scaled_2026-12-05/raw/README.md) and [all exports](data/scaled_2026-12-05/all_exports/README.md) include excluded sites and unsuccessful attempts. Their row counts and denominators differ from the final cohort.
 
-The parser does not execute JavaScript, retain cookies, render pages, authenticate, or interact with forms. Body text is decoded as UTF-8 with replacement for discovery, which can miss non-UTF-8 links. It respects the ordinary standard-library robots parser during collection; the supplemental review catches common wildcard/end-anchor and agent-group-precedence issues afterward. That supplemental check is not a full RFC 9309 implementation. The current collector applies both checks before future requests, with conservative crawl-delay handling. No replacement pages were fetched after exclusions, and descendants discovered from an excluded page can remain in the data if independently eligible; this can affect the sampling path.
-
-Only apex/`www` HTTPS canonicalization is allowed at bootstrap; then the exact origin is locked. Cross-subdomain and cross-domain redirects are excluded even when they may belong to the same organization. Robots redirects use a separate bounded apex/`www` rule. Candidate query links, common assets, and obvious account/state-changing paths are skipped; redirect destinations can contain queries. Final account-path review removes obvious account/login destinations from cleaned data. Redirect-only, failed, non-HTML, suspected challenge, and duplicate-final responses remain available for secondary analysis.
-
-`time_budget` is a soft per-site cap checked between page attempts. A request, redirect sequence, robots lookup, DNS resolution, or declared crawl delay can exceed it. Do not infer all pages of a site were enumerated from `frontier_exhausted`; it refers only to this collector's bounded discovered frontier.
-
-## Diagnostic data
-
-`data/pilot_robots_redirect/` is an earlier diagnostic run before robots redirect handling was corrected. It is excluded from all primary exports and is not a controlled longitudinal repeat. `data/interim_validation/` preserves validation output made before collection and review were finished; it is superseded by `data/exports/validation.json`.
-
-## December rerun: minimum-eight-page dataset
-
-The new data lives under `data/rerun_2026-12-05/`. Its `exports_min8/pages.csv` and `pages.json` contain **only eligible pages from retained domains**. Its `sites.csv` and `sites.json` contain only domains with an eligible homepage and at least eight distinct eligible pages total after review, including the homepage. Thus every retained domain has at least seven eligible interior pages. No additional filtering is needed to establish the minimum page count.
-
-`exports_min8/summary.json` recomputes header and comparison denominators for the retained domains. `original_sampled_domains`, `retained_domains`, `excluded_domains`, and `minimum_eligible_pages` document the selection. `attempted_pages` in that summary counts all page attempts at retained domains; `exported_page_rows` and `eligible_pages` count the eligible rows actually provided in the filtered page table. The `*_pages_present` and comparison columns in `sites.csv` refer to the same eligible pages as `pages.csv`. JSON exports use native booleans and arrays; CSV uses the previously documented encodings.
-
-All 150 domains, including those below eight eligible pages or without an eligible homepage, remain in `selection.csv`, `all_exports/`, and `raw/` for provenance. The main filtered directory excludes them. `selection.csv` provides an explicit inclusion flag, exclusion reasons, attempt count, eligible count, and collection stop reason for each sampled domain. Original November data is retained separately and is not mixed into this rerun.
-
-The rerun's `raw/source/` directory preserves the exact Python modules present at collection start. Its metadata records the source and sample hashes and the collection timestamps. The collector now stops before a required politeness delay would exceed the remaining site budget; DNS lookup and active response reads are still not a hard wall-clock deadline. Low-coverage exclusion changes the population represented by the results: do not describe the retained domains as a fresh random sample or the exclusion itself as proof that low-count sites were noisy.
+[Previous dictionary](docs/history/DATA_DICTIONARY.md) preserves notes for older runs. [Methodology](paper/REPORT_OUTLINE.md#5-approach) · [Sources](SOURCES.md) · [File guide](FILE_GUIDE.md).

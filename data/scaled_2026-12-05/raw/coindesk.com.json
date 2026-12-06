@@ -1,0 +1,64 @@
+{
+  "site": {
+    "rank": "3647",
+    "domain": "coindesk.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3647",
+      "domain": "coindesk.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://coindesk.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:21.050817+00:00",
+      "final_url": "https://coindesk.com/",
+      "status": 429,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 25128,
+      "truncated": false,
+      "body_sha256": "5d33aff79c489063e1ef3c640bafbda9670a668b22af0c2ded2985b4c451fc8c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false,
+      "stop_reason": "rate_limited"
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://coindesk.com/robots.txt",
+      "timestamp": "2026-12-06T02:05:21.049959+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.coindesk.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://coindesk.com/robots.txt",
+          "status": 308,
+          "location": "https://www.coindesk.com/robots.txt"
+        }
+      ],
+      "body_sha256": "d1619eb39843bf486e8e060a63aa0a3fb376c8738cfd8d4663aad943cfb3099f",
+      "body": "User-agent: *\nAllow: /api/og/\nDisallow: /pf/api/v3/*\nDisallow: /api/\nDisallow: /_vercel/\nDisallow: /exchange-api/\nDisallow: /?t=\nDisallow: /?s=\nDisallow: /?q=\nDisallow: /search?q=\nDisallow: /search?s=\nDisallow: /auth/login\nDisallow: /auth/*\nDisallow: /layer2/\nDisallow: /consensus-magazine/\nDisallow: /*/amp\n\nDisallow: /es/layer2/\nDisallow: /es/consensus-magazine/\nDisallow: /uk/layer2/\nDisallow: /uk/consensus-magazine/\nDisallow: /ru/layer2/\nDisallow: /ru/consensus-magazine/\nDisallow: /fil/layer2/\nDisallow: /fil/consensus-magazine/\nDisallow: /it/layer2/\nDisallow: /it/consensus-magazine/\nDisallow: /fr/layer2/\nDisallow: /fr/consensus-magazine/\nDisallow: /pt-br/layer2/\nDisallow: /pt-br/consensus-magazine/\nDisallow: /de/layer2/\nDisallow: /de/consensus-magazine/\nDisallow: /nl/layer2/\nDisallow: /nl/consensus-magazine/\nDisallow: /ko/layer2/\nDisallow: /ko/consensus-magazine/\nDisallow: /zh/layer2/\nDisallow: /zh/consensus-magazine/\nDisallow: /tr/layer2/\nDisallow: /tr/consensus-magazine/\nDisallow: /id/layer2/\nDisallow: /id/consensus-magazine/\nDisallow: /ja/layer2/\nDisallow: /ja/consensus-magazine/\n\n# AI Allow/Disallow Rules\n\nUser-agent: Amazonbot\nAllow: /price/\nDisallow: /\n\nUser-agent: anthropic-ai\nAllow: /price/\nDisallow: /\n\nUser-agent: Applebot-Extended\nAllow: /price/\nDisallow: /\n\nUser-agent: Bytespider\nAllow: /price/\nDisallow: /\n\nUser-agent: CCBot\nAllow: /price/\nDisallow: /\n\nUser-agent: ClaudeBot\nAllow: /price/\nDisallow: /\n\nUser-agent: Claude-Web\nAllow: /price/\nDisallow: /\n\nUser-agent: cohere-ai\nAllow: /price/\nDisallow: /\n\nUser-agent: DataForSeoBot\nAllow: /price/\nDisallow: /\n\nUser-agent: Diffbot\nAllow: /price/\nDisallow: /\n\nUser-agent: FacebookBot\nAllow: /price/\nDisallow: /\n\nUser-agent: FriendlyCrawler\nAllow: /price/\nDisallow: /\n\nUser-agent: Google-Extended\nAllow: /price/\nDisallow: /\n\nUser-agent: GPTBot\nAllow: /price/\nDisallow: /\n\nUser-agent: Meta-ExternalAgent\nUser-agent: meta-externalagent\nAllow: /price/\nDisallow: /\n\nUser-agent: omgili\nAllow: /price/\nDisallow: /\n\nUser-agent: omgilibot\nAllow: /price/\nDisallow: /\n\nUser-agent: PerplexityBot\nAllow: /price/\nDisallow: /\n\nUser-agent: Quora-Bot\nAllow: /price/\nDisallow: /\n\nUser-agent: Scrapy\nAllow: /price/\nDisallow: /\n\nUser-agent: TurnitinBot\nAllow: /price/\nDisallow: /\n\n# Sitemap indexes \u2014 canonical (EN) + per-locale\nSitemap: https://www.coindesk.com/sitemap-index.xml\nSitemap: https://www.coindesk.com/es/sitemap-index.xml\nSitemap: https://www.coindesk.com/uk/sitemap-index.xml\nSitemap: https://www.coindesk.com/ru/sitemap-index.xml\nSitemap: https://www.coindesk.com/fil/sitemap-index.xml\nSitemap: https://www.coindesk.com/it/sitemap-index.xml\nSitemap: https://www.coindesk.com/fr/sitemap-index.xml\nSitemap: https://www.coindesk.com/pt-br/sitemap-index.xml\nSitemap: https://www.coindesk.com/de/sitemap-index.xml\nSitemap: https://www.coindesk.com/nl/sitemap-index.xml\nSitemap: https://www.coindesk.com/ko/sitemap-index.xml\nSitemap: https://www.coindesk.com/zh/sitemap-index.xml\nSitemap: https://www.coindesk.com/tr/sitemap-index.xml\nSitemap: https://www.coindesk.com/id/sitemap-index.xml\nSitemap: https://www.coindesk.com/ja/sitemap-index.xml\n\n# Video sitemap\nSitemap: https://www.coindesk.com/arc/outboundfeeds/video-sitemap\n\n# News sitemaps (Arc) \u2014 EN + per-locale\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-es\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-uk\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-ru\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-fil\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-it\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-fr\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-pt-br\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-de\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-nl\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-ko\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-zh\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-tr\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-id\nSitemap: https://www.coindesk.com/arc/outboundfeeds/news-sitemap-index-ja"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "coindesk.com",
+    443
+  ],
+  "stop_reason": "rate_limited",
+  "elapsed_seconds": 0.7
+}

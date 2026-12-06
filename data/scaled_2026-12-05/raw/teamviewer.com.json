@@ -1,0 +1,102 @@
+{
+  "site": {
+    "rank": "442",
+    "domain": "teamviewer.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "442",
+      "domain": "teamviewer.com",
+      "stratum": "101-1000",
+      "requested_url": "https://teamviewer.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:14.141132+00:00",
+      "final_url": "https://www.teamviewer.com/en-us/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://*.onetrust.com https://*.sitecorecloud.io https://*.teamviewer.com https://*.vidyard.com https://cdn.cookielaw.org https://cookie-cdn.cookiepro.com https://vidyard.com; style-src 'self' 'unsafe-inline' 'unsafe-hashes' https://*.onetrust.com https://*.sitecorecontenthub.cloud https://assets.teamviewer.com https://cdn.cookielaw.org https://cookie-cdn.cookiepro.com; img-src 'self' data: blob: https://cdn.engage.teamviewer.com https://*.onetrust.com https://*.sitecorecloud.io https://*.sitecorecontenthub.cloud https://assets.teamviewer.com https://*.vidyard.com https://cdn.cookielaw.org https://cookie-cdn.cookiepro.com https://vidyard.com; font-src 'self' data: https://assets.teamviewer.com https://*.sitecorecontenthub.cloud; connect-src 'self' https://*.amplitude.com https://*.onetrust.com https://*.sitecorecloud.io https://*.sitecorecontenthub.cloud https://*.teamviewer.com https://*.vidyard.com https://cdn.cookielaw.org https://cdn.jsdelivr.net/npm/@embedpdf/ https://cookie-cdn.cookiepro.com https://events.teamviewer.com wss://engage.teamviewer.com https://vidyard.com; frame-src 'self' https://*.onetrust.com https://*.sitecorecloud.io https://*.vidyard.com https://cdn.cookielaw.org https://cookie-cdn.cookiepro.com https://vidyard.com; media-src 'self' data: blob: https://cdn.engage.teamviewer.com https://*.vidyard.com https://vidyard.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'; frame-ancestors 'self' https://*.sitecorecloud.io https://*.sitecore.com; upgrade-insecure-requests; report-to csp-report; report-uri https://www.teamviewer.com/api/v1/csp-report/?version=1"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains;"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "a85d517ffc7dc20646a790034c474f73f7e0cd8ad0c438ec8824d94d888f9a33",
+      "redirect_chain": [
+        {
+          "url": "https://teamviewer.com/",
+          "status": 301,
+          "location": "https://www.teamviewer.com/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains;"
+            ]
+          }
+        },
+        {
+          "url": "https://www.teamviewer.com/",
+          "status": 302,
+          "location": "/en-us/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://teamviewer.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:12.860077+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.teamviewer.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://teamviewer.com/robots.txt",
+          "status": 301,
+          "location": "https://www.teamviewer.com/robots.txt"
+        }
+      ],
+      "body_sha256": "160bad0ace888f14d455b916cd79472986eb1a34515d8fba0f51d44754eab264",
+      "body": "#Valid for all user agents\nUser-agent: *\n \n#Disallow Global Website#\nDisallow: /link/\nDisallow: /api/\nDisallow: /libs/\nDisallow: /bin/\nDisallow: /etc/\nDisallow: /showcase/\nDisallow: /content/\nDisallow: /etc.clientlibs/\nDisallow: /*/Data/\nDisallow: /*/sitecore/content/TV/Global/*\nDisallow: /*/sitecore/content/TV/Teamviewer/*\nDisallow: /*/sitecore/content/TV/Shared/*\nDisallow: /*/TV/Teamviewer/Home/*\nDisallow: /*/knowledge-base-archive/*\nDisallow: /*?*mail=\nDisallow: /*?*code=\nDisallow: /*?*id=\nDisallow: /*?*ic=\n \n#Sitemap#\nSitemap: https://www.teamviewer.com/sitemap-index.xml"
+    },
+    {
+      "url": "https://www.teamviewer.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.631531+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.teamviewer.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "160bad0ace888f14d455b916cd79472986eb1a34515d8fba0f51d44754eab264",
+      "body": "#Valid for all user agents\nUser-agent: *\n \n#Disallow Global Website#\nDisallow: /link/\nDisallow: /api/\nDisallow: /libs/\nDisallow: /bin/\nDisallow: /etc/\nDisallow: /showcase/\nDisallow: /content/\nDisallow: /etc.clientlibs/\nDisallow: /*/Data/\nDisallow: /*/sitecore/content/TV/Global/*\nDisallow: /*/sitecore/content/TV/Teamviewer/*\nDisallow: /*/sitecore/content/TV/Shared/*\nDisallow: /*/TV/Teamviewer/Home/*\nDisallow: /*/knowledge-base-archive/*\nDisallow: /*?*mail=\nDisallow: /*?*code=\nDisallow: /*?*id=\nDisallow: /*?*ic=\n \n#Sitemap#\nSitemap: https://www.teamviewer.com/sitemap-index.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.teamviewer.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.13
+}

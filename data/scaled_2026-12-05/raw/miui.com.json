@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "313",
+    "domain": "miui.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "313",
+      "domain": "miui.com",
+      "stratum": "101-1000",
+      "requested_url": "https://miui.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:52.123592+00:00",
+      "final_url": "https://miui.com/",
+      "status": 302,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://miui.com/",
+          "status": 302,
+          "location": "https://home.miui.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://miui.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:52.123582+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://miui.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "91fe1bb2ce31dfa39896c9a04ee23274a7e9dd0ad1fc91ec191e8b7307f652f2",
+      "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body bgcolor=\"white\">\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.14.1</center>\r\n</body>\r\n</html>\r\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.15
+}

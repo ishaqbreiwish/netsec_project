@@ -1,0 +1,822 @@
+{
+  "site": {
+    "rank": "639",
+    "domain": "ikea.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://ikea.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:06.432707+00:00",
+      "final_url": "https://www.ikea.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "child-src 'self'; connect-src 'self' www.ikea.com cdn.cookielaw.org *.onetrust.com *.sentry.io browser.sentry-cdn.com www.googletagmanager.com analytics.google.com *.google-analytics.com *.analytics.google.com https://web-api.ikea.com api.dexf.ikea.com https://customer-kc4xhkbjgbi4usng.cloudflarestream.com https://cdn.optimizely.com https://logx.optimizely.com https://eu.logx.optimizely.com; default-src 'none'; font-src 'self' data: www.ikea.com; frame-ancestors 'self' www.ikea.com; frame-src 'self' www.ikea.com https://cdnapisec.kaltura.com https://cfvod.kaltura.com https://customer-kc4xhkbjgbi4usng.cloudflarestream.com; img-src 'self' data: www.ikea.com *.cookielaw.org i.ytimg.com www.googletagmanager.com analytics.google.com *.google-analytics.com *.analytics.google.com cfvod.kaltura.com inter.ikea.net; media-src 'self' blob: www.ikea.com; object-src 'none'; report-uri https://o514642.ingest.us.sentry.io/api/4507106698199040/security/?sentry_key=d4a264628c220e29bffa52e8db99fd4d&sentry_environment=production; script-src 'report-sample' 'self' www.ikea.com cdn.cookielaw.org www.googletagmanager.com www.google-analytics.com browser.sentry-cdn.com www.google-analytics.com *.cloudflareinsights.com; script-src-attr 'self' 'report-sample' 'unsafe-hashes' 'sha256-7dQwUgLau1NFCCGjfn9FsYptB6ZtWxJin6VohGIu20I='; style-src 'report-sample' 'self' 'unsafe-inline' cdn.cookielaw.org; worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 144231,
+      "truncated": false,
+      "body_sha256": "f001aed98ad1605f60ce244c4e33049395dcd08faa553faf92b8b049da0c7da3",
+      "redirect_chain": [
+        {
+          "url": "https://ikea.com/",
+          "status": 301,
+          "location": "https://www.ikea.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Hej! Welcome to IKEA Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/global/en/stories/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:07.152654+00:00",
+      "final_url": "https://www.ikea.com/global/en/stories/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "child-src 'self'; connect-src 'self' www.ikea.com cdn.cookielaw.org *.onetrust.com *.sentry.io browser.sentry-cdn.com www.googletagmanager.com analytics.google.com *.google-analytics.com *.analytics.google.com https://web-api.ikea.com api.dexf.ikea.com https://customer-kc4xhkbjgbi4usng.cloudflarestream.com https://cdn.optimizely.com https://logx.optimizely.com https://eu.logx.optimizely.com; default-src 'none'; font-src 'self' data: www.ikea.com; frame-ancestors 'self' www.ikea.com; frame-src 'self' www.ikea.com https://cdnapisec.kaltura.com https://cfvod.kaltura.com https://customer-kc4xhkbjgbi4usng.cloudflarestream.com; img-src 'self' data: www.ikea.com *.cookielaw.org i.ytimg.com www.googletagmanager.com analytics.google.com *.google-analytics.com *.analytics.google.com cfvod.kaltura.com inter.ikea.net; media-src 'self' blob: www.ikea.com; object-src 'none'; report-uri https://o514642.ingest.us.sentry.io/api/4507106698199040/security/?sentry_key=d4a264628c220e29bffa52e8db99fd4d&sentry_environment=production; script-src 'report-sample' 'self' www.ikea.com cdn.cookielaw.org www.googletagmanager.com www.google-analytics.com browser.sentry-cdn.com www.google-analytics.com *.cloudflareinsights.com; script-src-attr 'self' 'report-sample' 'unsafe-hashes' 'sha256-7dQwUgLau1NFCCGjfn9FsYptB6ZtWxJin6VohGIu20I='; style-src 'report-sample' 'self' 'unsafe-inline' cdn.cookielaw.org; worker-src 'self' blob:"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 112149,
+      "truncated": false,
+      "body_sha256": "d044114ba5806ac5d49d3c97e0902d13dabfad1cdc92b0a706168f8660587bdb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Stories \u2013 IKEA Global",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/ae/ar/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:07.628608+00:00",
+      "final_url": "https://www.ikea.com/ae/ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com www.recaptcha.net *.ikea.ae maps.googleapis.com www.digitalappsiafg.com www.apidigitalappsiafg.net checkout.tabby.ai *.bing.com bat.bing.net api.bluecore.com api.bluecore.app onsitestats.bluecore.com *.doubleclick.net *.facebook.com *.facebook.net googleads.g.doubleclick.net www.googleadservices.com *.googlesyndication.com *.google.ae cdn.tabby.ai cdn.segment.com api.segment.io *.kampyle.com *.salecycle.com wss://ws.salecycle.com sc-static.net tr.snapchat.com analytics.tiktok.com analytics-ipv6.tiktokw.us *.useinsider.com at.alicdn.com *.voice-able.com wss://*.voice-able.com ikea-live.oriserve.com wss://ikea-live.oriserve.com fonts.googleapis.com api.ipify.org *.twiliocdn.com wss://global.vss.twilio.com wss://*.twilio.com *.userzoom.com *.tamara.co analytics-eu.clickdimensions.com *.qualtrics.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com dc.services.visualstudio.com rt.services.visualstudio.com *.in.applicationinsights.azure.com *.livediagnostics.monitor.azure.com *.cookielaw.org *.onetrust.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com ct.pinterest.com s.pinimg.com *.mypurecloud.ie *.euw1.pure.cloud wss://*.mypurecloud.ie wss://*.euw1.pure.cloud shyrka-prod-euw1.s3.eu-west-1.amazonaws.com *.criteo.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com font.static.useinsider.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1311680,
+      "truncated": false,
+      "body_sha256": "c21b766a0662eb2fa109e8686ee5bc9058178acc7bab38cd6c95a1c2a08bd92e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u062a\u0633\u0648\u0642 \u0623\u062b\u0627\u062b \u0627\u0644\u0645\u0646\u0632\u0644 \u0648\u0627\u0644\u062f\u064a\u0643\u0648\u0631 \u0641\u064a \u0627\u0644\u0627\u0645\u0627\u0631\u0627\u062a - \u062e\u0635\u0645 25 - 75% - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/addon-app/space/platform/latest/ae/ar/",
+      "depth": 2,
+      "parent_url": "https://www.ikea.com/ae/ar/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:08.577973+00:00",
+      "final_url": "https://www.ikea.com/addon-app/space/platform/latest/ae/ar/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 669,
+      "truncated": false,
+      "body_sha256": "8dce855d7f9b2cead3bc283695616dbbb8b75313f5d7bed37e528e35a0ccb9f2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/qa/ar/customer-service/returns-claims/spareparts/",
+      "depth": 2,
+      "parent_url": "https://www.ikea.com/ae/ar/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:08.707419+00:00",
+      "final_url": "https://www.ikea.com/qa/ar/customer-service/returns-claims/spareparts/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com www.recaptcha.net *.ikea.qa maps.googleapis.com *.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.com.qa *.salecycle.com wss://ws.salecycle.com sc-static.net tr.snapchat.com *.useinsider.com *.voice-able.com wss://*.voice-able.com api.ipify.org *.twiliocdn.com wss://global.vss.twilio.com wss://*.twilio.com ikea-live.oriserve.com wss://ikea-live.oriserve.com fonts.googleapis.com www.digitalappsiafg.com www.apidigitalappsiafg.net *.userzoom.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com dc.services.visualstudio.com rt.services.visualstudio.com *.in.applicationinsights.azure.com *.livediagnostics.monitor.azure.com *.cookielaw.org *.onetrust.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com ct.pinterest.com s.pinimg.com *.tamara.co analytics-eu.clickdimensions.com *.qualtrics.com *.mypurecloud.ie *.euw1.pure.cloud wss://*.mypurecloud.ie wss://*.euw1.pure.cloud shyrka-prod-euw1.s3.eu-west-1.amazonaws.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com *.criteo.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 932827,
+      "truncated": false,
+      "body_sha256": "976981a380925f60089cd645c1b8655d04d8d8acc98bb1472661317ecffc77cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/at/de/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:09.557783+00:00",
+      "final_url": "https://www.ikea.com/at/de/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.adform.net *.doubleclick.net *.google.at *.facebook.com *.facebook.net ct.pinterest.com s.pinimg.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "21fbf4011eef8a7c1213829441a1021d84fbe65934ebb2298ac969ab9cbccd2e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/au/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:10.820156+00:00",
+      "final_url": "https://www.ikea.com/au/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.parcellab.com *.survicate.com *.adform.net insight.adsrvr.org js.adsrvr.org *.bing.com bat.bing.net *.doubleclick.net www.googleadservices.com *.googlesyndication.com *.google.com.au *.facebook.com *.facebook.net ct.pinterest.com s.pinimg.com *.afterpay.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com *.mypurecloud.de *.euc1.pure.cloud wss://*.mypurecloud.de wss://*.euc1.pure.cloud shyrka-prod-euc1.s3.eu-central-1.amazonaws.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "72567ae26e00c2019b121e8b6e0e6e9e82187c54e62a418117d1b589d72742e9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/be/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:11.803639+00:00",
+      "final_url": "https://www.ikea.com/be/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.adform.net *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.be ct.pinterest.com s.pinimg.com api.pinpiaa.com *.teads.tv www.dwin1.com *.bing.com bat.bing.net *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com *.oney.io insight.adsrvr.org js.adsrvr.org; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1260200,
+      "truncated": false,
+      "body_sha256": "0f66bdf0a37fc3f9efb544cfffa6c04f666c81f50f5544d30165849f21ecb066",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Fresh home furnishing ideas and affordable furniture - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/bh/ar/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:13.188128+00:00",
+      "final_url": "https://www.ikea.com/bh/ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com maps.googleapis.com api.alchemer.eu *.webengage.com downloads.mailchimp.com mc.us8.list-manage.com *.adform.net *.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.com.bh sc-static.net tr.snapchat.com tr6.snapchat.com *.twitter.com t.co static.ads-twitter.com *.123formbuilder.com prod-59.westeurope.logic.azure.com prod-19.westeurope.logic.azure.com *.exponea.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com analytics.tiktok.com analytics-ipv6.tiktokw.us *.qualtrics.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1109308,
+      "truncated": false,
+      "body_sha256": "50c3e99be56858ac35c3eda8f925319a2f988c64db7451ac79e98b3c1d371b23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u062a\u0633\u0648\u0642 \u0623\u062b\u0627\u062b \u0648\u0627\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0646\u0632\u0644 \u0623\u0648\u0646\u0644\u0627\u064a\u0646 \u0641\u064a \u0627\u0644\u0628\u062d\u0631\u064a\u0646 - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/ca/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:13.821120+00:00",
+      "final_url": "https://www.ikea.com/ca/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.afterpay.com trackjs.com authentication.cardinalcommerce.com ppipe.net api.everythinglocation.com *.ikea-canada.ca *.taskrabbit.com *.adform.net js.adsrvr.org insight.adsrvr.org x.bidswitch.net *.bing.com bat.bing.net cdn.curalate.com edge.curalate.com *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.ca ct.pinterest.com s.pinimg.com api.pinpiaa.com *.pubmatic.com analytics.yahoo.com sp.analytics.yahoo.com *.teads.tv analytics.tiktok.com analytics-ipv6.tiktokw.us s.yimg.com *.flippenterprise.net *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com *.quantcount.com *.quantserve.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1373866,
+      "truncated": false,
+      "body_sha256": "8c0b7e7e499bcdcb5ddbe64441d72ce3ad4c2db9027d506004fae321591a778e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Shop Furniture & Home D\u00e9cor - Bring Home To Life - IKEA CA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/ch/de/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:14.549602+00:00",
+      "final_url": "https://www.ikea.com/ch/de/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.google.ch booking.live.ch.dovetail-tops.com *.adform.net *.bing.com bat.bing.net *.doubleclick.net *.exactag.com static.getback.ch www.getback.ch *.getflowbox.com cdn.flbx.io *.parcellab.com *.facebook.com *.facebook.net ct.pinterest.com s.pinimg.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1747741,
+      "truncated": false,
+      "body_sha256": "544b985c101f654f2ba65e7639894adea01334dac89e1c289eb1bd8cfb68e9c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "M\u00f6bel & Einrichtung bei IKEA Schweiz - IKEA Schweiz",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/cl/es/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:16.343417+00:00",
+      "final_url": "https://www.ikea.com/cl/es/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com www.recaptcha.net *.userzoom.com chat.gus.chat *.bing.com bat.bing.net maps.googleapis.com analytics.clickdimensions.com *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com fonts.googleapis.com *.googlesyndication.com *.google.cl sc-static.net api.ipify.org d27uu9vmlo4gwh.cloudfront.net data.photorank.me h.online-metrix.net *.digitalpaymentsspa.com fpayapp.com psp.fpayapp.com payments-psp.fpayapp.com payments-wallet.fif.tech ct.pinterest.com s.pinimg.com analytics.tiktok.com analytics-ipv6.tiktokw.us *.qcart.app *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com dc.services.visualstudio.com rt.services.visualstudio.com *.in.applicationinsights.azure.com *.livediagnostics.monitor.azure.com tags.creativecdn.com ams.creativecdn.com us.creativecdn.com *.qualtrics.com api.cartstack.com; img-src * blob: data:; frame-src * fpayapp.com:; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1076566,
+      "truncated": false,
+      "body_sha256": "0949c5cc09ae679eb9d9abfa4cbda0dbedd27bc7fede7bbfa15d646f738636bf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u00a1Ya comenz\u00f3 Black Friday\ud83d\udd25!  - IKEA Chile",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/co/es/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:16.678690+00:00",
+      "final_url": "https://www.ikea.com/co/es/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com maps.googleapis.com chat.gus.chat *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.com.co *.doubleclick.net *.bing.com bat.bing.net analytics.tiktok.com analytics-ipv6.tiktokw.us *.userzoom.com h.online-metrix.net *.qcart.app ct.pinterest.com s.pinimg.com *.cookielaw.org *.onetrust.com dc.services.visualstudio.com rt.services.visualstudio.com *.in.applicationinsights.azure.com *.livediagnostics.monitor.azure.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app tags.creativecdn.com ams.creativecdn.com us.creativecdn.com *.qualtrics.com api.cartstack.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 965780,
+      "truncated": false,
+      "body_sha256": "ea6a0f0f0781c69b44ec515c72d83a80daeea50bf315e7dc56e63edda8bb7c6c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Muebles, decoraci\u00f3n y organizaci\u00f3n - IKEA Colombia",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/cz/cs/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:17.415532+00:00",
+      "final_url": "https://www.ikea.com/cz/cs/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com login.microsoftonline.com *.adform.net *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.cz *.google.hu *.google.sk *.seznam.cz *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com gpc-prod-asset.aidesign.ingka-internal.cn; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1755643,
+      "truncated": false,
+      "body_sha256": "92951b05a68d57401de3e84fd99d0a91a55089609f83fdf3667aab01831d3bed",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cenov\u011b dostupn\u00fd n\u00e1bytek a dekorace se \u0161v\u00e9dskou tradic\u00ed",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/de/de/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:19.237593+00:00",
+      "final_url": "https://www.ikea.com/de/de/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com api.o-c.io lf.o-c.io *.ikea.de *.ikea-lsp.de ikeaplanningcalendar.inwebs.com *.parcellab.com *.taskrabbit.com *.adform.net insight.adsrvr.org js.adsrvr.org *.bing.com bat.bing.net *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.de ct.pinterest.com s.pinimg.com *.realperson.de wss://*.realperson.de d.ratepay.com dap-prod-dcq.s3-eu-west-1.amazonaws.com dap-prod-dctag.s3-eu-west-1.amazonaws.com *.exactag.com *.teads.tv *.quantummetric.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com d.lemonpi.io *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com *.ikea.de; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com cloud80.realperson.de cdn.parcellab.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1874339,
+      "truncated": false,
+      "body_sha256": "7d82b45824b8f31ff6989facc5bb6970b3d87ab715e3f75419ee155ad9ad48ba",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Frische Einrichtungsideen & erschwingliche M\u00f6bel - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/dk/da/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:20.707539+00:00",
+      "final_url": "https://www.ikea.com/dk/da/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com login.microsoftonline.com *.adform.net *.bing.com bat.bing.net *.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.google.dk *.googlesyndication.com ct.pinterest.com s.pinimg.com api.pinpiaa.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1828247,
+      "truncated": false,
+      "body_sha256": "c507687cefd0903c533c7e0c3da37c829a858052185dfa8eaa64c908d7e1727d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "M\u00f8bler, boligtilbeh\u00f8r og inspiration til hjemmet - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/ee/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:22.644166+00:00",
+      "final_url": "https://www.ikea.com/ee/en/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.facebook.com *.facebook.net www.googletagmanager.com googleads.g.doubleclick.net www.googleadservices.com *.googlesyndication.com *.google.ee *.doubleclick.net *.criteo.com *.in.applicationinsights.azure.com *.qualtrics.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com analytics.tiktok.com analytics-ipv6.tiktokw.us ct.pinterest.com s.pinimg.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "76f1eaf3e0b9a854d1eafc26130e9f50383f07f55dadfaf6107f3e87580e5bda",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/eg/ar/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:23.655877+00:00",
+      "final_url": "https://www.ikea.com/eg/ar/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com www.recaptcha.net maps.googleapis.com *.ikea.eg www.digitalappsiafg.com www.apidigitalappsiafg.net *.doubleclick.net *.facebook.com *.facebook.net google.com.eg www.googleadservices.com *.google.com.eg *.googlesyndication.com *.salecycle.com wss://ws.salecycle.com *.useinsider.com ikea-live.oriserve.com wss://ikea-live.oriserve.com fonts.googleapis.com *.userzoom.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com dc.services.visualstudio.com rt.services.visualstudio.com *.in.applicationinsights.azure.com *.livediagnostics.monitor.azure.com *.cookielaw.org *.onetrust.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com analytics.tiktok.com analytics-ipv6.tiktokw.us ct.pinterest.com s.pinimg.com *.qualtrics.com *.tamara.co analytics-eu.clickdimensions.com *.sympl.ai media.twiliocdn.com wss://global.vss.twilio.com *.voice-able.com wss://*.voice-able.com *.mypurecloud.ie *.euw1.pure.cloud wss://*.mypurecloud.ie wss://*.euw1.pure.cloud shyrka-prod-euw1.s3.eu-west-1.amazonaws.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com *.criteo.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com font.static.useinsider.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1162094,
+      "truncated": false,
+      "body_sha256": "0fc0a7f0e2908d8e1ae222254df32981d54a4601f4f407a6b5c9645ae9ac5f70",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u062a\u0633\u0648\u0642 \u0623\u062b\u0627\u062b \u0645\u0646\u0632\u0644\u064a \u0648\u0645\u0641\u0631\u0648\u0634\u0627\u062a \u0648\u062f\u064a\u0643\u0648\u0631\u0627\u062a \u0641\u064a \u0645\u0635\u0631 - \u0627\u064a\u0643\u064a\u0627  - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/fi/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:24.192785+00:00",
+      "final_url": "https://www.ikea.com/fi/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com ikea.loyalticgame.com assets.qnordicsgames.com finik24.qnordicsgames.com *.adform.net insight.adsrvr.org js.adsrvr.org *.bing.com bat.bing.net *.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com ct.pinterest.com s.pinimg.com api.pinpiaa.com *.giosg.com *.google.fi 4654.clients.giosgusercontent.com wss://messagerouter.giosg.com *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com gpc-prod-asset.aidesign.ingka-internal.cn; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "747c66385d7960259eb0c1c662e043ecfe08d6665fb373fa020cf437bc15c9d2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/fr/fr/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:25.077539+00:00",
+      "final_url": "https://www.ikea.com/fr/fr/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.taskrabbit.com *.adform.net insight.adsrvr.org js.adsrvr.org *.bing.com bat.bing.net *.criteo.net *.criteo.com *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.fr cdnapisec.kaltura.com s.kmtx.io t.kmtx.io act-eu.rd.linksynergy.com nxtck.com fo-api.omnitagjs.com ct.pinterest.com s.pinimg.com api.pinpiaa.com intljs.rmtag.com *.teads.tv cdn.v3ty.com *.yimg.com *.outbrain.com ads-engagement.presage.io *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com tags.creativecdn.com ams.creativecdn.com us.creativecdn.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1995470,
+      "truncated": false,
+      "body_sha256": "7d975f101f7102de229ce8019bfbe169138d796fb0ddde405edd442e9958ffca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mobilier et d\u00e9corations - Int\u00e9rieur et ext\u00e9rieur - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/gb/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:26.127722+00:00",
+      "final_url": "https://www.ikea.com/gb/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com switching.bigcleanswitch.org *.taskrabbit.com *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.google.co.uk *.googlesyndication.com ct.pinterest.com s.pinimg.com api.pinpiaa.com *.salecycle.com tr.snapchat.com *.bing.com bat.bing.net *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com services.sheerid.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1862279,
+      "truncated": false,
+      "body_sha256": "e58fee922d114c08dd29d3f8f5e1d9421f71914a38e4b44091c32210658e5da9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Affordable Furniture And Home Inspiration - IKEA UK",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/hr/hr/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:02:27.199998+00:00",
+      "final_url": "https://www.ikea.com/hr/hr/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com acdn.adnxs.com ib.adnxs.com secure.adnxs.com *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net *.google.hr www.googleadservices.com *.googlesyndication.com *.bing.com bat.bing.net *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ ct.pinterest.com s.pinimg.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1854902,
+      "truncated": false,
+      "body_sha256": "5ce7e01eb244cf2e0b2f7642eeae862825e5a04bb6cbb729021e1082150ea457",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nove ideje za ure\u0111enje doma, te pristupa\u010dan namje\u0161taj - IKEA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/hu/hu/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:02:28.608962+00:00",
+      "final_url": "https://www.ikea.com/hu/hu/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.adform.net *.doubleclick.net googleads.g.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com *.google.cz *.google.hu *.google.sk *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com gpc-prod-asset.aidesign.ingka-internal.cn; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1686665,
+      "truncated": false,
+      "body_sha256": "7ee339d1b187f4fe36d67cef22e47d650975f3422b68bf7e66543a8bf9201b3b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Megfizethet\u0151 b\u00fatorok \u00e9s lakberendez\u00e9s sv\u00e9d hagyom\u00e1nyokkal",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "639",
+      "domain": "ikea.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.ikea.com/ie/en/",
+      "depth": 1,
+      "parent_url": "https://www.ikea.com/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:02:29.990798+00:00",
+      "final_url": "https://www.ikea.com/ie/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' 'unsafe-inline' 'unsafe-eval' *.ikea.com v4.ai.ingka.ikea.net api.addressy.com google.com *.google.com *.gstatic.com translate.googleapis.com translate-pa.googleapis.com mapsresources-pa.googleapis.com routes.googleapis.com www.youtube-nocookie.com www.youtube.com www.paypal.com blob: data: wss://web-api.ikea.com https://storage.googleapis.com/learnwithikeavideos/ *.cdtapps.com challenges.cloudflare.com *.cloudflareinsights.com applepay.cdn-apple.com *.ketchcdn.com cdn.ketchjs.com *.ingka.com *.ctfassets.net *.ipex-insights.com *.doubleclick.net *.facebook.com *.facebook.net www.googleadservices.com *.googlesyndication.com ct.pinterest.com s.pinimg.com api.pinpiaa.com *.salecycle.com *.google.ie *.cookielaw.org *.onetrust.com *.contentsquare.net app.contentsquare.com *.google-analytics.com www.googletagmanager.com *.optimizely.com sentry.io *.sentry.io *.avo.app oppwa.com *.oppwa.com mpsnare.iesnare.com *.iesnare.com *.syndeo.cx *.production.syndeo.cx wss://web.production.syndeo.cx icsp.ingka.ikea.com wss://icsp.ingka.ikea.com wss://web-api.ikea.com/cschatbot/ maps.googleapis.com places.googleapis.com fonts.googleapis.com www.googleapis.com *.bambuser.com firestore.googleapis.com liveshopping-widgets.firebaseapp.com www.surveygizmo.eu widgixeu-beacon.s3.amazonaws.com services.sheerid.com; img-src * blob: data:; frame-src *; frame-ancestors *.ikea.com *.ingka.com; object-src 'self'; font-src 'self' www.ikea.com blob: data: fonts.gstatic.com; report-uri https://csp.ikea.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1830422,
+      "truncated": false,
+      "body_sha256": "ed844076d5185e358e5898ff580c782debd7e7514e5f8e3a5e16c284d61e7854",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Affordable Furniture And Home Inspiration - IKEA Ireland",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ikea.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:05.944775+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ikea.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ikea.com/robots.txt",
+          "status": 301,
+          "location": "https://www.ikea.com/robots.txt"
+        }
+      ],
+      "body_sha256": "ff55236561f62d1f549ac8daee172cef3dedc4cdce3b44d0816b04617485e747",
+      "body": "# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@#                              #@@@@@@@@@\n# @@@@@@+                                    =@@@@@@\n# @@@@                                          @@@@\n# @@+    @@@@@ @@@@ @@@@  @@@@@@@@   @@@@@@      -@@\n# @+     @@@@@ @@@@.@@@@  @@@@@@@@  -@@@@@@-      :@\n# @      @@@@@ @@@@@@@@   @@@@      @@@@@@@@       @\n# @      @@@@@ @@@@@@@@   @@@@@@@   @@@:@@@@.      @\n# @      @@@@@ @@@@@@@@@  @@@@     .@@@@@@@@@      @\n# @+     @@@@@ @@@@.@@@@- @@@@@@@@ @@@@ =@@@@.    :@\n# @@+    @@@@@ @@@@ @@@@@ @@@@@@@@ @@@:  @@@@@   -@@\n# @@@@                                          @@@@\n# @@@@@@+                                    -@@@@@@\n# @@@@@@@@@*                              +@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n\n#\n#  Our vision is to create a better everyday life for the many people. Fancy joining our mission at IKEA?\n#\n#  Check out our jobs at the link below:\n#\n#  https://jobs.ikea.com/en\n\nUser-Agent: AdsBot-Google\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-Agent: AdsBot-Google-Mobile\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-agent: AmazonProductDiscoverybot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: *\nDisallow: */search/?q=*\nDisallow: */search/products/?q=*\nDisallow: */search/content/?q=*\nDisallow: */search/?category=*\nDisallow: */search/all/?q=*\nDisallow: /compare*\nDisallow: *?filter=*\nDisallow: *?priceFilter*\nDisallow: *?sorting=*\nDisallow: *&sorting=*\nDisallow: *?storeId=*\nDisallow: /catalog/packagepopup/\nDisallow: /iows/\nDisallow: *OrderItemDisplay*\nDisallow: *StockAvailSearchForm*\nDisallow: *preferedui=desktop*\nDisallow:  /catalog/productAlternative/\nDisallow:  *bvroute=Review*\nDisallow:  *bvtab*\nDisallow:  *bvrrp*\nDisallow: /retail/\nDisallow: *?krypto=*\nDisallow: */ideas/tags/\nDisallow:  *compare=*\nDisallow:  *krypto=*\nDisallow:  *max_price=*\nDisallow:  *maxprice=*\nDisallow: *min_price=*\nDisallow: *minprice=*\nDisallow: *OrderItemDisplay=*\nDisallow: *partNumber=*\nDisallow: *preferedui=*\nDisallow:  *priceFilter=*\nDisallow:  *printView=*\nDisallow:  *productid=*\nDisallow:  *range_chapter=*\nDisallow:  *range_subcategory=*\nDisallow: *StockAvailSearchForm=*\nDisallow: *tblang=*\nDisallow: *catalogId=*\nDisallow:  /se/sv/sok/?q=*\nDisallow: /*-fragment.html\nDisallow: /*-fragment-recursive.html\nDisallow: /*-fragment-dynamic.html\nDisallow: /*-fragment/\nDisallow: /*-fragment-recursive/\nDisallow: */fragments/*\nDisallow: /*-fragments/*\nDisallow: */energy-fragments/*\nDisallow: */navigation/\nDisallow: /products/container.html\nDisallow: */rl/\nDisallow: *productId=*\nDisallow: */browse-history/\nDisallow: */shoppingcart/\nDisallow: */order/\nDisallow: */energy-services/web/modules/*\nDisallow: */3daas-rotera/*\nDisallow: */global/assets/rotera/*\nDisallow: */watch/*\nDisallow: */cart/*\nDisallow: */favourites/*\nDisallow: */profile/*\nDisallow: */checkout/*\nDisallow: */ikea-family/home-project-planner/*\nDisallow: */ramavtal/*\nDisallow: */buyback/*\nDisallow: */asisonline/*\nDisallow: */asisonline\nDisallow: */nudge/*\nDisallow: */ces/web/modules/*\nDisallow: *filters=*\nDisallow: */apply-for-finance/fragments/simulator/\nDisallow: */electricity-app/\nDisallow: */watch-fragments/*\nDisallow: */editorial-components/*\nDisallow: */monthlyfragments/*\nDisallow: */gcbalance/*\nDisallow: */home-design/share/*\nDisallow: */ikea-family/cancel-signup/\nDisallow: */returns/*?*&liteToken=\nDisallow: */returns/*?liteToken=\nDisallow: */returns/*?ref=\nDisallow: */returns/*?*&ref=\nDisallow: */hri-fragments/*\nDisallow: */business-store/*\nDisallow: */rewards-experience/*\nDisallow: */energy-insights/*\nDisallow: /cdn-cgi/\nDisallow: */recommendations/*\nDisallow: /m3/*\nDisallow: /global/api/episod/collect\nAllow: */recommendations/*.js\nAllow: */recommendations/*.css\nAllow: */ces/web/modules/*.css\n\nSitemap: https://www.ikea.com/sitemaps/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.ikea.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:06.432252+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ikea.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "ff55236561f62d1f549ac8daee172cef3dedc4cdce3b44d0816b04617485e747",
+      "body": "# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@#                              #@@@@@@@@@\n# @@@@@@+                                    =@@@@@@\n# @@@@                                          @@@@\n# @@+    @@@@@ @@@@ @@@@  @@@@@@@@   @@@@@@      -@@\n# @+     @@@@@ @@@@.@@@@  @@@@@@@@  -@@@@@@-      :@\n# @      @@@@@ @@@@@@@@   @@@@      @@@@@@@@       @\n# @      @@@@@ @@@@@@@@   @@@@@@@   @@@:@@@@.      @\n# @      @@@@@ @@@@@@@@@  @@@@     .@@@@@@@@@      @\n# @+     @@@@@ @@@@.@@@@- @@@@@@@@ @@@@ =@@@@.    :@\n# @@+    @@@@@ @@@@ @@@@@ @@@@@@@@ @@@:  @@@@@   -@@\n# @@@@                                          @@@@\n# @@@@@@+                                    -@@@@@@\n# @@@@@@@@@*                              +@@@@@@@@@\n# @@@@@@@@@@@@@@:                    :@@@@@@@@@@@@@@\n# @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@\n\n#\n#  Our vision is to create a better everyday life for the many people. Fancy joining our mission at IKEA?\n#\n#  Check out our jobs at the link below:\n#\n#  https://jobs.ikea.com/en\n\nUser-Agent: AdsBot-Google\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-Agent: AdsBot-Google-Mobile\nAllow: /*-fragment.html\nAllow: /ext/\nAllow: *filters=*\nAllow: */monthlyfragments/*\nAllow: */gcbalance/*\n\nUser-agent: AmazonProductDiscoverybot\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: *\nDisallow: */search/?q=*\nDisallow: */search/products/?q=*\nDisallow: */search/content/?q=*\nDisallow: */search/?category=*\nDisallow: */search/all/?q=*\nDisallow: /compare*\nDisallow: *?filter=*\nDisallow: *?priceFilter*\nDisallow: *?sorting=*\nDisallow: *&sorting=*\nDisallow: *?storeId=*\nDisallow: /catalog/packagepopup/\nDisallow: /iows/\nDisallow: *OrderItemDisplay*\nDisallow: *StockAvailSearchForm*\nDisallow: *preferedui=desktop*\nDisallow:  /catalog/productAlternative/\nDisallow:  *bvroute=Review*\nDisallow:  *bvtab*\nDisallow:  *bvrrp*\nDisallow: /retail/\nDisallow: *?krypto=*\nDisallow: */ideas/tags/\nDisallow:  *compare=*\nDisallow:  *krypto=*\nDisallow:  *max_price=*\nDisallow:  *maxprice=*\nDisallow: *min_price=*\nDisallow: *minprice=*\nDisallow: *OrderItemDisplay=*\nDisallow: *partNumber=*\nDisallow: *preferedui=*\nDisallow:  *priceFilter=*\nDisallow:  *printView=*\nDisallow:  *productid=*\nDisallow:  *range_chapter=*\nDisallow:  *range_subcategory=*\nDisallow: *StockAvailSearchForm=*\nDisallow: *tblang=*\nDisallow: *catalogId=*\nDisallow:  /se/sv/sok/?q=*\nDisallow: /*-fragment.html\nDisallow: /*-fragment-recursive.html\nDisallow: /*-fragment-dynamic.html\nDisallow: /*-fragment/\nDisallow: /*-fragment-recursive/\nDisallow: */fragments/*\nDisallow: /*-fragments/*\nDisallow: */energy-fragments/*\nDisallow: */navigation/\nDisallow: /products/container.html\nDisallow: */rl/\nDisallow: *productId=*\nDisallow: */browse-history/\nDisallow: */shoppingcart/\nDisallow: */order/\nDisallow: */energy-services/web/modules/*\nDisallow: */3daas-rotera/*\nDisallow: */global/assets/rotera/*\nDisallow: */watch/*\nDisallow: */cart/*\nDisallow: */favourites/*\nDisallow: */profile/*\nDisallow: */checkout/*\nDisallow: */ikea-family/home-project-planner/*\nDisallow: */ramavtal/*\nDisallow: */buyback/*\nDisallow: */asisonline/*\nDisallow: */asisonline\nDisallow: */nudge/*\nDisallow: */ces/web/modules/*\nDisallow: *filters=*\nDisallow: */apply-for-finance/fragments/simulator/\nDisallow: */electricity-app/\nDisallow: */watch-fragments/*\nDisallow: */editorial-components/*\nDisallow: */monthlyfragments/*\nDisallow: */gcbalance/*\nDisallow: */home-design/share/*\nDisallow: */ikea-family/cancel-signup/\nDisallow: */returns/*?*&liteToken=\nDisallow: */returns/*?liteToken=\nDisallow: */returns/*?ref=\nDisallow: */returns/*?*&ref=\nDisallow: */hri-fragments/*\nDisallow: */business-store/*\nDisallow: */rewards-experience/*\nDisallow: */energy-insights/*\nDisallow: /cdn-cgi/\nDisallow: */recommendations/*\nDisallow: /m3/*\nDisallow: /global/api/episod/collect\nAllow: */recommendations/*.js\nAllow: */recommendations/*.css\nAllow: */ces/web/modules/*.css\n\nSitemap: https://www.ikea.com/sitemaps/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.ikea.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 25.71
+}

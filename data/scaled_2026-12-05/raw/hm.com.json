@@ -1,0 +1,63 @@
+{
+  "site": {
+    "rank": "956",
+    "domain": "hm.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "956",
+      "domain": "hm.com",
+      "stratum": "101-1000",
+      "requested_url": "https://hm.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:26.062274+00:00",
+      "final_url": "https://hm.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 354,
+      "truncated": false,
+      "body_sha256": "83ef815633d453d23438e3a3f792ced4d76477e2079635fc1b14e9b38e725b84",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://hm.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:26.061532+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.hm.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://hm.com/robots.txt",
+          "status": 301,
+          "location": "https://www.hm.com/robots.txt"
+        }
+      ],
+      "body_sha256": "e9073793c0b063e827b04df405432961fbb40792dbc147be1001e8f5b604ab08",
+      "body": "User-agent: Bingbot\r\n\r\nDisallow: /*.html\r\nDisallow: /en_gb\r\nDisallow: /en_in\r\nDisallow: /da_dk\r\nDisallow: /nl_be\r\nDisallow: /nl_nl\r\nDisallow: /en_us\r\nDisallow: /en_ca\r\nDisallow: /es_es\r\nDisallow: /fr_fr\r\n\r\nUser-agent: *\r\n\r\nDisallow: /*login\r\nDisallow: /*cart\r\nDisallow: /*account\r\nDisallow: /*checkout\r\nDisallow: /*/store-locator/*\r\nAllow: /ma/store-locator/morocco/\r\nAllow: /za/store-locator/south-africa/\r\nAllow: /kh/store-locator/cambodia/\r\nAllow: /kz/store-locator/kazakhstan/\r\nAllow: /al/store-locator/albania/\r\nAllow: /ru_ru/store-locator/russia/\r\nAllow: /ba/store-locator/bosnia-and-herzegovina/\r\nAllow: /ge/store-locator/georgia/\r\nAllow: /is/store-locator/iceland/\r\nAllow: /xk/store-locator/kosovo/\r\nAllow: /mk/store-locator/macedonia/\r\nAllow: /ua/store-locator/ukraine/\r\nAllow: /bh/store-locator/bahrain/\r\nAllow: /jo/store-locator/jordan/\r\nAllow: /om/store-locator/oman/\r\nAllow: /cr/store-locator/costa-rica/\r\nAllow: /gt/store-locator/guatemala/\r\nAllow: /pa/store-locator/panama/\r\nAllow: /nz/store-locator/new-zealand/"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "hm.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.07
+}

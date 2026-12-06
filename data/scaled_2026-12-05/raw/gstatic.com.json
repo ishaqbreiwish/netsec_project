@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "7",
+    "domain": "gstatic.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "7",
+      "domain": "gstatic.com",
+      "stratum": "1-100",
+      "requested_url": "https://gstatic.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:14.907618+00:00",
+      "error": "robots_denied",
+      "final_url": "https://gstatic.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://gstatic.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:15.514895+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.gstatic.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://gstatic.com/robots.txt",
+          "status": 301,
+          "location": "https://www.gstatic.com/robots.txt"
+        }
+      ],
+      "body_sha256": "5ac34c06e0cfae62f7c09cb89380d9fa6fdd69252e1a1a760ee21670a68f0f55",
+      "body": "User-agent: *\nAllow: /_/aihub_pod/\nAllow: /_/alkali-learn/\nAllow: /_/apps-viewer/\nAllow: /_/atari/\nAllow: /_/boq/\nAllow: /_/boq-deepmind-visualization/\nAllow: /_/boq-labs-playground/\nAllow: /_/boq-play/\nAllow: /_/boq-play-apps-publisher/\nAllow: /_/boq-search/\nAllow: /_/boq-youtube/\nAllow: /_/boutique/\nAllow: /_/buganizer/\nAllow: /_/compare-banking/\nAllow: /_/compare-insurance/\nAllow: /_/fi/\nAllow: /_/fonts/\nAllow: /_/mss/boq-bard-web/\nAllow: /_/mss/boq-chrome-cloudcast/\nAllow: /_/mss/boq-cloud-ai-agentis/\nAllow: /_/mss/boq-cloud-client/\nAllow: /_/mss/boq-cloud-web3-portal/\nAllow: /_/mss/boq-deepmind-visualization/\nAllow: /_/mss/boq-deepmind-alphafold-server/\nAllow: /_/mss/boq-discover-labs/\nAllow: /_/mss/boq-gdp/\nAllow: /_/mss/boq-geo/\nAllow: /_/mss/boq-home-enterprise/\nAllow: /_/mss/boq-makersuite/\nAllow: /_/mss/boq-nbu-monetization/\nAllow: /_/mss/boq-play-apps-publisher/\nAllow: /_/mss/boq-search/\nAllow: /_/mss/boq-search-engagement-post/\nAllow: /_/mss/boq-rsvp/\nAllow: /_/mss/boq-travel/\nAllow: /_/mss/boq-identity/\nAllow: /_/mss/boq-labs-tailwind/\nAllow: /_/mss/boq-youtube/\nAllow: /_/pantheon/\nAllow: /_/pantheon-platform/\nAllow: /_/play/\nAllow: /_/pog/\nAllow: /_/cloudsourcetools/\nAllow: /_/devopsconsole/\nAllow: /_/tfhub/\nAllow: /_/transparencyreport/\nAllow: /_/gstore/\nAllow: /_/ain/_/js/\nAllow: /ac/\nAllow: /actions/news/rss/\nAllow: /ads/learn/\nAllow: /ads/local/\nAllow: /ads/gpa/vidgen/\nAllow: /ads/research/\nAllow: /ads/ubaq/\nAllow: /agentis/omnichannel/public/\nAllow: /aistudio/*favicon*.png$\nAllow: /aistudio-static/\nAllow: /ai-sandbox-internal/generated_images/\nAllow: /aihub/tfhub/\nAllow: /aitestkitchen/website/flow/applets/\nAllow: /aitestkitchen/website/flow/social/\nAllow: /alkali/\nAllow: /alphafoldserver/\nAllow: /amphtml/stamp/ucp/post-testing/\nAllow: /android/market/\nAllow: /android/market_images/\nAllow: /antigravity/logos/\nAllow: /atari/images/public/\nAllow: /audio_news/\nAllow: /awmp/data/images/\nAllow: /bfe/apps/website/\nAllow: /boutique/sitemaps/\nAllow: /bricks/image/\nAllow: /compare/\nAllow: /chrome/crlset/\nAllow: /chrome/webstore/images/\nAllow: /chromoting/chromoting_logo_*.png$\nAllow: /chromoting/favicon.ico$\nAllow: /cloud-launcher/sitemap/\nAllow: /cloudsourcetools/images/\nAllow: /commercesearch/images/\nAllow: /communities/sitemap/\nAllow: /copy-conductor/crawled/\nAllow: /covid19/mobility/\nAllow: /creatorprofile/branding/\nAllow: /culturalinstitute/images/\nAllow: /culturalinstitute/sitemaps/\nAllow: /culturalinstitute/stella/\nAllow: /ct/log_list/\nAllow: /delight/\nAllow: /devopsconsole/images/\nAllow: /devrel-devsite/\nAllow: /docs/forms/social/\nAllow: /docs/socialmarkup/\nAllow: /dictionary/static/sitemaps/\nAllow: /droidguard/\nAllow: /earth/social/\nAllow: /earth/00-favicon.ico\nAllow: /enterprise-partner-search/sitemaps/\nAllow: /external_hosted/\nAllow: /fi/web/\nAllow: /flights/\nAllow: /flutter-canvaskit/\nAllow: /foodordering/\nAllow: /frommers/\nAllow: /gb/images/\nAllow: /glass/images/commerce/\nAllow: /gpay/social/\nAllow: /growth-ime/\nAllow: /gsx/\nAllow: /gtp/stir/\nAllow: /guidebooks/\nAllow: /GoogleInternetAuthority/\nAllow: /h5games_gamecenter/images/\nAllow: /healthricherkp/illustrations/\nAllow: /healthricherkp/cropped/\nAllow: /hex/\nAllow: /history/static/\nAllow: /identity/accountsettingsactivityweb/\nAllow: /identity/accountsettingssyaf/\nAllow: /images\nAllow: /inproduct_help/chatsupport/\nAllow: /keep/\nAllow: /lamda/images/\nAllow: /labs-code/\nAllow: /local/donut/\nAllow: /mapspro/\nAllow: /marketing-cms/\nAllow: /moderator/static/ux/\nAllow: /modern-formats-eng/ucp/framework_logging/\nAllow: /modern-formats-eng/ucp/*/client/\nAllow: /modern-formats-eng/ucp/*/csr/\nAllow: /modern-formats-eng/ucp/*/dev/\nAllow: /modern-formats-eng/ucp/static/framework_logging/\nAllow: /modern-formats-eng/ucp/static/*/client/\nAllow: /modern-formats-eng/ucp/static/*/csr/\nAllow: /modern-formats-eng/ucp/static/*/dev/\nAllow: /mtcs/cosigners/\nAllow: /nbubumblebee/\nAllow: /og/\nAllow: /ohttp_gateway/\nAllow: /onebox/media/sports/logos/\nAllow: /onebox/media/sports/photos/soccer/wc2018/\nAllow: /onebox/sports/logos/\nAllow: /onebox/sports/logos/sports_types/png/\nAllow: /pagespeed/insights/ui/logo/\nAllow: /pantheon/\nAllow: /pantheon-platform/\nAllow: /patent-search/frontend/\nAllow: /pay/images/merchant_logos/\nAllow: /pay/images/program_logos/\nAllow: /paygo/\nAllow: /play/store/web/\nAllow: /play/surveys/serp/\nAllow: /podcasts/test-podcast/rss/\nAllow: /politics/e/sharing/\nAllow: /prettyearth/assets/\nAllow: /psb/udc/\nAllow: /rsvp/images/\nAllow: /s2/sitemaps/\nAllow: /search-ar-dev/\nAllow: /search-console/scfe/\nAllow: /share\nAllow: /shopping-content-api/product_images/\nAllow: /shopping-organic/price_validation/\nAllow: /shopping/shoppingpage/casa/\nAllow: /shopstream/\nAllow: /sites/\nAllow: /sitemaps/\nAllow: /social/photosui/images/\nAllow: /social/photosui/sitemap/\nAllow: /stadia/gamers/\nAllow: /store/images/favicons/\nAllow: /subscriptions/\nAllow: /support/content/\nAllow: /system1/images/\nAllow: /travel-frontend/images/\nAllow: /finance/favicon/\nAllow: /travel-vacations/\nAllow: /touringbird/\nAllow: /trends/\nAllow: /trends_tpt/\nAllow: /trustedstores/images/\nAllow: /trustedstores/js/\nAllow: /tv/thumb/\nAllow: /ui/\nAllow: /violet-web/previewer/\nAllow: /vr/*\nAllow: /vsi/*.pdf$\nAllow: /wondermissive/interest/\nAllow: /youtube/fonts/\nAllow: /youtube/img/branding/favicon/\nAllow: /youtube/img/promos/\nAllow: /icons/\nAllow: /js/\nAllow: /ss/\nAllow: /*.js\nAllow: /*.css\nAllow: /*.svg\nAllow: /buyside-e2e-monitor/\nAllow: /cgc/*.ico\nAllow: /cgc/*.png\nAllow: /cgc/*.svg\n\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.61
+}

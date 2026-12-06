@@ -1,0 +1,40 @@
+{
+  "site": {
+    "rank": "655",
+    "domain": "bytedns1.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "655",
+      "domain": "bytedns1.com",
+      "stratum": "101-1000",
+      "requested_url": "https://bytedns1.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:11.137664+00:00",
+      "error": "robots_denied",
+      "final_url": "https://bytedns1.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bytedns1.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:11.205674+00:00",
+      "decision": "conservative_block_error",
+      "error": "[Errno 8] nodename nor servname provided, or not known"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.07
+}

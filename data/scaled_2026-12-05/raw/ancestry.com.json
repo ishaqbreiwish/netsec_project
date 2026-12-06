@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "984",
+    "domain": "ancestry.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "984",
+      "domain": "ancestry.com",
+      "stratum": "101-1000",
+      "requested_url": "https://ancestry.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:34.147641+00:00",
+      "final_url": "https://ancestry.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 540458,
+      "truncated": false,
+      "body_sha256": "ae24204b25deacf1581619d1fd2c3d0487880c51efa35f936bbcf7cd1b1b8231",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ancestry.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:34.145440+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ancestry.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ancestry.com/robots.txt",
+          "status": 301,
+          "location": "https://www.ancestry.com/robots.txt"
+        }
+      ],
+      "body_sha256": "096bf0b2e456c9df59fc35adb477795f77efb4896ab930bd39823ae0b046a790",
+      "body": "# Domain:[www.ancestry.com]\n#\n# This file should reside in the root directory ancestry.XX/robots.txt\n#\n# Tells Scanning Robots Where They Are And Are Not Welcome\n# User-agent: can also specify by name; \"*\" is for all bots\n# Disallow: disallow if directive matches first part of requested path\n\n\nUser-agent: *\nAllow: /secure/Subscribe/Gift\nDisallow: */historicalinsights/\nDisallow: *birth_f*\nDisallow: *camref*\nDisallow: *death_f*\nDisallow: *marriage_f*\nDisallow: *record_f*\nDisallow: /Browse/BookView.aspx\nDisallow: /Browse/bookview.aspx\nDisallow: /Browse/print_b.aspx\nDisallow: /Browse/print_u.aspx\nDisallow: /Browse/save_u.aspx\nDisallow: /Browse/view.aspx\nDisallow: /HomeRedirect.aspx*\nDisallow: /account/\nDisallow: /account/signin\nDisallow: /account/signin*\nDisallow: /account/signin/\nDisallow: /api/media/retrieval\nDisallow: /api/media/retrieval/*\nDisallow: /boards/api/*\nDisallow: /boards/localities.*/rss.xml\nDisallow: /boards/rss/localities.*\nDisallow: /boards/rss/surnames.*\nDisallow: /boards/rss/topics.*\nDisallow: /boards/rss/wap.*\nDisallow: /boards/surnames.*/rss.xml\nDisallow: /boards/topics.*/rss.xml\nDisallow: /boards/wap.*/rss.xml\nDisallow: /browse/bookview.aspx\nDisallow: /browse/print_b.aspx\nDisallow: /browse/print_u.aspx\nDisallow: /browse/save_u.aspx\nDisallow: /browse/view.aspx\nDisallow: /connect/profile/*\nDisallow: /contextux/historicalinsights/\nDisallow: /cs/bizdev/*\nDisallow: /cs/standards/*\nDisallow: /dna/insights/*\nDisallow: /dna/matches/*\nDisallow: /dna/origins/*\nDisallow: /dna/relatedness\nDisallow: /dna/tests/*\nDisallow: /ethnicity/surnames/*\nDisallow: /family-tree/*/mergefamilyupdate*\nDisallow: /family-tree/Frozone/AJAX/Command.ashx\nDisallow: /family-tree/owt/altparent.aspx\nDisallow: /family-tree/person/tree/*\nDisallow: /family-tree/pt/person.aspx\nDisallow: /family-tree/tree/\nDisallow: /genealogy/records/tara-milutis_161886488\nDisallow: /hints/*\nDisallow: /iexec/?htx=View\nDisallow: /iexec/?htx=view\nDisallow: /iexec/Default.aspx?htx=View\nDisallow: /iexec/Default.aspx?htx=view\nDisallow: /iexec?htx=View\nDisallow: /iexec?htx=view\nDisallow: /images/*\nDisallow: /promo/\nDisallow: /promo/*\nDisallow: /search/?name=Amalia_Passacos*\nDisallow: /search/categories/34/?name=Amalia_Passacos&_phsrc=ChY1&_phstart=successSource*\nDisallow: /search/categories/34/?name=Amalia_Passacos*\nDisallow: /search/categories/34/?name=_HOTMER&name_x=1_1*\nDisallow: /search/categories/35/?name=Amalia_Passacos*\nDisallow: /search/categories/35/?name=Roman_Kerczynski*\nDisallow: /search/categories/38/?name=Amalia_Passacos*\nDisallow: /search/categories/39/?name=Amalia_Passacos*\nDisallow: /search/categories/bmd_birth/?name=Amalia_Passacos*\nDisallow: /search/categories/bmd_marriage/?name=Kellah_Trottman*\nDisallow: /search/categories/bmd_marriage/?name=_Bissainthe*\nDisallow: /search/categories/usfedcen/?name=Amalia_Passacos*\nDisallow: /search/searchwidget.aspx\nDisallow: /secure/FamilySearch/ReviewNgTemplate\nDisallow: /secure/login\nDisallow: /secure/register/*\nDisallow: /secure/register/guestregistration.aspx\nDisallow: /secure/security/forgotpassword.aspx\nDisallow: /secure/subscribe/controls/thawte.html\nDisallow: /security/\nDisallow: /security/*\nDisallow: /wiz\nDisallow: /wiz/\n\nUser-agent: proximic\nDisallow: /savetoancestry*\n\nUser-agent: sogou spider\nDisallow: /secure/\n\nUser-agent: Google-Extended\nDisallow: /\n\n# XML sitemaps\nSitemap: https://www.ancestry.com/smp/fam-facts/sitemaps/index.xml\nSitemap: https://www.ancestry.com/smp/lopp-collection/search-results/index.xml\nSitemap: https://www.ancestry.com/smp/seo-firstname/sitemaps/index.xml\nSitemap: https://www.ancestry.com/smp/yearbooks/index.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "ancestry.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.79
+}

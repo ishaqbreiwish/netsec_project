@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "802",
+    "domain": "linode.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "802",
+      "domain": "linode.com",
+      "stratum": "101-1000",
+      "requested_url": "https://linode.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:41.222571+00:00",
+      "final_url": "https://linode.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 2982,
+      "truncated": false,
+      "body_sha256": "dbfa089a958bd784370a95a24226fec5afaeefc9d05f2d69ffaab2cd8ca444ae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://linode.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:41.222365+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.linode.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://linode.com/robots.txt",
+          "status": 301,
+          "location": "https://www.linode.com/robots.txt"
+        }
+      ],
+      "body_sha256": "78512e7964119cd972dca87ec957f0d1709a492cb873637c7b2337da692b86f2",
+      "body": "#   You know how to read a robots.txt file.\n# What else do you know? Share your knowledge at                              \n#     https://www.linode.com/community\n\nUser-agent: *\nDisallow: /welcome/\nDisallow: /library/\nDisallow: /docs/search/\nDisallow: /docs/topresults/\nDisallow: /community/questions/search/ \nDisallow: /search/*/feed\nDisallow: /search/*/*\n\nUser-agent: Googlebot\nDisallow: /wp-content/uploads/*\n\n#User-agent: Yeti\n#Disallow: /docs/\n\nSitemap: https://www.linode.com/sitemap-index.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "linode.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.59
+}

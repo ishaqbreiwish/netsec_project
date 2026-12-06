@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "296",
+    "domain": "myshopify.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "296",
+      "domain": "myshopify.com",
+      "stratum": "101-1000",
+      "requested_url": "https://myshopify.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:46.774696+00:00",
+      "final_url": "https://myshopify.com/",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 9690,
+      "truncated": false,
+      "body_sha256": "fe9b761399fe09a7c4d4076f9f8834ca0d3a94530d820de26cba630397ae8f6b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://myshopify.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:46.774689+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://myshopify.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "aca34a237cc49ea34c2c42a5fad3363cf426e9ff67c81f68cb73d4c69ff9e0ff",
+      "body": "{\"errors\":\"Not Found\"}"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "myshopify.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.8
+}

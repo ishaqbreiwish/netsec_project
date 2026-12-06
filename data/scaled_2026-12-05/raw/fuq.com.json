@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "1564",
+    "domain": "fuq.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1564",
+      "domain": "fuq.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://fuq.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:03.281184+00:00",
+      "final_url": "https://www.fuq.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-KzVe8dJmcdkovt39NW3nQQ' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5536,
+      "truncated": false,
+      "body_sha256": "26395df5e793df55b5dcfb78c31d2aaf72b1fe035a347e082b5e2770327390fd",
+      "redirect_chain": [
+        {
+          "url": "https://fuq.com/",
+          "status": 301,
+          "location": "https://www.fuq.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://fuq.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:02.775676+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.fuq.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://fuq.com/robots.txt",
+          "status": 301,
+          "location": "https://www.fuq.com/robots.txt"
+        }
+      ],
+      "body_sha256": "a64983bd685664ec8a4b94dcb0f6429c998c9e422fffa759ecd9c36e146a8a09",
+      "body": "# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: *\n\nAllow: *arch/a/*\nDisallow: /out/\nDisallow: /*?page=**\nDisallow: */search*\nDisallow: /*queryString=*\nDisallow: /*orientation=*\nDisallow: /*all=*\nDisallow: */set-locale*\nDisallow: /*?filter*\nDisallow: /*?pricing=*\nDisallow: /thumb/\nDisallow: /3thumbs/\nDisallow: *US_CENSUS_NAME*\nSitemap: https://www.fuq.com/sitemap.xml\n\nUser-agent: ia_archiver\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.fuq.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:03.280765+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.fuq.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "a64983bd685664ec8a4b94dcb0f6429c998c9e422fffa759ecd9c36e146a8a09",
+      "body": "# www.robotstxt.org/\n# www.google.com/support/webmasters/bin/answer.py?hl=en&answer=156449\n\nUser-agent: *\n\nAllow: *arch/a/*\nDisallow: /out/\nDisallow: /*?page=**\nDisallow: */search*\nDisallow: /*queryString=*\nDisallow: /*orientation=*\nDisallow: /*all=*\nDisallow: */set-locale*\nDisallow: /*?filter*\nDisallow: /*?pricing=*\nDisallow: /thumb/\nDisallow: /3thumbs/\nDisallow: *US_CENSUS_NAME*\nSitemap: https://www.fuq.com/sitemap.xml\n\nUser-agent: ia_archiver\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.fuq.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.33
+}

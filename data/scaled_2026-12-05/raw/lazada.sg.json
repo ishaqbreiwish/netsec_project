@@ -1,0 +1,699 @@
+{
+  "site": {
+    "rank": "4200",
+    "domain": "lazada.sg",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://lazada.sg/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:47.687821+00:00",
+      "final_url": "https://www.lazada.sg/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000",
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 467818,
+      "truncated": false,
+      "body_sha256": "8d0313b6b075ef9d97f128a6af123f406dde5082ec60dbc1dc5e2355904ec7b7",
+      "redirect_chain": [
+        {
+          "url": "https://lazada.sg/",
+          "status": 301,
+          "location": "https://www.lazada.sg/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' *.lazada.sg *.slatic.net *.lazcdn.com *.alicdn.com"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Lazada Singapore | Always The Better Price & Free Shipping",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/contact/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:05:50.886536+00:00",
+      "final_url": "https://www.lazada.sg/contact/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/contact/",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/helpcenter/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:05:51.253041+00:00",
+      "final_url": "https://www.lazada.sg/helpcenter/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/helpcenter/",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/affiliate/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:05:52.211892+00:00",
+      "final_url": "https://www.lazada.sg/lazada-affiliate-program/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 131660,
+      "truncated": false,
+      "body_sha256": "4f4341c56984a9632c33139ccc589e194482ed0edfc2d8ac4d83f72ecfe33a83",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/affiliate/",
+          "status": 301,
+          "location": "/lazada-affiliate-program/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/terms-of-use",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:05:53.097724+00:00",
+      "final_url": "https://www.lazada.sg/terms-of-use",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 125111,
+      "truncated": false,
+      "body_sha256": "9a44c639361150134729d8711dd6b247b48b0411abe48d6de52a68e9e098bba3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/lazmall-brand-fiesta/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:05:53.883951+00:00",
+      "final_url": "https://www.lazada.sg/lazmall-brand-fiesta/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 193129,
+      "truncated": false,
+      "body_sha256": "b8525f8226e5db32c8ef800151ff6fd39f038ea29ab2a681353f450c486f286d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/online-tech-show/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:05:54.673700+00:00",
+      "final_url": "https://www.lazada.sg/online-tech-show/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/birthday-sale/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:05:55.118984+00:00",
+      "final_url": "https://www.lazada.sg/birthday-sale/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/great-singapore-sale/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:05:55.555292+00:00",
+      "final_url": "https://www.lazada.sg/great-singapore-sale/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/9-9/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:05:56.124844+00:00",
+      "final_url": "https://www.lazada.sg/9-9/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/10-10/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:05:56.580939+00:00",
+      "final_url": "https://www.lazada.sg/10-10/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/11-11/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:05:57.066208+00:00",
+      "final_url": "https://www.lazada.sg/11-11/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/12-12/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:05:57.583416+00:00",
+      "final_url": "https://www.lazada.sg/12-12/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 252,
+      "truncated": false,
+      "body_sha256": "9001ee025356c809b6ecf358c4738237cadbd6c359ac53b14f841163c4903c8d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:05:58.069144+00:00",
+      "final_url": "https://www.lazada.sg/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000",
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 467818,
+      "truncated": false,
+      "body_sha256": "8d0313b6b075ef9d97f128a6af123f406dde5082ec60dbc1dc5e2355904ec7b7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Lazada Singapore | Always The Better Price & Free Shipping",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/helpcenter/payments/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:05:58.350740+00:00",
+      "final_url": "https://www.lazada.sg/helpcenter/payments/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/helpcenter/payments/",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/helpcenter/shipping_delivery/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:05:59.021168+00:00",
+      "final_url": "https://www.lazada.sg/helpcenter/shipping_delivery/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/helpcenter/shipping_delivery/",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/helpcenter/products-on-lazada/",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:05:59.534997+00:00",
+      "final_url": "https://www.lazada.sg/helpcenter/products-on-lazada/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/helpcenter/products-on-lazada/",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4200",
+      "domain": "lazada.sg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.lazada.sg/helpcenter/how-do-i-return-an-item-13301.html",
+      "depth": 1,
+      "parent_url": "https://www.lazada.sg/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:06:00.029321+00:00",
+      "final_url": "https://www.lazada.sg/helpcenter/how-do-i-return-an-item-13301.html",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.lazada.sg/helpcenter/how-do-i-return-an-item-13301.html",
+          "status": 302,
+          "location": "https://helpcenter.lazada.sg/s/faq/knowledge?&m_station=BuyerHelp&questionId=1000137369&hybrid=1&categoryId=1000027323",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://lazada.sg/robots.txt",
+      "timestamp": "2026-12-06T02:05:46.715388+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.lazada.sg/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://lazada.sg/robots.txt",
+          "status": 301,
+          "location": "https://www.lazada.sg/robots.txt"
+        }
+      ],
+      "body_sha256": "0b632a98c9b25fb598ebfb246ba95ac0087f79c8af87dcdd07bfeb43f041b8d3",
+      "body": "User-agent: *\nDisallow: /wow/gcp/sg/member/login-signup\nDisallow: /undefined/\nDisallow: */undefined/$\nDisallow: */undefined$\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: GPTBot\nAllow: /\nUser-agent: ChatGPT-User\nAllow: /"
+    },
+    {
+      "url": "https://www.lazada.sg/robots.txt",
+      "timestamp": "2026-12-06T02:05:47.687762+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.lazada.sg/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0b632a98c9b25fb598ebfb246ba95ac0087f79c8af87dcdd07bfeb43f041b8d3",
+      "body": "User-agent: *\nDisallow: /wow/gcp/sg/member/login-signup\nDisallow: /undefined/\nDisallow: */undefined/$\nDisallow: */undefined$\nUser-agent: OAI-SearchBot\nAllow: /\nUser-agent: GPTBot\nAllow: /\nUser-agent: ChatGPT-User\nAllow: /"
+    }
+  ],
+  "eligible_pages": 11,
+  "canonical_origin": [
+    "https",
+    "www.lazada.sg",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 15.24
+}

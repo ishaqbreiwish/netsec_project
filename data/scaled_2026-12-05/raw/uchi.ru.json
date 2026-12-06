@@ -1,0 +1,72 @@
+{
+  "site": {
+    "rank": "1595",
+    "domain": "uchi.ru",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1595",
+      "domain": "uchi.ru",
+      "stratum": "1001-10000",
+      "requested_url": "https://uchi.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:06.301074+00:00",
+      "final_url": "https://uchi.ru/lp/old-browser",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=86400; includeSubDomains"
+        ]
+      },
+      "body_bytes": 4824,
+      "truncated": false,
+      "body_sha256": "f387309110daef6f597525d3d2b5a172f223f2178140230fd11bd882380f31b1",
+      "redirect_chain": [
+        {
+          "url": "https://uchi.ru/",
+          "status": 302,
+          "location": "https://uchi.ru/lp/old-browser",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=86400; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0421\u0442\u0440\u0430\u043d\u0438\u0447\u043a\u0430 \u0443\u0441\u0442\u0430\u0440\u0435\u0432\u0448\u0438\u0445 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u043e\u0432",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://uchi.ru/robots.txt",
+      "timestamp": "2026-12-06T02:04:05.646485+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://uchi.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "c15e69404e3ad9f8573d59372362a2ab3f48dc96a365ddf824ea1e20b296a160",
+      "body": "User-agent: *\n\nAllow: /llms.txt\nAllow: /llm/contacts\n\nDisallow: /eula\nDisallow: /privacy\nDisallow: /terms\nDisallow: /test_cards\nDisallow: /preview_card*\nDisallow: /api/*\nDisallow: /referral\nDisallow: /forget_password/*\nDisallow: /following_invitation/*\nDisallow: /*?mindbox\nDisallow: /?utm*\nDisallow: /?amp*\nDisallow: /?email*\nDisallow: /ad\nDisallow: /invite_ad\nDisallow: /social_games\nDisallow: /?locale*\nDisallow: /guests/parent2s/new?locale=ru&parent_code=*\nDisallow: /parent_login?parent_code=*\nDisallow: /private_browsing*\nDisallow: /sections/math2\nDisallow: /get_fiscal_check/*\nDisallow: /*?next*\nDisallow: /?online*\nDisallow: /*homeworks*\nDisallow: /otvety/students\nDisallow: /otvety/profile\nDisallow: /otvety/users/\nDisallow: /otvety/search\nDisallow: /*filter\nDisallow: /*?p=*\nDisallow: /journal/api/\nDisallow: /journal/mock-api/\nDisallow: /librarium-api\nDisallow: /librarium-cms\nDisallow: /podarki/*referral*\nDisallow: /modern-subjects*\nDisallow: /catalog/*\nDisallow: /signin/*\nDisallow: /b2t*\nDisallow: /profile*\nDisallow: /b2g*\nDisallow: /teachers/lk/*\nDisallow: /otvety/schools*\nDisallow: *&utm*\nDisallow: /?mindbox-message-key*\nDisallow: *eor_eor_eor*\nDisallow: *lastChanged*\nDisallow: /products/admin/*\nDisallow: /products/api/*\n\nUser-agent: GPTBot\nDisallow: /podgotovka-k-uroku/teacher/*\n\nUser-agent: ClaudeBot\nDisallow: /podgotovka-k-uroku/teacher/*\n\nUser-agent: CCBot\nDisallow: /podgotovka-k-uroku/teacher/*\n\nUser-agent: PerplexityBot\nDisallow: /podgotovka-k-uroku/teacher/*\n\nClean-param: grade /otvety/\nClean-param: from /otvety/\nClean-param: from /otvety/categories\nClean-param: ref\nClean-param: next\nClean-param: lastChanged\nClean-param: search_id\n\n\nSitemap: https://uchi.ru/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "uchi.ru",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.1
+}

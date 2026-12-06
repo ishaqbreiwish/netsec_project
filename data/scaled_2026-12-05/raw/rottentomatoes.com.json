@@ -1,0 +1,845 @@
+{
+  "site": {
+    "rank": "3006",
+    "domain": "rottentomatoes.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://rottentomatoes.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:53.631834+00:00",
+      "final_url": "https://www.rottentomatoes.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 637879,
+      "truncated": false,
+      "body_sha256": "9b422a300b67dff5f65fc972dea1e0e466b9b26d9d960cd59872880ffb6a500a",
+      "redirect_chain": [
+        {
+          "url": "https://rottentomatoes.com/",
+          "status": 301,
+          "location": "https://www.rottentomatoes.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rotten Tomatoes: Movies | TV Shows | Movie Trailers | Reviews | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/about",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:04:54.236698+00:00",
+      "final_url": "https://www.rottentomatoes.com/about",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 94388,
+      "truncated": false,
+      "body_sha256": "798d01cfdaa723d803b1b7f1e44bdbb1861d55632925e7cd8070f4b335ac7bea",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/faq",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/about",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:04:54.722888+00:00",
+      "final_url": "https://www.rottentomatoes.com/faq",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 130932,
+      "truncated": false,
+      "body_sha256": "76f8d25a6b69acfbcfe5d54b0773b8d92da8942836097a3f39a4420ec5ca0405",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "FAQ | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/critics",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:04:56.457348+00:00",
+      "final_url": "https://www.rottentomatoes.com/critics",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 107506,
+      "truncated": false,
+      "body_sha256": "011e1d95c38e17590565c7fcd927b0706e296eb4a2f875db39fd474b24da18c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Movie & TV Critics | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/policies/critics-code-of-conduct/",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/about",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:04:57.110958+00:00",
+      "final_url": "https://www.rottentomatoes.com/policies/critics-code-of-conduct",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 82056,
+      "truncated": false,
+      "body_sha256": "e1968b86befa67a1b2c003c90afeece51ab0b966ffdf0bd8d8a1e233aa1ff249",
+      "redirect_chain": [
+        {
+          "url": "https://www.rottentomatoes.com/policies/critics-code-of-conduct/",
+          "status": 301,
+          "location": "/policies/critics-code-of-conduct",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rotten Tomatoes: Critics Code of Conduct | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:popular",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:04:57.630902+00:00",
+      "final_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:popular",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 222882,
+      "truncated": false,
+      "body_sha256": "ff808f8a78494955258ca028c176bbeb9de5bcb9b37ef5a0b516468ef3ca47b6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Movies Out Now in Theaters (2026) | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/profiles/critic/beandrea-july",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:04:58.079116+00:00",
+      "final_url": "https://www.rottentomatoes.com/profiles/critic/beandrea-july",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 78249,
+      "truncated": false,
+      "body_sha256": "e0cb3f326c1da10a5f06b457720a35dc07b0231d6ee893266fda3401050e8ab2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Beandrea July - Critic Profile | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/choose/horror",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:04:58.664742+00:00",
+      "final_url": "https://www.rottentomatoes.com/choose/horror",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 130318,
+      "truncated": false,
+      "body_sha256": "a0cc2cd3ed483dca26710cea054bbf48ae9864ac3401c5eaeb0f5cb7c320b326",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rotten Tomatoes: Movies | TV Shows | Movie Trailers | Reviews | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/blackgirlwatching.com",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:04:59.210701+00:00",
+      "final_url": "https://www.rottentomatoes.com/blackgirlwatching.com",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 30110,
+      "truncated": false,
+      "body_sha256": "de0b592eed0e91599bfbe32387074f4df6dbabd8b3a9c67726b9bedc1f4fdc9d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/m/elsinore",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:04:59.624757+00:00",
+      "final_url": "https://www.rottentomatoes.com/m/elsinore",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 226464,
+      "truncated": false,
+      "body_sha256": "9443131e6ed2d4c0a7bf40ce02e7d65d22b4912cef55543e322b07229ae75fd1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Elsinore | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/ https:/theartidiot.substack.com/",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:05:00.079957+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/ https:/theartidiot.substack.com/' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/tv/pride_and_prejudice_2026/s01",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:05:00.494976+00:00",
+      "final_url": "https://www.rottentomatoes.com/tv/pride_and_prejudice_2026/s01",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 219067,
+      "truncated": false,
+      "body_sha256": "ba5a431903e5bbad8ae22ef7c65c74d592dc3ce8e9cf2a8acbdbe9671a3a437f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pride and Prejudice: Season 1 | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/TheQueerReview.com",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:05:01.152878+00:00",
+      "final_url": "https://www.rottentomatoes.com/TheQueerReview.com",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 30110,
+      "truncated": false,
+      "body_sha256": "de0b592eed0e91599bfbe32387074f4df6dbabd8b3a9c67726b9bedc1f4fdc9d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/www.instagram.com/themaureenlee",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:05:01.653988+00:00",
+      "final_url": "https://www.rottentomatoes.com/www.instagram.com/themaureenlee",
+      "status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 30110,
+      "truncated": false,
+      "body_sha256": "de0b592eed0e91599bfbe32387074f4df6dbabd8b3a9c67726b9bedc1f4fdc9d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/celebrity/simon-stone",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/m/elsinore",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:05:02.206229+00:00",
+      "final_url": "https://www.rottentomatoes.com/celebrity/simon-stone",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 142676,
+      "truncated": false,
+      "body_sha256": "e6a51671f80744344364cd368536d12cceb605ecda4dee5e839f4e1a977b60ac",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Simon Stone Movies List | Rotten Tomatoes | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/m/balibo",
+      "depth": 3,
+      "parent_url": "https://www.rottentomatoes.com/celebrity/simon-stone",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:05:03.887340+00:00",
+      "final_url": "https://www.rottentomatoes.com/m/balibo",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 200571,
+      "truncated": false,
+      "body_sha256": "ffec044695a7a411eb8c5d048a17cd6865225b8b422345f429a7555e4516a66f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Balibo | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/celebrity/robert_connolly",
+      "depth": 4,
+      "parent_url": "https://www.rottentomatoes.com/m/balibo",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:05:04.444964+00:00",
+      "final_url": "https://www.rottentomatoes.com/celebrity/robert_connolly",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 175574,
+      "truncated": false,
+      "body_sha256": "e26d4a2d8b6e1ce5825242ef95931405e1bffeeed61ead2ae53df547f927a781",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Robert Connolly Movies & TV Shows List | Rotten Tomatoes | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:05:05.317453+00:00",
+      "final_url": "https://www.rottentomatoes.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 637879,
+      "truncated": false,
+      "body_sha256": "9b422a300b67dff5f65fc972dea1e0e466b9b26d9d960cd59872880ffb6a500a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rotten Tomatoes: Movies | TV Shows | Movie Trailers | Reviews | Rotten Tomatoes",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:newest",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:05:05.439290+00:00",
+      "final_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:newest",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 211476,
+      "truncated": false,
+      "body_sha256": "a329813928f45832c806a69dea48ecd23cd9b96c3cbcab6d4f0b1c6b5a53ff0f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "New Movies Out Now in Theaters (2026) | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/tv/trinity_2026/s01",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:05:05.945794+00:00",
+      "final_url": "https://www.rottentomatoes.com/tv/trinity_2026/s01",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 217730,
+      "truncated": false,
+      "body_sha256": "06b5888548f394539c5f0df6946f0e9715772acd85b2ea5c664be4d9f1f40be1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Trinity: Season 1 | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/critics/top_critics",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:05:06.739205+00:00",
+      "final_url": "https://www.rottentomatoes.com/critics/top_critics",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 93392,
+      "truncated": false,
+      "body_sha256": "2d6d24030bca70a437a916b1f0e4d650094733dbf387c0e9c47046b7c4e5c608",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Top Critics | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/policies/critics-code-of-conduct",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:05:06.995209+00:00",
+      "final_url": "https://www.rottentomatoes.com/policies/critics-code-of-conduct",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 82056,
+      "truncated": false,
+      "body_sha256": "e1968b86befa67a1b2c003c90afeece51ab0b966ffdf0bd8d8a1e233aa1ff249",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rotten Tomatoes: Critics Code of Conduct | Rotten Tomatoes",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/profiles/critic/brooke-obie",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:05:07.410676+00:00",
+      "final_url": "https://www.rottentomatoes.com/profiles/critic/brooke-obie",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 78386,
+      "truncated": false,
+      "body_sha256": "57771306e02302a6690ba5cca849b0d9b988032395928d0f0c0de2984ff2f539",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Brooke Obie - Critic Profile | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/ https:/www.rottentomatoes.com/critics/james-kleinmann",
+      "depth": 2,
+      "parent_url": "https://www.rottentomatoes.com/critics",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:05:08.031049+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/ https:/www.rottentomatoes.com/critics/james-kleinmann' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/m/happy_sad_man",
+      "depth": 5,
+      "parent_url": "https://www.rottentomatoes.com/celebrity/robert_connolly",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:05:08.348001+00:00",
+      "final_url": "https://www.rottentomatoes.com/m/happy_sad_man",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 142759,
+      "truncated": false,
+      "body_sha256": "4495e1d4cd66ebce01f0dc1678fcf3001ca5d25fed1c77da90fcef4ace726033",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Happy Sad Man | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/celebrity/anthony_lapaglia",
+      "depth": 4,
+      "parent_url": "https://www.rottentomatoes.com/m/balibo",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:05:09.403474+00:00",
+      "final_url": "https://www.rottentomatoes.com/celebrity/anthony_lapaglia",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 184341,
+      "truncated": false,
+      "body_sha256": "6f56ae7c856ac7504869ba24035c3260a799d546cd685d58574ae46ec745dd4c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Anthony LaPaglia Movies & TV Shows List | Rotten Tomatoes | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "3006",
+      "domain": "rottentomatoes.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:top_box_office",
+      "depth": 1,
+      "parent_url": "https://www.rottentomatoes.com/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:05:10.286299+00:00",
+      "final_url": "https://www.rottentomatoes.com/browse/movies_in_theaters/sort:top_box_office",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 221418,
+      "truncated": false,
+      "body_sha256": "0ddc726cb76a88949944e0dab4fb793aece29790f906b3246d61732b24d6236f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Top Grossing Movies Out Now in Theaters (2026) | Rotten Tomatoes",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://rottentomatoes.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:52.329906+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rottentomatoes.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://rottentomatoes.com/robots.txt",
+          "status": 301,
+          "location": "https://www.rottentomatoes.com/robots.txt"
+        }
+      ],
+      "body_sha256": "f7350535b4e78e3bdeafb5ac0f8bdd6d74085e73a83f7540f2737b1f1e18577d",
+      "body": "User-agent: *\nDisallow: /m/*/pictures\nDisallow: /tv/*/pictures\nDisallow: /search\nDisallow: /critics/self-submission/\nDisallow: /user/account/*\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: Google-Extended\nDisallow: /m/*/pictures\nDisallow: /tv/*/pictures\nDisallow: /search\nDisallow: /critics/self-submission/\nDisallow: /user/account/*\nDisallow: /napi/*\n\nSitemap: https://www.rottentomatoes.com/sitemaps/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.rottentomatoes.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:53.631606+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.rottentomatoes.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "f7350535b4e78e3bdeafb5ac0f8bdd6d74085e73a83f7540f2737b1f1e18577d",
+      "body": "User-agent: *\nDisallow: /m/*/pictures\nDisallow: /tv/*/pictures\nDisallow: /search\nDisallow: /critics/self-submission/\nDisallow: /user/account/*\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: Google-Extended\nDisallow: /m/*/pictures\nDisallow: /tv/*/pictures\nDisallow: /search\nDisallow: /critics/self-submission/\nDisallow: /user/account/*\nDisallow: /napi/*\n\nSitemap: https://www.rottentomatoes.com/sitemaps/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.rottentomatoes.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 19.82
+}

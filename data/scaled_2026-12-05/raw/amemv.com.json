@@ -1,0 +1,91 @@
+{
+  "site": {
+    "rank": "990",
+    "domain": "amemv.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "990",
+      "domain": "amemv.com",
+      "stratum": "101-1000",
+      "requested_url": "https://amemv.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:39.947658+00:00",
+      "final_url": "https://www.amemv.com/",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://amemv.com/",
+          "status": 301,
+          "location": "https://www.amemv.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.amemv.com/",
+          "status": 301,
+          "location": "https://www.douyin.com?redirect_from=awemv",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://amemv.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:38.608278+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.amemv.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://amemv.com/robots.txt",
+          "status": 301,
+          "location": "https://www.amemv.com/robots.txt"
+        }
+      ],
+      "body_sha256": "b282ac8512c5e029959282e6fd450dc119f5db4a072869eabf45e31440596248",
+      "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>TLB</center>\r\n</body>\r\n</html>\r\n"
+    },
+    {
+      "url": "https://www.amemv.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:39.947647+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.amemv.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b282ac8512c5e029959282e6fd450dc119f5db4a072869eabf45e31440596248",
+      "body": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>TLB</center>\r\n</body>\r\n</html>\r\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 5.4
+}

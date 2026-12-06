@@ -1,0 +1,802 @@
+{
+  "site": {
+    "rank": "617",
+    "domain": "target.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://target.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:57.059438+00:00",
+      "final_url": "https://www.target.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 454045,
+      "truncated": false,
+      "body_sha256": "2f85c25e2488df9078aec259c37290e4e2955c809a5ab57b6dc6b4ba8b6f362e",
+      "redirect_chain": [
+        {
+          "url": "https://target.com/",
+          "status": 301,
+          "location": "https://www.target.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target : Expect More. Pay Less.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:58.029267+00:00",
+      "final_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 270247,
+      "truncated": false,
+      "body_sha256": "514127066b022fbe404755cb1cd1ef155951364075a3b6648cfd48b96bcf508d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Circle\u2122 ",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "depth": 2,
+      "parent_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:58.615547+00:00",
+      "final_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 434499,
+      "truncated": false,
+      "body_sha256": "e7ecae89c9302379976147c3273931f1a9860a135cfabbb479bf5b0e01ad431e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Current promotions : Help : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/circle/o/target-circle/-/753840500",
+      "depth": 3,
+      "parent_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:59.267743+00:00",
+      "final_url": "https://www.target.com/circle/o/target-circle/-/753840500",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 226596,
+      "truncated": false,
+      "body_sha256": "8b4fc2e1bd49fd8d19c4bdba348499fbf7872f0db8f3ac253d641f8ad55a2844",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Circle Deal Detail",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/circlecard",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:00.807074+00:00",
+      "final_url": "https://www.target.com/circlecard",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 57919,
+      "truncated": false,
+      "body_sha256": "9552202edc078dc2cb52848a7354009ebd824047dd6a79dded69e27632644e73",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/c/club-target/-/N-q6m3b",
+      "depth": 2,
+      "parent_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:01.390351+00:00",
+      "final_url": "https://www.target.com/c/club-target/-/N-q6m3b",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 246446,
+      "truncated": false,
+      "body_sha256": "501bb3f3beed8a27d99f66c7936bb6fdf9b71c86e0f43ed17ae7b1262336bcc4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Club Target : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/account/memberships",
+      "depth": 3,
+      "parent_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:02.362388+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.target.com/account/memberships",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/gift-registry",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:02.364490+00:00",
+      "final_url": "https://www.target.com/gift-registry",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 28922,
+      "truncated": false,
+      "body_sha256": "4e9bbc4c9fcebef1e8dba737f9b97676710d4368c599821280dfc405ef2724b6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/returns",
+      "depth": 2,
+      "parent_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:02.708931+00:00",
+      "final_url": "https://www.target.com/returns",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 124465,
+      "truncated": false,
+      "body_sha256": "714ef1a7449595390f85148df72074bea5e4903c4758c90cf71b6f22bda42f44",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Return Policy : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/orders/concierge",
+      "depth": 3,
+      "parent_url": "https://www.target.com/returns",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:03.468930+00:00",
+      "final_url": "https://www.target.com/orders/concierge",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 104615,
+      "truncated": false,
+      "body_sha256": "78d61f69a010db9b757ed95003de1bb8a1a25aaaab106fe27dab6f9c7ff010b3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/weekly-ad",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:04.500912+00:00",
+      "final_url": "https://www.target.com/weekly-ad",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 211057,
+      "truncated": false,
+      "body_sha256": "97c4c0611c467bc3cbf2f42f3886404af6f94393b2a78e02c7eb2dfa0adf572e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Weekly Ad",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/targethr",
+      "depth": 2,
+      "parent_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:05.352737+00:00",
+      "final_url": "https://www.target.com/targethr",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 233083,
+      "truncated": false,
+      "body_sha256": "2476cf2f18791099d89361d6c7a7f4b1c7dee122ea7c9aed548f7e008b035d18",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target HR : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/store-locator/find-stores",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:06.585163+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.target.com/store-locator/find-stores",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/guest-privacy/legal-privacy",
+      "depth": 2,
+      "parent_url": "https://www.target.com/l/target-circle/-/N-pzno9",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:06.587894+00:00",
+      "final_url": "https://www.target.com/guest-privacy/legal-privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 229970,
+      "truncated": false,
+      "body_sha256": "2a92071da1327c3712d2c8ece997cb3545399f10519509058ccce8d985d89124",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Legal & Privacy : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/pl/753840500",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:07.985630+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.target.com/pl/753840500",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/catalog",
+      "depth": 2,
+      "parent_url": "https://www.target.com/weekly-ad",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:07.988902+00:00",
+      "final_url": "https://www.target.com/catalog",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.target.com https://*.targetimg1.com https://*.tgtneptune.com; style-src 'self' https://*.target.com https://*.targetimg1.com 'unsafe-inline'; script-src 'self' https://*.target.com https://*.targetimg1.com 'unsafe-eval' 'unsafe-inline'; img-src 'self' data: https://*.target.com https://*.targetimg1.com https://target.scene7.com https://*.online-metrix.net; media-src 'self' https://*.target.com https://*.targetimg1.com https://target.scene7.com; frame-src 'self' blob: https://*.target.com; worker-src 'self' blob: https://*.target.com https://*.targetimg1.com https://*.tgtneptune.com; connect-src 'self' https://*.target.com https://*.targetimg1.com https://*.tgtneptune.com https://*.online-metrix.net https://*.zeronaught.com; frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 210774,
+      "truncated": false,
+      "body_sha256": "6da01693e6861e5f628f677f04474fe97ade3270732c020dad9a09c5fc88642a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Holiday Kids' Catalog '26",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/b/apple/-/N-5y3ej",
+      "depth": 1,
+      "parent_url": "https://www.target.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:09.014972+00:00",
+      "final_url": "https://www.target.com/b/apple/-/N-5y3ej",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 345174,
+      "truncated": false,
+      "body_sha256": "dc187b239fb38b14a062664c99d44dfcd1a52b5ccea10f9c10178e787fe8fbf5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Apple products at Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/guest/returns",
+      "depth": 2,
+      "parent_url": "https://www.target.com/b/apple/-/N-5y3ej",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:09.730788+00:00",
+      "final_url": "https://www.target.com/returns",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 124467,
+      "truncated": false,
+      "body_sha256": "9d886d98d571f2acc4ae1cbc04c0f1f6d88247fcf6b7bc2f84ef9bb31e1ab507",
+      "redirect_chain": [
+        {
+          "url": "https://www.target.com/guest/returns",
+          "status": 301,
+          "location": "https://www.target.com/returns",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' https://*.target.com;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Return Policy : Target",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/c/download-app/-/N-4th2r",
+      "depth": 3,
+      "parent_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:10.578300+00:00",
+      "final_url": "https://www.target.com/c/download-app/-/N-4th2r",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 283563,
+      "truncated": false,
+      "body_sha256": "8bbfa974157cf3f26fbaab239f0f985c4929af913427a61395d1c6d8f6173416",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target App - Your Shopping and Saving Sidekick",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/circle/optout",
+      "depth": 3,
+      "parent_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:11.319751+00:00",
+      "final_url": "https://www.target.com/circle/optout",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 224678,
+      "truncated": false,
+      "body_sha256": "b1432793212eba18b06fabf5fee683b49bf519fab3f06c2f9e5ae3cf7df6c623",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Target Circle\u2122",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/help/article/000226323",
+      "depth": 3,
+      "parent_url": "https://www.target.com/help/articles/promotions-coupons/current-promotions",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:12.257596+00:00",
+      "final_url": "https://www.target.com/help/article/000226323",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 237086,
+      "truncated": false,
+      "body_sha256": "4a910d3ce2cc6395365a0bcf887051dbc40c451e4af8e39a788edaf1c9970995",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Article : Help : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/p/roblox-wired-mechanical-keyboard-w-rgb-lighting-black-blue/-/A-95279818",
+      "depth": 4,
+      "parent_url": "https://www.target.com/help/article/000226323",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:02:12.868987+00:00",
+      "final_url": "https://www.target.com/p/roblox-wired-mechanical-keyboard-w-rgb-lighting-black-blue/-/A-95279818",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 351408,
+      "truncated": false,
+      "body_sha256": "3ea758330f5b515502cb27f8fea88e8214e5fe4088191eabca41d935ef238d18",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roblox Wired Mechanical Keyboard with RGB lighting - Black/Blue : Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/b/roblox/-/N-wjs8i",
+      "depth": 5,
+      "parent_url": "https://www.target.com/p/roblox-wired-mechanical-keyboard-w-rgb-lighting-black-blue/-/A-95279818",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:02:13.766376+00:00",
+      "final_url": "https://www.target.com/b/roblox/-/N-wjs8i",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 175110,
+      "truncated": false,
+      "body_sha256": "bd9377dd8c11057008cfecf20be39d374072376a3f033ce90e1e77b24114f87d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roblox products at Target",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "617",
+      "domain": "target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.target.com/p/roblox-wrist-rest/-/A-95279823",
+      "depth": 4,
+      "parent_url": "https://www.target.com/help/article/000226323",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:02:14.529840+00:00",
+      "final_url": "https://www.target.com/p/roblox-wrist-rest/-/A-95279823",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.target.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 347316,
+      "truncated": false,
+      "body_sha256": "20fadaf8d74d7b55f68be8e2852cda67acd4a683ca021e9f87872eb2dec3ab9c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roblox Wrist Rest : Target",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://target.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:56.648962+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.target.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://target.com/robots.txt",
+          "status": 301,
+          "location": "https://www.target.com/robots.txt"
+        }
+      ],
+      "body_sha256": "3f8a9e45a59d43ab1b0e4534ae71241fd9e6cbbd3c37b5426bc9efd6eb320bd7",
+      "body": "Sitemap: https://www.target.com/sitemap_keywords-index.xml.gz\nSitemap: https://www.target.com/sitemap_stores-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-categories-index.xml.gz\nSitemap: https://www.target.com/sitemap_pdp-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-brand-index.xml.gz\nSitemap: https://www.target.com/sitemap_facet-categories-index.xml.gz\n\nUser-agent: *\nDisallow: /*/Ntk\nDisallow: /*/Ntt\nDisallow: /*/Ntx\nDisallow: /*%7Cd_\nDisallow: /*/schoollist/\nDisallow: /*BTWN\nDisallow: /[path]/\nDisallow: /7078046/\nDisallow: /7079046/\nDisallow: /AddToList\nDisallow: /AddToRegistry\nDisallow: /admin\nDisallow: /advancedGiftRegistrySearchView\nDisallow: /AjaxSearchNavigationView\nDisallow: /Allons_voter\nDisallow: /bp/c/\nDisallow: /bp/guest_mfg_brand\nDisallow: /bp/p/\nDisallow: /CallToActionModalView\nDisallow: /cgi-bin\nDisallow: /cgi-local\nDisallow: /Checkout\nDisallow: /CheckoutEditItemsDisplayView\nDisallow: /CheckoutOrderBillingView\nDisallow: /CheckoutOrderShippingView\nDisallow: /CheckoutSignInView\nDisallow: /co-\nDisallow: /common\nDisallow: /coupons.\nDisallow: /custom-reviews/\nDisallow: /data\nDisallow: /database/philboard.mdb\nDisallow: /deals/\nDisallow: /dir_on_server/\nDisallow: /EmailCartView\nDisallow: /EnlargedImageView\nDisallow: /ESPDisplayOptionsViewCmd\nDisallow: /ESPModal\nDisallow: /ExitCheckoutCmd\nDisallow: /FeaturedShowMoreOverlay\nDisallow: /FetchProdRefreshContent\nDisallow: /fiats\nDisallow: /FiatsCmd\nDisallow: /file\nDisallow: /FreeGiftDisplayView\nDisallow: /gam-\nDisallow: /GenericRegistryPortalView\nDisallow: /gc?k\nDisallow: /GiftRegistrySearchViewCmd\nDisallow: /gp/\nDisallow: /GuestAsAnonymous\nDisallow: /guestEmailNotificationView\nDisallow: /HelpContent\nDisallow: /icons/\nDisallow: /igp\nDisallow: /index.jhtml\nDisallow: /keyword=\nDisallow: /legal-contact-us/\nDisallow: /list.id=1\nDisallow: /LogonForm\nDisallow: /m/\nDisallow: /ManageOrder\nDisallow: /ManageReturns\nDisallow: /MediaDisplayView\nDisallow: /mm/\nDisallow: /moreinfo.cfm\nDisallow: /news\nDisallow: /np/\nDisallow: /OpenZoomLayer\nDisallow: /OrderItemDisplay\nDisallow: /OtherDisplayView\nDisallow: /p/premium-registry\nDisallow: /PhotoUpload\nDisallow: /pl/\nDisallow: /ProductComparisonCmd\nDisallow: /ProductDetailsTabView\nDisallow: /PromotionDetailsDisplayView\nDisallow: /PromotionDisplayView\nDisallow: /PXGWPp4wUS\nDisallow: /qi/\nDisallow: /QuickInfoView\nDisallow: /ready_sit_read/index.jhtml\nDisallow: /RegistryPortalCmd\nDisallow: /ReportAbuse\nDisallow: /reviewVote\nDisallow: /script\nDisallow: /SearchNavigationView\nDisallow: /shop/\nDisallow: /SingleShipmentOrderSummaryView\nDisallow: /SOImapPriceDisplayView\nDisallow: /SpecificationDefinitionView\nDisallow: /splitOrderItem\nDisallow: /store-locator/search-results-print\nDisallow: /supertarget/index.jhtml\nDisallow: /target_baby/\nDisallow: /target_group\nDisallow: /targetdirect_group/\nDisallow: /TargetListPortalView\nDisallow: /TargetStoreLocatorCmd\nDisallow: /tdir/p/kids-back-to-school/\nDisallow: /tsa/\nDisallow: /VariationSelectionView\nDisallow: /webapp\nDisallow: /winnt/\nDisallow: /WriteComments\nDisallow: /WriteReviews\nDisallow: /XCSA/\nDisallow: /yr\nDisallow: /s?\nDisallow: /cart\nDisallow: /account/\nDisallow: /tracking\nDisallow: /config\nDisallow: /social/\n"
+    },
+    {
+      "url": "https://www.target.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:57.059127+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.target.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "3f8a9e45a59d43ab1b0e4534ae71241fd9e6cbbd3c37b5426bc9efd6eb320bd7",
+      "body": "Sitemap: https://www.target.com/sitemap_keywords-index.xml.gz\nSitemap: https://www.target.com/sitemap_stores-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-categories-index.xml.gz\nSitemap: https://www.target.com/sitemap_pdp-index.xml.gz\nSitemap: https://www.target.com/sitemap_taxonomy-brand-index.xml.gz\nSitemap: https://www.target.com/sitemap_facet-categories-index.xml.gz\n\nUser-agent: *\nDisallow: /*/Ntk\nDisallow: /*/Ntt\nDisallow: /*/Ntx\nDisallow: /*%7Cd_\nDisallow: /*/schoollist/\nDisallow: /*BTWN\nDisallow: /[path]/\nDisallow: /7078046/\nDisallow: /7079046/\nDisallow: /AddToList\nDisallow: /AddToRegistry\nDisallow: /admin\nDisallow: /advancedGiftRegistrySearchView\nDisallow: /AjaxSearchNavigationView\nDisallow: /Allons_voter\nDisallow: /bp/c/\nDisallow: /bp/guest_mfg_brand\nDisallow: /bp/p/\nDisallow: /CallToActionModalView\nDisallow: /cgi-bin\nDisallow: /cgi-local\nDisallow: /Checkout\nDisallow: /CheckoutEditItemsDisplayView\nDisallow: /CheckoutOrderBillingView\nDisallow: /CheckoutOrderShippingView\nDisallow: /CheckoutSignInView\nDisallow: /co-\nDisallow: /common\nDisallow: /coupons.\nDisallow: /custom-reviews/\nDisallow: /data\nDisallow: /database/philboard.mdb\nDisallow: /deals/\nDisallow: /dir_on_server/\nDisallow: /EmailCartView\nDisallow: /EnlargedImageView\nDisallow: /ESPDisplayOptionsViewCmd\nDisallow: /ESPModal\nDisallow: /ExitCheckoutCmd\nDisallow: /FeaturedShowMoreOverlay\nDisallow: /FetchProdRefreshContent\nDisallow: /fiats\nDisallow: /FiatsCmd\nDisallow: /file\nDisallow: /FreeGiftDisplayView\nDisallow: /gam-\nDisallow: /GenericRegistryPortalView\nDisallow: /gc?k\nDisallow: /GiftRegistrySearchViewCmd\nDisallow: /gp/\nDisallow: /GuestAsAnonymous\nDisallow: /guestEmailNotificationView\nDisallow: /HelpContent\nDisallow: /icons/\nDisallow: /igp\nDisallow: /index.jhtml\nDisallow: /keyword=\nDisallow: /legal-contact-us/\nDisallow: /list.id=1\nDisallow: /LogonForm\nDisallow: /m/\nDisallow: /ManageOrder\nDisallow: /ManageReturns\nDisallow: /MediaDisplayView\nDisallow: /mm/\nDisallow: /moreinfo.cfm\nDisallow: /news\nDisallow: /np/\nDisallow: /OpenZoomLayer\nDisallow: /OrderItemDisplay\nDisallow: /OtherDisplayView\nDisallow: /p/premium-registry\nDisallow: /PhotoUpload\nDisallow: /pl/\nDisallow: /ProductComparisonCmd\nDisallow: /ProductDetailsTabView\nDisallow: /PromotionDetailsDisplayView\nDisallow: /PromotionDisplayView\nDisallow: /PXGWPp4wUS\nDisallow: /qi/\nDisallow: /QuickInfoView\nDisallow: /ready_sit_read/index.jhtml\nDisallow: /RegistryPortalCmd\nDisallow: /ReportAbuse\nDisallow: /reviewVote\nDisallow: /script\nDisallow: /SearchNavigationView\nDisallow: /shop/\nDisallow: /SingleShipmentOrderSummaryView\nDisallow: /SOImapPriceDisplayView\nDisallow: /SpecificationDefinitionView\nDisallow: /splitOrderItem\nDisallow: /store-locator/search-results-print\nDisallow: /supertarget/index.jhtml\nDisallow: /target_baby/\nDisallow: /target_group\nDisallow: /targetdirect_group/\nDisallow: /TargetListPortalView\nDisallow: /TargetStoreLocatorCmd\nDisallow: /tdir/p/kids-back-to-school/\nDisallow: /tsa/\nDisallow: /VariationSelectionView\nDisallow: /webapp\nDisallow: /winnt/\nDisallow: /WriteComments\nDisallow: /WriteReviews\nDisallow: /XCSA/\nDisallow: /yr\nDisallow: /s?\nDisallow: /cart\nDisallow: /account/\nDisallow: /tracking\nDisallow: /config\nDisallow: /social/\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.target.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 20.62
+}

@@ -1,0 +1,788 @@
+{
+  "site": {
+    "rank": "389",
+    "domain": "nasa.gov",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://nasa.gov/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:05.617545+00:00",
+      "final_url": "https://www.nasa.gov/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 350191,
+      "truncated": false,
+      "body_sha256": "4ffee6a4f70153e9834a16549bbf88048ae63f6b1550e0e647075377729ddc3e",
+      "redirect_chain": [
+        {
+          "url": "https://nasa.gov/",
+          "status": 302,
+          "location": "https://www.nasa.gov/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/news/",
+      "depth": 1,
+      "parent_url": "https://www.nasa.gov/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:06.148185+00:00",
+      "final_url": "https://www.nasa.gov/news/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 306534,
+      "truncated": false,
+      "body_sha256": "89910ce1d4b2abab31c8ddb2b5a8430e933addbfc4f3ec93bb6aba65d3f2890c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA News",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/social-media-contacts/",
+      "depth": 2,
+      "parent_url": "https://www.nasa.gov/news/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:07.758105+00:00",
+      "final_url": "https://www.nasa.gov/social-media-contacts/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 275744,
+      "truncated": false,
+      "body_sha256": "ab7e00d8bbe8422f9a6d13f324923bde368e6076b2c252dc0a5c215a1c493c43",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Social Media Contacts - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/reference/nasa-digital-and-social-media-policy/",
+      "depth": 3,
+      "parent_url": "https://www.nasa.gov/social-media-contacts/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:08.712644+00:00",
+      "final_url": "https://www.nasa.gov/reference/nasa-digital-and-social-media-policy/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 282801,
+      "truncated": false,
+      "body_sha256": "422aa32ea2f91ab219b940423be449941de54bbe1d55fbd712672d80f1d2818e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA Digital and Social Media Policy - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "depth": 4,
+      "parent_url": "https://www.nasa.gov/reference/nasa-digital-and-social-media-policy/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:09.770131+00:00",
+      "final_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 267397,
+      "truncated": false,
+      "body_sha256": "7352d77a7d2b7e85a2d0d6790c56073c967d9a079c0cb7d5cc3ebce380bb685e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What is Super Intelligence? - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/artificial-intelligence/",
+      "depth": 5,
+      "parent_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:12.724427+00:00",
+      "final_url": "https://www.nasa.gov/super-intelligence/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 303113,
+      "truncated": false,
+      "body_sha256": "703b3feb7c748c4178c2de2d3cdb35bb7264e74a7fb1451f667e9ffb97a4cfce",
+      "redirect_chain": [
+        {
+          "url": "https://www.nasa.gov/artificial-intelligence/",
+          "status": 301,
+          "location": "https://www.nasa.gov/super-intelligence",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.nasa.gov/super-intelligence",
+          "status": 301,
+          "location": "https://www.nasa.gov/super-intelligence/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Super Intelligence - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/2026-news-releases/",
+      "depth": 1,
+      "parent_url": "https://www.nasa.gov/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:13.196538+00:00",
+      "final_url": "https://www.nasa.gov/2026-news-releases/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 352822,
+      "truncated": false,
+      "body_sha256": "4ff4c46efb0ff408923705702325eb9ccc04e05f2002d33dc49e383f4bbc8307",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2026 News Releases - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/nasa-socials/",
+      "depth": 2,
+      "parent_url": "https://www.nasa.gov/news/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:14.236316+00:00",
+      "final_url": "https://www.nasa.gov/nasa-socials/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 318628,
+      "truncated": false,
+      "body_sha256": "c29317f57f2acd451c76765d10bd831d7e09ebbd51d1f1d87cd6445305624ecf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA Socials - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/previous-nasa-socials/",
+      "depth": 3,
+      "parent_url": "https://www.nasa.gov/nasa-socials/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:15.753582+00:00",
+      "final_url": "https://www.nasa.gov/previous-nasa-socials/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 275712,
+      "truncated": false,
+      "body_sha256": "b29b42fd6ca2ab074aa8121fc1256a02d5a5c9705e2b79e00fb069cb2d2eeb8c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Previous NASA Socials - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/social-media/nasa-socials-program/experience-the-launch-of-nasas-roman-space-telescope/",
+      "depth": 4,
+      "parent_url": "https://www.nasa.gov/previous-nasa-socials/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:16.828201+00:00",
+      "final_url": "https://www.nasa.gov/social-media/nasa-socials-program/experience-the-launch-of-nasas-roman-space-telescope/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 274787,
+      "truncated": false,
+      "body_sha256": "6ead24b60df86aef7fe8562ab5f0329d8dcf086172cff889925849c0a7417769",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Experience the Launch of NASA's Roman Space Telescope\u00a0 - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/what-is-artificial-intelligence/",
+      "depth": 5,
+      "parent_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:19.679733+00:00",
+      "final_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 267397,
+      "truncated": false,
+      "body_sha256": "c7dc02fd34410b78a58ddfa1b77888ffd58e23b24af22c902cf1ff9162b37f7d",
+      "redirect_chain": [
+        {
+          "url": "https://www.nasa.gov/what-is-artificial-intelligence/",
+          "status": 301,
+          "location": "https://www.nasa.gov/what-is-super-intelligence",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.nasa.gov/what-is-super-intelligence",
+          "status": 301,
+          "location": "https://www.nasa.gov/what-is-super-intelligence/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What is Super Intelligence? - NASA",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/podcasts-and-audio/",
+      "depth": 1,
+      "parent_url": "https://www.nasa.gov/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:20.812803+00:00",
+      "final_url": "https://www.nasa.gov/podcasts-and-audio/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 289870,
+      "truncated": false,
+      "body_sha256": "44529de9df074acf5dd2e610c9c7eff2848698378f23af08ad94fd2215248a7a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Podcasts and Audio - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "depth": 2,
+      "parent_url": "https://www.nasa.gov/news/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:21.342084+00:00",
+      "final_url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 275010,
+      "truncated": false,
+      "body_sha256": "c349429a8ff742c30956a77bffb8978acc9d222f49fae29e58ee9a6a4f7de6df",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA, Italy to Provide Update on Moon Base Plans - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/gallery/nasa-social/",
+      "depth": 3,
+      "parent_url": "https://www.nasa.gov/nasa-socials/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:22.369151+00:00",
+      "final_url": "https://www.nasa.gov/gallery/nasa-social/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 274136,
+      "truncated": false,
+      "body_sha256": "429f31c35fe5d03053b5ce58d3b132908b36dd7d8d0b4db76403b6a6007f5934",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA Social - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/general/experience-the-rollout-of-sls-hardware-for-artemis-iii/",
+      "depth": 4,
+      "parent_url": "https://www.nasa.gov/previous-nasa-socials/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:01:23.930831+00:00",
+      "final_url": "https://www.nasa.gov/general/experience-the-rollout-of-sls-hardware-for-artemis-iii/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 284090,
+      "truncated": false,
+      "body_sha256": "6627ac2b4c42f0d4e75c7a90a7b0dc6e158925d3f79d63fe59efffdc16a3054c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Experience the Rollout of SLS Hardware for Artemis III - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/nasa-artificial-intelligence-ethics/",
+      "depth": 5,
+      "parent_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:01:26.576817+00:00",
+      "final_url": "https://www.nasa.gov/nasa-super-intelligence-ethics/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 274741,
+      "truncated": false,
+      "body_sha256": "fe1e9763e651150dcb52a6f1929eba1df94da1a7221ca15372bb0a2308fcf12e",
+      "redirect_chain": [
+        {
+          "url": "https://www.nasa.gov/nasa-artificial-intelligence-ethics/",
+          "status": 301,
+          "location": "https://www.nasa.gov/nasa-super-intelligence-ethics",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.nasa.gov/nasa-super-intelligence-ethics",
+          "status": 301,
+          "location": "https://www.nasa.gov/nasa-super-intelligence-ethics/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NASA Super Intelligence Ethics - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/nasa-blogs/",
+      "depth": 1,
+      "parent_url": "https://www.nasa.gov/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:01:27.749916+00:00",
+      "final_url": "https://www.nasa.gov/nasa-blogs/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 309552,
+      "truncated": false,
+      "body_sha256": "a73f2dcc95fc45dba6fe07fd6c353c898115a2197a94d9314cd83ebcfbc25a87",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Blogs - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+      "depth": 2,
+      "parent_url": "https://www.nasa.gov/news/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:01:28.285698+00:00",
+      "final_url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 281790,
+      "truncated": false,
+      "body_sha256": "89866a00e2303da472e47575619271d3159f32eae7e2e9943647542564920550",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/ames/",
+      "depth": 3,
+      "parent_url": "https://www.nasa.gov/nasa-socials/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:01:29.300069+00:00",
+      "final_url": "https://www.nasa.gov/ames/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 365129,
+      "truncated": false,
+      "body_sha256": "1165610cc021d1ee6813c71b0fc831b09521c48ac596627461fee50ecc63f5da",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ames Research Center - NASAFacebook logoInstagram logoLinkedin logo",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/missions/station/experience-the-launch-of-nasas-spacex-crew-9-mission/",
+      "depth": 4,
+      "parent_url": "https://www.nasa.gov/previous-nasa-socials/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:01:30.887242+00:00",
+      "final_url": "https://www.nasa.gov/missions/station/experience-the-launch-of-nasas-spacex-crew-9-mission/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 291389,
+      "truncated": false,
+      "body_sha256": "9047b7dfee29c9e7a5e219bb535376702b7e4bf27c0bdeca0e21315f311ac14c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Experience the Launch of NASA\u2019s SpaceX Crew-9 Mission - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "389",
+      "domain": "nasa.gov",
+      "stratum": "101-1000",
+      "requested_url": "https://www.nasa.gov/ai-inventory/",
+      "depth": 5,
+      "parent_url": "https://www.nasa.gov/what-is-super-intelligence/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:01:33.685471+00:00",
+      "final_url": "https://www.nasa.gov/si-inventory/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000;includeSubdomains;preload"
+        ]
+      },
+      "body_bytes": 261289,
+      "truncated": false,
+      "body_sha256": "e0cb397911944e3e1ca2b869534f37cb1a0638ad9d38df3c8d33fc1d158abdae",
+      "redirect_chain": [
+        {
+          "url": "https://www.nasa.gov/ai-inventory/",
+          "status": 301,
+          "location": "https://www.nasa.gov/si-inventory",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.nasa.gov/si-inventory",
+          "status": 301,
+          "location": "https://www.nasa.gov/si-inventory/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubdomains;preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SI Inventory - NASA",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://nasa.gov/robots.txt",
+      "timestamp": "2026-12-06T02:01:04.484628+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nasa.gov/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://nasa.gov/robots.txt",
+          "status": 302,
+          "location": "https://www.nasa.gov/robots.txt"
+        }
+      ],
+      "body_sha256": "44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05",
+      "body": "User-agent: usasearch\nCrawl-delay: 1\nAllow: /\n\nUser-agent: *\nAllow: /"
+    },
+    {
+      "url": "https://www.nasa.gov/robots.txt",
+      "timestamp": "2026-12-06T02:01:05.617389+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.nasa.gov/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "44d72c5ad1a94bb45f25caaba917c39b39b383af3a121b59a5a7e46fbe3ccb05",
+      "body": "User-agent: usasearch\nCrawl-delay: 1\nAllow: /\n\nUser-agent: *\nAllow: /"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.nasa.gov",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 31.01
+}

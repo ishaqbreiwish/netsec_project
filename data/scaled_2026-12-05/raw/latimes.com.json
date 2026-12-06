@@ -1,0 +1,696 @@
+{
+  "site": {
+    "rank": "921",
+    "domain": "latimes.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://latimes.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:15.236327+00:00",
+      "final_url": "https://www.latimes.com/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1525936,
+      "truncated": false,
+      "body_sha256": "62af26e28b85f48016cfd7b7fd6defef13e369bfaa02a7d7d943ba47cb9951aa",
+      "redirect_chain": [
+        {
+          "url": "https://latimes.com/",
+          "status": 301,
+          "location": "https://www.latimes.com:443/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "News from California, across the nation and world - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/california",
+      "depth": 1,
+      "parent_url": "https://www.latimes.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:15.872181+00:00",
+      "final_url": "https://www.latimes.com/california",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 973422,
+      "truncated": false,
+      "body_sha256": "74414ebdf51939781d58939ff1bf91411f90cd61b8e2c9bf0c9c06ec994704b7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "California - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/socal/daily-pilot/",
+      "depth": 2,
+      "parent_url": "https://www.latimes.com/california",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:16.347101+00:00",
+      "final_url": "https://www.latimes.com/socal/daily-pilot/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 553702,
+      "truncated": false,
+      "body_sha256": "aa7b6b258b4f99518077145818f52f78d7961ae45d3e0ad171765ede20426250",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Daily Pilot - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "depth": 3,
+      "parent_url": "https://www.latimes.com/socal/daily-pilot/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:17.236461+00:00",
+      "final_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 878038,
+      "truncated": false,
+      "body_sha256": "a9f03d1cbe68ad3f1c9a4080c8149d66299b3b547ff7f546e4aea6c2b8c25ae0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Here are more than 100 L.A. restaurant closures in 2025 - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/people/stephanie-breijo",
+      "depth": 4,
+      "parent_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:18.547414+00:00",
+      "final_url": "https://www.latimes.com/people/stephanie-breijo",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 425542,
+      "truncated": false,
+      "body_sha256": "89a609a118ec1add99736f9aa62acfd8e36a9e2ba69cebbdcded963add9e9a0c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Stephanie Breijo - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/000001a1-d250-d12b-a1a5-df51a8200000-123",
+      "depth": 5,
+      "parent_url": "https://www.latimes.com/people/stephanie-breijo",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:18.857906+00:00",
+      "final_url": "https://www.latimes.com/000001a1-d250-d12b-a1a5-df51a8200000-123",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 400857,
+      "truncated": false,
+      "body_sha256": "40911d083fad859802550500654df055d4c2afe45f48c540e0914846fc98ebd4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Legendary downtown diner \"the Original Pantry\" reopens in DTLA - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/topic/election-2024",
+      "depth": 1,
+      "parent_url": "https://www.latimes.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:19.338785+00:00",
+      "final_url": "https://www.latimes.com/topic/election-2024",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 592864,
+      "truncated": false,
+      "body_sha256": "4bfc98cf2a670c09e5f6dcc00233ee58a7a49ee88baf983a40beafd189765058",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Election 2024 - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/opinion/story/2026-12-03/xavier-becerra-rural-early-childhood-education",
+      "depth": 2,
+      "parent_url": "https://www.latimes.com/california",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:20.184439+00:00",
+      "final_url": "https://www.latimes.com/opinion/story/2026-12-03/xavier-becerra-rural-early-childhood-education",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 523386,
+      "truncated": false,
+      "body_sha256": "f128b7508b674d1f61300142ad97dfd0b1b85d78da9f55cf8006611b088f7f80",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contributor: Becerra's legacy can begin with closing the rural gap in early childhood education - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/insights/",
+      "depth": 3,
+      "parent_url": "https://www.latimes.com/opinion/story/2026-12-03/xavier-becerra-rural-early-childhood-education",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:20.369562+00:00",
+      "final_url": "https://www.latimes.com/insights/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 450634,
+      "truncated": false,
+      "body_sha256": "6bea9fe6043b9ef7aa67c7b459a5b2bb5c25a00cb59b551c9d8fb37c7defbc3d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "L.A. Times Insights - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/about/audio-stories",
+      "depth": 4,
+      "parent_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:21.036372+00:00",
+      "final_url": "https://www.latimes.com/about/audio-stories",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 442413,
+      "truncated": false,
+      "body_sha256": "0dac47d22a64d361fb916c1b733f3759acaab19a0e8cb42bc73e0fd782fd89a1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "L.A. Times AI-Enabled Audio Stories - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/recipe/thanksgiving-oyster-dressing-with-fried-oysters",
+      "depth": 5,
+      "parent_url": "https://www.latimes.com/people/stephanie-breijo",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:21.462977+00:00",
+      "final_url": "https://www.latimes.com/recipe/thanksgiving-oyster-dressing-with-fried-oysters",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 588544,
+      "truncated": false,
+      "body_sha256": "4d80446e18900241e0dd2f2f5d6f91a95307fb52b3958a11baf5889b09662ff6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Aunt Angie's Thanksgiving oyster dressing with fried oysters Recipe - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/homeless-housing",
+      "depth": 1,
+      "parent_url": "https://www.latimes.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:22.203095+00:00",
+      "final_url": "https://www.latimes.com/homeless-housing",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 598149,
+      "truncated": false,
+      "body_sha256": "51b2f5176584eab03d2646896931b621974a057aacb92cccd9a675d09329dd60",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Housing & Homelessness - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/politics/story/2024-11-06/trump-defeats-harris-47th-president-election-2024",
+      "depth": 2,
+      "parent_url": "https://www.latimes.com/topic/election-2024",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:22.675572+00:00",
+      "final_url": "https://www.latimes.com/politics/story/2024-11-06/trump-defeats-harris-47th-president-election-2024",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 603999,
+      "truncated": false,
+      "body_sha256": "6dbb7ee6d81b3cbfc8e2f5cc08c284de4ae719031a7b0463f77ea73a1e14f797",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Trump wins 2024 U.S. presidential election, defeats Harris - Los Angeles Timestwitterfacebookenvelopeangle-double-rightangle-downangle-uplong-arrow-right",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/world-nation/story/2024-11-06/world-reacts-to-trump-victory",
+      "depth": 3,
+      "parent_url": "https://www.latimes.com/politics/story/2024-11-06/trump-defeats-harris-47th-president-election-2024",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:23.026864+00:00",
+      "final_url": "https://www.latimes.com/world-nation/story/2024-11-06/world-reacts-to-trump-victory",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 587389,
+      "truncated": false,
+      "body_sha256": "e758db3044527c5f2d0a75788d79ee615925cddc67af9515132b37a854630162",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "'Find ourselves alone': World reacts to Trump victory - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/archives/la-xpm-1998-aug-13-ca-12584-story.html",
+      "depth": 4,
+      "parent_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:23.962139+00:00",
+      "final_url": "https://www.latimes.com/archives/la-xpm-1998-aug-13-ca-12584-story.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 431934,
+      "truncated": false,
+      "body_sha256": "b76cf8e9fa2322659f6320b21d45e72ba95a97935801f3a3e0c903a5155ad581",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pub Crawling, Brennan's-Style - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/executive-team",
+      "depth": 5,
+      "parent_url": "https://www.latimes.com/about/audio-stories",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:24.307228+00:00",
+      "final_url": "https://www.latimes.com/executive-team",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 538665,
+      "truncated": false,
+      "body_sha256": "c49daa1fa6d12b76eb6fe069d0fac72bf8efa81458bb02f616b9e5b7fe579393",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Executive Team and Newsroom Leadership - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/science",
+      "depth": 1,
+      "parent_url": "https://www.latimes.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:24.878620+00:00",
+      "final_url": "https://www.latimes.com/science",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 627077,
+      "truncated": false,
+      "body_sha256": "96f774f376648fabf90d490cedc8f3aedf0206f7741490dd38ddf5918188752c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Science & Medicine - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/entertainment-arts/story/2025-10-30/kamala-harris-stops-in-l-a-on-her-book-tour",
+      "depth": 2,
+      "parent_url": "https://www.latimes.com/topic/election-2024",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:25.600240+00:00",
+      "final_url": "https://www.latimes.com/entertainment-arts/story/2025-10-30/kamala-harris-stops-in-l-a-on-her-book-tour",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 536125,
+      "truncated": false,
+      "body_sha256": "93b47f0eb7c93b2537e9e4b9745347e7ff7e7647f85951e17bd51b4bb7b00772",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Commentary: These are thirsty times. No wonder Kamala Harris' book tour is a fan fest - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/environment/story/2024-11-06/california-climate-and-pollution-goals-at-risk",
+      "depth": 3,
+      "parent_url": "https://www.latimes.com/politics/story/2024-11-06/trump-defeats-harris-47th-president-election-2024",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:26.153346+00:00",
+      "final_url": "https://www.latimes.com/environment/story/2024-11-06/california-climate-and-pollution-goals-at-risk",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 505586,
+      "truncated": false,
+      "body_sha256": "4bf56ba716aa0db98c9c14c2a4150482a5d0d9e4854a6966f615c1a6cf66ceaa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Trump victory puts California climate and pollution goals at risk - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "921",
+      "domain": "latimes.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.latimes.com/fwk0kx7rguc-123",
+      "depth": 4,
+      "parent_url": "https://www.latimes.com/food/story/2025-12-31/more-than-100-la-restaurant-closures-in-2025",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:26.657262+00:00",
+      "final_url": "https://www.latimes.com/fwk0kx7rguc-123",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 396286,
+      "truncated": false,
+      "body_sha256": "f7b9bc3a757a60c2558ff583599bde951d08868866f3d42653ca2f4ef727b94d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Watch Sean MacDonald 'Chef That!' Salmon Belly Smash Burger - Los Angeles Times",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://latimes.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:14.762591+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.latimes.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://latimes.com/robots.txt",
+          "status": 301,
+          "location": "https://www.latimes.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6dc754f82f55902704f5e1cdd1f406e0f91246ce2238c92e9634f3335f57aab7",
+      "body": "User-agent: *\nDisallow: /search\nDisallow: /recipes/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /includes/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /gs-*\n\nUser-agent: Googlebot-News\nDisallow: /*-ugc-*.html\nDisallow: /about/\nDisallow: /cbp-*.html\nDisallow: /*/cbp-*.html\nDisallow: /bp/*\nDisallow: /*-adstory.html\nDisallow: /*sns-ap\nDisallow: /*photogallery\nDisallow: /brandpublishing/\nDisallow: /*/brandpublishing/\nDisallow: /shopping/\nDisallow: /*/shopping/\nDisallow: /paid-posts/\nDisallow: /*/paid-posts/\nDisallow: /search\nDisallow: /*/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /sponsored/\nDisallow: /*/sponsored/\n\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: discobot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nSitemap: https://www.latimes.com/sitemaps/sitemap.xml\nSitemap: https://www.latimes.com/news-sitemap.xml"
+    },
+    {
+      "url": "https://www.latimes.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:15.235879+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.latimes.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6dc754f82f55902704f5e1cdd1f406e0f91246ce2238c92e9634f3335f57aab7",
+      "body": "User-agent: *\nDisallow: /search\nDisallow: /recipes/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /includes/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /gs-*\n\nUser-agent: Googlebot-News\nDisallow: /*-ugc-*.html\nDisallow: /about/\nDisallow: /cbp-*.html\nDisallow: /*/cbp-*.html\nDisallow: /bp/*\nDisallow: /*-adstory.html\nDisallow: /*sns-ap\nDisallow: /*photogallery\nDisallow: /brandpublishing/\nDisallow: /*/brandpublishing/\nDisallow: /shopping/\nDisallow: /*/shopping/\nDisallow: /paid-posts/\nDisallow: /*/paid-posts/\nDisallow: /search\nDisallow: /*/search\nDisallow: /changebrowser\nDisallow: /thirdpartyservice\nDisallow: /*/thirdpartyservice\nDisallow: /config/\nDisallow: /*/config\nDisallow: /dzcfg\nDisallow: /*/dzcfg\nDisallow: /*/test-template\nDisallow: /test/\nDisallow: /_comments/\nDisallow: /deeplinkid/\nDisallow: /searchsuggest\nDisallow: /*/searchsuggest\nDisallow: /svgimageproc\nDisallow: /hive/\nDisallow: /get-galleryfragment*\nDisallow: /sponsored/\nDisallow: /*/sponsored/\n\nUser-agent: Twitterbot\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: AmazonAdBot\nAllow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: discobot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: ImagesiftBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nSitemap: https://www.latimes.com/sitemaps/sitemap.xml\nSitemap: https://www.latimes.com/news-sitemap.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.latimes.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.84
+}

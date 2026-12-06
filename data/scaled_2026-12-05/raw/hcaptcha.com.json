@@ -1,0 +1,698 @@
+{
+  "site": {
+    "rank": "186",
+    "domain": "hcaptcha.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://hcaptcha.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:31.764557+00:00",
+      "final_url": "https://www.hcaptcha.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 102883,
+      "truncated": false,
+      "body_sha256": "d53b5e8d1d944620599b14ef413f36e2eec2df7e705796e8d9fb917b55369376",
+      "redirect_chain": [
+        {
+          "url": "https://hcaptcha.com/",
+          "status": 302,
+          "location": "https://www.hcaptcha.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha: Real-Time Bot Detection & Fraud Prevention",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/pro",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:32.524159+00:00",
+      "final_url": "https://www.hcaptcha.com/pro",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 45628,
+      "truncated": false,
+      "body_sha256": "195512dc3eb39f952774bf1c724601569f221610a5e51c5fade56439bb133926",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Invisible Captcha Solution | hCaptcha Pro",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/learning/integrations/",
+      "depth": 2,
+      "parent_url": "https://www.hcaptcha.com/pro",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:32.807992+00:00",
+      "final_url": "https://www.hcaptcha.com/learning/integrations/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 68033,
+      "truncated": false,
+      "body_sha256": "e212580c403401bf2baba33802592c8cdf075f9534246b443085a600be12f94a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha Integration Guides and Overviews",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/enterprise",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:33.277231+00:00",
+      "final_url": "https://www.hcaptcha.com/enterprise",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 91515,
+      "truncated": false,
+      "body_sha256": "7e9e780b5b54382e0c553ab4213074b4da75bcf594cce7915991a2aed6df3ecb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Enterprise Bot & Fraud Management Platform | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/bot-detection",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:33.836180+00:00",
+      "final_url": "https://www.hcaptcha.com/bot-detection",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 82920,
+      "truncated": false,
+      "body_sha256": "ccc6050a2b8590630b8e291f82e1858158fd244c7b5375885b4b87d5ce856ac7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Bot Detection Software & Bot Management | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/industries/retail-ecommerce/",
+      "depth": 2,
+      "parent_url": "https://www.hcaptcha.com/bot-detection",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:34.302893+00:00",
+      "final_url": "https://www.hcaptcha.com/industries/retail-ecommerce/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 54027,
+      "truncated": false,
+      "body_sha256": "1d9145cdf8133f3310e17037cedba9518a0912bd4693b1b40efffc9f6cc87312",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "E-commerce Bot Protection & Fraud Prevention | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/user-journeys",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:34.790316+00:00",
+      "final_url": "https://www.hcaptcha.com/user-journeys",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 83994,
+      "truncated": false,
+      "body_sha256": "a116a3287d1c0d3a7464044236c1e58fc96d7ce81eed1fa847610934c1ec4a74",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Real-Time Fraud Detection Software | hCaptcha User Journeys",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/mfa",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:35.315394+00:00",
+      "final_url": "https://www.hcaptcha.com/mfa",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 59870,
+      "truncated": false,
+      "body_sha256": "5b0c904461713ceda36aa52642628677a16a247b16033107ac9b8b7d48fe5092",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Stop SMS Pumping & Toll Fraud | hCaptcha MFA",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/agent-controls",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:35.809547+00:00",
+      "final_url": "https://www.hcaptcha.com/agent-controls",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 42871,
+      "truncated": false,
+      "body_sha256": "66dc743ad9da7b755ce0c2db146a552e344ed0c72c5d84732d5ad29b7ac59dbb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Agent Controls: Detect and Manage Agents | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/blog/web-bot-auth",
+      "depth": 2,
+      "parent_url": "https://www.hcaptcha.com/agent-controls",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:36.305237+00:00",
+      "final_url": "https://www.hcaptcha.com/blog/web-bot-auth",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 37869,
+      "truncated": false,
+      "body_sha256": "91a15b09cbc934031feb46bd2277c6401cb9093ef28ebe6582096c44a7635cf3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Web Bot Auth: How hCaptcha Supports it | Blog - hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/labeling",
+      "depth": 3,
+      "parent_url": "https://www.hcaptcha.com/blog/web-bot-auth",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:36.811898+00:00",
+      "final_url": "https://www.hcaptcha.com/labeling",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 60648,
+      "truncated": false,
+      "body_sha256": "d334d7b8329628d555c02f170a21d9368b02bfc18e97cae15830e2288e88439f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha - Data Labeling",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/signup-interstitial",
+      "depth": 4,
+      "parent_url": "https://www.hcaptcha.com/labeling",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:37.358276+00:00",
+      "final_url": "https://www.hcaptcha.com/signup-interstitial",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 40796,
+      "truncated": false,
+      "body_sha256": "bd9c8918477a90cbedee4c217fab93d53424b4bae252ab3e4c8ad718553892fe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha - Signup Options",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/support-interstitial",
+      "depth": 3,
+      "parent_url": "https://www.hcaptcha.com/blog/web-bot-auth",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:37.892975+00:00",
+      "final_url": "https://www.hcaptcha.com/support-interstitial",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 33696,
+      "truncated": false,
+      "body_sha256": "0b93007647d9851689decc4f3eed6310bb8f542d958d8715c69c46891aed3d3c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Support Interstitial",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/account-defense",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:38.981409+00:00",
+      "final_url": "https://www.hcaptcha.com/account-defense",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 60263,
+      "truncated": false,
+      "body_sha256": "8afff0dba500a13868dd7d15cb810abd6e59520db346888eb466977428dca124",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Account Takeover Protection | hCaptcha Account Defense",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/fraud-protection",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:39.100134+00:00",
+      "final_url": "https://www.hcaptcha.com/fraud-protection",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 71510,
+      "truncated": false,
+      "body_sha256": "a017a3a661e6ffc15381be10b55ccbd07e463e29d389a47f1426a3aaabca76d7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Payment Fraud Prevention Software | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/private-learning",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:39.843510+00:00",
+      "final_url": "https://www.hcaptcha.com/private-learning",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 67572,
+      "truncated": false,
+      "body_sha256": "eb51a74b4cbfcd480d7eef040d968891fa8aa0343d02dc6639b83c33b0285386",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Machine Learning Fraud Protection | hCaptcha Private Learning",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/managed-defense",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:40.170619+00:00",
+      "final_url": "https://www.hcaptcha.com/managed-defense",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 53054,
+      "truncated": false,
+      "body_sha256": "abd188be062237604823430f290810e4bd251e345cd5470c8d25b280f8f998bf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Managed Defense for Bots & Fraud | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/account-takeovers",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:40.634707+00:00",
+      "final_url": "https://www.hcaptcha.com/account-takeovers",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 72990,
+      "truncated": false,
+      "body_sha256": "41308db4a01fe1bb03985315de3bddd8a0af795dd00968af7bb0a9a8bad7f230",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Account Takeover Fraud Prevention & Detection | hCaptcha",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/multi-accounting-collusion",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:41.198123+00:00",
+      "final_url": "https://www.hcaptcha.com/multi-accounting-collusion",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 52985,
+      "truncated": false,
+      "body_sha256": "fbe9ff709f68020230b4401d7874ca3a092592591d6a9db0a8eb5268f9ead08e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha Multi-Accounting | Prevent Coordinated Abuse",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "186",
+      "domain": "hcaptcha.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.hcaptcha.com/account-sharing",
+      "depth": 1,
+      "parent_url": "https://www.hcaptcha.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:41.643101+00:00",
+      "final_url": "https://www.hcaptcha.com/account-sharing",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' analytics.hcaptcha.com a.hcaptcha.com js.hcaptcha.com newassets.hcaptcha.com hcaptcha.com u.hcaptcha.com static.cloudflareinsights.com *.hsforms.net *.hsforms.com *.hs-scripts.com static.hsappstatic.net 'unsafe-inline'; style-src 'self' 'unsafe-inline' 'unsafe-hashes'; object-src 'self' uploads-ssl.webflow.com; base-uri 'self'; connect-src 'self' website-i18n.hcaptcha.com analytics.hcaptcha.com a.hcaptcha.com a2.hcaptcha.com accounts.hcaptcha.com newassets.hcaptcha.com assets.hcaptcha.com *.w.hcaptcha.com sentry.hcaptcha.com u.hcaptcha.com webflow.com cloudflareinsights.com *.hsforms.com *.hsforms.net *.hubapi.com; font-src 'self' data:; frame-src 'self' newassets.hcaptcha.com assets.hcaptcha.com *.hsforms.net *.hsforms.com; img-src 'self' *.hsforms.net *.hsforms.com; manifest-src 'self'; media-src 'self'; worker-src 'none'; frame-ancestors 'self' newassets.hcaptcha.com assets.hcaptcha.com a.hcaptcha.com dashboard.hcaptcha.com; upgrade-insecure-requests; report-uri https://sentry.hcaptcha.com/api/6/security/?sentry_key=30910f52569b4c17b1081ead2dae43b4&sentry_environment=prod&sentry_release=hcaptcha-csp1;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 55531,
+      "truncated": false,
+      "body_sha256": "ae65e02493deb34b782c97b37601aab8acb0a9ae45d2d53c4a9ee2b572161032",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "hCaptcha Account Sharing | Detect & Control Policy Abuse",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://hcaptcha.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:31.454048+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.hcaptcha.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://hcaptcha.com/robots.txt",
+          "status": 302,
+          "location": "https://www.hcaptcha.com/robots.txt"
+        }
+      ],
+      "body_sha256": "27d24f57ae50401547cf1f9ff1ceed290928d997acf8db046756f5d4487febe2",
+      "body": "User-Agent: *\nDisallow: /cdn-cgi/\nDisallow: /static/\nAllow: /\n\nSitemap: https://www.hcaptcha.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.hcaptcha.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:31.764526+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.hcaptcha.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "27d24f57ae50401547cf1f9ff1ceed290928d997acf8db046756f5d4487febe2",
+      "body": "User-Agent: *\nDisallow: /cdn-cgi/\nDisallow: /static/\nAllow: /\n\nSitemap: https://www.hcaptcha.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.hcaptcha.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 11.14
+}

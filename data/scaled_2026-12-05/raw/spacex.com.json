@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "3375",
+    "domain": "spacex.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3375",
+      "domain": "spacex.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://spacex.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:13.611323+00:00",
+      "final_url": "https://www.spacex.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 3495,
+      "truncated": false,
+      "body_sha256": "ab68ca296e5faceb257bde0ee0fb0c6790a34c989aa3be055b22d1515fb1d67e",
+      "redirect_chain": [
+        {
+          "url": "https://spacex.com/",
+          "status": 302,
+          "location": "https://www.spacex.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "SpaceX",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://spacex.com/robots.txt",
+      "timestamp": "2026-12-06T02:05:13.124373+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.spacex.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://spacex.com/robots.txt",
+          "status": 302,
+          "location": "https://www.spacex.com/robots.txt"
+        }
+      ],
+      "body_sha256": "8ddf94caa48443c887e40126673112ae24e61e00d96b97771d513521b3b83df2",
+      "body": "<!DOCTYPE html><html><head><title>WebContentNotFound</title></head><body><h1>The requested content does not exist.</h1><p><ul><li>HttpStatusCode: 404</li><li>ErrorCode: WebContentNotFound</li><li>RequestId : 2314ba42-201e-0064-4025-858f32000000</li><li>TimeStamp : 2026-12-06T02:02:34.6942619Z</li></ul></p><script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\" integrity=\"sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==\" data-cf-beacon='{\"version\":\"2024.11.0\",\"token\":\"f15be3f6a440427ab712d7ed8a4ab7f0\",\"spa\":2}' crossorigin=\"anonymous\"></script>\n</body></html>"
+    },
+    {
+      "url": "https://www.spacex.com/robots.txt",
+      "timestamp": "2026-12-06T02:05:13.611306+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://www.spacex.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8ddf94caa48443c887e40126673112ae24e61e00d96b97771d513521b3b83df2",
+      "body": "<!DOCTYPE html><html><head><title>WebContentNotFound</title></head><body><h1>The requested content does not exist.</h1><p><ul><li>HttpStatusCode: 404</li><li>ErrorCode: WebContentNotFound</li><li>RequestId : 2314ba42-201e-0064-4025-858f32000000</li><li>TimeStamp : 2026-12-06T02:02:34.6942619Z</li></ul></p><script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\" integrity=\"sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==\" data-cf-beacon='{\"version\":\"2024.11.0\",\"token\":\"f15be3f6a440427ab712d7ed8a4ab7f0\",\"spa\":2}' crossorigin=\"anonymous\"></script>\n</body></html>"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.spacex.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.42
+}

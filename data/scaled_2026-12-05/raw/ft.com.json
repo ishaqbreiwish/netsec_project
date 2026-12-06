@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "583",
+    "domain": "ft.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "583",
+      "domain": "ft.com",
+      "stratum": "101-1000",
+      "requested_url": "https://ft.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:40.318604+00:00",
+      "final_url": "https://www.ft.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 270215,
+      "truncated": false,
+      "body_sha256": "537cbd06d8ac4544ae417eae3cee3a0de33b86feed0bb506c36ea38b26ad4b5b",
+      "redirect_chain": [
+        {
+          "url": "https://ft.com/",
+          "status": 301,
+          "location": "https://www.ft.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ft.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:39.374120+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ft.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ft.com/robots.txt",
+          "status": 301,
+          "location": "https://www.ft.com/robots.txt"
+        }
+      ],
+      "body_sha256": "86fc2abeb6ec5f26ff92352e7cec2ffa330c910ca295b4d524b5e007b690a31d",
+      "body": "# All use of FT content is subject to the Terms & Conditions and\n# Copyright Policy set out on FT.com\n\n# We expressly prohibit any use of our content or data for any\n# machine learning or artificial intelligence purposes, including\n# the training or development of AI technologies or machine learning\n# language models.\n#\n# For any licensing queries please contact content.licensing@ft.com\n\nSitemap: https://www.ft.com/sitemaps/index.xml\n\nUser-agent: *\nDisallow: /__\nDisallow: /_fs-ch\nDisallow: /article/e63d8640-eeb3-4473-b0ad-aa6aec16d9fe\nDisallow: /buy/\nDisallow: /cancel/\nDisallow: /join/\nDisallow: /login\nDisallow: /myft\nDisallow: /offline/\nDisallow: /page-resources\nDisallow: /preferences/manage-cookies\nDisallow: /register/\nDisallow: /search\nDisallow: /signup\nAllow: /__origami/\nAllow: /__assets/\nCrawl-Delay: 1\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /*?syn-25a6b1a6=1\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.ft.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:40.318474+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ft.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "86fc2abeb6ec5f26ff92352e7cec2ffa330c910ca295b4d524b5e007b690a31d",
+      "body": "# All use of FT content is subject to the Terms & Conditions and\n# Copyright Policy set out on FT.com\n\n# We expressly prohibit any use of our content or data for any\n# machine learning or artificial intelligence purposes, including\n# the training or development of AI technologies or machine learning\n# language models.\n#\n# For any licensing queries please contact content.licensing@ft.com\n\nSitemap: https://www.ft.com/sitemaps/index.xml\n\nUser-agent: *\nDisallow: /__\nDisallow: /_fs-ch\nDisallow: /article/e63d8640-eeb3-4473-b0ad-aa6aec16d9fe\nDisallow: /buy/\nDisallow: /cancel/\nDisallow: /join/\nDisallow: /login\nDisallow: /myft\nDisallow: /offline/\nDisallow: /page-resources\nDisallow: /preferences/manage-cookies\nDisallow: /register/\nDisallow: /search\nDisallow: /signup\nAllow: /__origami/\nAllow: /__assets/\nCrawl-Delay: 1\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\nAllow: /*?syn-25a6b1a6=1\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: omgilibot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: NewsNow\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: FacebookBot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Meta-ExternalFetcher\nDisallow: /\n\nUser-agent: Meta-WebIndexer\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.ft.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.26
+}

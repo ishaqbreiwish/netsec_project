@@ -1,0 +1,40 @@
+{
+  "site": {
+    "rank": "883",
+    "domain": "company-target.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "883",
+      "domain": "company-target.com",
+      "stratum": "101-1000",
+      "requested_url": "https://company-target.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:02.132775+00:00",
+      "error": "robots_denied",
+      "final_url": "https://company-target.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://company-target.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:02.171848+00:00",
+      "decision": "conservative_block_error",
+      "error": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.04
+}

@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "21",
+    "domain": "mail.ru",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "21",
+      "domain": "mail.ru",
+      "stratum": "1-100",
+      "requested_url": "https://mail.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:14.941205+00:00",
+      "error": "robots_denied",
+      "final_url": "https://mail.ru/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mail.ru/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.501140+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://mail.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "d3fd6768e203ab4008918459ce8d1ccc9e31d703cc01c9765902bcfc894822bf",
+      "body": "User-agent: *\nAllow: /*.css\nAllow: /*.jpg\nAllow: /*.gif\nAllow: /*.png\nAllow: /v/j/*.js\nAllow: /$\nDisallow: /\n\nUser-agent: Googlebot\nAllow: /*.css\nAllow: /*.jpg\nAllow: /*.gif\nAllow: /*.png\nAllow: /v/j/*.js\nDisallow: *?\nDisallow: *search\nDisallow: *auth\nDisallow: *api\n\nUser-agent: Yandex\nAllow: /*.css\nAllow: /*.jpg\nAllow: /*.gif\nAllow: /*.png\nAllow: /v/j/*.js\nAllow: /$\nDisallow: /\n\nUser-agent: Twitterbot\nDisallow: /\nAllow: /?logo=\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.56
+}

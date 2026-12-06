@@ -1,0 +1,92 @@
+{
+  "site": {
+    "rank": "954",
+    "domain": "perplexity.ai",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "954",
+      "domain": "perplexity.ai",
+      "stratum": "101-1000",
+      "requested_url": "https://perplexity.ai/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:25.735611+00:00",
+      "final_url": "https://www.perplexity.ai/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "object-src 'none'; base-uri 'self'; form-action 'self' perplexity-app: https://onedrive.live.com https://*.sharepoint.com https://*.paypal.com https://*.venmo.com; frame-ancestors 'self' https://onedrive.live.com https://*.sharepoint.com https://app.athina.ai; upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [
+          "script-src 'sha256-LgCGb6zRdmniK+vOZIu10D/3s7atcvr/3NkZIVNTfwk=' 'strict-dynamic' https: 'wasm-unsafe-eval' 'sha256-m6zwpSfkfkKEuBiwZwd/qwT86JrTMzWG2/kEMXYg5aM=' 'sha256-/OvYzVUFIKEwzvNa56TbIA5ZzbtYrvNUm0AVmQFTVss=' 'sha256-8ZbKZEoMGKgqD3slQ20N2LMu2Zffd+203oT67Om7/JI='; script-src-attr 'none'; worker-src 'self' blob:; object-src 'none'; base-uri 'self', script-src 'self' https://pplx-next-static-public.perplexity.ai https://r2cdn.perplexity.ai/js/count/0.1.0/loader.min.js https://www.dubcdn.com/analytics/script.js https://accounts.google.com/gsi/client https://apis.google.com/js/api.js https://apis.google.com/_/scs/abc-static/_/js/ https://www.youtube.com/iframe_api https://www.youtube.com/s/player/ https://js.stripe.com https://*.js.stripe.com https://www.dropbox.com/static/api/2/dropins.js https://cdn01.boxcdn.net/platform/elements/ https://ah-cdn.merge.dev https://decagon.ai https://cdn.usecanopy.com 'unsafe-inline' 'wasm-unsafe-eval'; worker-src 'self' blob:"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 21124,
+      "truncated": false,
+      "body_sha256": "74b8f316ca53b528594dbc4651c8febc8faa0398d6a5f9c2e93cef97292e1816",
+      "redirect_chain": [
+        {
+          "url": "https://perplexity.ai/",
+          "status": 301,
+          "location": "https://www.perplexity.ai/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Perplexity",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://perplexity.ai/robots.txt",
+      "timestamp": "2026-12-06T02:03:25.245350+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.perplexity.ai/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://perplexity.ai/robots.txt",
+          "status": 301,
+          "location": "https://www.perplexity.ai/robots.txt"
+        }
+      ],
+      "body_sha256": "61a382a561deb35d5e51f8800f2f00e166a516874e40c475d38f8c690b0481f5",
+      "body": "# https://www.robotstxt.org/robotstxt.html\nUser-agent: *\nDisallow: /*?*q=\nDisallow: /search/new\nDisallow: /search?*/\nDisallow: /marketing/prerelease/\nDisallow: /external-edit/\nDisallow: /onboarding/\nDisallow: /cos/\nDisallow: /join/\nUser-agent: Googlebot\nDisallow: /*?*q=\nDisallow: /search*\nDisallow: /search?*/\nDisallow: /marketing/prerelease/\nDisallow: /external-edit/\nDisallow: /onboarding/\nDisallow: /cos/\nDisallow: /join/\nSitemap: https://www.perplexity.ai/sitemap.xml\nSitemap: https://www.perplexity.ai/help-center/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.perplexity.ai/robots.txt",
+      "timestamp": "2026-12-06T02:03:25.735523+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.perplexity.ai/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "61a382a561deb35d5e51f8800f2f00e166a516874e40c475d38f8c690b0481f5",
+      "body": "# https://www.robotstxt.org/robotstxt.html\nUser-agent: *\nDisallow: /*?*q=\nDisallow: /search/new\nDisallow: /search?*/\nDisallow: /marketing/prerelease/\nDisallow: /external-edit/\nDisallow: /onboarding/\nDisallow: /cos/\nDisallow: /join/\nUser-agent: Googlebot\nDisallow: /*?*q=\nDisallow: /search*\nDisallow: /search?*/\nDisallow: /marketing/prerelease/\nDisallow: /external-edit/\nDisallow: /onboarding/\nDisallow: /cos/\nDisallow: /join/\nSitemap: https://www.perplexity.ai/sitemap.xml\nSitemap: https://www.perplexity.ai/help-center/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.perplexity.ai",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.34
+}

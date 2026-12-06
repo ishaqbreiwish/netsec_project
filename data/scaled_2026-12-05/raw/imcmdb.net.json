@@ -1,0 +1,40 @@
+{
+  "site": {
+    "rank": "305",
+    "domain": "imcmdb.net",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "305",
+      "domain": "imcmdb.net",
+      "stratum": "101-1000",
+      "requested_url": "https://imcmdb.net/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:48.419964+00:00",
+      "error": "robots_denied",
+      "final_url": "https://imcmdb.net/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://imcmdb.net/robots.txt",
+      "timestamp": "2026-12-06T02:00:58.431081+00:00",
+      "decision": "conservative_block_error",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 10.01
+}

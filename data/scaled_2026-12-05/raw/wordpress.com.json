@@ -1,0 +1,663 @@
+{
+  "site": {
+    "rank": "100",
+    "domain": "wordpress.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:18.168852+00:00",
+      "final_url": "https://wordpress.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 881987,
+      "truncated": false,
+      "body_sha256": "ca99020e894fc32c4914485357630b3346838815464bdb6e6b1aae603f132d3c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.com: Everything You Need to Build Your Website",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/support/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:18.993842+00:00",
+      "final_url": "https://wordpress.com/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 278043,
+      "truncated": false,
+      "body_sha256": "ce4f0d8c6021de3181c2fe1cc188224039bfa6ea5563fc7a9d77fd2fedef07d7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.com Help Center | WordPress.com Support",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/start/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:19.250614+00:00",
+      "final_url": "https://wordpress.com/start/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'report-sample' 'nonce-cde2f1f566a505f29ee0b377c7c306a382b04797d2210fe4a91c8dc7db258d7b82af051bd372e3bf5b58aa486c4fe016' stats.wp.com https://s0.wp.com https://widgets.wp.com *.wordpress.com https://apis.google.com https://appleid.cdn-apple.com www.google-analytics.com use.typekit.net js.stripe.com js.verygoodvault.com www.paypal.com www.paypalobjects.com cdn.siftscience.com survey.survicate.com surveys-static-prd.survicate-cdn.com https://cdn.smooch.io https://static.zdassets.com *.zendesk.com https://www.gstatic.com https://static.ads-twitter.com https://connect.facebook.net https://snap.licdn.com www.redditstatic.com https://analytics.tiktok.com https://bzrcdn.openai.com/ https://bzr.openai.com/ https://a.quora.com www.googletagmanager.com https://accounts.google.com https://bat.bing.com https://blackbox-api.wp.com; base-uri 'none'; style-src 'self' *.wp.com https://fonts.googleapis.com use.typekit.net surveys-static-prd.survicate-cdn.com https://cdn.smooch.io https://www.gstatic.com 'unsafe-inline'; form-action 'self'; object-src 'none'; img-src 'self' data: *.wp.com *.wp.org https://wordpress.com *.wordpress.com *.files.wordpress.com *.gravatar.com https://cdn.bsky.app https://video.bsky.app https://video.cdn.bsky.app https://t.co https://www.google-analytics.com *.doubleclick.net https://analytics.twitter.com https://www.facebook.com https://alb.reddit.com https://*.google.com https://*.google.com.my https://*.google.co.uk https://*.google.de https://*.google.fr https://*.google.es https://*.google.it https://*.google.ca https://*.google.com.au https://*.google.co.jp https://*.google.com.br https://*.google.com.pk https://*.google.co.in https://*.google.com.mx https://*.google.nl https://*.google.co.id https://*.google.cd https://*.google.lu https://*.google.com.tr https://*.google.sm https://*.google.com.ng https://*.google.co.ma https://*.google.ro https://*.googletagmanager.com https://gravatar.com https://linkmaker.itunes.apple.com https://cdn.smooch.io https://bat.bing.com https://amplifypixel.outbrain.com https://hexagon-analytics.com https://img.youtube.com *.ads.linkedin.com https://ps.w.org https://ts.w.org https://s.w.org https://woocommerce.com localhost:8888 p.typekit.net https://q.quora.com; frame-src 'self' https://public-api.wordpress.com https://accounts.google.com/ https://www.googletagmanager.com https://jetpack.com *.doubleclick.net *.wordpress.com js.stripe.com *.stripe.com *.verygoodsecurity.com www.paypal.com *.paypal.com https://blackbox-api.wp.com; font-src 'self' *.wp.com https://fonts.gstatic.com use.typekit.net https://woocommerce.com surveys-static-prd.survicate-cdn.com https://cdn.smooch.io data:; media-src 'self' blob: https://video.bsky.app https://video.cdn.bsky.app; connect-src 'self' https://*.wordpress.com/ wss://*.wordpress.com https://*.wp.com https://wordpress.com *.doubleclick.net https://api.wordpress.org https://pixel.wp.com https://*.google.com www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://bat.bing.com https://px.ads.linkedin.com https://*.survicate.com *.reddit.com https://video.bsky.app https://video.cdn.bsky.app https://analytics.tiktok.com https://analytics-ipv6.tiktokw.us https://a.quora.com *.stripe.com api.stripe.com *.verygoodsecurity.com *.paypal.com *.zendesk.com wss://*.zendesk.com https://ekr.zdassets.com https://*.config.smooch.io https://*.openai.com https://t.co https://analytics.twitter.com; report-uri /cspreport"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 128379,
+      "truncated": false,
+      "body_sha256": "8e00503b2d4324d383d8a3ba3004668b9af12448786fa4a306d84d1ab74c449a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/pricing/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:19.931923+00:00",
+      "final_url": "https://wordpress.com/pricing/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 691129,
+      "truncated": false,
+      "body_sha256": "1ca3b87a49e1b06bf0a603519c3a0785df801bab814e5bb9d3bdd9434e28a0aa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.com Pricing | Find the Right Plan for You",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/de/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:20.517090+00:00",
+      "final_url": "https://wordpress.com/de/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 262993,
+      "truncated": false,
+      "body_sha256": "42503c552204bbc69c3103c36ec8fd34608d70b1df5e7e08f134ce27fb1e5a49",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Support \u2013 Der offizielle WordPress.com-Kundensupport",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/log-in/de",
+      "depth": 3,
+      "parent_url": "https://wordpress.com/de/support/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:21.262123+00:00",
+      "final_url": "https://wordpress.com/log-in/de",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 1762,
+      "truncated": false,
+      "body_sha256": "fc89e2a14f48c43f7c85082a9360f737c7b13e2180a76370e7ae7a4ed6e3355f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/setup/domain-transfer/de",
+      "depth": 3,
+      "parent_url": "https://wordpress.com/de/support/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:21.308032+00:00",
+      "final_url": "https://wordpress.com/setup/domain-transfer/de",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [
+          "default-src 'self'; script-src 'self' 'report-sample' 'nonce-236e32d43cb76b054aa2b08319b52876287d932d93b48a6c07a14a2d66fc2ee2c3e7f970fca1195d068fa09c11b9559a' stats.wp.com https://s0.wp.com https://widgets.wp.com *.wordpress.com https://apis.google.com https://appleid.cdn-apple.com www.google-analytics.com use.typekit.net js.stripe.com js.verygoodvault.com www.paypal.com www.paypalobjects.com cdn.siftscience.com survey.survicate.com surveys-static-prd.survicate-cdn.com https://cdn.smooch.io https://static.zdassets.com *.zendesk.com https://www.gstatic.com https://static.ads-twitter.com https://connect.facebook.net https://snap.licdn.com www.redditstatic.com https://analytics.tiktok.com https://bzrcdn.openai.com/ https://bzr.openai.com/ https://a.quora.com www.googletagmanager.com https://accounts.google.com https://bat.bing.com https://blackbox-api.wp.com; base-uri 'none'; style-src 'self' *.wp.com https://fonts.googleapis.com use.typekit.net surveys-static-prd.survicate-cdn.com https://cdn.smooch.io https://www.gstatic.com 'unsafe-inline'; form-action 'self'; object-src 'none'; img-src 'self' data: *.wp.com *.wp.org https://wordpress.com *.wordpress.com *.files.wordpress.com *.gravatar.com https://cdn.bsky.app https://video.bsky.app https://video.cdn.bsky.app https://t.co https://www.google-analytics.com *.doubleclick.net https://analytics.twitter.com https://www.facebook.com https://alb.reddit.com https://*.google.com https://*.google.com.my https://*.google.co.uk https://*.google.de https://*.google.fr https://*.google.es https://*.google.it https://*.google.ca https://*.google.com.au https://*.google.co.jp https://*.google.com.br https://*.google.com.pk https://*.google.co.in https://*.google.com.mx https://*.google.nl https://*.google.co.id https://*.google.cd https://*.google.lu https://*.google.com.tr https://*.google.sm https://*.google.com.ng https://*.google.co.ma https://*.google.ro https://*.googletagmanager.com https://gravatar.com https://linkmaker.itunes.apple.com https://cdn.smooch.io https://bat.bing.com https://amplifypixel.outbrain.com https://hexagon-analytics.com https://img.youtube.com *.ads.linkedin.com https://ps.w.org https://ts.w.org https://s.w.org https://woocommerce.com localhost:8888 p.typekit.net https://q.quora.com; frame-src 'self' https://public-api.wordpress.com https://accounts.google.com/ https://www.googletagmanager.com https://jetpack.com *.doubleclick.net *.wordpress.com js.stripe.com *.stripe.com *.verygoodsecurity.com www.paypal.com *.paypal.com https://blackbox-api.wp.com; font-src 'self' *.wp.com https://fonts.gstatic.com use.typekit.net https://woocommerce.com surveys-static-prd.survicate-cdn.com https://cdn.smooch.io data:; media-src 'self' blob: https://video.bsky.app https://video.cdn.bsky.app; connect-src 'self' https://*.wordpress.com/ wss://*.wordpress.com https://*.wp.com https://wordpress.com *.doubleclick.net https://api.wordpress.org https://pixel.wp.com https://*.google.com www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com https://www.facebook.com https://bat.bing.com https://px.ads.linkedin.com https://*.survicate.com *.reddit.com https://video.bsky.app https://video.cdn.bsky.app https://analytics.tiktok.com https://analytics-ipv6.tiktokw.us https://a.quora.com *.stripe.com api.stripe.com *.verygoodsecurity.com *.paypal.com *.zendesk.com wss://*.zendesk.com https://ekr.zdassets.com https://*.config.smooch.io https://*.openai.com https://t.co https://analytics.twitter.com; report-uri /cspreport"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 139626,
+      "truncated": false,
+      "body_sha256": "82fd664c52d2f58d3622d3ff84ebe1967fd6a8ac12a6b316901a05c7215c8e80",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.comWordPress",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/website-builder/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:22.037290+00:00",
+      "final_url": "https://wordpress.com/website-builder/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 279704,
+      "truncated": false,
+      "body_sha256": "1d48bda95f60f043712c12d824cf9a02cf11e28fef27eef6f8c6079a6022474e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Website Builder \u2014 Create a Website Free | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/es/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:22.594746+00:00",
+      "final_url": "https://wordpress.com/es/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 257167,
+      "truncated": false,
+      "body_sha256": "17a589de4343c789e2d7fbdead2d0ae3b25fc7d5ab611d14d6b602538e36b04d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Servicio de soporte WordPress.com \u2013 Atenci\u00f3n al cliente oficial de WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/ecommerce/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:23.219992+00:00",
+      "final_url": "https://wordpress.com/ecommerce/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 296166,
+      "truncated": false,
+      "body_sha256": "5c49c17c27eb3bb933e98ab3004a10e72cb584f1172e324433c75857ff5f1bb2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Best Ecommerce Platform for WordPress | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/fr/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:23.403420+00:00",
+      "final_url": "https://wordpress.com/fr/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 264144,
+      "truncated": false,
+      "body_sha256": "2d7689a6802cdc3ed929afb03178f1956ee230f1d327501d0ee4e7da0a03f4bf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Assistance WordPress.com \u2013 Support officiel pour utilisateurs",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/ai-website-builder/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:24.299724+00:00",
+      "final_url": "https://wordpress.com/ai-website-builder/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 323345,
+      "truncated": false,
+      "body_sha256": "da0d39ea666972f9c5cf5c5dba41f5baeced5811ed5b471c1ab9ba021f39af26",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI Website Builder | Create a WordPress.com Site in Minutes",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/id/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:24.421901+00:00",
+      "final_url": "https://wordpress.com/id/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 257374,
+      "truncated": false,
+      "body_sha256": "f167fcf092273ab2fd5d199516ef5cb7a7fc9da49029c5128d9cc9576ae89fab",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dukungan \u2013 Dukungan Pelanggan WordPress.com Resmi",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/create-blog/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:25.219370+00:00",
+      "final_url": "https://wordpress.com/create-blog/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 409932,
+      "truncated": false,
+      "body_sha256": "dce78d4fea5d65edad8ae00807a93e282c8801176f9f3e3528b72e3f2d63f072",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Blog Hosting \u2013 Free Blogging Platform | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/it/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:25.550409+00:00",
+      "final_url": "https://wordpress.com/it/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 260567,
+      "truncated": false,
+      "body_sha256": "3df2800693fdaafec9ba496ef341036e3b867ab519f66b06f1e910b6dea245c7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Supporto \u2013 Supporto personalizzato ufficiale di WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/newsletter/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:26.346205+00:00",
+      "final_url": "https://wordpress.com/newsletter/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 381979,
+      "truncated": false,
+      "body_sha256": "ee7cdf34c7999abf06346e0481d7b7b1d80f26492c89247dc1af850157d26fe9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Start a Free Newsletter With a Website | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/nl/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:26.470352+00:00",
+      "final_url": "https://wordpress.com/nl/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 259758,
+      "truncated": false,
+      "body_sha256": "55f8bbe3698b7ceb6add10030854fa09884edb4113bccdcebd44fb83b527c34d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Ondersteuning \u2013 Offici\u00eble klantenservice van WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/hosting/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:27.315751+00:00",
+      "final_url": "https://wordpress.com/hosting/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 451631,
+      "truncated": false,
+      "body_sha256": "abf502aaa5f3807091721817c8bed122411c813b122210f14ec713f1ace028cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Website Hosting \u2013 Best Managed WordPress Hosting | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/pt-br/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:27.666524+00:00",
+      "final_url": "https://wordpress.com/pt-br/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 261278,
+      "truncated": false,
+      "body_sha256": "84026ea4286eb2eff01b44480a25cd48e1d40a39674712eadcce62171a096200",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Suporte",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/for-agencies/",
+      "depth": 1,
+      "parent_url": "https://wordpress.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:28.475709+00:00",
+      "final_url": "https://wordpress.com/for-agencies/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 216254,
+      "truncated": false,
+      "body_sha256": "c087a7499d3598ee4a9e1ae98abf3521600ca3717971d3286e11f7327d43d9cb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress for Agencies: Hosting & Partner Program | WordPress.com",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "100",
+      "domain": "wordpress.com",
+      "stratum": "1-100",
+      "requested_url": "https://wordpress.com/sv/support/",
+      "depth": 2,
+      "parent_url": "https://wordpress.com/support/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:28.623305+00:00",
+      "final_url": "https://wordpress.com/sv/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; preload"
+        ]
+      },
+      "body_bytes": 260506,
+      "truncated": false,
+      "body_sha256": "471871b3c2bc39f88e2295f88c6606778a99809f956c1e651f59747083d29e31",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "WordPress.com Support \u2013 Officiell WordPress.com-kundsupport",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://wordpress.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.167766+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://wordpress.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8e304be0e076e2a78a7fbd7dca0cb8a16ba5fa2ff61f5752b4e782bdfab03dff",
+      "body": "Sitemap: https://wordpress.com/sitemap.xml\nSitemap: https://wordpress.com/news-sitemap.xml\n\nSitemap: https://wordpress.com/go/sitemap.xml\nSitemap: https://wordpress.com/blog/sitemap.xml\nSitemap: https://wordpress.com/support/sitemap.xml\nSitemap: https://wordpress.com/plugins_sitemap_index.xml\nSitemap: https://wordpress.com/themes-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /typo/?subdomain=\nDisallow: /read/\nDisallow: /*/read/\nAllow: /forums/topic-tag/reader/\nAllow: /*/forums/topic-tag/reader/\nAllow: /support/reader/\nAllow: /*/support/reader/\nDisallow: /reader/\nDisallow: /*/reader/\nAllow: /log-in/\nAllow: /log-in$\nDisallow: /log-in?\nDisallow: /abuse/?*\nDisallow: /abuse?*\nDisallow: /plugins/?s=\nDisallow: /*/plugins/?s=\nDisallow: /*?aff=\nDisallow: /*&aff=\nDisallow: /*?affiliate=\nDisallow: /*&affiliate=\nDisallow: /*?cid=\nDisallow: /*&cid=\nDisallow: /*?irclickid=\nDisallow: /*&irclickid=\nDisallow: /*/?like_comment=\nDisallow: /*?retry=\nDisallow: /*?sid=\nDisallow: /*?action=\nDisallow: /wp-login.php\nDisallow: /wp-signup.php\nDisallow: /press-this.php\nDisallow: /remote-login.php\nDisallow: /activate/\nDisallow: /cgi-bin/\nDisallow: /mshots/v1/\nDisallow: /next/\nDisallow: /public.api/\n\n# This file was generated on Fri, 04 Dec 2026 21:45:27 +0000\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "wordpress.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 11.38
+}

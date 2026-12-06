@@ -1,0 +1,61 @@
+{
+  "site": {
+    "rank": "708",
+    "domain": "bandcamp.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "708",
+      "domain": "bandcamp.com",
+      "stratum": "101-1000",
+      "requested_url": "https://bandcamp.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:27.462429+00:00",
+      "final_url": "https://bandcamp.com/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "base-uri 'none'; object-src 'none'; report-uri https://bandcamp.com/api/cspreport/1/violation; script-src http: https: 'nonce-KbhggV8W+lWJDhLIukuruQ==' 'report-sample' 'strict-dynamic'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 97662,
+      "truncated": false,
+      "body_sha256": "1b1cb605669fde3bdb86aa4edbe7f6f7a9272f6c1b0c94dced8342dae9fa986e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Bandcamp",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bandcamp.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:27.462085+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://bandcamp.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0adec2c36c009bfb6a0a226ee5d1b52953152e189ff14554804ebf2f441483e3",
+      "body": "User-agent: *\nDisallow: /tools\nDisallow: /checkout\nDisallow: /download_check\nDisallow: /cart/\nDisallow: /corpbanner/\nDisallow: /stream\nDisallow: /api/\nDisallow: /design_tokens\nDisallow: /search\n\nAllow: /api/currency_data/\n\nAllow: /api/discover/1/discover_mobile_web\nAllow: /api/discover/1/discover_web\nAllow: /api/tag_search/2/related_tags\n\nDisallow: /*_cb$\n\nUser-agent: NextGenSearchBot\nDisallow: /\nUser-agent: GeedoShopProductFinder\nDisallow: /\nUser-agent: ImagesiftBot\nCrawl-delay: 5\n\nUser-agent: EdisterBot\nDisallow: /\nUser-agent: Ezooms\nDisallow: /\nUser-agent: SWEBot\nDisallow: /\nUser-agent: discobot\nDisallow: /\nUser-agent: SemrushBot\nDisallow: /\nUser-agent: grapeshot\nDisallow: /\nUser-agent: BUbiNG\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: FacebookBot\nUser-agent: meta-externalagent\nDisallow: /\nUser-agent: Google-Extended\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: Amazonbot\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "bandcamp.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 5.45
+}

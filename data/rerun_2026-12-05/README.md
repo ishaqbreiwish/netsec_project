@@ -1,4 +1,6 @@
-# December 5 rerun with minimum page coverage
+# Historical December 5 rerun
+
+**This is the earlier 47-site dataset. For the paper, use the [final 200-site dataset](../scaled_2026-12-05/exports_min12/README.md).**
 
 **Completed: 47 retained sites, 1,805 eligible pages, 12–40 pages per site.** All 150 original domains were attempted; 103 did not meet the inclusion rule.
 

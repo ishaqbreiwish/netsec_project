@@ -1,0 +1,885 @@
+{
+  "site": {
+    "rank": "2298",
+    "domain": "gmx.net",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://gmx.net/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:34.551126+00:00",
+      "final_url": "https://www.gmx.net/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src gmx.net *.gmx.net *.adition.com *.mam.dev *.netid.de *.server.lan *.ui-portal.de *.uicdn.com *.uimserv.net united-infos.net utiqcontent.com *.adnami.io; style-src 'unsafe-inline' gmx.net *.gmx.net *.ui-portal.de *.uicdn.com *.gmx.net; script-src 'unsafe-inline' 'unsafe-eval' gmx.net *.gmx.net *.ui-portal.de *.uicdn.com *.uimserv.net united-infos.net *.adnami.io; object-src 'none'; form-action *.gmx.at *.gmx.ch gmx.net *.gmx.net; frame-src *.gmx.at *.gmx.ch gmx.net *.gmx.net *.dpa-electionslive.com *.dpa-sportslive.com *.ergebnis-dienst.de *.ui-portal.de *.uimserv.net united-infos.net *.nativendo.de *.adnami.io dtpen.mno.link; sandbox allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation; frame-ancestors 'self' www.united-internet-media.de adimg.uimserv.net advideo.uimserv.net; img-src * data:; default-src 'self'; font-src data: *.ui-portal.de s.uicdn.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 348672,
+      "truncated": false,
+      "body_sha256": "f334dbd431b174beed6870b8d9c6a23852b4a5a0d835047c44d8ece25dbdcacf",
+      "redirect_chain": [
+        {
+          "url": "https://gmx.net/",
+          "status": 301,
+          "location": "https://www.gmx.net/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX - kostenlose E-Mail, Cloud, Nachrichten & Freemail",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/mail/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:04:35.690633+00:00",
+      "final_url": "https://www.gmx.net/mail/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 69812,
+      "truncated": false,
+      "body_sha256": "d391bb44d6a27c044dd6725e539a9359ec074298ea336f0f780222302189b87b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX E-Mail \u2709 sichere & kostenlose E-Mail-Adresse \u2709",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/app/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/mail/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:04:36.561414+00:00",
+      "final_url": "https://www.gmx.net/app/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 52797,
+      "truncated": false,
+      "body_sha256": "60cc9ec9c4bea0a838aca1b8f9feaea1d4217afce03fd1009b266e3a5e177cc2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX App: E-Mail, Cloud & News kostenlos",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/blog/posts/wie-dateien-in-cloud-speichern/351/",
+      "depth": 3,
+      "parent_url": "https://www.gmx.net/app/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:04:37.347260+00:00",
+      "final_url": "https://www.gmx.net/blog/posts/wie-dateien-in-cloud-speichern/351/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "block-all-mixed-content; font-src img.ui-portal.de s.uicdn.com; frame-ancestors 'self' https://navigator.gmx.net https://bap.navigator.gmx.net https://navigator.gmx.at https://bap.navigator.gmx.at https://navigator.gmx.ch https://bap.navigator.gmx.ch; script-src 'self' 'unsafe-inline' 'unsafe-eval' img.ui-portal.de js.ui-portal.de s.uicdn.com dl.gmx.net plus.gmx.net dl.gmx.ch plus.gmx.ch dl.gmx.at plus.gmx.at; style-src 'self' 'unsafe-inline' js.ui-portal.de s.uicdn.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 52853,
+      "truncated": false,
+      "body_sha256": "ee7b39424958b4fcd6847dd46e4ebd4d08f19ce715f909f3381ecb79a6fc17d6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Dateien in der Cloud speichern: So einfach geht's",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/netid/",
+      "depth": 4,
+      "parent_url": "https://www.gmx.net/blog/posts/wie-dateien-in-cloud-speichern/351/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:04:38.178043+00:00",
+      "final_url": "https://www.gmx.net/netid/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 49138,
+      "truncated": false,
+      "body_sha256": "d61155a037cb28e4b739c38e14ffe5966b47eb931082dd11b168fbecb7db468d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "netID bei GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/cloud/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:04:39.019655+00:00",
+      "final_url": "https://www.gmx.net/cloud/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 66755,
+      "truncated": false,
+      "body_sha256": "222e474f9e50aa9c31c7c110f0a326fc8344a663b17f3cc84ba55d791c097737",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloud-Speicher: Kostenlos & sicher | GMX Cloud",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/verantwortung/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/mail/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:04:39.962204+00:00",
+      "final_url": "https://www.gmx.net/verantwortung/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 24011,
+      "truncated": false,
+      "body_sha256": "8211f6a5da7b53169f94dbff4f59fe2a4d6d63016e8db84e3ddf79f5b964f36f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Verantwortung bei GMX | Sicher digital",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/magazine/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:04:40.591394+00:00",
+      "final_url": "https://www.gmx.net/magazine/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "block-all-mixed-content;frame-ancestors *.gmx.net gmx.net adimg.uimserv.net advideo.uimserv.net www.united-internet-media.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 581939,
+      "truncated": false,
+      "body_sha256": "9c2dffacf4a73ad12231be0d7c8655c8890f949741b003c6f26abc48b24a4658",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "News: Aktuelle Nachrichten, Ratgeber, Sport & vieles mehr | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/produkte/premium/tarifvergleich/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/mail/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:04:41.769193+00:00",
+      "final_url": "https://www.gmx.net/produkte/premium/tarifvergleich/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'unsafe-inline' *.gmx.net *.ui-portal.de *.uicdn.com *.web.de; style-src 'self' 'unsafe-inline' *.ui-portal.de *.web.de *.gmx.net *.uicdn.com; connect-src 'self' *.web.de *.gmx.net *.ui-portal.de united-infos.net *.adfarm1.adition.com *.cat.frontend.server.lan cat.frontend.server.lan; font-src 'self' *.ui-portal.de; frame-src 'self' *.web.de *.gmx.at *.gmx.ch *.gmx.net *.ui-portal.de *.cat.frontend.server.lan cat.frontend.server.lan; frame-ancestors 'self' *.web.de *.gmx.net *.navigator.gmx.net *.navigator.web.de; img-src 'self' *.ui-portal.de t.uimserv.net *.gmx.net *.web.de *.adition.com *.uicdn.com; manifest-src 'self' *.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 13126,
+      "truncated": false,
+      "body_sha256": "20ed709826a7497b648a6877f442115e9ecafc8ede8192980a6575f9cb89f422",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Tarifvergleich",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/wetter/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:04:42.449952+00:00",
+      "final_url": "https://www.gmx.net/wetter/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "block-all-mixed-content;frame-ancestors *.gmx.net gmx.net adimg.uimserv.net advideo.uimserv.net www.united-internet-media.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 477443,
+      "truncated": false,
+      "body_sha256": "025de727e81fb3f60d5931a49002ec15cdae69fb3299b5ec16bb70689ee342c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Wetter in Deutschland: 7-Tages-Wettervorhersage | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/e-mail-made-in-germany/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/mail/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:04:43.540442+00:00",
+      "final_url": "https://www.gmx.net/e-mail-made-in-germany/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 36804,
+      "truncated": false,
+      "body_sha256": "ef41c26ad038dfbbfbbb30a9723dcdf6807fa0c943646bf8eba23edcb09d4108",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "E-Mail made in Germany: Sicherheit f\u00fcr E-Mails | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/nachhaltigkeit/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:04:44.260364+00:00",
+      "final_url": "https://www.gmx.net/nachhaltigkeit/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 27022,
+      "truncated": false,
+      "body_sha256": "9409e7f42d1422750225b6ed279497b320bfe755f1d0cc95a2a11ee522feb922",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nachhaltigkeit bei GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/datenschutz/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:04:44.932887+00:00",
+      "final_url": "https://www.gmx.net/datenschutz/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.gmx.net/datenschutz/",
+          "status": 301,
+          "location": "https://agb-server.gmx.net/datenschutz",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/barrierefreiheit/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:04:45.428507+00:00",
+      "final_url": "https://www.gmx.net/barrierefreiheit/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 22027,
+      "truncated": false,
+      "body_sha256": "9dce8a7ec03fbc3413c25550bbff2a99ba02eb30e3bd0907eb4ec730b2584499",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Erkl\u00e4rung zur Barrierefreiheit | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/internetmadeingermany/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:04:46.090363+00:00",
+      "final_url": "https://www.gmx.net/internetmadeingermany/",
+      "status": 301,
+      "content_type": "text/html; charset=iso-8859-1",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.gmx.net/internetmadeingermany/",
+          "status": 301,
+          "location": "https://www.united-internet.de/unternehmen/verantwortung.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/cloud-made-in-germany/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:04:46.605268+00:00",
+      "final_url": "https://www.gmx.net/cloud-made-in-germany/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 34724,
+      "truncated": false,
+      "body_sha256": "d215d30f22356a3a7b7cb240215fe378269eb0e04d4a4a3ddaaf982e42895a77",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloud made in Germany \u2013 Mehr Sicherheit in der GMX Cloud",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/sitemap/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:04:47.302109+00:00",
+      "final_url": "https://www.gmx.net/sitemap/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 24693,
+      "truncated": false,
+      "body_sha256": "f52d84a130e04bc20952839872b4dea5c833a58d219f8439d68c42c19ddf7bad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Alle Inhalte im \u00dcberblick | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/handy/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/sitemap/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:04:47.935649+00:00",
+      "final_url": "https://www.gmx.net/handy/",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.gmx.net/handy/",
+          "status": 301,
+          "location": "https://gmx.1und1.de",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/versicherung/",
+      "depth": 2,
+      "parent_url": "https://www.gmx.net/sitemap/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:04:48.466472+00:00",
+      "final_url": "https://www.gmx.net/versicherung/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'report-sample' 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'report-sample' 'self' 'unsafe-inline' https://*.ui-portal.de; object-src 'none'; base-uri 'self'; connect-src 'self' https://*.gmx.net https://utiqcontent.com https://*.ui-portal.de; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; frame-src 'self' https://*.gmx.at https://*.gmx.ch https://*.gmx.net; frame-ancestors https://*.server.lan; img-src 'self' https://*.ui-portal.de; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 29689,
+      "truncated": false,
+      "body_sha256": "e22e45644e527583fc8f577d8bec78a9435c227955fc118f62b64a5f41476550",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX Versicherungs\u00fcbersicht",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/impressum/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:04:49.152581+00:00",
+      "final_url": "https://www.gmx.net/impressum/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "block-all-mixed-content;frame-ancestors *.gmx.net gmx.net adimg.uimserv.net advideo.uimserv.net www.united-internet-media.de"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 518265,
+      "truncated": false,
+      "body_sha256": "56c0ee65c33f65a85c4884b8f1fd4b0376998c34636050940595d668c4dcea66",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Impressum | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/kuendigungsformular",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:04:50.282603+00:00",
+      "final_url": "https://www.gmx.net/kuendigungsformular",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src 'self' *.tifbs.net https://*.captchafox.com *.ui-portal.de *.uicdn.com https://utiqcontent.com blob: *.gmx.net; default-src 'self' *.gmx.net; font-src 'self' data: *.ui-portal.de *.uicdn.com *.gmx.net; img-src 'self' data: *.ui-portal.de *.uicdn.com https://*.captchafox.com *.gmx.net; manifest-src 'self' *.ui-portal.de *.gmx.net; media-src 'self' *.ui-portal.de *.uicdn.com https://*.captchafox.com *.gmx.net; script-src 'self' 'unsafe-inline' *.ui-portal.de *.uicdn.com https://*.captchafox.com blob: *.gmx.net; style-src 'self' 'unsafe-inline' *.uicdn.com https://*.captchafox.com *.gmx.net; style-src-attr 'unsafe-inline' *.gmx.net;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 29010,
+      "truncated": false,
+      "body_sha256": "88053a12f31982a6f38ff4b350c8516b819edce8e1f57cde32bcbc364bd3cca9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX.NET K\u00fcndigungsformular",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/nuetzlich/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:04:52.010985+00:00",
+      "final_url": "https://www.gmx.net/cloud/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 66755,
+      "truncated": false,
+      "body_sha256": "222e474f9e50aa9c31c7c110f0a326fc8344a663b17f3cc84ba55d791c097737",
+      "redirect_chain": [
+        {
+          "url": "https://www.gmx.net/nuetzlich/",
+          "status": 301,
+          "location": "https://www.gmx.net/produkte/mediacenter/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.gmx.net/produkte/mediacenter/",
+          "status": 301,
+          "location": "https://www.gmx.net/cloud/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Cloud-Speicher: Kostenlos & sicher | GMX Cloud",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/consent-resurface/",
+      "depth": 1,
+      "parent_url": "https://www.gmx.net/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:04:52.773204+00:00",
+      "final_url": "https://www.gmx.net/consent-resurface/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "connect-src gmx.net *.gmx.net *.adition.com *.mam.dev *.netid.de *.server.lan *.ui-portal.de *.uicdn.com *.uimserv.net united-infos.net utiqcontent.com *.adnami.io; style-src 'unsafe-inline' gmx.net *.gmx.net *.ui-portal.de *.uicdn.com *.gmx.net; script-src 'unsafe-inline' 'unsafe-eval' gmx.net *.gmx.net *.ui-portal.de *.uicdn.com *.uimserv.net united-infos.net *.adnami.io; object-src 'none'; form-action *.gmx.at *.gmx.ch gmx.net *.gmx.net; frame-src *.gmx.at *.gmx.ch gmx.net *.gmx.net *.dpa-electionslive.com *.dpa-sportslive.com *.ergebnis-dienst.de *.ui-portal.de *.uimserv.net united-infos.net *.nativendo.de *.adnami.io dtpen.mno.link; sandbox allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation; frame-ancestors 'self' www.united-internet-media.de adimg.uimserv.net advideo.uimserv.net; img-src * data:; default-src 'self'; font-src data: *.ui-portal.de s.uicdn.com"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 4770,
+      "truncated": false,
+      "body_sha256": "eaa3d485a5bde063d597bb4927acfc3d0f744ea69e1098a9b788244ab504734d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "GMX - kostenlose E-Mail, Cloud, Nachrichten & Freemail",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2298",
+      "domain": "gmx.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.gmx.net/mail/sicherheit/passwort/",
+      "depth": 5,
+      "parent_url": "https://www.gmx.net/netid/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:04:53.315360+00:00",
+      "final_url": "https://www.gmx.net/mail/sicherheit/passwort/",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https://*.server.lan; script-src 'self' 'unsafe-inline' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com; style-src 'self' 'unsafe-inline' https://*.ui-portal.de https://*.uicdn.com; img-src 'self' https://*.ui-portal.de https://*.uicdn.com https://t.uimserv.net https://*.adition.com; font-src 'self' data: https://*.ui-portal.de https://*.server.lan; connect-src 'self' https://*.gmx.net https://*.ui-portal.de https://*.uicdn.com https://utiqcontent.com; frame-src 'self' https://*.gmx.net https://*.gmx.at https://*.gmx.ch https://*.ui-portal.de; frame-ancestors https://*.server.lan; object-src 'none'; base-uri 'self'; manifest-src 'self' https://*.ui-portal.de; media-src 'self'; worker-src 'none';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 30508,
+      "truncated": false,
+      "body_sha256": "6f9110a91f836056f3a686ae0217517e2152cb3d91b0c3fc6ac649ea54fc33cd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sichere Passw\u00f6rter w\u00e4hlen \u2013 so geht's! | GMX",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://gmx.net/robots.txt",
+      "timestamp": "2026-12-06T02:04:33.557322+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.gmx.net/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://gmx.net/robots.txt",
+          "status": 301,
+          "location": "https://www.gmx.net/robots.txt"
+        }
+      ],
+      "body_sha256": "8cffe1679126f1c4b4508af4d82db3aab596e17b44a363713d274847d04d97dc",
+      "body": "User-agent: *\nDisallow: /deals/\nDisallow: /test/\nUser-agent: googlebot-news\nDisallow: /\nDisallow: /magazine/*/thema/\nAllow: /magazine/\nAllow: /amp/\nAllow: /$\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nDisallow: /deals/\nDisallow: /test/\nAllow: /magazine/\nAllow: /\nUser-agent: AI2Bot\nUser-agent: Ai2Bot\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: Cincraw\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: Diffbot\nUser-agent: FriendlyCrawler\nUser-agent: GPTBot\nUser-agent: Google-Extended\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: Meta-ExternalAgent\nUser-agent: PetalBot\nUser-agent: Semanticbot\nUser-agent: TimpiBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: Yandex\nDisallow: /deals/\nDisallow: /test/\nDisallow: /magazine/\nAllow: /magazine/in-eigener-sache/\nAllow: /magazine/unicef/\nAllow: /magazine/so-arbeitet-die-redaktion/"
+    },
+    {
+      "url": "https://www.gmx.net/robots.txt",
+      "timestamp": "2026-12-06T02:04:34.551010+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.gmx.net/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8cffe1679126f1c4b4508af4d82db3aab596e17b44a363713d274847d04d97dc",
+      "body": "User-agent: *\nDisallow: /deals/\nDisallow: /test/\nUser-agent: googlebot-news\nDisallow: /\nDisallow: /magazine/*/thema/\nAllow: /magazine/\nAllow: /amp/\nAllow: /$\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nDisallow: /deals/\nDisallow: /test/\nAllow: /magazine/\nAllow: /\nUser-agent: AI2Bot\nUser-agent: Ai2Bot\nUser-agent: Amazonbot\nUser-agent: Applebot-Extended\nUser-agent: CCBot\nUser-agent: Cincraw\nUser-agent: ClaudeBot\nUser-agent: cohere-ai\nUser-agent: Diffbot\nUser-agent: FriendlyCrawler\nUser-agent: GPTBot\nUser-agent: Google-Extended\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: Meta-ExternalAgent\nUser-agent: PetalBot\nUser-agent: Semanticbot\nUser-agent: TimpiBot\nUser-agent: VelenPublicWebCrawler\nUser-agent: Yandex\nDisallow: /deals/\nDisallow: /test/\nDisallow: /magazine/\nAllow: /magazine/in-eigener-sache/\nAllow: /magazine/unicef/\nAllow: /magazine/so-arbeitet-die-redaktion/"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.gmx.net",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 21.75
+}

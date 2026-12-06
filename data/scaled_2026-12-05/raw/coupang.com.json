@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "927",
+    "domain": "coupang.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "927",
+      "domain": "coupang.com",
+      "stratum": "101-1000",
+      "requested_url": "https://coupang.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:15.444989+00:00",
+      "error": "robots_denied",
+      "final_url": "https://coupang.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://coupang.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:15.710165+00:00",
+      "status": 403,
+      "decision": "conservative_block_status_403",
+      "final_url": "https://www.coupang.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://coupang.com/robots.txt",
+          "status": 302,
+          "location": "https://www.coupang.com/robots.txt"
+        }
+      ],
+      "body_sha256": "35ea6adf5962179f970f9b75570300bab829c803f49f9422bc5a41ed907f3286",
+      "body": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;coupang&#46;com&#47;robots&#46;txt\" on this server.<P>\nReference&#32;&#35;18&#46;31551702&#46;1796522595&#46;1cd1693d\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;31551702&#46;1796522595&#46;1cd1693d</P>\n</BODY>\n</HTML>\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.27
+}

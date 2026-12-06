@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "608",
+    "domain": "mdpi.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "608",
+      "domain": "mdpi.com",
+      "stratum": "101-1000",
+      "requested_url": "https://mdpi.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:55.733446+00:00",
+      "final_url": "https://mdpi.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 358,
+      "truncated": false,
+      "body_sha256": "e6965c2038b5e27fa57fff473757f43d1d6947c8663a2ce5b60a8e8b3581f606",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mdpi.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:55.716060+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mdpi.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://mdpi.com/robots.txt",
+          "status": 301,
+          "location": "https://www.mdpi.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6bbfc18ce2af76bde8fad9bad382fe208c3ebf4a6ba2bf4c8838eadeb7ff5af7",
+      "body": "User-agent: *\nAllow: /\nAllow: /search?page=\nDisallow: /search?page=*&*\nDisallow: /search?*\nDisallow: */download$\nDisallow: */download/\nDisallow: /journal/projects$\nDisallow: /journal/projects/*\nDisallow: /journal/wearables$\nDisallow: /journal/wearables/*\nDisallow: /journal/fis$\nDisallow: /journal/fis/*\nDisallow: /journal/ecologicalsciences$\nDisallow: /journal/ecologicalsciences/*\nDisallow: /journal/IJHR$\nDisallow: /journal/IJHR/*\nDisallow: /journal/Realities$\nDisallow: /journal/Realities/*\nDisallow: /journal/books$\nDisallow: /journal/books/*\nDisallow: /journal/opennursing$\nDisallow: /journal/opennursing/*\nDisallow: /journal/wem$\nDisallow: /journal/wem/*\nDisallow: /journal/Services$\nDisallow: /journal/Services/*\nDisallow: /journal/addictions$\nDisallow: /journal/addictions/*\nDisallow: /journal/hazardous_matters$\nDisallow: /journal/hazardous_matters/*\nDisallow: /journal/pains$\nDisallow: /journal/pains/*\nDisallow: /journal/regeneration$\nDisallow: /journal/regeneration/*\nDisallow: /journal/ent$\nDisallow: /journal/ent/*\nDisallow: /journal/withdrawal$\nDisallow: /journal/withdrawal/*\nDisallow: /journal/protein$\nDisallow: /journal/protein/*\nDisallow: /journal/jscp$\nDisallow: /journal/jscp/*\nDisallow: /journal/storage$\nDisallow: /journal/storage/*\nDisallow: /journal/biogeography$\nDisallow: /journal/biogeography/*\nDisallow: /journal/ijip$\nDisallow: /journal/ijip/*\nDisallow: /journal/anesthesia$\nDisallow: /journal/anesthesia/*\nDisallow: /journal/devices$\nDisallow: /journal/devices/*\nDisallow: /journal/trees-offline$\nDisallow: /journal/trees-offline/*\nDisallow: /journal/securintell$\nDisallow: /journal/securintell/*\nDisallow: /journal/stomachs$\nDisallow: /journal/stomachs/*\nDisallow: /journal/tri$\nDisallow: /journal/tri/*\nDisallow: /journal/rareearths$\nDisallow: /journal/rareearths/*\nDisallow: /journal/jsam$\nDisallow: /journal/jsam/*\nDisallow: /journal/cardio$\nDisallow: /journal/cardio/*\nDisallow: /journal/csbj$\nDisallow: /journal/csbj/*\nDisallow: /journal/aps$\nDisallow: /journal/aps/*\nDisallow: /journal/sustainfoods$\nDisallow: /journal/sustainfoods/*\nDisallow: /journal/drugreact$\nDisallow: /journal/drugreact/*\nDisallow: /journal/embodiedai$\nDisallow: /journal/embodiedai/*\nDisallow: /journal/etm$\nDisallow: /journal/etm/*\nDisallow: /journal/geochem$\nDisallow: /journal/geochem/*\nDisallow: /journal/pc$\nDisallow: /journal/pc/*\nDisallow: /journal/phc-f$\nDisallow: /journal/phc-f/*\nDisallow: /journal/phc-d$\nDisallow: /journal/phc-d/*\nDisallow: /journal/fea$\nDisallow: /journal/fea/*\nDisallow: /journal/lam$\nDisallow: /journal/lam/*\nDisallow: /journal/sca$\nDisallow: /journal/sca/*\nDisallow: /journal/opermanag$\nDisallow: /journal/opermanag/*\nDisallow: /journal/ads$\nDisallow: /journal/ads/*\nDisallow: /journal/numbertheory$\nDisallow: /journal/numbertheory/*\nDisallow: /journal/afsd$\nDisallow: /journal/afsd/*\nDisallow: /journal/xscience$\nDisallow: /journal/xscience/*\nDisallow: /journal/epilepsy$\nDisallow: /journal/epilepsy/*\nDisallow: /journal/chemeco$\nDisallow: /journal/chemeco/*\nDisallow: /journal/aiagents$\nDisallow: /journal/aiagents/*\nDisallow: /journal/sustainagric$\nDisallow: /journal/sustainagric/*\nDisallow: /journal/metamaterialsadv$\nDisallow: /journal/metamaterialsadv/*\nDisallow: /journal/humanoids$\nDisallow: /journal/humanoids/*\nDisallow: /journal/bioactives$\nDisallow: /journal/bioactives/*\nDisallow: /journal/cancersurviv$\nDisallow: /journal/cancersurviv/*\nDisallow: /journal/senssyst$\nDisallow: /journal/senssyst/*\nDisallow: /journal/dgg$\nDisallow: /journal/dgg/*\nDisallow: /journal/pnr$\nDisallow: /journal/pnr/*\nDisallow: /journal/hair$\nDisallow: /journal/hair/*\nDisallow: /journal/prevhealthc$\nDisallow: /journal/prevhealthc/*\nDisallow: /journal/jdcp$\nDisallow: /journal/jdcp/*\nDisallow: /journal/sbf$\nDisallow: /journal/sbf/*\nDisallow: /journal/aee$\nDisallow: /journal/aee/*\nDisallow: /journal/ppi$\nDisallow: /journal/ppi/*\nDisallow: /journal/totalenviron$\nDisallow: /journal/totalenviron/*\nDisallow: /journal/susenvmgmt$\nDisallow: /journal/susenvmgmt/*\nDisallow: /journal/govpol$\nDisallow: /journal/govpol/*\nDisallow: /journal/zoos$\nDisallow: /journal/zoos/*\nDisallow: /journal/ece$\nDisallow: /journal/ece/*\nDisallow: /journal/eco-environsci$\nDisallow: /journal/eco-environsci/*\nDisallow: /journal/acbr$\nDisallow: /journal/acbr/*\nDisallow: /journal/sjroh$\nDisallow: /journal/sjroh/*\nDisallow: /journal/aiua$\nDisallow: /journal/aiua/*\nDisallow: /journal/aamr$\nDisallow: /journal/aamr/*\nDisallow: /journal/aapm$\nDisallow: /journal/aapm/*\nDisallow: /journal/sgf$\nDisallow: /journal/sgf/*\nDisallow: /journal/pjm$\nDisallow: /journal/pjm/*\nDisallow: /journal/veinslymphat$\nDisallow: /journal/veinslymphat/*\nDisallow: /journal/crest$\nDisallow: /journal/crest/*\nDisallow: /journal/jissn$\nDisallow: /journal/jissn/*\nDisallow: /journal/musculoskeletsci$\nDisallow: /journal/musculoskeletsci/*\nDisallow: /journal/treeres$\nDisallow: /journal/treeres/*\nDisallow: /journal/jnai$\nDisallow: /journal/jnai/*\nDisallow: /journal/catalogs$\nDisallow: /journal/catalogs/*\nDisallow: /journal/microchem$\nDisallow: /journal/microchem/*\nDisallow: /journal/aep$\nDisallow: /journal/aep/*\nDisallow: /journal/cdres$\nDisallow: /journal/cdres/*\nDisallow: /journal/play$\nDisallow: /journal/play/*\nDisallow: /journal/bloodcancers$\nDisallow: /journal/bloodcancers/*\nDisallow: /journal/advadditmanuf$\nDisallow: /journal/advadditmanuf/*\nDisallow: /journal/islands$\nDisallow: /journal/islands/*\nDisallow: /journal/jkpts$\nDisallow: /journal/jkpts/*\nDisallow: /journal/biomacromol$\nDisallow: /journal/biomacromol/*\nDisallow: /journal/wise$\nDisallow: /journal/wise/*\nDisallow: /journal/digitecon$\nDisallow: /journal/digitecon/*\nDisallow: /journal/dds$\nDisallow: /journal/dds/*\nDisallow: /journal/feeds$\nDisallow: /journal/feeds/*\nDisallow: /journal/gbn$\nDisallow: /journal/gbn/*\nDisallow: /journal/ccmr$\nDisallow: /journal/ccmr/*\nDisallow: /journal/lightweightmater$\nDisallow: /journal/lightweightmater/*\nDisallow: /journal/wireltech$\nDisallow: /journal/wireltech/*\nDisallow: /journal/radiolres$\nDisallow: /journal/radiolres/*\nDisallow: /journal/afm$\nDisallow: /journal/afm/*\nDisallow: /journal/eiet$\nDisallow: /journal/eiet/*\nSitemap: https://www.mdpi.com/sitemap.xml\nSitemap: https://www.mdpi.com/sitemap-static.xml\nSitemap: https://www.mdpi.com/sitemap/sitemap.books.xml\nSitemap: https://www.mdpi.com/llms.txt\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "mdpi.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.12
+}

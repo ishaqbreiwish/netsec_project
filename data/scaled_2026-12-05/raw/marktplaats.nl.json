@@ -1,0 +1,906 @@
+{
+  "site": {
+    "rank": "1213",
+    "domain": "marktplaats.nl",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://marktplaats.nl/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:45.254233+00:00",
+      "final_url": "https://www.marktplaats.nl/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 160267,
+      "truncated": false,
+      "body_sha256": "217ee2c81deee8df60f01fe0f5ed0e48c1717b4d5f8872aa40809920214b9b94",
+      "redirect_chain": [
+        {
+          "url": "https://marktplaats.nl/",
+          "status": 301,
+          "location": "https://www.marktplaats.nl/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Marktplaats - De plek om nieuwe en tweedehands spullen te kopen en verkopen",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:46.073615+00:00",
+      "final_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 24211,
+      "truncated": false,
+      "body_sha256": "3d9f53c49bca2cbc33287b812d84361f9b311a0e7020937a706deb7a3fdcb2d8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Veiligheidscentrum - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/link/homepagina",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:46.787120+00:00",
+      "final_url": "https://www.marktplaats.nl/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 160935,
+      "truncated": false,
+      "body_sha256": "b29a3d3d172fb036d2bf370ff02f6ece61baf62fcb3dd5b35dd2a91e6f161574",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/link/homepagina",
+          "status": 302,
+          "location": "https://www.marktplaats.nl/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Marktplaats - De plek om nieuwe en tweedehands spullen te kopen en verkopen",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/messages",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:47.343952+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.marktplaats.nl/messages",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol-tips/",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:47.346728+00:00",
+      "final_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol-tips/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 19763,
+      "truncated": false,
+      "body_sha256": "bc6a4b2b6d90a7f0f629585705f0e727a9457c66db75e5a377f2ca00399cd8ca",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Veilig en succesvol handelen - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/notifications",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:47.814885+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.marktplaats.nl/notifications",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/cp/speelgoed/",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:47.816358+00:00",
+      "final_url": "https://www.marktplaats.nl/cp/speelgoed/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 142230,
+      "truncated": false,
+      "body_sha256": "6dab7b5d2eace881dff65b11cbd6f0ce75c84f2b2984148b29da4528fecde8a3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Speelgoed op Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/l/kinderen-en-baby-s/speelgoed-actiefiguren/",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/cp/speelgoed/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:48.679168+00:00",
+      "final_url": "https://www.marktplaats.nl/l/kinderen-en-baby-s/speelgoed-actiefiguren/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 757834,
+      "truncated": false,
+      "body_sha256": "ce131b3b357307ceef1a26eba2ad35ebcdec4e6fd170b76c4e556c12fc1e3de8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Speelgoed | Actiefiguren - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-actiefiguren/a1533952385-schleich-farm-world-gestreepte-hamster-14412",
+      "depth": 3,
+      "parent_url": "https://www.marktplaats.nl/l/kinderen-en-baby-s/speelgoed-actiefiguren/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:49.758213+00:00",
+      "final_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-actiefiguren/a1533952385-schleich-farm-world-gestreepte-hamster-14412",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 104839,
+      "truncated": false,
+      "body_sha256": "63150b322756d007d7b34cb9b2b1ab6c33e163d48b0cc9ba684c2145ee34431d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Schleich Farm World Gestreepte Hamster (14412) (a1533952385) \u2014 Speelgoed | Actiefiguren \u2014 Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/q/happy+meal+speelgoed/",
+      "depth": 4,
+      "parent_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-actiefiguren/a1533952385-schleich-farm-world-gestreepte-hamster-14412",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:50.374547+00:00",
+      "final_url": "https://www.marktplaats.nl/q/happy+meal+speelgoed/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 677005,
+      "truncated": false,
+      "body_sha256": "e34b7acc26c708986489b6dc34c85d826c99a0775822a88e8447a0a04e12beef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Vind happy meal speelgoed op Marktplaats - december 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/map/kijkinjewijk/",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:51.082157+00:00",
+      "final_url": "https://www.marktplaats.nl/map/kijkinjewijk/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 32667,
+      "truncated": false,
+      "body_sha256": "e79e6d717d6bea148bd2f8e52dfc1eab9d8e29927707dd49b44312e4437dad61",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2265 Kijk in je wijk \u2014 Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/smb-profile/bundles",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:51.263463+00:00",
+      "final_url": "https://www.marktplaats.nl/smb-profile/bundles",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 90071,
+      "truncated": false,
+      "body_sha256": "617cd0fde1323fcd344c11b4519e221911c01d2f8717f418de45d149f88d0fc8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pakketten om op te vallen op Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/c/diensten-en-vakmensen/c1098.html",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:52.266009+00:00",
+      "final_url": "https://www.marktplaats.nl/cp/1098/diensten-en-vakmensen/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 145827,
+      "truncated": false,
+      "body_sha256": "5acdf718251d7b7e72be03578e2d7199b564e243cd2be52ff3fc46a9ff187c0e",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/c/diensten-en-vakmensen/c1098.html",
+          "status": 301,
+          "location": "/cp/1098/diensten-en-vakmensen/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2265 Vind beste diensten en vakmensen voor huis, auto en meer - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/consent",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:52.914902+00:00",
+      "final_url": "https://www.marktplaats.nl/consent",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/consent",
+          "status": 302,
+          "location": "http://www.marktplaats.nl?openPrivacyManagerModal",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/sitemap/index.html",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:53.299702+00:00",
+      "final_url": "https://www.marktplaats.nl/sitemap/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 13959,
+      "truncated": false,
+      "body_sha256": "614a2cc5c019b9182ab1589136875b41be72e764446595af19ea81fb00d7f1e0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2265 Marktplaats - Sitemap",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/l/verzamelen/poppetjes-en-figuurtjes/",
+      "depth": 5,
+      "parent_url": "https://www.marktplaats.nl/q/happy+meal+speelgoed/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:53.836640+00:00",
+      "final_url": "https://www.marktplaats.nl/l/verzamelen/poppetjes-en-figuurtjes/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 818004,
+      "truncated": false,
+      "body_sha256": "afae8f366a036f076dd4660351afd6cf8f97bdd4ad236af5ff81d6e8f37087c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Poppetjes en Figuurtjes Verzamelen Te Koop | Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/link/open/m/veiligheidscentrum/",
+      "depth": 3,
+      "parent_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol-tips/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:55.147887+00:00",
+      "final_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 24211,
+      "truncated": false,
+      "body_sha256": "3d9f53c49bca2cbc33287b812d84361f9b311a0e7020937a706deb7a3fdcb2d8",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/link/open/m/veiligheidscentrum/",
+          "status": 302,
+          "location": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Veiligheidscentrum - Marktplaats",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/q/minecraft+speelgoed/",
+      "depth": 4,
+      "parent_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-actiefiguren/a1533952385-schleich-farm-world-gestreepte-hamster-14412",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:55.663157+00:00",
+      "final_url": "https://www.marktplaats.nl/q/minecraft+speelgoed/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 797338,
+      "truncated": false,
+      "body_sha256": "8a1271d2322b40c71e2146e31bfa616b1463e2223b75c8e4448a82f1a49e822a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Vind minecraft speelgoed op Marktplaats - december 2026",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-duplo-en-lego/a1511887580-lego-happy-meal-1646-auto-racer",
+      "depth": 5,
+      "parent_url": "https://www.marktplaats.nl/q/happy+meal+speelgoed/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:56.571429+00:00",
+      "final_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-duplo-en-lego/a1511887580-lego-happy-meal-1646-auto-racer",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 106524,
+      "truncated": false,
+      "body_sha256": "9e807cd573a2e61fb2dfdcb0b75621a7641b4f10dab25847f385682b076516ac",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "LEGO - Happy Meal - 1646 - Auto Racer (a1511887580) \u2014 Speelgoed | Duplo en Lego \u2014 Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/m/whatsapp-fraude/",
+      "depth": 3,
+      "parent_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol-tips/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:57.229308+00:00",
+      "final_url": "https://www.marktplaats.nl/m/betaalfraude/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 36458,
+      "truncated": false,
+      "body_sha256": "054cdb8e1ebb8c50f866f1baf153584432d0b292f75a72b443639229976c0ff9",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/m/whatsapp-fraude/",
+          "status": 302,
+          "location": "/m/betaalfraude/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Betaalfraude - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol/",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:58.234694+00:00",
+      "final_url": "https://www.marktplaats.nl/m/veiligheidscentrum/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 24211,
+      "truncated": false,
+      "body_sha256": "3d9f53c49bca2cbc33287b812d84361f9b311a0e7020937a706deb7a3fdcb2d8",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol/",
+          "status": 301,
+          "location": "/m/veiligheidscentrum/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Veiligheidscentrum - Marktplaats",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/cp/504/huis-en-inrichting/",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/cp/1098/diensten-en-vakmensen/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:03:58.751401+00:00",
+      "final_url": "https://www.marktplaats.nl/cp/504/huis-en-inrichting/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 166072,
+      "truncated": false,
+      "body_sha256": "458dfd20d7b81c9fbfe2419e38d8070c4ae4dbd55d67c671de13e234150a0a11",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u2265 Huis en inrichting: Badkamer, keuken, slaapkamer en meer - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/sitemap/antiek-en-kunst/index.html",
+      "depth": 2,
+      "parent_url": "https://www.marktplaats.nl/sitemap/index.html",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:03:59.296564+00:00",
+      "final_url": "https://www.marktplaats.nl/sitemap/antiek-en-kunst/index.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 26274,
+      "truncated": false,
+      "body_sha256": "bfebce07355fc3cc1962f9999077672dc5cc03b284331c58b85e8acb848fcef0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Antiek en Kunst Sitemap - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/",
+      "depth": 1,
+      "parent_url": "https://www.marktplaats.nl/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:04:00.122623+00:00",
+      "final_url": "https://www.marktplaats.nl/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 160267,
+      "truncated": false,
+      "body_sha256": "cdf6016197606f5d075ef1f56ef5bc75bc94af31084263906793f75e6c2a15a5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Marktplaats - De plek om nieuwe en tweedehands spullen te kopen en verkopen",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/l/kinderen-en-baby-s/speelgoed-actiefiguren/q/m.a.s.k+speelgoed/",
+      "depth": 4,
+      "parent_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-actiefiguren/a1533952385-schleich-farm-world-gestreepte-hamster-14412",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:04:00.323937+00:00",
+      "final_url": "https://www.marktplaats.nl/l/kinderen-en-baby-s/speelgoed-actiefiguren/q/m.a.s.k+speelgoed/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 722604,
+      "truncated": false,
+      "body_sha256": "ac77a595f0a3119a6052ae158bff072f9a28429103ba071a9d041b498be90bbc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Vind m.a.s.k speelgoed in Speelgoed | Actiefiguren op Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-overig/m2473711484-mcdonald-s-happy-meal-speeltje-ronald-mcdonald-astronaut",
+      "depth": 5,
+      "parent_url": "https://www.marktplaats.nl/q/happy+meal+speelgoed/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:04:01.238660+00:00",
+      "final_url": "https://www.marktplaats.nl/v/kinderen-en-baby-s/speelgoed-overig/m2473711484-mcdonald-s-happy-meal-speeltje-ronald-mcdonald-astronaut",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 106388,
+      "truncated": false,
+      "body_sha256": "0cb3bf7573f1866122abc8f041e82a4a45da8ee58c8921541566e54af2eb7e74",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "McDonald's Happy Meal speeltje - Ronald McDonald astronaut (m2473711484) \u2014 Speelgoed | Overig \u2014 Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "1213",
+      "domain": "marktplaats.nl",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.marktplaats.nl/link/open/m/kopersbescherming/",
+      "depth": 3,
+      "parent_url": "https://www.marktplaats.nl/i/help/veilig-en-succesvol-tips/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:04:01.913955+00:00",
+      "final_url": "https://www.marktplaats.nl/m/kopersbescherming/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 24663,
+      "truncated": false,
+      "body_sha256": "e8855fab3a8ac603217cd5b7e1a5fa416ad6e23b17840ac3e491e73ef2305d7e",
+      "redirect_chain": [
+        {
+          "url": "https://www.marktplaats.nl/link/open/m/kopersbescherming/",
+          "status": 302,
+          "location": "https://www.marktplaats.nl/m/kopersbescherming/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kopersbescherming - Marktplaats",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://marktplaats.nl/robots.txt",
+      "timestamp": "2026-12-06T02:03:44.752727+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.marktplaats.nl/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://marktplaats.nl/robots.txt",
+          "status": 301,
+          "location": "https://www.marktplaats.nl/robots.txt"
+        }
+      ],
+      "body_sha256": "b6d466f287612216dc10b400138ca1d10c331a1deeece243073403ddf40f160c",
+      "body": "Sitemap: https://www.marktplaats.nl/sitemap/sitemap.xml\n\n# Google ad crawler (AdSense/Ad Manager): keep all pages crawlable so SEO disallows below do not block ads\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: *\n\n#internal URLs\nDisallow: /experiences/*\nDisallow: /*/asq/\nDisallow: /4282/mpnl.*\nDisallow: /LR/*\nDisallow: /4282/web/mpnl.*\nDisallow: /messages*\nDisallow: /notifications*\nDisallow: /plaats/*\nDisallow: /i/adinfo/*\nDisallow: /admanager/*\n\n#SOI subpage\nDisallow: /u/*/*/q/*\nDisallow: /u/*/*/l/*\nDisallow: /u/*/*/f/*\n\n# login, confirm and forgot password pages\nDisallow: /account/wachtwoordvergeten.html\nDisallow: /account/wachtwoordinstellen.html\nDisallow: /account/password-reset/initiate.html\nDisallow: /account/password-reset/confirm.html\nDisallow: /account/confirm.html\nDisallow: /account/login.html?target=*\nDisallow: /account/createAccount.html\nDisallow: /account/loginSuccess.html\nDisallow: /account/login.html\nDisallow: /account/password-reset/secure-redirect-new-password.html\nDisallow: /accounts/authentication/logout\nDisallow: /account/oauth/login.html\nDisallow: /identity/v2/reset-password\nDisallow: /identity/v2/new-password\nDisallow: /identity/v2/confirm\nDisallow: /identity/v2/login?target=\nDisallow: /identity/v2/create-account\nDisallow: /identity/v2/logout\nDisallow: /identity/v2/two-factor-auth-setup\nDisallow: /identity/v2/delete-account\nDisallow: /identity/v2/delete-account/confirm\nDisallow: /identity/v2/change-email/initiate\nDisallow: /identity/v2/mid.js\nDisallow: /identity/mid.js\n\n# mymp pages\nDisallow: /mymp/\n\n# ASQ pages\nDisallow: /asq.html\nDisallow: /asq\n\n# SYI Pages\nDisallow: /syi/\n\n# Flagging/tipping ads\nDisallow: /flag/\n\n# bidding on ads\nDisallow: /bid/\n\n# external url redirects\nDisallow: /externalUrl/\n\n# google analytics\nDisallow: /EVIP/*\nDisallow: /VIP/*\nDisallow: /L1PAGE/*\nDisallow: /L1.5PAGE/*\nDisallow: /*ebayimg.com/*/s/*\nDisallow: /metrics/\nDisallow: /wijzigAdvertentie/\n\n#korean spam\nDisallow: /search?q=*\n\n# widgets\nDisallow: /widget/new-and-popular/click.html*\n\n# prevent unnecessary crawling\nDisallow: /lrp/api/audience-targeting\nDisallow: /lrp/api/banner-data\nDisallow: /lrp/api/complementary-listings*\nDisallow: /px/fb*\n\n# Block VIPs with parameters\nDisallow: /a/*/*/m*.html?c=*\nDisallow: /a/*/*/a*.html?c=*\nDisallow: /v/*/*/m*?c=*\nDisallow: /v/*/*/a*?c=*\nDisallow: /a/*/*/m*.html*correlationId=*\nDisallow: /a/*/*/a*.html*correlationId=*\nDisallow: /v/*/*/m*correlationId=*\nDisallow: /v/*/*/a*correlationId=*\n\n#block homepage feeds\nDisallow: /?type=*\n\n#block kijkinuwwijk parameters\nDisallow: /kijkinuwwijk.html?m_i=*\n\n#block undefined URLs\nDisallow: */undefined*\n\n#171224 addition\nDisallow: /v/api/similar-items*\nDisallow: /v/api/feed-items*\nDisallow: /v/api/seller-response-rate/*\nDisallow: /v/api/seller-profile/*\nDisallow: /lrp/api/lrp-url-redirect*\nDisallow: /lrp/api/search*\nDisallow: /lp/api/listings*\nDisallow: *login=*\n\n#Filter-release-test\nDisallow: */n/*\n\n# Chinese character spam\nDisallow: /*%E3%80%*\nDisallow: /*%E4%B*\nDisallow: /*%E5%*\nDisallow: /*%E6%*\nDisallow: /*%E7%*\nDisallow: /*%E8%*\nDisallow: /*%E9%*\n"
+    },
+    {
+      "url": "https://www.marktplaats.nl/robots.txt",
+      "timestamp": "2026-12-06T02:03:45.254021+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.marktplaats.nl/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b6d466f287612216dc10b400138ca1d10c331a1deeece243073403ddf40f160c",
+      "body": "Sitemap: https://www.marktplaats.nl/sitemap/sitemap.xml\n\n# Google ad crawler (AdSense/Ad Manager): keep all pages crawlable so SEO disallows below do not block ads\nUser-agent: Mediapartners-Google\nAllow: /\n\nUser-agent: *\n\n#internal URLs\nDisallow: /experiences/*\nDisallow: /*/asq/\nDisallow: /4282/mpnl.*\nDisallow: /LR/*\nDisallow: /4282/web/mpnl.*\nDisallow: /messages*\nDisallow: /notifications*\nDisallow: /plaats/*\nDisallow: /i/adinfo/*\nDisallow: /admanager/*\n\n#SOI subpage\nDisallow: /u/*/*/q/*\nDisallow: /u/*/*/l/*\nDisallow: /u/*/*/f/*\n\n# login, confirm and forgot password pages\nDisallow: /account/wachtwoordvergeten.html\nDisallow: /account/wachtwoordinstellen.html\nDisallow: /account/password-reset/initiate.html\nDisallow: /account/password-reset/confirm.html\nDisallow: /account/confirm.html\nDisallow: /account/login.html?target=*\nDisallow: /account/createAccount.html\nDisallow: /account/loginSuccess.html\nDisallow: /account/login.html\nDisallow: /account/password-reset/secure-redirect-new-password.html\nDisallow: /accounts/authentication/logout\nDisallow: /account/oauth/login.html\nDisallow: /identity/v2/reset-password\nDisallow: /identity/v2/new-password\nDisallow: /identity/v2/confirm\nDisallow: /identity/v2/login?target=\nDisallow: /identity/v2/create-account\nDisallow: /identity/v2/logout\nDisallow: /identity/v2/two-factor-auth-setup\nDisallow: /identity/v2/delete-account\nDisallow: /identity/v2/delete-account/confirm\nDisallow: /identity/v2/change-email/initiate\nDisallow: /identity/v2/mid.js\nDisallow: /identity/mid.js\n\n# mymp pages\nDisallow: /mymp/\n\n# ASQ pages\nDisallow: /asq.html\nDisallow: /asq\n\n# SYI Pages\nDisallow: /syi/\n\n# Flagging/tipping ads\nDisallow: /flag/\n\n# bidding on ads\nDisallow: /bid/\n\n# external url redirects\nDisallow: /externalUrl/\n\n# google analytics\nDisallow: /EVIP/*\nDisallow: /VIP/*\nDisallow: /L1PAGE/*\nDisallow: /L1.5PAGE/*\nDisallow: /*ebayimg.com/*/s/*\nDisallow: /metrics/\nDisallow: /wijzigAdvertentie/\n\n#korean spam\nDisallow: /search?q=*\n\n# widgets\nDisallow: /widget/new-and-popular/click.html*\n\n# prevent unnecessary crawling\nDisallow: /lrp/api/audience-targeting\nDisallow: /lrp/api/banner-data\nDisallow: /lrp/api/complementary-listings*\nDisallow: /px/fb*\n\n# Block VIPs with parameters\nDisallow: /a/*/*/m*.html?c=*\nDisallow: /a/*/*/a*.html?c=*\nDisallow: /v/*/*/m*?c=*\nDisallow: /v/*/*/a*?c=*\nDisallow: /a/*/*/m*.html*correlationId=*\nDisallow: /a/*/*/a*.html*correlationId=*\nDisallow: /v/*/*/m*correlationId=*\nDisallow: /v/*/*/a*correlationId=*\n\n#block homepage feeds\nDisallow: /?type=*\n\n#block kijkinuwwijk parameters\nDisallow: /kijkinuwwijk.html?m_i=*\n\n#block undefined URLs\nDisallow: */undefined*\n\n#171224 addition\nDisallow: /v/api/similar-items*\nDisallow: /v/api/feed-items*\nDisallow: /v/api/seller-response-rate/*\nDisallow: /v/api/seller-profile/*\nDisallow: /lrp/api/lrp-url-redirect*\nDisallow: /lrp/api/search*\nDisallow: /lp/api/listings*\nDisallow: *login=*\n\n#Filter-release-test\nDisallow: */n/*\n\n# Chinese character spam\nDisallow: /*%E3%80%*\nDisallow: /*%E4%B*\nDisallow: /*%E5%*\nDisallow: /*%E6%*\nDisallow: /*%E7%*\nDisallow: /*%E8%*\nDisallow: /*%E9%*\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.marktplaats.nl",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 18.36
+}

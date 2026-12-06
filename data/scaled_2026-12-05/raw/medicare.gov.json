@@ -1,0 +1,707 @@
+{
+  "site": {
+    "rank": "4082",
+    "domain": "medicare.gov",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://medicare.gov/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:36.196258+00:00",
+      "final_url": "https://www.medicare.gov/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 111372,
+      "truncated": false,
+      "body_sha256": "86ee3fc1ea24ae215ce9ccec5d65dcf2b9d2db9c4696674a1634b630f5ba8248",
+      "redirect_chain": [
+        {
+          "url": "https://medicare.gov/",
+          "status": 301,
+          "location": "https://www.medicare.gov/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Welcome to Medicare | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/plan-compare",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:05:37.194368+00:00",
+      "final_url": "https://www.medicare.gov/plan-compare/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors hpms.cms.gov;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 391,
+      "truncated": false,
+      "body_sha256": "a67b07d0835108d9203af3d0659cf4908b36989a5cebbceae74fc1d74e6e4fa8",
+      "redirect_chain": [
+        {
+          "url": "https://www.medicare.gov/plan-compare",
+          "status": 301,
+          "location": "https://www.medicare.gov/plan-compare/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors hpms.cms.gov;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/basics/get-started-with-medicare",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:05:37.694888+00:00",
+      "final_url": "https://www.medicare.gov/basics/get-started-with-medicare",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 114329,
+      "truncated": false,
+      "body_sha256": "e179f91ed3b8fbb95af6aac7267849b381292588511cd5096c16153906f0a9d8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Get started with Medicare | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/talk-to-someone",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:05:38.265861+00:00",
+      "final_url": "https://www.medicare.gov/talk-to-someone",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 92295,
+      "truncated": false,
+      "body_sha256": "3f109bd8f7a17706eaf1737990e8cc08c4338a70b55bb0182ebfec854ead3f85",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Talk to Someone | Contact Medicare | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/care-compare/",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:05:38.784687+00:00",
+      "final_url": "https://www.medicare.gov/care-compare/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 4215,
+      "truncated": false,
+      "body_sha256": "0f0c66fcff59b92bcca7b1ac76413c2dd75ace964589c40a46b5862b8cbce08a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/my/premiums/dashboard",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:05:39.259502+00:00",
+      "final_url": "https://www.medicare.gov/my/premiums/dashboard",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 3797,
+      "truncated": false,
+      "body_sha256": "19a502a4c7ab0b3bb3635cbf46ea1cfb88f1893adfaba7a3a4285c7e0d18efc0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "medicare.gov/my",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/providers-services/coordinating-care/support-chronic-health-conditions-access",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:05:39.808435+00:00",
+      "final_url": "https://www.medicare.gov/providers-services/coordinating-care/support-chronic-health-conditions-access",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 104054,
+      "truncated": false,
+      "body_sha256": "a4736c2d599698bd401ac3384fa2b12f33d9c123e93ea8be96e78414e3380107",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Support for chronic health conditions | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/health-apps",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/providers-services/coordinating-care/support-chronic-health-conditions-access",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:05:40.501808+00:00",
+      "final_url": "https://www.medicare.gov/health-apps",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 98557,
+      "truncated": false,
+      "body_sha256": "9aa810bfc2968ce27d86bfada7b5278816fe7ae34719f96cc1f9d3478be842e4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Medicare App Library: Third-party apps that connect to Medicare | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/coverage/weight-loss-drugs",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:05:40.811672+00:00",
+      "final_url": "https://www.medicare.gov/coverage/weight-loss-drugs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 188112,
+      "truncated": false,
+      "body_sha256": "bf18cd1f59f3e8be281367881008b7c945d885bb0933ec82f67c18c945904331",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Weight loss drugs | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/prescription-payment-plan",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/coverage/weight-loss-drugs",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:05:41.351229+00:00",
+      "final_url": "https://www.medicare.gov/prescription-payment-plan",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 96102,
+      "truncated": false,
+      "body_sha256": "617b281705e166db078cde7cf761b3cd32f99cfe6458f8cca75299379d1b9e8b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What\u2019s the Medicare Prescription Payment Plan? | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/about-us/accessibility-nondiscrimination-notice",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:05:41.848698+00:00",
+      "final_url": "https://www.medicare.gov/about-us/accessibility-nondiscrimination-notice",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 95341,
+      "truncated": false,
+      "body_sha256": "e5d5346beebc0798600579995beffa8eb06520b11456afaa63747cc9dd2fc8f9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Accessibility & Nondiscrimination Notice | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/privacy-policy",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:05:42.383138+00:00",
+      "final_url": "https://www.medicare.gov/privacy-policy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 121222,
+      "truncated": false,
+      "body_sha256": "629cae1164aca5bced27dd61e9ccda92bd8f172742381acdd84cc80c56ae39ae",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy policy | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/health-drug-plans",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:05:42.759342+00:00",
+      "final_url": "https://www.medicare.gov/health-drug-plans",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 90760,
+      "truncated": false,
+      "body_sha256": "36b1181a871af9aebb73f8f57550edca2e7bb37f38dd77564ddd8a4bc95ae924",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Health & drug plans | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/sitemap",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:05:43.316002+00:00",
+      "final_url": "https://www.medicare.gov/sitemap",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 134412,
+      "truncated": false,
+      "body_sha256": "30817526edb24b6ddf5381c19fd5d9ecb6f9cdc75a90d554d40547a6dbe538c8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "A-Z Index | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/go-digital",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/sitemap",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:05:43.848118+00:00",
+      "final_url": "https://www.medicare.gov/go-digital",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 91303,
+      "truncated": false,
+      "body_sha256": "cc1cd0c32fac402da164d62a25e152a61d34c6f7af65cbd44a9ad4c14c1ea294",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Go digital | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/eligibilitypremiumcalc",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/sitemap",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:05:44.317477+00:00",
+      "final_url": "https://www.medicare.gov/eligibilitypremiumcalc",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 85957,
+      "truncated": false,
+      "body_sha256": "a6519d1a0b4cbd0be2d8f4e0b110d791cc892bb4398926714d8027b4d4bbf971",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Estimate my Medicare eligibility & premium | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/procedure-price-lookup/",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/sitemap",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:05:44.871927+00:00",
+      "final_url": "https://www.medicare.gov/procedure-price-lookup/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 5242,
+      "truncated": false,
+      "body_sha256": "598e766f263dc6167cc7040c187128650751e29d3ffe8d7027e30d975e9338fd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Procedure Price Lookup for Outpatient Services | Medicare.gov",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/medical-equipment-suppliers/",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:05:45.363210+00:00",
+      "final_url": "https://www.medicare.gov/medical-equipment-suppliers/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 5126,
+      "truncated": false,
+      "body_sha256": "efcbcae316f9f15d4a227827a052b8263d69fb67ee7c8cf61d43747dc8c68265",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Durable Medical Equipment Cost Compare | Medicare.gov",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/medigap-supplemental-insurance-plans/",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:05:45.860130+00:00",
+      "final_url": "https://www.medicare.gov/medigap-supplemental-insurance-plans/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors hpms.cms.gov;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 7310,
+      "truncated": false,
+      "body_sha256": "070392e0edd0c34fae25ee609fac82a1cd4970a4966861ae33fe987d8c03707d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Find a Medicare plan",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/publications",
+      "depth": 1,
+      "parent_url": "https://www.medicare.gov/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:05:46.260979+00:00",
+      "final_url": "https://www.medicare.gov/publications",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 105298,
+      "truncated": false,
+      "body_sha256": "8c486fbef45ed0293fd3b46a7bb389bca10dcf639bef70cc033e75d6a57a659c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Publications | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4082",
+      "domain": "medicare.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.medicare.gov/publication-ordering/10050",
+      "depth": 2,
+      "parent_url": "https://www.medicare.gov/publications",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:05:46.953729+00:00",
+      "final_url": "https://www.medicare.gov/publication-ordering/10050",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 91056,
+      "truncated": false,
+      "body_sha256": "9b2e63c6128368c30527b8b73ba2b48da35ecfdd84d50eaf4409c062a3f33532",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Confirm your product selection | MedicareMedicare.govDepartment of Health and Human Services",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://medicare.gov/robots.txt",
+      "timestamp": "2026-12-06T02:05:35.716399+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.medicare.gov/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://medicare.gov/robots.txt",
+          "status": 301,
+          "location": "https://www.medicare.gov/robots.txt"
+        }
+      ],
+      "body_sha256": "870c736c7d500651b9d79a666882d629e9fff8f249b72f5a041e5c401d2b587b",
+      "body": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /node/\r\nDisallow: /es/node/\r\nDisallow: /app-static-content/\r\nDisallow: /search/\r\nDisallow: /medicare-search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/node/\r\nDisallow: /index.php/es/node/\r\nDisallow: /index.php/app-static-content/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/medicare-search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/"
+    },
+    {
+      "url": "https://www.medicare.gov/robots.txt",
+      "timestamp": "2026-12-06T02:05:36.196077+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.medicare.gov/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "870c736c7d500651b9d79a666882d629e9fff8f249b72f5a041e5c401d2b587b",
+      "body": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /node/\r\nDisallow: /es/node/\r\nDisallow: /app-static-content/\r\nDisallow: /search/\r\nDisallow: /medicare-search/\r\nDisallow: /user/register/\r\nDisallow: /user/password/\r\nDisallow: /user/login/\r\nDisallow: /user/logout/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/admin/\r\nDisallow: /index.php/comment/reply/\r\nDisallow: /index.php/filter/tips\r\nDisallow: /index.php/node/add/\r\nDisallow: /index.php/node/\r\nDisallow: /index.php/es/node/\r\nDisallow: /index.php/app-static-content/\r\nDisallow: /index.php/search/\r\nDisallow: /index.php/medicare-search/\r\nDisallow: /index.php/user/password/\r\nDisallow: /index.php/user/register/\r\nDisallow: /index.php/user/login/\r\nDisallow: /index.php/user/logout/"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.medicare.gov",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.3
+}

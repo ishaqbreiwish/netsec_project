@@ -1,0 +1,97 @@
+{
+  "site": {
+    "rank": "7699",
+    "domain": "sport.cz",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7699",
+      "domain": "sport.cz",
+      "stratum": "1001-10000",
+      "requested_url": "https://sport.cz/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:56.410210+00:00",
+      "final_url": "https://www.sport.cz/",
+      "status": 302,
+      "content_type": "",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://sport.cz/",
+          "status": 301,
+          "location": "https://www.sport.cz/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.sport.cz/",
+          "status": 302,
+          "location": "https://login.seznam.cz/api/v1/autologin?service=sport&return_url=https%3A%2F%2Fwww.sport.cz%2F%3Fnoredirect%3D1",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://sport.cz/robots.txt",
+      "timestamp": "2026-12-06T02:07:54.275665+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.sport.cz/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://sport.cz/robots.txt",
+          "status": 301,
+          "location": "https://www.sport.cz/robots.txt"
+        }
+      ],
+      "body_sha256": "929a69f0a57a8640769ac0a7d1ab6b1e9e64d2cbb6a6fea2e0da0000e4eb1b8b",
+      "body": "User-agent: *\n# dont crawl pagination on article pages\nDisallow: /clanek/*timeline--pageItem=\n# dont crawl the same page with opened gallery\nDisallow: /*mol-gallery--expanded=\n# from gallery in newsfeed\nDisallow: /*mol-gallery--selected=\n# category of photo contests\nDisallow: /*fts--order=alphabetical-desc\nDisallow: /*fts--order=accept-time-desc\nDisallow: /*fts--order=accept-time-asc\nDisallow: /*fts--order=ranking-asc\nDisallow: /*fts--order=ranking-desc\nDisallow: /*fts--order=random\nDisallow: /fts--search\n\n#user verification\nDisallow: /*bankid=\nDisallow: /*mojeid=\nDisallow: /*error=\nDisallow: /*verification-bankid=\nDisallow: /*verification-mojeid=\nDisallow: /*verification-error=\nDisallow: /*sui--source-component=\n\n# Datum program a sport OH\nDisallow: /p/program-vysledky/olympiada/*/*/*-*\n\n# Vysledkovy mix\nDisallow: /p/program-vysledky*?date=*\nAllow: /p/program-vysledky*?date=zitra\nAllow: /p/program-vysledky*?date=vcera\n\n# legacy parameters\nDisallow: /*ribbon--menu=\nDisallow: /*ribbon--search=\n# historical parameters\nDisallow: /diskuse\n# article preview\nDisallow: /*previewToken=\n\n# social profile preview tab\nUser-Agent: SeznamSocialBot\nAllow: /\n\nUser-agent: AI\nDisallow: /\n\nSitemap: https://www.sport.cz/sitemaps/sitemap_articles.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_news.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_sections.xml\nSitemap: https://online.sport.cz/sitemap/sitemap_onlines.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_tags.xml\n"
+    },
+    {
+      "url": "https://www.sport.cz/robots.txt",
+      "timestamp": "2026-12-06T02:07:56.409966+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.sport.cz/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "929a69f0a57a8640769ac0a7d1ab6b1e9e64d2cbb6a6fea2e0da0000e4eb1b8b",
+      "body": "User-agent: *\n# dont crawl pagination on article pages\nDisallow: /clanek/*timeline--pageItem=\n# dont crawl the same page with opened gallery\nDisallow: /*mol-gallery--expanded=\n# from gallery in newsfeed\nDisallow: /*mol-gallery--selected=\n# category of photo contests\nDisallow: /*fts--order=alphabetical-desc\nDisallow: /*fts--order=accept-time-desc\nDisallow: /*fts--order=accept-time-asc\nDisallow: /*fts--order=ranking-asc\nDisallow: /*fts--order=ranking-desc\nDisallow: /*fts--order=random\nDisallow: /fts--search\n\n#user verification\nDisallow: /*bankid=\nDisallow: /*mojeid=\nDisallow: /*error=\nDisallow: /*verification-bankid=\nDisallow: /*verification-mojeid=\nDisallow: /*verification-error=\nDisallow: /*sui--source-component=\n\n# Datum program a sport OH\nDisallow: /p/program-vysledky/olympiada/*/*/*-*\n\n# Vysledkovy mix\nDisallow: /p/program-vysledky*?date=*\nAllow: /p/program-vysledky*?date=zitra\nAllow: /p/program-vysledky*?date=vcera\n\n# legacy parameters\nDisallow: /*ribbon--menu=\nDisallow: /*ribbon--search=\n# historical parameters\nDisallow: /diskuse\n# article preview\nDisallow: /*previewToken=\n\n# social profile preview tab\nUser-Agent: SeznamSocialBot\nAllow: /\n\nUser-agent: AI\nDisallow: /\n\nSitemap: https://www.sport.cz/sitemaps/sitemap_articles.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_news.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_sections.xml\nSitemap: https://online.sport.cz/sitemap/sitemap_onlines.xml\nSitemap: https://www.sport.cz/sitemaps/sitemap_tags.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 5.98
+}

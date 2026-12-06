@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "763",
+    "domain": "apnews.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "763",
+      "domain": "apnews.com",
+      "stratum": "101-1000",
+      "requested_url": "https://apnews.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:36.503396+00:00",
+      "final_url": "https://apnews.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-c9NCRdpHvRPyUYilvdHbZg' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5549,
+      "truncated": false,
+      "body_sha256": "c84b8fd7afb8765879f4309b5b73e9f5061bd7f3c1213f2195da844dba45d104",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://apnews.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:36.502905+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://apnews.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e5c414b02cc41292c7c8ae3d1175bfc94d7a73e98e27e5ccfc9bd7adfcb35c27",
+      "body": "User-Agent: *\nDisallow: *_ptid=*\nDisallow: *?prx_t=*\nDisallow: /zephr*\nDisallow: /blaize*\nDisallow: /search?q=*\nDisallow: /*.rss\nDisallow: /buyline-shopping/*\nDisallow: /buyline-personal-finance/*\nDisallow: *?jw_start\nDisallow: *&jw_start\nDisallow: /gallery/\nDisallow: /config/newrelic/prod\nDisallow: /parsely-api-endpoint\nDisallow: /apdata/\nDisallow: /article/border-immigration-election-2182fec11fa008ec96c4202e5656d19e\nDisallow: /api/v2/feed/\nDisallow: /press-release/*\nDisallow: /*/widgets/\nDisallow: /*/widget/\nDisallow: /scripts/CustomNews.js\n\n# Monitoring Test\n\nSitemap: https://apnews.com/ap-sitemap.xml\nSitemap: https://apnews.com/news-sitemap-content.xml\nSitemap: https://apnews.com/hubs-sitemap-content.xml\nSitemap: https://apnews.com/video-sitemap.xml\nSitemap: https://apnews.com/author-sitemap-content.xml\nSitemap: https://apnews.com/projects/elections-2026/sitemap-index.xml\n\n# Disallow Rules\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: PerplexityBot\nDisallow: /\n\nUser-agent: Perplexity-User\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytedance\nDisallow: /\n\nUser-agent: Timpibot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "apnews.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.64
+}

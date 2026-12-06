@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "7500",
+    "domain": "ksyun.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7500",
+      "domain": "ksyun.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://ksyun.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:46.599923+00:00",
+      "final_url": "https://www.ksyun.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 46520,
+      "truncated": false,
+      "body_sha256": "a94059ca70f012ec7aec29c502169e60ef545590f6bc5e524e6613af9449d074",
+      "redirect_chain": [
+        {
+          "url": "https://ksyun.com/",
+          "status": 301,
+          "location": "https://www.ksyun.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ksyun.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:44.621259+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ksyun.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ksyun.com/robots.txt",
+          "status": 301,
+          "location": "https://www.ksyun.com/robots.txt"
+        }
+      ],
+      "body_sha256": "34ebb969544527b3002b02b51840e62ec9ceafb64ddeb0e0b27e0b9908cc0072",
+      "body": "User-Agent: *\nDisallow: /*?*\nDisallow: /admin/\nDisallow: /vendor/\nDisallow: /deploy/\nDisallow: /cgi-bin/*.htm\nDisallow: /bin/\nDisallow: /ghost/\nSitemap:https://www.ksyun.com/sitemap.xml\n"
+    },
+    {
+      "url": "https://www.ksyun.com/robots.txt",
+      "timestamp": "2026-12-06T02:07:46.599729+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ksyun.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "34ebb969544527b3002b02b51840e62ec9ceafb64ddeb0e0b27e0b9908cc0072",
+      "body": "User-Agent: *\nDisallow: /*?*\nDisallow: /admin/\nDisallow: /vendor/\nDisallow: /deploy/\nDisallow: /cgi-bin/*.htm\nDisallow: /bin/\nDisallow: /ghost/\nSitemap:https://www.ksyun.com/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.ksyun.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 8.24
+}

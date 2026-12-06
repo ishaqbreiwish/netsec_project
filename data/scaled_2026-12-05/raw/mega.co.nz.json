@@ -1,0 +1,61 @@
+{
+  "site": {
+    "rank": "557",
+    "domain": "mega.co.nz",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "557",
+      "domain": "mega.co.nz",
+      "stratum": "101-1000",
+      "requested_url": "https://mega.co.nz/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:36.450189+00:00",
+      "final_url": "https://mega.co.nz/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' data: blob: *.mega.co.nz *.mega.nz *.mega.io http://*.mega.co.nz http://*.mega.nz http://*.mega.io wss://*.karere.mega.nz *.karere.mega.nz:1380 http://127.0.0.1:6341 localhost.megasyncloopback.mega.nz:6342; script-src 'self' *.mega.co.nz *.mega.nz *.mega.io data: blob:; style-src 'self' 'unsafe-inline' *.mega.co.nz *.mega.nz *.mega.io data: blob:; frame-src 'self' mega: *.megaad.nz https://mega.nz/ https://mega.io/; img-src 'self' *.mega.co.nz *.mega.nz *.mega.io data: blob: mega.nz"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 554,
+      "truncated": false,
+      "body_sha256": "5cde666011b5174e50c14c6669c7192901854f00467e4979f5dc1ac71ff896d2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "MEGA",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mega.co.nz/robots.txt",
+      "timestamp": "2026-12-06T02:01:36.450128+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://mega.co.nz/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body": ""
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "mega.co.nz",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.5
+}

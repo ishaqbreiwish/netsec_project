@@ -1,0 +1,207 @@
+{
+  "site": {
+    "rank": "496",
+    "domain": "scribd.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "496",
+      "domain": "scribd.com",
+      "stratum": "101-1000",
+      "requested_url": "https://scribd.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:23.643865+00:00",
+      "final_url": "https://www.scribd.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://builder.io https://beta.builder.io https://*.beta.builder.io https://qa.builder.io"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 340638,
+      "truncated": false,
+      "body_sha256": "06b8b5cd7ee18c65cde6578d6906894cea4b226f568a78bcc9e92d2be7e7a8bb",
+      "redirect_chain": [
+        {
+          "url": "https://scribd.com/",
+          "status": 302,
+          "location": "https://www.scribd.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Scribd: Home to the world\u2019s documents.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "496",
+      "domain": "scribd.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.scribd.com/upload",
+      "depth": 1,
+      "parent_url": "https://www.scribd.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:24.158026+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.scribd.com/upload-document",
+      "redirect_chain": [
+        {
+          "url": "https://www.scribd.com/upload",
+          "status": 301,
+          "location": "https://www.scribd.com/upload-document",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self'"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "496",
+      "domain": "scribd.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.scribd.com/upload-document",
+      "depth": 1,
+      "parent_url": "https://www.scribd.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:24.685518+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.scribd.com/upload-document",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "496",
+      "domain": "scribd.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.scribd.com/docs",
+      "depth": 1,
+      "parent_url": "https://www.scribd.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:24.685946+00:00",
+      "final_url": "https://www.scribd.com/docs",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1059344,
+      "truncated": false,
+      "body_sha256": "a77dd6034c43a8f11cab0a1e6edee9c23c921bcdded00bcfc9449a1424257b31",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Documents: Explore & Upload for Free | Scribd",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "496",
+      "domain": "scribd.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.scribd.com/",
+      "depth": 1,
+      "parent_url": "https://www.scribd.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:25.619615+00:00",
+      "final_url": "https://www.scribd.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://builder.io https://beta.builder.io https://*.beta.builder.io https://qa.builder.io"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 340714,
+      "truncated": false,
+      "body_sha256": "2d68ec7f1b1822a57e25c942cce733d40c7b3dfc7f7fc61985cc03d184b0120f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Scribd: Home to the world\u2019s documents.",
+      "duplicate_final": true,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://scribd.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:23.062366+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.scribd.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://scribd.com/robots.txt",
+          "status": 302,
+          "location": "https://www.scribd.com/robots.txt"
+        }
+      ],
+      "body_sha256": "6b5561d7d273c6446602f537df82d63aad5220d8ae31a74992f6ff57eebf61af",
+      "body": "User-agent: *\nDisallow: /*/d/\nDisallow: /*/followers\nDisallow: /*/following\nDisallow: /*/pingback$\nDisallow: /*/info$\nDisallow: /*/subscribers$\nDisallow: /*/friends$\nDisallow: /*/*/data$\nDisallow: /*?format=json\nDisallow: /account/\nDisallow: /account-settings\nDisallow: /analytics/\nDisallow: /api?\nDisallow: /api/\nDisallow: /archive/\nDisallow: /blocks?\nDisallow: /blocks/\nDisallow: /book_annotations/\nDisallow: /book-preview/*/recommenders\nDisallow: /book-preview/*/shadow_loader\nDisallow: /cpds2/\nDisallow: /cpspa/\nDisallow: /csrf_token\nDisallow: /doc-page/animated-hero-banner-recommender-props\nDisallow: /doc-page/download-receipt-modal-props/\nDisallow: /doc-page/embed-modal-props/\nDisallow: /doc-page/exclusive-free-trial-props/\nDisallow: /doc-page/flag-document-modal-props/\nDisallow: /doc-page/paused-user-download-modal-props\nDisallow: /doc-page/pmp-login-join-modal-props/\nDisallow: /doc-page/recommenders/\nDisallow: /doc-page/seo-roadblock-props/\nDisallow: /doc_landing\nDisallow: /doc/protected/\nDisallow: /docinfo/\nDisallow: /document_auxillary_content/\nDisallow: /document_downloads/\nDisallow: /documents/*/comments?\nDisallow: /documents/search\nDisallow: /embeds/\nDisallow: /errors/browser-unsupported\nDisallow: /events/\nDisallow: /explorespa/\nDisallow: /feeds/user_rss/\nDisallow: /fullscreen/\nDisallow: /full/\nDisallow: /home\nDisallow: /job_game/\nDisallow: /jobs/botrace_bot/\nDisallow: /jobs/botrace_matches/\nDisallow: /jobs/botrace_my_bots\nDisallow: /jobs/botrace_rankings\nDisallow: /jobs/botrace_upload_bot\nDisallow: /language?\nDisallow: /listen/\nDisallow: /listen_spa/ # TODO: Remove this after the migration is complete\nDisallow: /audiobooks_spa/ # TODO: Remove this after the migration is complete\nDisallow: /login?\nDisallow: /lp-spa\nDisallow: /next/\nDisallow: /notifications/\nDisallow: /oauth/login\nDisallow: /oauth/signup\nDisallow: /options/exposed_to_client.js\nDisallow: /payments/\nDisallow: /profiles/content.json\nDisallow: /profiles/more_reviews\nDisallow: /profiles/timeline?\nDisallow: /promo_code\nDisallow: /ratings.json\nDisallow: /ratings$\nDisallow: /read/\nDisallow: /sbd/\nDisallow: /search-4gen\nDisallow: /search-collections?\nDisallow: /search-people?\nDisallow: /search?\nDisallow: /sectionized/\nDisallow: /ssi/geoip_cc\nDisallow: /store_purchase\nDisallow: /upload-document?\nDisallow: /upload/auto\nDisallow: /upload/upload_progress/\nDisallow: /user_flags/\nDisallow: /user-document-collections/\nDisallow: /viewer/\nDisallow: /word/access_denied/\nDisallow: /word/add_to_favorites/\nDisallow: /word/comment_login/\nDisallow: /word/document_edit/\nDisallow: /word/document_stats/\nDisallow: /word/document_url/\nDisallow: /word/download/\nDisallow: /word/embed/\nDisallow: /your-account\n\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: AI2Bot\nDisallow: /\n\nSitemap: https://sitemaps.scribd.com/docs_de_index.xml\nSitemap: https://sitemaps.scribd.com/docs_en_index.xml\nSitemap: https://sitemaps.scribd.com/docs_es_index.xml\nSitemap: https://sitemaps.scribd.com/docs_fr_index.xml\nSitemap: https://sitemaps.scribd.com/docs_id_index.xml\nSitemap: https://sitemaps.scribd.com/docs_other_index.xml\nSitemap: https://sitemaps.scribd.com/docs_pt_index.xml\nSitemap: https://sitemaps.scribd.com/docs_ro_index.xml\nSitemap: https://sitemaps.scribd.com/docs_ru_index.xml\n\nSitemap: https://sitemaps.scribd.com/users_index.xml\n"
+    },
+    {
+      "url": "https://www.scribd.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:23.643461+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.scribd.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6b5561d7d273c6446602f537df82d63aad5220d8ae31a74992f6ff57eebf61af",
+      "body": "User-agent: *\nDisallow: /*/d/\nDisallow: /*/followers\nDisallow: /*/following\nDisallow: /*/pingback$\nDisallow: /*/info$\nDisallow: /*/subscribers$\nDisallow: /*/friends$\nDisallow: /*/*/data$\nDisallow: /*?format=json\nDisallow: /account/\nDisallow: /account-settings\nDisallow: /analytics/\nDisallow: /api?\nDisallow: /api/\nDisallow: /archive/\nDisallow: /blocks?\nDisallow: /blocks/\nDisallow: /book_annotations/\nDisallow: /book-preview/*/recommenders\nDisallow: /book-preview/*/shadow_loader\nDisallow: /cpds2/\nDisallow: /cpspa/\nDisallow: /csrf_token\nDisallow: /doc-page/animated-hero-banner-recommender-props\nDisallow: /doc-page/download-receipt-modal-props/\nDisallow: /doc-page/embed-modal-props/\nDisallow: /doc-page/exclusive-free-trial-props/\nDisallow: /doc-page/flag-document-modal-props/\nDisallow: /doc-page/paused-user-download-modal-props\nDisallow: /doc-page/pmp-login-join-modal-props/\nDisallow: /doc-page/recommenders/\nDisallow: /doc-page/seo-roadblock-props/\nDisallow: /doc_landing\nDisallow: /doc/protected/\nDisallow: /docinfo/\nDisallow: /document_auxillary_content/\nDisallow: /document_downloads/\nDisallow: /documents/*/comments?\nDisallow: /documents/search\nDisallow: /embeds/\nDisallow: /errors/browser-unsupported\nDisallow: /events/\nDisallow: /explorespa/\nDisallow: /feeds/user_rss/\nDisallow: /fullscreen/\nDisallow: /full/\nDisallow: /home\nDisallow: /job_game/\nDisallow: /jobs/botrace_bot/\nDisallow: /jobs/botrace_matches/\nDisallow: /jobs/botrace_my_bots\nDisallow: /jobs/botrace_rankings\nDisallow: /jobs/botrace_upload_bot\nDisallow: /language?\nDisallow: /listen/\nDisallow: /listen_spa/ # TODO: Remove this after the migration is complete\nDisallow: /audiobooks_spa/ # TODO: Remove this after the migration is complete\nDisallow: /login?\nDisallow: /lp-spa\nDisallow: /next/\nDisallow: /notifications/\nDisallow: /oauth/login\nDisallow: /oauth/signup\nDisallow: /options/exposed_to_client.js\nDisallow: /payments/\nDisallow: /profiles/content.json\nDisallow: /profiles/more_reviews\nDisallow: /profiles/timeline?\nDisallow: /promo_code\nDisallow: /ratings.json\nDisallow: /ratings$\nDisallow: /read/\nDisallow: /sbd/\nDisallow: /search-4gen\nDisallow: /search-collections?\nDisallow: /search-people?\nDisallow: /search?\nDisallow: /sectionized/\nDisallow: /ssi/geoip_cc\nDisallow: /store_purchase\nDisallow: /upload-document?\nDisallow: /upload/auto\nDisallow: /upload/upload_progress/\nDisallow: /user_flags/\nDisallow: /user-document-collections/\nDisallow: /viewer/\nDisallow: /word/access_denied/\nDisallow: /word/add_to_favorites/\nDisallow: /word/comment_login/\nDisallow: /word/document_edit/\nDisallow: /word/document_stats/\nDisallow: /word/document_url/\nDisallow: /word/download/\nDisallow: /word/embed/\nDisallow: /your-account\n\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: Claude-Web\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: Diffbot\nDisallow: /\nUser-agent: ImagesiftBot\nDisallow: /\nUser-agent: omgili\nDisallow: /\nUser-agent: AI2Bot\nDisallow: /\n\nSitemap: https://sitemaps.scribd.com/docs_de_index.xml\nSitemap: https://sitemaps.scribd.com/docs_en_index.xml\nSitemap: https://sitemaps.scribd.com/docs_es_index.xml\nSitemap: https://sitemaps.scribd.com/docs_fr_index.xml\nSitemap: https://sitemaps.scribd.com/docs_id_index.xml\nSitemap: https://sitemaps.scribd.com/docs_other_index.xml\nSitemap: https://sitemaps.scribd.com/docs_pt_index.xml\nSitemap: https://sitemaps.scribd.com/docs_ro_index.xml\nSitemap: https://sitemaps.scribd.com/docs_ru_index.xml\n\nSitemap: https://sitemaps.scribd.com/users_index.xml\n"
+    }
+  ],
+  "eligible_pages": 2,
+  "canonical_origin": [
+    "https",
+    "www.scribd.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.45
+}

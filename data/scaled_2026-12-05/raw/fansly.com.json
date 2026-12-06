@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "5197",
+    "domain": "fansly.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5197",
+      "domain": "fansly.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://fansly.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:20.246265+00:00",
+      "final_url": "https://fansly.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 20491,
+      "truncated": false,
+      "body_sha256": "d2d524a52062779c0f04090e7e13b99d1ec4e60ad6b0d09f08dcac8b1aa84f23",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Fansly - Start Interacting With Your Fans",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://fansly.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:20.246165+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://fansly.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e2239085dfc8cbe90f59d27502f06723588b1489d376a5a5f8fdf3e828f5a58b",
+      "body": "User-agent: *\nDisallow: /redirect/\nAllow: /\nSitemap: https://fansly.com/assets/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "fansly.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.65
+}

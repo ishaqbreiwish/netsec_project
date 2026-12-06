@@ -1,0 +1,61 @@
+{
+  "site": {
+    "rank": "815",
+    "domain": "imgur.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "815",
+      "domain": "imgur.com",
+      "stratum": "101-1000",
+      "requested_url": "https://imgur.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:44.739494+00:00",
+      "final_url": "https://imgur.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=300"
+        ]
+      },
+      "body_bytes": 6675,
+      "truncated": false,
+      "body_sha256": "bc8fb1bc766271795d7e47a9e7e55d8ed165259780697f345945205203c537f8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Imgur: The magic of the Internet",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://imgur.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:44.739260+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://imgur.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "dfc6720c95e4eb0766557b6ee996c067b90c054cf02739b5b822187c2aab4489",
+      "body": "# IMG-1139\nUser-agent: Mediapartners-Google\nAllow: *\n\n# robots\nUser-agent: *\nDisallow: /account/\nDisallow: /delete/\nDisallow: /download/\nDisallow: /logout/\nDisallow: /removalrequest/\nDisallow: /search?\nDisallow: /1/\nDisallow: /2/\nAllow:    /3/account\nAllow:    /3/configuration\nAllow:    /3/gallery\nAllow:    /3/folders\nAllow:    /3/tags\nDisallow: /3/\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "imgur.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.79
+}

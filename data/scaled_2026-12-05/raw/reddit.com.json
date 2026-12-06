@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "113",
+    "domain": "reddit.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "113",
+      "domain": "reddit.com",
+      "stratum": "101-1000",
+      "requested_url": "https://reddit.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:21.346807+00:00",
+      "error": "robots_denied",
+      "final_url": "https://reddit.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://reddit.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:21.721746+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.reddit.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://reddit.com/robots.txt",
+          "status": 301,
+          "location": "https://www.reddit.com/robots.txt"
+        }
+      ],
+      "body_sha256": "41aea42110242175c7b4247f222fa95ac6caee62044af686b684785832781857",
+      "body": "# Welcome to Reddit's robots.txt\n# Reddit believes in an open internet, but not the misuse of public content.\n# See https://support.reddithelp.com/hc/en-us/articles/26410290525844-Public-Content-Policy Reddit's Public Content Policy for access and use restrictions to Reddit content.\n# See https://www.reddit.com/r/reddit4researchers/ for details on how Reddit continues to support research and non-commercial use.\n# policy: https://support.reddithelp.com/hc/en-us/articles/26410290525844-Public-Content-Policy\n\nUser-agent: *\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.37
+}

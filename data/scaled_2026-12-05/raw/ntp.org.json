@@ -1,0 +1,688 @@
+{
+  "site": {
+    "rank": "87",
+    "domain": "ntp.org",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://ntp.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:18.071131+00:00",
+      "final_url": "https://www.ntp.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 9114,
+      "truncated": false,
+      "body_sha256": "9812869b85080fba2b26749348b535e391dfdc861753788aefc52b86262e3c41",
+      "redirect_chain": [
+        {
+          "url": "https://ntp.org/",
+          "status": 302,
+          "location": "https://www.ntp.org/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age-16000000; includeSubDomains; preload;"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NTP: Network Time Protocol",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/donate/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:18.863142+00:00",
+      "final_url": "https://www.ntp.org/donate/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 6313,
+      "truncated": false,
+      "body_sha256": "161d11abdfcaf7b6fee263b50fb97537c978d5372fbbf2fc57633eb9ec8dd33b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Donate Today!",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:19.167067+00:00",
+      "final_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 14866,
+      "truncated": false,
+      "body_sha256": "75fb820040ea4a2441d150b5d63f861bc114d670ba04f25ba1e9ecd506f82503",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "4.2.8-series",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/reflib/pictures/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:19.565316+00:00",
+      "final_url": "https://www.ntp.org/reflib/pictures/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 17738,
+      "truncated": false,
+      "body_sha256": "0dcc5f7b7d1bf513b6f8a67f8de8e5dc5fcca83052a48d8f9d7e72f0bf65d0be",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About the Pictures",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/support/securitynotice/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:20.197117+00:00",
+      "final_url": "https://www.ntp.org/support/securitynotice/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 35994,
+      "truncated": false,
+      "body_sha256": "b791f3f90131a77b16d3e6c19409466f43912295440786d5f1a8ef1674f84c57",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Security",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/dev/releasetimeline/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/support/securitynotice/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:21.071318+00:00",
+      "final_url": "https://www.ntp.org/dev/releasetimeline/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 29051,
+      "truncated": false,
+      "body_sha256": "fcf4eee4f8354abf3867107fd903d323daf7004db076ff4588812205e0d22661",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NTP Release Timeline",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/contact/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:21.526165+00:00",
+      "final_url": "https://www.ntp.org/contact/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 8058,
+      "truncated": false,
+      "body_sha256": "6808169ee1d00f29760d206435ee3008130756ccce34a7b70ee7d1af289a5d04",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NTP Contact Information",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/ntpfaq/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/contact/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:21.731271+00:00",
+      "final_url": "https://www.ntp.org/ntpfaq/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 50940,
+      "truncated": false,
+      "body_sha256": "92fbd8c0ed3dae2c825ed1ef88aac98b30325cef2d48e5dcb0836cc6d049deda",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The NTP FAQ and HOWTO",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/contributorslist/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:22.376331+00:00",
+      "final_url": "https://www.ntp.org/contributorslist/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 9996,
+      "truncated": false,
+      "body_sha256": "c3edf67b2139cb667b7cd4acf8b696923cdb285f6d0c24e42f839893e4a2a2f8",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contributors List",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/bugs/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:22.772430+00:00",
+      "final_url": "https://www.ntp.org/bugs/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 8804,
+      "truncated": false,
+      "body_sha256": "a7eac6b4aa7231a9f94c737ed89fb8b74d6b19b3ea378af9ff965d8b04509f3d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Bug Reporting",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/reflib/maya/",
+      "depth": 3,
+      "parent_url": "https://www.ntp.org/reflib/pictures/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:23.265471+00:00",
+      "final_url": "https://www.ntp.org/reflib/maya/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 25524,
+      "truncated": false,
+      "body_sha256": "704c0cd656e18ebf9c2064865324f84da29186b03018051f47316c702a9bcfce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The Classic Maya Calendar and Day Numbering System",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/dev/",
+      "depth": 3,
+      "parent_url": "https://www.ntp.org/dev/releasetimeline/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:24.137271+00:00",
+      "final_url": "https://www.ntp.org/dev/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 8601,
+      "truncated": false,
+      "body_sha256": "b14649b5f5ce2dcc661a668f2f6beb6ab35011abf22735cdcdd08b6d3f351b57",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Developers",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/support/securitynotice/4_2_8p18-release-announcement/",
+      "depth": 3,
+      "parent_url": "https://www.ntp.org/dev/releasetimeline/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:24.309420+00:00",
+      "final_url": "https://www.ntp.org/support/securitynotice/4_2_8p18-release-announcement/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 17725,
+      "truncated": false,
+      "body_sha256": "45a4d88c8e25aa751a85bd29d7efb69b191c5ef79fbb930245b3bba29889b9da",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "4.2.8p18 Release Announcement",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/documentation/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:24.838458+00:00",
+      "final_url": "https://www.ntp.org/documentation/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 8920,
+      "truncated": false,
+      "body_sha256": "c179b1ce939f09466b9ef671fc4bdef518e8a7e41c6786a3f4b840f95c30ed42",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NTP Documentation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/current-stable/",
+      "depth": 3,
+      "parent_url": "https://www.ntp.org/documentation/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:25.344689+00:00",
+      "final_url": "https://www.ntp.org/current-stable/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 337,
+      "truncated": false,
+      "body_sha256": "7e83c2abde42689a7730058280de5837d0acae341511be98e8658c3320f6f14e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "https://www.ntp.org/documentation/4.2.8-series/",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/ntpfaq/ntp-s-time/",
+      "depth": 3,
+      "parent_url": "https://www.ntp.org/ntpfaq/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:25.902369+00:00",
+      "final_url": "https://www.ntp.org/ntpfaq/ntp-s-time/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 10616,
+      "truncated": false,
+      "body_sha256": "aed88666d54cc67a72f7590fbef73624265b129184b436925ed2f28b7954b62e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2. Time, what Time?",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/",
+      "depth": 1,
+      "parent_url": "https://www.ntp.org/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:26.449885+00:00",
+      "final_url": "https://www.ntp.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 9114,
+      "truncated": false,
+      "body_sha256": "9812869b85080fba2b26749348b535e391dfdc861753788aefc52b86262e3c41",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "NTP: Network Time Protocol",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/dev/releasenumberingscheme/",
+      "depth": 4,
+      "parent_url": "https://www.ntp.org/dev/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:26.974647+00:00",
+      "final_url": "https://www.ntp.org/dev/releasenumberingscheme/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 12323,
+      "truncated": false,
+      "body_sha256": "55b843ad3daabca2953551ca270ae83e9e38f1420e8e240cbba22644528cd526",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Release Numbering Scheme",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/ntpfaq/NTP-s-time/",
+      "depth": 4,
+      "parent_url": "https://www.ntp.org/ntpfaq/ntp-s-time/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:27.416669+00:00",
+      "final_url": "https://www.ntp.org/ntpfaq/NTP-s-time/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 10616,
+      "truncated": false,
+      "body_sha256": "aed88666d54cc67a72f7590fbef73624265b129184b436925ed2f28b7954b62e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2. Time, what Time?",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/documentation/4.2.8-series/sitemap/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:28.028855+00:00",
+      "final_url": "https://www.ntp.org/documentation/4.2.8-series/sitemap/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 15338,
+      "truncated": false,
+      "body_sha256": "ff3b93657c759cbbc60d8e05952a66761da4b19376404eaac463b8b26992c387",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Site Map",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "87",
+      "domain": "ntp.org",
+      "stratum": "1-100",
+      "requested_url": "https://www.ntp.org/reflib/exec/",
+      "depth": 2,
+      "parent_url": "https://www.ntp.org/documentation/4.2.8-series/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:28.478715+00:00",
+      "final_url": "https://www.ntp.org/reflib/exec/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age-16000000; includeSubDomains; preload;"
+        ]
+      },
+      "body_bytes": 38577,
+      "truncated": false,
+      "body_sha256": "75c954effa4b3c31c3a1ebaaa5257e774927b0540ca3fd06226005c4c94337d5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Executive Summary: Computer Network Time Synchronization",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ntp.org/robots.txt",
+      "timestamp": "2026-12-06T02:00:17.444218+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ntp.org/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://ntp.org/robots.txt",
+          "status": 302,
+          "location": "https://www.ntp.org/robots.txt"
+        }
+      ],
+      "body_sha256": "5a5a4434f108ef034c256b9d3e169e516fb806aa6f6353e53eff9655732fbb79",
+      "body": "\nUser-agent: *\n\n"
+    },
+    {
+      "url": "https://www.ntp.org/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.071088+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.ntp.org/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "5a5a4434f108ef034c256b9d3e169e516fb806aa6f6353e53eff9655732fbb79",
+      "body": "\nUser-agent: *\n\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.ntp.org",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.42
+}

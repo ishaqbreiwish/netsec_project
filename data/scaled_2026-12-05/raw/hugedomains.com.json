@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "797",
+    "domain": "hugedomains.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "797",
+      "domain": "hugedomains.com",
+      "stratum": "101-1000",
+      "requested_url": "https://hugedomains.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:40.326071+00:00",
+      "final_url": "https://www.hugedomains.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5856,
+      "truncated": false,
+      "body_sha256": "7b303cd42c82f55ce9fa75ebf156dfd0c2cf1b8b104bb5285bdf72848c773b25",
+      "redirect_chain": [
+        {
+          "url": "https://hugedomains.com/",
+          "status": 301,
+          "location": "https://www.hugedomains.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://hugedomains.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:39.812880+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.hugedomains.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://hugedomains.com/robots.txt",
+          "status": 301,
+          "location": "https://www.hugedomains.com/robots.txt"
+        }
+      ],
+      "body_sha256": "4538c5eea01ced964040d09f3e62f85dba0c89bd8e415e08ec308656b7727ff9",
+      "body": "# HugeDomains Discovery & Agent Policy\n# Content signals (contentsignals.org) are declared per group below: search and AI answers are\n# welcome everywhere they are allowed; training only for model makers' crawlers (group 3).\n# Machine-readable summaries and API discovery:\n# - llms.txt: https://www.hugedomains.com/llms.txt\n# - Public API: https://api.hugedomains.com/public/v1\n# - MCP Endpoint: https://api.hugedomains.com/public/v1/mcp\n# - API guide for agents: https://api.hugedomains.com/llms.txt\n# - Using HugeDomains with AI assistants: https://www.hugedomains.com/ai.cfm\n\nSitemap: https://www.hugedomains.com/sitemap.xml\nSitemap: https://www.hugedomains.com/sitemap-ai.xml\nSitemap: https://sitemap.hugedomains.com/index-categories.xml\nSitemap: https://sitemap.hugedomains.com/index-keywords.xml\nSitemap: https://sitemap.hugedomains.com/pages.xml\n\n# ==============================================================================\n# 1. Default Rules (General Search Engines & Standard Crawlers)\n# ==============================================================================\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nDisallow: /domain_search.cfm\nDisallow: /shopping_cart.cfm\nDisallow: /coupon.cfm\nDisallow: /checkout.cfm\nDisallow: /checkout-escrow.cfm\nDisallow: /checkout-success.cfm\nDisallow: /checkout-escrow-success.cfm\nDisallow: /checkout-escrow-pay.cfm\nDisallow: /mytestimonial.cfm\nDisallow: /payment-plan-login.cfm\nDisallow: /chat/chat.cfm\nDisallow: /chat/\nDisallow: /shopping_cart.ssl\nDisallow: /checkout.ssl\nDisallow: /checkout-escrow.ssl\nDisallow: /checkout-success.ssl\nDisallow: /checkout-escrow-success.ssl\nDisallow: /checkout-escrow-pay.ssl\nDisallow: /rjs/e-i.cfm\nDisallow: /rjs/\nAllow: /llms.txt\nAllow: /llms-full.txt\n\n# ==============================================================================\n# 2. AI Answer Engines & User-Triggered Search Crawlers\n# Same public discovery access as general search engines, plus the public search page\n# (/domain_search.cfm) so assistants and AI search can look up domains; blocked on cart/checkout\n# ==============================================================================\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: DuckAssistBot\nUser-agent: MistralAI-User\nUser-agent: meta-externalfetcher\nUser-agent: Applebot\nUser-agent: OAI-AdsBot\nUser-agent: YouBot\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nDisallow: /shopping_cart.cfm\nDisallow: /coupon.cfm\nDisallow: /checkout.cfm\nDisallow: /checkout-escrow.cfm\nDisallow: /checkout-success.cfm\nDisallow: /checkout-escrow-success.cfm\nDisallow: /checkout-escrow-pay.cfm\nDisallow: /mytestimonial.cfm\nDisallow: /payment-plan-login.cfm\nDisallow: /chat/\nDisallow: /shopping_cart.ssl\nDisallow: /checkout.ssl\nDisallow: /checkout-escrow.ssl\nDisallow: /checkout-success.ssl\nDisallow: /checkout-escrow-success.ssl\nDisallow: /checkout-escrow-pay.ssl\nDisallow: /rjs/\nAllow: /llms.txt\nAllow: /llms-full.txt\n\n# ==============================================================================\n# 3. AI Training Crawlers from model makers\n# Training is welcome on pages about HugeDomains and on the first page of each category list.\n# Per-domain listing pages, search results and deeper category pages stay off-limits, so the\n# full catalog and its prices are not handed over in bulk. Live lookups go through the AI agents\n# above, the MCP server and the REST API.\n# ==============================================================================\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: meta-externalagent\nUser-agent: Amazonbot\nUser-agent: cohere-ai\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /$\nAllow: /about.cfm\nAllow: /buying_guide.cfm\nAllow: /faq.cfm\nAllow: /payment-plans.cfm\nAllow: /satisfaction_guaranteed.cfm\nAllow: /escrow.cfm\nAllow: /contact.cfm\nAllow: /terms.cfm\nAllow: /privacy_policy.cfm\nAllow: /ai.cfm\nAllow: /cat/\nDisallow: /cat/*?\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /\n\n# ==============================================================================\n# 4. Dataset publishers, data resellers and other bulk crawlers\n# Their crawls are published or sold as datasets. Brand pages only; not licensed for training.\n# ==============================================================================\nUser-agent: CCBot\nUser-agent: Diffbot\nUser-agent: omgili\nUser-agent: Timpibot\nUser-agent: AI2Bot\nUser-agent: Bytespider\nUser-agent: PanguBot\nUser-agent: ImagesiftBot\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /$\nAllow: /about.cfm\nAllow: /buying_guide.cfm\nAllow: /faq.cfm\nAllow: /payment-plans.cfm\nAllow: /satisfaction_guaranteed.cfm\nAllow: /escrow.cfm\nAllow: /contact.cfm\nAllow: /terms.cfm\nAllow: /privacy_policy.cfm\nAllow: /ai.cfm\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /\n\n# ==============================================================================\n# 5. Known Scrapers & Bad Bots\n# ==============================================================================\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n"
+    },
+    {
+      "url": "https://www.hugedomains.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:40.325936+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.hugedomains.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "4538c5eea01ced964040d09f3e62f85dba0c89bd8e415e08ec308656b7727ff9",
+      "body": "# HugeDomains Discovery & Agent Policy\n# Content signals (contentsignals.org) are declared per group below: search and AI answers are\n# welcome everywhere they are allowed; training only for model makers' crawlers (group 3).\n# Machine-readable summaries and API discovery:\n# - llms.txt: https://www.hugedomains.com/llms.txt\n# - Public API: https://api.hugedomains.com/public/v1\n# - MCP Endpoint: https://api.hugedomains.com/public/v1/mcp\n# - API guide for agents: https://api.hugedomains.com/llms.txt\n# - Using HugeDomains with AI assistants: https://www.hugedomains.com/ai.cfm\n\nSitemap: https://www.hugedomains.com/sitemap.xml\nSitemap: https://www.hugedomains.com/sitemap-ai.xml\nSitemap: https://sitemap.hugedomains.com/index-categories.xml\nSitemap: https://sitemap.hugedomains.com/index-keywords.xml\nSitemap: https://sitemap.hugedomains.com/pages.xml\n\n# ==============================================================================\n# 1. Default Rules (General Search Engines & Standard Crawlers)\n# ==============================================================================\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nDisallow: /domain_search.cfm\nDisallow: /shopping_cart.cfm\nDisallow: /coupon.cfm\nDisallow: /checkout.cfm\nDisallow: /checkout-escrow.cfm\nDisallow: /checkout-success.cfm\nDisallow: /checkout-escrow-success.cfm\nDisallow: /checkout-escrow-pay.cfm\nDisallow: /mytestimonial.cfm\nDisallow: /payment-plan-login.cfm\nDisallow: /chat/chat.cfm\nDisallow: /chat/\nDisallow: /shopping_cart.ssl\nDisallow: /checkout.ssl\nDisallow: /checkout-escrow.ssl\nDisallow: /checkout-success.ssl\nDisallow: /checkout-escrow-success.ssl\nDisallow: /checkout-escrow-pay.ssl\nDisallow: /rjs/e-i.cfm\nDisallow: /rjs/\nAllow: /llms.txt\nAllow: /llms-full.txt\n\n# ==============================================================================\n# 2. AI Answer Engines & User-Triggered Search Crawlers\n# Same public discovery access as general search engines, plus the public search page\n# (/domain_search.cfm) so assistants and AI search can look up domains; blocked on cart/checkout\n# ==============================================================================\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: DuckAssistBot\nUser-agent: MistralAI-User\nUser-agent: meta-externalfetcher\nUser-agent: Applebot\nUser-agent: OAI-AdsBot\nUser-agent: YouBot\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nDisallow: /shopping_cart.cfm\nDisallow: /coupon.cfm\nDisallow: /checkout.cfm\nDisallow: /checkout-escrow.cfm\nDisallow: /checkout-success.cfm\nDisallow: /checkout-escrow-success.cfm\nDisallow: /checkout-escrow-pay.cfm\nDisallow: /mytestimonial.cfm\nDisallow: /payment-plan-login.cfm\nDisallow: /chat/\nDisallow: /shopping_cart.ssl\nDisallow: /checkout.ssl\nDisallow: /checkout-escrow.ssl\nDisallow: /checkout-success.ssl\nDisallow: /checkout-escrow-success.ssl\nDisallow: /checkout-escrow-pay.ssl\nDisallow: /rjs/\nAllow: /llms.txt\nAllow: /llms-full.txt\n\n# ==============================================================================\n# 3. AI Training Crawlers from model makers\n# Training is welcome on pages about HugeDomains and on the first page of each category list.\n# Per-domain listing pages, search results and deeper category pages stay off-limits, so the\n# full catalog and its prices are not handed over in bulk. Live lookups go through the AI agents\n# above, the MCP server and the REST API.\n# ==============================================================================\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: anthropic-ai\nUser-agent: Google-Extended\nUser-agent: Applebot-Extended\nUser-agent: meta-externalagent\nUser-agent: Amazonbot\nUser-agent: cohere-ai\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /$\nAllow: /about.cfm\nAllow: /buying_guide.cfm\nAllow: /faq.cfm\nAllow: /payment-plans.cfm\nAllow: /satisfaction_guaranteed.cfm\nAllow: /escrow.cfm\nAllow: /contact.cfm\nAllow: /terms.cfm\nAllow: /privacy_policy.cfm\nAllow: /ai.cfm\nAllow: /cat/\nDisallow: /cat/*?\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /\n\n# ==============================================================================\n# 4. Dataset publishers, data resellers and other bulk crawlers\n# Their crawls are published or sold as datasets. Brand pages only; not licensed for training.\n# ==============================================================================\nUser-agent: CCBot\nUser-agent: Diffbot\nUser-agent: omgili\nUser-agent: Timpibot\nUser-agent: AI2Bot\nUser-agent: Bytespider\nUser-agent: PanguBot\nUser-agent: ImagesiftBot\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /$\nAllow: /about.cfm\nAllow: /buying_guide.cfm\nAllow: /faq.cfm\nAllow: /payment-plans.cfm\nAllow: /satisfaction_guaranteed.cfm\nAllow: /escrow.cfm\nAllow: /contact.cfm\nAllow: /terms.cfm\nAllow: /privacy_policy.cfm\nAllow: /ai.cfm\nAllow: /llms.txt\nAllow: /llms-full.txt\nDisallow: /\n\n# ==============================================================================\n# 5. Known Scrapers & Bad Bots\n# ==============================================================================\nUser-agent: MJ12bot\nDisallow: /\n\nUser-agent: dotbot\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.hugedomains.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.24
+}

@@ -1,0 +1,925 @@
+{
+  "site": {
+    "rank": "4145",
+    "domain": "cms.gov",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://cms.gov/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:43.185805+00:00",
+      "final_url": "https://www.cms.gov/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 220058,
+      "truncated": false,
+      "body_sha256": "577c985b41d276b3e949a41c7ac3154d4e6b8bf2eb851b5e56f584f86619ccac",
+      "redirect_chain": [
+        {
+          "url": "https://cms.gov/",
+          "status": 301,
+          "location": "https://www.cms.gov/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Home - Centers for Medicare & Medicaid Services | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/about-cms/contact/newsroom",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:05:43.740508+00:00",
+      "final_url": "https://www.cms.gov/about-cms/contact/newsroom",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 47993,
+      "truncated": false,
+      "body_sha256": "4b082b988e0bc77d36d7c02b40c461e5019a68bd5444aacd9428b3c0f886dc45",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Newsroom Homepage | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/newsroom/press-kit",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/about-cms/contact/newsroom",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:05:44.206042+00:00",
+      "final_url": "https://www.cms.gov/newsroom/press-kit",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 41868,
+      "truncated": false,
+      "body_sha256": "28e22449d7869291a2fcb0079d2be2d61705de9a66f0d265bc7717135455fbd1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Press kit | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/medicare/coding-billing/medicare-administrative-contractors-macs/whats-mac",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/newsroom/press-kit",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:05:44.747404+00:00",
+      "final_url": "https://www.cms.gov/medicare/coding-billing/medicare-administrative-contractors-macs/whats-mac",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 196964,
+      "truncated": false,
+      "body_sha256": "7afdbd4fe4b93f157494a05f8a3d2072fcbe34b8d6ccbdbf761482d082affe14",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "What's a MAC | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/data-research",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:05:45.276792+00:00",
+      "final_url": "https://www.cms.gov/data-research",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 256288,
+      "truncated": false,
+      "body_sha256": "13ffcc60a3b2007f1afa61c00b715216758f33b0ac82fda9690fd8acd589a25c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Research, Statistics, Data & Systems | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/find-data-has-moved",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/data-research",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:05:45.806133+00:00",
+      "final_url": "https://www.cms.gov/find-data-has-moved",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 183644,
+      "truncated": false,
+      "body_sha256": "0e926b1634b2f68d53fc3b2d8b13bbf28a48c71965a48137ca2ae83733fa126e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Find Data that has Moved | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/newsroom/press-kit",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:05:46.850084+00:00",
+      "final_url": "https://www.cms.gov/data-research",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 256288,
+      "truncated": false,
+      "body_sha256": "13ffcc60a3b2007f1afa61c00b715216758f33b0ac82fda9690fd8acd589a25c",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/Research-Statistics-Data-and-Systems/Research-Statistics-Data-and-Systems",
+          "status": 301,
+          "location": "https://www.cms.gov/data-research",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Research, Statistics, Data & Systems | CMS",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/medicare-participation",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:05:47.308101+00:00",
+      "final_url": "https://www.cms.gov/medicare-participation",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 188091,
+      "truncated": false,
+      "body_sha256": "de9662d1275aa2ed5f04157d65402dd22134b3f8b786023c086497cd67648ebe",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Annual Medicare Participation | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/mac-info",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/medicare-participation",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:05:47.832641+00:00",
+      "final_url": "https://www.cms.gov/mac-info",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 296815,
+      "truncated": false,
+      "body_sha256": "02d0657bf82b54e1b118c0b75ca4bb3ed8bde027d8932d40a927b1629f3c6557",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "MAC Websites, Secure Internet Portals, & Electronic Mailing Lists | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/About-CMS/Agency-information/History/index",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/newsroom/press-kit",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:05:48.897272+00:00",
+      "final_url": "https://www.cms.gov/about-cms/who-we-are/history",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 193980,
+      "truncated": false,
+      "body_sha256": "001c010982cfc857ba2d608eeaaa68316e7eb1a07d8b6db9548d45ca42ac5385",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/About-CMS/Agency-information/History/index",
+          "status": 301,
+          "location": "https://www.cms.gov/about-cms/who-we-are/history",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "History | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/medicare-coverage-database/search.aspx",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:05:49.315424+00:00",
+      "final_url": "https://www.cms.gov/medicare-coverage-database/search.aspx",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://www.google.com;default-src 'none';script-src 'self' 'nonce-pTJroQFKLlOzhBdIF101BA==' https://ds-aksb-a.akamaihd.net https://www.google.com https://www.gstatic.com https://cdn.jsdelivr.net https://tealium-tags.cms.gov https://tags.tiqcdn.com/ https://cdn1.adoberesources.net https://dap.digitalgov.gov https://www.googletagmanager.com;font-src 'self';connect-src 'self' https://ds-aksb-a.akamaihd.net https://www.google.com https://adobedc.demdex.net https://adobe-ep.cms.gov https://dap.digitalgov.gov https://www.google-analytics.com;img-src 'self' data: https://ds-aksb-a.akamaihd.net https://www.cms.gov;style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;frame-src 'self' https://www.google.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 163695,
+      "truncated": false,
+      "body_sha256": "cf8ba329618dac1caf90809fcb92e26de198993a12029128151e12901f4642ad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "MCD SearchLockClose",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/contacts",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/medicare-coverage-database/search.aspx",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:05:50.427734+00:00",
+      "final_url": "https://www.cms.gov/about-cms/contact/directory",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 211230,
+      "truncated": false,
+      "body_sha256": "49b25fc77a2d89eadb8c5d2eaff4640fbfb1fe5fa39520915c4b031bbfa8dd3c",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/contacts",
+          "status": 301,
+          "location": "https://www.cms.gov/about-cms/contact/directory",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contacts Directory | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-marketplaces/a-b-resources.html",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/newsroom/press-kit",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:05:52.014765+00:00",
+      "final_url": "https://www.cms.gov/marketplace/agents-brokers/resources",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 190111,
+      "truncated": false,
+      "body_sha256": "bb1e94444eb724e7e6f4df1451ef86d9f001981faf25fc9a73c737b9f6ea1513",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-marketplaces/a-b-resources.html",
+          "status": 301,
+          "location": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-marketplaces/a-b-resources",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.cms.gov/cciio/programs-and-initiatives/health-insurance-marketplaces/a-b-resources",
+          "status": 301,
+          "location": "https://www.cms.gov/marketplace/agents-brokers/resources",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Resources for Agents and Brokers in the Health Insurance Marketplaces | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/regulations-and-guidance/administrative-simplification/nationalprovidentstand",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:05:52.431261+00:00",
+      "final_url": "https://www.cms.gov/regulations-and-guidance/administrative-simplification/nationalprovidentstand",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 193124,
+      "truncated": false,
+      "body_sha256": "66905517bdea2bc23e76d90a1deefcc609ad44d1683875c2fde3464be578c05e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "National Provider Identifier Standard (NPI) | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/Outreach-and-Education/Outreach/CMSFeeds/index",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/medicare-coverage-database/search.aspx",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:05:53.261198+00:00",
+      "final_url": "https://www.cms.gov/about-cms/web-policies-important-links/rss-feeds",
+      "status": 404,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 49414,
+      "truncated": false,
+      "body_sha256": "d3927e92a9119989018a726e74f141b7a9c23168a3b8e52da73f9ea4586ac63c",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/Outreach-and-Education/Outreach/CMSFeeds/index",
+          "status": 301,
+          "location": "/about-cms/web-policies-important-links/rss-feeds",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/apps/contacts/",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/newsroom/press-kit",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:05:54.943053+00:00",
+      "final_url": "https://www.cms.gov/about-cms/contact/directory",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 211230,
+      "truncated": false,
+      "body_sha256": "49b25fc77a2d89eadb8c5d2eaff4640fbfb1fe5fa39520915c4b031bbfa8dd3c",
+      "redirect_chain": [
+        {
+          "url": "https://www.cms.gov/apps/contacts/",
+          "status": 301,
+          "location": "https://www.cms.gov/contacts/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.cms.gov/contacts/",
+          "status": 301,
+          "location": "https://www.cms.gov/about-cms/contact/directory",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contacts Directory | CMS",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/files/document/medqtrlycompnlarchive072019003pdf",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:05:55.308996+00:00",
+      "final_url": "https://www.cms.gov/files/document/medqtrlycompnlarchive072019003pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 203125,
+      "truncated": false,
+      "body_sha256": "6cbb1a52738011725ae18389141f0bf20f533e69ca4fee7b047c5539e6924551",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/roster-billing",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:05:56.054858+00:00",
+      "final_url": "https://www.cms.gov/roster-billing",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 193129,
+      "truncated": false,
+      "body_sha256": "5ff91ec0c12e0b7716b6008a9a86c1a8cae7fe43bfb8d72c5fa91dd01b7369f9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roster Billing | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/node/1203141",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/roster-billing",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:05:56.371556+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.cms.gov/node/1203141",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/covidvax-provider",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:05:56.373200+00:00",
+      "final_url": "https://www.cms.gov/covidvax-provider",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 193581,
+      "truncated": false,
+      "body_sha256": "a4fa7fc39999e666d62147f97311d836b1afddf33c5b15fd804397c720ed9963",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "COVID-19 Vaccine Toolkit | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/monoclonal",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/covidvax-provider",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:05:56.907006+00:00",
+      "final_url": "https://www.cms.gov/monoclonal",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 251018,
+      "truncated": false,
+      "body_sha256": "60db1300dfeb25ae68bfe6834afacfe21527c0ee8c1df9a8775a4e916667a045",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "COVID-19 Monoclonal Antibodies | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/ https:/www.cdc.gov/coronavirus/2019-ncov/index.html",
+      "depth": 3,
+      "parent_url": "https://www.cms.gov/monoclonal",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:05:57.441229+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/ https:/www.cdc.gov/coronavirus/2019-ncov/index.html' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/ /medicare/payment/covid-19/accelerated-advance",
+      "depth": 2,
+      "parent_url": "https://www.cms.gov/covidvax-provider",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:05:57.732967+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/ /medicare/payment/covid-19/accelerated-advance' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/medicaid-chip/medicare-coordination/financial-alignment",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:05:58.238382+00:00",
+      "final_url": "https://www.cms.gov/medicaid-chip/medicare-coordination/financial-alignment",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 201652,
+      "truncated": false,
+      "body_sha256": "c2cd743c4c158618dbc724d3f0ea52b5386964585bfcdabfc3c398d82725f1b0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Financial Alignment Initiative (FAI) | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/marketplace/about/oversight",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:05:58.888122+00:00",
+      "final_url": "https://www.cms.gov/marketplace/about/oversight",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 191811,
+      "truncated": false,
+      "body_sha256": "a6c9897546ff256ecb2172f488b3bb8cd00bec8a15ca65acf761e7d96fb2e89b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Consumer Information and Insurance Oversight | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/marketplace-private-insurance/agents-brokers/direct-enrollment-partners",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:05:59.344777+00:00",
+      "final_url": "https://www.cms.gov/marketplace-private-insurance/agents-brokers/direct-enrollment-partners",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 201575,
+      "truncated": false,
+      "body_sha256": "e8baeff7eb1e181e14902c65432e9281a65d4dc2cffe9e009c6abb5550d62b0d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Enhanced Direct Enrollment | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "4145",
+      "domain": "cms.gov",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.cms.gov/priorities/key-initiatives/burden-reduction",
+      "depth": 1,
+      "parent_url": "https://www.cms.gov/",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:05:59.943381+00:00",
+      "final_url": "https://www.cms.gov/priorities/key-initiatives/burden-reduction",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 204748,
+      "truncated": false,
+      "body_sha256": "22a034c1437e7eb7c3236bc329d204f3c275df86d70a8d025be9a1efcb787a4d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Office of Healthcare Experience and Interoperability (OHEI) | CMS",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://cms.gov/robots.txt",
+      "timestamp": "2026-12-06T02:05:42.448956+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cms.gov/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://cms.gov/robots.txt",
+          "status": 301,
+          "location": "https://www.cms.gov/robots.txt"
+        }
+      ],
+      "body_sha256": "bc87c73da738796d324c1b0b76a799ea1b427cedf2af5fbbd4853bbf30e9d9d1",
+      "body": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\nDisallow: /node/\r\nDisallow: /media/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths with query strings\r\nAllow: /sitemap.xml?\r\nAllow: /sitemap-newsroom.xml?\r\nAllow: /medicare-coverage-database/*?\r\nDisallow: /*?\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /user/\r\nDisallow: /es/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/\r\n# Sitemap\r\nSitemap: https://www.cms.gov/sitemap.xml\r\nSitemap: https://www.cms.gov/sitemap-newsroom.xml"
+    },
+    {
+      "url": "https://www.cms.gov/robots.txt",
+      "timestamp": "2026-12-06T02:05:43.185657+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.cms.gov/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "bc87c73da738796d324c1b0b76a799ea1b427cedf2af5fbbd4853bbf30e9d9d1",
+      "body": "#\r\n# robots.txt\r\n#\r\n# This file is to prevent the crawling and indexing of certain parts\r\n# of your site by web crawlers and spiders run by sites like Yahoo!\r\n# and Google. By telling these \"robots\" where not to go on your site,\r\n# you save bandwidth and server resources.\r\n#\r\n# This file will be ignored unless it is at the root of your host:\r\n# Used:    http://example.com/robots.txt\r\n# Ignored: http://example.com/site/robots.txt\r\n#\r\n# For more information about the robots.txt standard, see:\r\n# http://www.robotstxt.org/robotstxt.html\r\n\r\nUser-agent: *\r\n# CSS, JS, Images\r\nAllow: /core/*.css$\r\nAllow: /core/*.css?\r\nAllow: /core/*.js$\r\nAllow: /core/*.js?\r\nAllow: /core/*.gif\r\nAllow: /core/*.jpg\r\nAllow: /core/*.jpeg\r\nAllow: /core/*.png\r\nAllow: /core/*.svg\r\nAllow: /profiles/*.css$\r\nAllow: /profiles/*.css?\r\nAllow: /profiles/*.js$\r\nAllow: /profiles/*.js?\r\nAllow: /profiles/*.gif\r\nAllow: /profiles/*.jpg\r\nAllow: /profiles/*.jpeg\r\nAllow: /profiles/*.png\r\nAllow: /profiles/*.svg\r\n# Directories\r\nDisallow: /core/\r\nDisallow: /profiles/\r\nDisallow: /node/\r\nDisallow: /media/\r\n# Files\r\nDisallow: /README.txt\r\nDisallow: /web.config\r\n# Paths with query strings\r\nAllow: /sitemap.xml?\r\nAllow: /sitemap-newsroom.xml?\r\nAllow: /medicare-coverage-database/*?\r\nDisallow: /*?\r\n# Paths (clean URLs)\r\nDisallow: /admin/\r\nDisallow: /comment/reply/\r\nDisallow: /filter/tips\r\nDisallow: /node/add/\r\nDisallow: /user/\r\nDisallow: /es/\r\n# Paths (no clean URLs)\r\nDisallow: /index.php/\r\n# Sitemap\r\nSitemap: https://www.cms.gov/sitemap.xml\r\nSitemap: https://www.cms.gov/sitemap-newsroom.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.cms.gov",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 19.23
+}

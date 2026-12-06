@@ -1,0 +1,236 @@
+{
+  "cohort_sites": 200,
+  "eligible_pages": 3943,
+  "mean_pages": 19.715,
+  "median_pages": 20.0,
+  "coverage": {
+    "12": 1,
+    "14": 3,
+    "15": 1,
+    "16": 2,
+    "17": 2,
+    "18": 2,
+    "19": 8,
+    "20": 181
+  },
+  "header_counts": {
+    "csp": {
+      "pages_present": 1642,
+      "homepages_present": 86,
+      "presence_mismatch": 27,
+      "raw_mismatch": 46,
+      "normalized_mismatch": 45,
+      "home_present_interior_absent": 19,
+      "home_absent_interior_present": 8
+    },
+    "csp_report_only": {
+      "pages_present": 299,
+      "homepages_present": 17,
+      "presence_mismatch": 13,
+      "raw_mismatch": 16,
+      "normalized_mismatch": 16,
+      "home_present_interior_absent": 7,
+      "home_absent_interior_present": 6
+    },
+    "hsts": {
+      "pages_present": 3078,
+      "homepages_present": 156,
+      "presence_mismatch": 16,
+      "raw_mismatch": 26,
+      "normalized_mismatch": 25,
+      "home_present_interior_absent": 11,
+      "home_absent_interior_present": 5
+    }
+  },
+  "budget_cohort_sites": 181,
+  "rank_strata": {
+    "1-100": {
+      "sampled": 17,
+      "eligible_homepage": 17,
+      "comparable": 17,
+      "eligible_pages": 337
+    },
+    "1001-10000": {
+      "sampled": 83,
+      "eligible_homepage": 83,
+      "comparable": 83,
+      "eligible_pages": 1644
+    },
+    "101-1000": {
+      "sampled": 100,
+      "eligible_homepage": 100,
+      "comparable": 100,
+      "eligible_pages": 1962
+    }
+  },
+  "budget_counts": [
+    {
+      "header": "csp",
+      "pages": 1,
+      "metric": "normalized_difference_detected",
+      "sites": 0,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 1,
+      "metric": "presence_difference_detected",
+      "sites": 0,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 5,
+      "metric": "normalized_difference_detected",
+      "sites": 23,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 5,
+      "metric": "presence_difference_detected",
+      "sites": 12,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 6,
+      "metric": "normalized_difference_detected",
+      "sites": 24,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 6,
+      "metric": "presence_difference_detected",
+      "sites": 13,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 10,
+      "metric": "normalized_difference_detected",
+      "sites": 34,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 10,
+      "metric": "presence_difference_detected",
+      "sites": 18,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 12,
+      "metric": "normalized_difference_detected",
+      "sites": 36,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 12,
+      "metric": "presence_difference_detected",
+      "sites": 19,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 20,
+      "metric": "normalized_difference_detected",
+      "sites": 42,
+      "denominator": 181
+    },
+    {
+      "header": "csp",
+      "pages": 20,
+      "metric": "presence_difference_detected",
+      "sites": 25,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 1,
+      "metric": "normalized_difference_detected",
+      "sites": 0,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 1,
+      "metric": "presence_difference_detected",
+      "sites": 0,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 5,
+      "metric": "normalized_difference_detected",
+      "sites": 11,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 5,
+      "metric": "presence_difference_detected",
+      "sites": 6,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 6,
+      "metric": "normalized_difference_detected",
+      "sites": 12,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 6,
+      "metric": "presence_difference_detected",
+      "sites": 7,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 10,
+      "metric": "normalized_difference_detected",
+      "sites": 15,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 10,
+      "metric": "presence_difference_detected",
+      "sites": 10,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 12,
+      "metric": "normalized_difference_detected",
+      "sites": 15,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 12,
+      "metric": "presence_difference_detected",
+      "sites": 10,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 20,
+      "metric": "normalized_difference_detected",
+      "sites": 19,
+      "denominator": 181
+    },
+    {
+      "header": "hsts",
+      "pages": 20,
+      "metric": "presence_difference_detected",
+      "sites": 12,
+      "denominator": 181
+    }
+  ]
+}

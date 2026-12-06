@@ -1,0 +1,784 @@
+{
+  "site": {
+    "rank": "7034",
+    "domain": "storm.mg",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://storm.mg/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:30.720755+00:00",
+      "final_url": "https://www.storm.mg/",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 960941,
+      "truncated": false,
+      "body_sha256": "a63862990d665e43cfeb7c81d5de6ab969d01bf27bca6ad326b241889df3d385",
+      "redirect_chain": [
+        {
+          "url": "https://storm.mg/",
+          "status": 301,
+          "location": "https://www.storm.mg/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload;"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u98a8\u50b3\u5a92\uff5cStorm.mg",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/stormhealth/",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:07:31.312299+00:00",
+      "final_url": "https://www.storm.mg/stormhealth/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5782,
+      "truncated": false,
+      "body_sha256": "e358a74cb6573413159391bf8551108d67b71e375c784e1a3608d19023b45e74",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u540d\u91abOnline\uff5c\u6b0a\u5a01\u91ab\u5e2b\u5065\u5eb7\u77e5\u8b58\u5e73\u53f0\uff5c\u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/support-us",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:07:32.143523+00:00",
+      "final_url": "https://www.storm.mg/support-us",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.storm.mg/support-us",
+          "status": 301,
+          "location": "http://www.storm.mg/support-us/index.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/faq",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:07:32.442630+00:00",
+      "final_url": "https://www.storm.mg/faq",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 200140,
+      "truncated": false,
+      "body_sha256": "5cb4498b229594e642c8f9dad2af8b89b13876c4b6a11ecd3774f94a301a26ce",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u5e38\u898b\u554f\u984c | \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/member/profile",
+      "depth": 2,
+      "parent_url": "https://www.storm.mg/faq",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:07:32.830244+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.storm.mg/member/profile",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/premium",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:07:32.830770+00:00",
+      "final_url": "https://www.storm.mg/premium",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1632766,
+      "truncated": false,
+      "body_sha256": "d9b3ec2ff452eb44aa2abf385e30960514210966129e2e9c239b2089077237ec",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u98a8\u50b3\u5a92 VIP - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/channel/all/100",
+      "depth": 2,
+      "parent_url": "https://www.storm.mg/premium",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:07:34.670914+00:00",
+      "final_url": "https://www.storm.mg/channel/all/100",
+      "status": 301,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.storm.mg/channel/all/100",
+          "status": 301,
+          "location": "http://www.storm.mg/channel/all/100/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/articles/1183776",
+      "depth": 2,
+      "parent_url": "https://www.storm.mg/premium",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:07:36.373082+00:00",
+      "final_url": "https://www.storm.mg/article/11183776",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 815266,
+      "truncated": false,
+      "body_sha256": "2ed91109c2dc4fe747dcb1742c13685c78c76fdb7a2c6866d4ab53d65e7ce228",
+      "redirect_chain": [
+        {
+          "url": "https://www.storm.mg/articles/1183776",
+          "status": 301,
+          "location": "/article/11183776",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u5e55\u5f8c\u300b\u70ba\u4ec0\u9ebc\uff1f\u8cf4\u6e05\u5fb7\u62c9\u62d4\u4e86\u500b\u5e55\u50da\u982d\u75db\u7684\u5c07\u8ecd\u3000\u6797\u4f73\u8e8d\u638c\u9678\u8ecd\u5f8c\u52e4\u6307\u63ee\u90e8 | \u5f35\u66dc\u9e9f | VIP - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/article/11183671",
+      "depth": 3,
+      "parent_url": "https://www.storm.mg/article/11183776",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:07:38.339690+00:00",
+      "final_url": "https://www.storm.mg/article/11183671",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 824569,
+      "truncated": false,
+      "body_sha256": "a48f2db47876e6db6a80df9be73b81a217d7e64b38cd76f1c75dcbf1d3e17a5e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u5e55\u5f8c\u300b\u4e2d\u570b\u300c\u5929\u773c\u300d\u597d\u795e\uff01APEC\u53f0\u7063\u5718\u98ef\u5e97\u5c0d\u7a7a\u6c23\u300c\u8a31\u9858\u300d\u9694\u5929\u5c31\u6709\u60f3\u8981\u7684\u5496\u5561 | \u937e\u79c9\u54f2 | VIP - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/keyword/APEC",
+      "depth": 4,
+      "parent_url": "https://www.storm.mg/article/11183671",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:07:40.077748+00:00",
+      "final_url": "https://www.storm.mg/keyword/APEC",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 669226,
+      "truncated": false,
+      "body_sha256": "eb0854e4d2aa1bfd03a13f9d3dfb0d91d74ba56a4eb0d3ecde027773d58e4842",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "APEC \u95dc\u9375\u5b57 - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/memberPlan",
+      "depth": 5,
+      "parent_url": "https://www.storm.mg/keyword/APEC",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:07:41.973620+00:00",
+      "final_url": "https://www.storm.mg/memberPlan",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 231557,
+      "truncated": false,
+      "body_sha256": "1cb5b9cd5de6e2580b0fdb367b4f8c813f872b10b12e10515881c44f865855f6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u8a02\u95b1\u65b9\u6848 | \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/author/15419",
+      "depth": 3,
+      "parent_url": "https://www.storm.mg/article/11183776",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:07:43.148529+00:00",
+      "final_url": "https://www.storm.mg/author/15419",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "91b9437ffad4fd219c6d86b7fe9ddb18d362fca48fb310a04a5d9b7076f81aef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/lifestyle/11183699",
+      "depth": 4,
+      "parent_url": "https://www.storm.mg/article/11183671",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:07:44.538058+00:00",
+      "final_url": "https://www.storm.mg/lifestyle/11183699",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 942062,
+      "truncated": false,
+      "body_sha256": "3f0b0cab362a948bac0f89671d3ec243cdf190940335d74958172e81422832ad",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u570b5\u96a7\u9053\u5167\u9a5a\u5192\u767d\u7159\uff01\u8eca\u6d41\u56de\u5835\u5927\u585e\u8eca\u3001\u4e58\u5ba2\u4e0b\u8eca\u5168\u5687\u58de \u570b\u5149\u5ba2\u904b\u6700\u65b0\u56de\u61c9\u66dd | \u6797\u5f3c\u8431 | \u98a8\u751f\u6d3b - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/2026Election/live.html",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:07:45.640727+00:00",
+      "final_url": "https://www.storm.mg/2026Election/live.html",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 61741,
+      "truncated": false,
+      "body_sha256": "46742b5ecae66716b389107d8785acbc6121a17edac8148f55dca3d8f5dfcf40",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u958b\u7968\u76f4\u64ad\uff5c2026\u4e5d\u5408\u4e00\u9078\u8209\u5c08\u5340\uff5c\u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/special-campaign",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:07:46.367643+00:00",
+      "final_url": "https://www.storm.mg/special-campaign",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 363070,
+      "truncated": false,
+      "body_sha256": "9a3ff0bfb95a66466cee2f5f9e16040bb823dfa9310679a0f9a98763f765e845",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u54c1\u724c\u5c08\u8f2f - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/feed",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:07:47.708423+00:00",
+      "final_url": "https://www.storm.mg/feed",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 194805,
+      "truncated": false,
+      "body_sha256": "e2a7f0790fdc4e06d62580f768a99d2be5d1c6bb520acd99947228a6cba1eb94",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "RSS\u8a02\u95b1 | \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/about",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:07:49.118136+00:00",
+      "final_url": "https://www.storm.mg/about",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 200233,
+      "truncated": false,
+      "body_sha256": "02faff99d4b3140b7c0ebf0bd03a76567ba34951254c16a8f3bbda015a8fc9a0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u95dc\u65bc\u6211\u5011 - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/search/21%E4%B8%96%E7%B4%80%E5%AA%92%E9%AB%94%E7%B4%A0%E9%A4%8A%E5%8F%8A%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1",
+      "depth": 2,
+      "parent_url": "https://www.storm.mg/about",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:07:49.286879+00:00",
+      "final_url": "https://www.storm.mg/search/21%E4%B8%96%E7%B4%80%E5%AA%92%E9%AB%94%E7%B4%A0%E9%A4%8A%E5%8F%8A%E6%96%B0%E8%81%9E%E8%87%AA%E7%94%B1",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 258687,
+      "truncated": false,
+      "body_sha256": "7ab05527afd3813e0cf5b34562d5b38c06e3e0102499a0ad0e6f45017163ab1e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "21\u4e16\u7d00\u5a92\u9ad4\u7d20\u990a\u53ca\u65b0\u805e\u81ea\u7531 \u641c\u5c0b\u65b0\u805e\u7d50\u679c - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/contacts",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:07:50.319357+00:00",
+      "final_url": "https://www.storm.mg/contacts",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 181608,
+      "truncated": false,
+      "body_sha256": "68d69d35eb46fe8dd8a94812d7e9af540b43978322672ca2144bc094c4ac7e79",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u610f\u898b\u56de\u994b - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/submission",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:07:50.411070+00:00",
+      "final_url": "https://www.storm.mg/submission",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 183753,
+      "truncated": false,
+      "body_sha256": "ee746e4adbacec2b2d02d03f3fe603339352ecf0708fd06de976c0a0ce1cf887",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u6211\u8981\u6295\u7a3f - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/privacy",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:07:51.544855+00:00",
+      "final_url": "https://www.storm.mg/privacy",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 193416,
+      "truncated": false,
+      "body_sha256": "fd28de2bce73220d26ac124ba3e8495b979724eb42015726576c1c1c651b20d5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u96b1\u79c1\u6b0a\u4fdd\u8b77\u653f\u7b56 - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/terms",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:07:51.649707+00:00",
+      "final_url": "https://www.storm.mg/terms",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 205508,
+      "truncated": false,
+      "body_sha256": "23efebd991cb264fbb91b1e9caa58f7d2183bcbb33822242eb4e66a9e21dca70",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u6703\u54e1\u670d\u52d9\u689d\u6b3e - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/how-we-use-ai",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:07:53.109838+00:00",
+      "final_url": "https://www.storm.mg/how-we-use-ai",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 183865,
+      "truncated": false,
+      "body_sha256": "92ddee0548eff05149392dbf0cbc6225944537bbfcc9210388d5cd61125431bb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "AI \u4f7f\u7528\u653f\u7b56 - \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "7034",
+      "domain": "storm.mg",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.storm.mg/coupon/info",
+      "depth": 1,
+      "parent_url": "https://www.storm.mg/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:07:53.643209+00:00",
+      "final_url": "https://www.storm.mg/coupon/info",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 183672,
+      "truncated": false,
+      "body_sha256": "613752d1c5328665af06622895ecd77d2dc4d14936eb2158ab61cb8d260eff4b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u514c\u63db\u5e8f\u865f\u6b65\u9a5f\u8aaa\u660e | \u98a8\u50b3\u5a92",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://storm.mg/robots.txt",
+      "timestamp": "2026-12-06T02:07:30.040649+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.storm.mg/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://storm.mg/robots.txt",
+          "status": 301,
+          "location": "https://www.storm.mg/robots.txt"
+        }
+      ],
+      "body_sha256": "b4feb804c76682c219174aab2397df5da08ad43ff0d93e2eded20f089b2c0773",
+      "body": "User-agent: meta-externalagent\nAllow: /\n\nUser-agent: *\nAllow: /member/premium-plan\nDisallow: /exit\nDisallow: /s3://*\nDisallow: /api/*\nDisallow: /preview/\nDisallow: /auth/*\nDisallow: /member/*\nDisallow: /_nuxt/*.js\n\nSitemap: https://www.storm.mg/sitemaps/1/sitemap.xml\nLLMs: https://www.storm.mg/llms.txt"
+    },
+    {
+      "url": "https://www.storm.mg/robots.txt",
+      "timestamp": "2026-12-06T02:07:30.720678+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.storm.mg/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b4feb804c76682c219174aab2397df5da08ad43ff0d93e2eded20f089b2c0773",
+      "body": "User-agent: meta-externalagent\nAllow: /\n\nUser-agent: *\nAllow: /member/premium-plan\nDisallow: /exit\nDisallow: /s3://*\nDisallow: /api/*\nDisallow: /preview/\nDisallow: /auth/*\nDisallow: /member/*\nDisallow: /_nuxt/*.js\n\nSitemap: https://www.storm.mg/sitemaps/1/sitemap.xml\nLLMs: https://www.storm.mg/llms.txt"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.storm.mg",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 26.08
+}

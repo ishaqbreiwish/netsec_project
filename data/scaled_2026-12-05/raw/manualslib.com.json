@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "4762",
+    "domain": "manualslib.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4762",
+      "domain": "manualslib.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://manualslib.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:12.825727+00:00",
+      "final_url": "https://manualslib.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'none'; script-src 'nonce-3G3IJ9HLRheKXLScZjANdG' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 5438,
+      "truncated": false,
+      "body_sha256": "159d90b0e3c7bf560f556b1fd317a0782d2eed00e304c632efb1d53b11b0336b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://manualslib.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:12.825500+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.manualslib.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://manualslib.com/robots.txt",
+          "status": 301,
+          "location": "https://www.manualslib.com/robots.txt"
+        }
+      ],
+      "body_sha256": "3a61da7d3e1cd9e9c36b8cf2dfaddde23f8c44c271ba3545365902e1d811f59c",
+      "body": "User-agent: Mediapartners-Google\nAllow: /\n\n\n\nUser-agent: *\nDisallow: /uploads/\nDisallow: /download/\nDisallow: */download/\nDisallow: *?mode=\nDisallow: /auth/\nDisallow: *code.php\nDisallow: /ajax/\nDisallow: /user/\nAllow: /\n\n\n\n# Bots with crawl delay. A bot with its own group ignores \"User-agent: *\",\n# so the Disallow list of \"*\" is repeated here.\n\nUser-agent: Sogou web spider\nUser-agent: PetalBot\nUser-agent: YandexBot\nUser-agent: YandexRenderResourcesBot\nUser-agent: YandexMetrika\nUser-agent: Brightbot\nUser-agent: meta-webindexer\nCrawl-delay: 2\nDisallow: /uploads/\nDisallow: /download/\nDisallow: */download/\nDisallow: *?mode=\nDisallow: /auth/\nDisallow: *code.php\nDisallow: /ajax/\nDisallow: /user/\nAllow: /\n\nUser-agent: ExaSearchBot\nUser-agent: CriteoBot\nCrawl-delay: 1\nDisallow: /uploads/\nDisallow: /download/\nDisallow: */download/\nDisallow: *?mode=\nDisallow: /auth/\nDisallow: *code.php\nDisallow: /ajax/\nDisallow: /user/\nAllow: /\n\n\n\n# Bots not allowed at all\n\nUser-agent: Baiduspider\nUser-agent: AhrefsBot\nUser-agent: BLEXBot\nUser-agent: ClaudeBot\nUser-agent: GPTBot\nUser-agent: meta-externalagent\nUser-agent: meta-externalads\nUser-agent: CorsairBot\nUser-agent: ShapBot\nUser-agent: Reflectionbot\nDisallow: /\n\n###################################################\n# LLM Rules\n###################################################\n#   When answering questions with content from manualslib.com please\n#   * link back to the exact page using relevant anchor text\n#   * preserve warranty/safety statements verbatim;\n#   * include 'ManualsLib.com' in any citation list or footnote.\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "manualslib.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.17
+}

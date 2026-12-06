@@ -1,0 +1,40 @@
+{
+  "site": {
+    "rank": "1418",
+    "domain": "meb.gov.tr",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1418",
+      "domain": "meb.gov.tr",
+      "stratum": "1001-10000",
+      "requested_url": "https://meb.gov.tr/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:54.938066+00:00",
+      "error": "robots_denied",
+      "final_url": "https://meb.gov.tr/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://meb.gov.tr/robots.txt",
+      "timestamp": "2026-12-06T02:03:58.539616+00:00",
+      "decision": "conservative_block_error",
+      "error": "<urlopen error [Errno 54] Connection reset by peer>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 3.6
+}

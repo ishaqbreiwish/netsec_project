@@ -1,0 +1,69 @@
+{
+  "site": {
+    "rank": "212",
+    "domain": "vk.ru",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "212",
+      "domain": "vk.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://vk.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:34.589054+00:00",
+      "final_url": "https://vk.ru/",
+      "status": 302,
+      "content_type": "text/html; charset=windows-1251",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=15768000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://vk.ru/",
+          "status": 302,
+          "location": "https://m.vk.ru/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=15768000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://vk.ru/robots.txt",
+      "timestamp": "2026-12-06T02:00:34.587185+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://vk.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "573219d395c1aa085175955ea564938f81e5c31b8cd52ba15d49a2171ffb06c4",
+      "body": "User-agent: *\nDisallow: /doc-*\nDisallow: /away.php\nDisallow: /im?\nDisallow: /search*&*&*&\nDisallow: *?w=story\nDisallow: *?w=wall\nDisallow: *?w=page\nDisallow: *?w=app\nDisallow: *?w=poll\nDisallow: *?w=service-booking-*\nDisallow: *?w=likes\nDisallow: *?w=shares\nDisallow: *?w=note\nDisallow: *?w=away\nDisallow: /call?id=\nDisallow: /feed$\nDisallow: /feed*\nDisallow: /bookmarks*\nDisallow: /friends*\nDisallow: /gifts\nDisallow: /groups?id=\nDisallow: /narrative-\nDisallow: /audio?performer=1&q=\nDisallow: /stats?gid=\nDisallow: /write-\nDisallow: /app*_\nDisallow: *api_access_key=\nDisallow: *_query=\nDisallow: /wall*?reply=\nDisallow: /wall*?thread=\nDisallow: /search*sort=\nDisallow: *m=1$\nDisallow: *loc=\nDisallow: *from_id=\nDisallow: *ad_id=\nDisallow: *_smt=\nDisallow: /app*form_id=\nDisallow: /podcast*t=\nDisallow: /coin*mid=\nDisallow: *z=album\nDisallow: *z=clip\nDisallow: *z=photo\nDisallow: *z=video\nDisallow: /market_catalog/*?w=product-\nDisallow: /page-\nDisallow: /ua_mailing\nDisallow: *?w=address\nDisallow: /*?null$\nDisallow: /pages?oid=-\nDisallow: /*/video-\nDisallow: *?order=\nDisallow: /wall-*?q=\nDisallow: /widget_auth.php\nDisallow: /wall*?own=1\nDisallow: /wall*?search=1\nDisallow: /*?offset=0\nDisallow: /*?utm_*=\nDisallow: /topic*?post=\nDisallow: /login?*=\nDisallow: /feed?section=search&q=\nDisallow: /wall*?with=\nDisallow: *?act=\nDisallow: /call/*\nDisallow: /calls*\nDisallow: /429.html\nDisallow: *?slogin*\nDisallow: *?ysclid*\nAllow: /apps?act=search_page&tags=\nAllow: /games?act=search_page&tags=\nAllow: /apps*&tags=\nAllow: /page-777107_28406709$\nAllow: /page-2158488_44000074$\nAllow: /page-59800369_45472411$\nAllow: /page-2158488_44596199$\nAllow: /page-2158488_50129817$\nAllow: /search*offset=\nAllow: /feed?section=coronavirus$\nAllow: /feed?section=stayhome$\nDisallow: *?reactions_opened*\nDisallow: *share.php?*\nDisallow: *?list=wall\nDisallow: *?reply=\nDisallow: *?from\nDisallow: *?from=profile\nDisallow: *?post_add\nDisallow: *?menu_opened\nDisallow: */challenge.html*\nDisallow: */widget_*\nDisallow: */_widget*\nDisallow: *err404.php*\n\nUser-agent: Googlebot\nDisallow: /doc-*\nDisallow: /away.php\nDisallow: /im?\nDisallow: /search*&*&*&\nDisallow: *?w=story\nDisallow: *?w=wall\nDisallow: *?w=page\nDisallow: *?w=app\nDisallow: *?w=poll\nDisallow: *?w=service-booking-*\nDisallow: *?w=likes\nDisallow: *?w=shares\nDisallow: *?w=note\nDisallow: *?w=away\nDisallow: /call?id=\nDisallow: /feed$\nDisallow: /feed*\nDisallow: /bookmarks*\nDisallow: /friends*\nDisallow: /gifts\nDisallow: /groups?id=\nDisallow: /narrative-\nDisallow: /audio?performer=1&q=\nDisallow: /stats?gid=\nDisallow: /write-\nDisallow: /app*_\nDisallow: *api_access_key=\nDisallow: *_query=\nDisallow: /wall*?reply=\nDisallow: /wall*?thread=\nDisallow: /search*sort=\nDisallow: *m=1$\nDisallow: *loc=\nDisallow: *from_id=\nDisallow: *ad_id=\nDisallow: *_smt=\nDisallow: /app*form_id=\nDisallow: /podcast*t=\nDisallow: /coin*mid=\nDisallow: *z=album\nDisallow: *z=clip\nDisallow: *z=photo\nDisallow: *z=video\nDisallow: /market_catalog/*?w=product-\nDisallow: /ua_mailing\nDisallow: *?w=address\nDisallow: /*?null$\nDisallow: /*/video-\nDisallow: *?order=\nDisallow: /wall-*?q=\nDisallow: /widget_auth.php\nDisallow: /wall*?own=1\nDisallow: /wall*?search=1\nDisallow: /*?offset=0\nDisallow: /*?utm_*=\nDisallow: /topic*?post=\nDisallow: /feed?section=search&q=\nDisallow: /wall*?with=\nDisallow: *?act=\nDisallow: /call/*\nDisallow: *?slogin*\nDisallow: *?ysclid*\nAllow: /apps?act=search_page&tags=\nAllow: /games?act=search_page&tags=\nAllow: /apps*&tags=\nAllow: /page-777107_28406709$\nAllow: /page-2158488_44000074$\nAllow: /page-59800369_45472411$\nAllow: /page-2158488_44596199$\nAllow: /page-2158488_50129817$\nAllow: /search*offset=\nAllow: /feed?section=coronavirus$\nAllow: /feed?section=stayhome\nDisallow: *?reactions_opened*\nDisallow: *share.php?*\nDisallow: *?list=wall\nDisallow: *?reply=\nDisallow: *?from\nDisallow: *?from=profile\nDisallow: *?post_add\nDisallow: *?menu_opened\nDisallow: */challenge.html*\nDisallow: */widget_*\nDisallow: */_widget*\nDisallow: *err404.php*\n\nUser-agent: Yandex\nDisallow: /doc-*\nDisallow: /away.php\nDisallow: /im?\nDisallow: /search*&*&*&\nDisallow: *?w=story\nDisallow: *?w=service-booking-*\nDisallow: *?w=wall\nDisallow: *?w=page\nDisallow: *?w=app\nDisallow: *?w=poll\nDisallow: *?w=likes\nDisallow: *?w=shares\nDisallow: *?w=note\nDisallow: *?w=away\nDisallow: /call?id=\nDisallow: /feed$\nDisallow: /feed*\nDisallow: /bookmarks*\nDisallow: /friends*\nDisallow: /gifts\nDisallow: /groups?id=\nDisallow: /narrative-\nDisallow: /audio?performer=1&q=\nDisallow: /stats?gid=\nDisallow: /write-\nDisallow: /app*_\nDisallow: *api_access_key=\nDisallow: *_query=\nDisallow: /wall*?reply=\nDisallow: /wall*?thread=\nDisallow: /search*sort=\nDisallow: *m=1$\nDisallow: *loc=\nDisallow: *from_id=\nDisallow: *ad_id=\nDisallow: *_smt=\nDisallow: /app*form_id=\nDisallow: /podcast*t=\nDisallow: /coin*mid=\nDisallow: *z=album\nDisallow: *z=clip\nDisallow: *z=photo\nDisallow: *z=video\nDisallow: /market_catalog/*?w=product-\nDisallow: /page-\nDisallow: /ua_mailing\nDisallow: *?w=address\nDisallow: /*?null$\nDisallow: /pages?oid=-\nDisallow: /*/video-\nDisallow: *?order=\nDisallow: /wall-*?q=\nDisallow: /widget_auth.php\nDisallow: /wall*?own=1\nDisallow: /wall*?search=1\nDisallow: /*?offset=0\nDisallow: /*?utm_*=\nDisallow: /topic*?post=\nDisallow: /login?*=\nDisallow: /feed?section=search&q=\nDisallow: /wall*?with=\nDisallow: *?act=\nDisallow: /call/*\nDisallow: *?slogin*\nDisallow: *?ysclid*\nAllow: /apps?act=search_page&tags=\nAllow: /games?act=search_page&tags=\nAllow: /apps*&tags=\nAllow: /page-777107_28406709$\nAllow: /page-2158488_44000074$\nAllow: /page-59800369_45472411$\nAllow: /page-2158488_44596199$\nAllow: /page-2158488_50129817$\nAllow: /search*offset=\nAllow: /feed?section=coronavirus$\nAllow: /feed?section=stayhome$\nDisallow: *?reactions_opened*\nDisallow: *share.php?*\nDisallow: *?list=wall\nDisallow: *?reply=\nDisallow: *?from\nDisallow: *?from=profile\nDisallow: *?post_add\nDisallow: *?menu_opened\nDisallow: */challenge.html*\nDisallow: */widget_*\nDisallow: */_widget*\nDisallow: *err404.php*\nAllow: /s/v1/doc/HumbuSZq4Cz8r12yDSagIdh_NxHYmKpay8X54ZO2sua7_f_yyQk\nClean-param: ref&list&from&rev&anchor&utm_source&utm_medium&utm_campaign&01&02&03&04&05&06&07&08&09&10&11&12&13&14&15&16&17&18&19&20"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.31
+}

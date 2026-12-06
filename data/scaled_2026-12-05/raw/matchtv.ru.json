@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "6407",
+    "domain": "matchtv.ru",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6407",
+      "domain": "matchtv.ru",
+      "stratum": "1001-10000",
+      "requested_url": "https://matchtv.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:09.277608+00:00",
+      "error": "robots_denied",
+      "final_url": "https://matchtv.ru/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://matchtv.ru/robots.txt",
+      "timestamp": "2026-12-06T02:07:11.082301+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://matchtv.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "7e1a7c7aebb6c3f9b050107fea0142e020a32ff7491dba932e2c191d4aa3e34d",
+      "body": "User-agent: *\nDisallow: /profile\nDisallow: /*yclid=\nDisallow: /*openstat\nDisallow: /*?lang=ru\nDisallow: /*?playeri=\nDisallow: /*?ref=\nDisallow: /?\nDisallow: /*?$\nDisallow: /node-list/\nDisallow: /video/*/load-more\nDisallow: /vdl\nDisallow: /node\nDisallow: */search\nDisallow: */search?page=\nDisallow: */video/*?page=\nDisallow: *?page=*&*=\nDisallow: /feedback\nDisallow: /_sport$\nDisallow: /universiada/stats?date=\nDisallow: /Vidy_sporta/Futbol/Russia/1st_division/stats?date=\nDisallow: /olimpijskije_igry/2018/raspisanie/broadcasts?date=\nDisallow: /jevropejskije_igry/stats?date=\nDisallow: /olympic/tokyo2020/broadcasts?offset=\nDisallow: /olympic/tokyo2020/broadcasts?sports[]=\nDisallow: /subscriptions*etext=\nDisallow: /channel/*trid=*ts=\n\nUser-agent: Yandex\nClean-param: ref&utm_campaign&utm_medium&utm_source&utm_term&openstat&gclid&yclid&from&FROM&tdate&ci&hl&msclkid&utm_reqid&autoplay&sap-outbound-id&stat-id&_RSSID&sa /\nDisallow: /profile\nDisallow: /*yclid=\nDisallow: /*openstat\nDisallow: /*?lang=ru\nDisallow: /*?playeri=\nDisallow: /*?ref=\nDisallow: /?\nDisallow: /*?$\nDisallow: /node-list/\nDisallow: /video/*/load-more\nDisallow: /vdl\nDisallow: /node\nDisallow: */search\nDisallow: */search?page=\nDisallow: */video/*?page=\nDisallow: *?page=*&*=\nDisallow: /feedback\nDisallow: /_sport$\nDisallow: /universiada/stats?date=\nDisallow: /Vidy_sporta/Futbol/Russia/1st_division/stats?date=\nDisallow: /olimpijskije_igry/2018/raspisanie/broadcasts?date=\nDisallow: /jevropejskije_igry/stats?date=\nDisallow: /olympic/tokyo2020/broadcasts?offset=\nDisallow: /olympic/tokyo2020/broadcasts?sports[]=\nDisallow: /subscriptions*etext=\nDisallow: /channel/*trid=*ts=\n\nSitemap: https://matchtv.ru/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.81
+}

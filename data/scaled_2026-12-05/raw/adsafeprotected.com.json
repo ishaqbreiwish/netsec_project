@@ -1,0 +1,74 @@
+{
+  "site": {
+    "rank": "471",
+    "domain": "adsafeprotected.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "471",
+      "domain": "adsafeprotected.com",
+      "stratum": "101-1000",
+      "requested_url": "https://adsafeprotected.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:16.577309+00:00",
+      "final_url": "https://adsafeprotected.com/skeleton.gif",
+      "status": 200,
+      "content_type": "image/gif",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 43,
+      "truncated": false,
+      "body_sha256": "42b976597a2d977d0e300f6d06bc903db389e5c112d33c1c8c249690a522d9f2",
+      "redirect_chain": [
+        {
+          "url": "https://adsafeprotected.com/",
+          "status": 302,
+          "location": "/skeleton.gif",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://adsafeprotected.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:16.059593+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://adsafeprotected.com/skeleton.gif",
+      "redirect_chain": [
+        {
+          "url": "https://adsafeprotected.com/robots.txt",
+          "status": 302,
+          "location": "https://adsafeprotected.com/skeleton.gif"
+        }
+      ],
+      "body_sha256": "42b976597a2d977d0e300f6d06bc903db389e5c112d33c1c8c249690a522d9f2",
+      "body": "GIF89a\u0001\u0000\u0001\u0000\ufffd\u0001\u0000\ufffd\ufffd\ufffd\u0000\u0000\u0000!\ufffd\u0004\u0001\n\u0000\u0000\u0000,\u0000\u0000\u0000\u0000\u0001\u0000\u0001\u0000\u0000\u0002\u0002D\u0001\u0000;"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "adsafeprotected.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.73
+}

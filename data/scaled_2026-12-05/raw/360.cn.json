@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "745",
+    "domain": "360.cn",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "745",
+      "domain": "360.cn",
+      "stratum": "101-1000",
+      "requested_url": "https://360.cn/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:33.099551+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.360.cn/",
+      "redirect_chain": [
+        {
+          "url": "https://360.cn/",
+          "status": 301,
+          "location": "https://www.360.cn",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://360.cn/robots.txt",
+      "timestamp": "2026-12-06T02:02:34.377678+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://360.cn/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "fb486bfead955e9484dc3f7de40fc886a873d4382d84ad7e8ccfe991022c3d0d",
+      "body": "User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /console/\nDisallow: /wp-admin/\nDisallow: /config/\nDisallow: /data/\nDisallow: /private/\nDisallow: /api/\nDisallow: /? # \u52a8\u6001URL\uff1a\u82e5\u7f51\u7ad9\u4f9d\u8d56\u53c2\u6570\u751f\u6210\u6709\u6548\u5185\u5bb9\uff0c\u8bf7\u6ce8\u91ca\u6b64\u884c\nDisallow: /search?\nDisallow: /*/login/\nDisallow: /*.js$\nDisallow: /*.css$\nDisallow: /*.png$\nDisallow: /*.jpg$\nDisallow: /*.gif$\nUser-agent: AhrefsBot\nUser-agent: SemrushBot\nUser-agent: MJ12bot\nUser-agent: DotBot\nDisallow: /\nSitemap: https://www.360.cn/sitemap.xml"
+    },
+    {
+      "url": "https://www.360.cn/robots.txt",
+      "timestamp": "2026-12-06T02:02:35.919998+00:00",
+      "status": 301,
+      "decision": "conservative_block_status_301",
+      "final_url": "https://www.360.cn/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body": ""
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.82
+}

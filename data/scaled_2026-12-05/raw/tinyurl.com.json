@@ -1,0 +1,61 @@
+{
+  "site": {
+    "rank": "309",
+    "domain": "tinyurl.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "309",
+      "domain": "tinyurl.com",
+      "stratum": "101-1000",
+      "requested_url": "https://tinyurl.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:50.618728+00:00",
+      "final_url": "https://tinyurl.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' https://tinyurl.com 'strict-dynamic' 'unsafe-inline'  https://challenges.cloudflare.com https://static.cloudflareinsights.com https://js.stripe.com https://*.paddle.com https://www.googletagservices.com https://*.googletagservices.com https://securepubads.g.doubleclick.net https://*.googlesyndication.com https://cdn.jsdelivr.net https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.ampproject.org https://public.profitwell.com https://*.profitwell.com  ; script-src-elem 'self' https://tinyurl.com 'unsafe-inline' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://js.stripe.com https://*.paddle.com https://www.googletagservices.com https://*.googletagservices.com https://securepubads.g.doubleclick.net https://*.googlesyndication.com https://cdn.jsdelivr.net https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://cdn.ampproject.org https://public.profitwell.com https://*.profitwell.com  ; script-src-attr 'self' 'nonce-av2tvt8fYPACavtN77J1nQ=='; style-src 'self' https://tinyurl.com 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.paddle.com https://*.pub.network https://cdn.ampproject.org ; style-src-elem 'self' https://tinyurl.com 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com https://*.paddle.com https://*.pub.network https://cdn.ampproject.org ; font-src 'self' https://tinyurl.com 'nonce-av2tvt8fYPACavtN77J1nQ==' https://fonts.gstatic.com data: ; frame-src 'self' https://challenges.cloudflare.com https://js.stripe.com https://hooks.stripe.com https://m.stripe.com https://m.stripe.network https://*.paddle.com https://securepubads.g.doubleclick.net https://googleads.g.doubleclick.net https://*.doubleclick.net https://*.googlesyndication.com https://*.googletagservices.com https://*.adtrafficquality.google https://www.google.com https://www.googleadservices.com ; connect-src 'self' https://tinyurl.com https://*.tinyurl.com https://challenges.cloudflare.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://api.stripe.com https://m.stripe.com https://m.stripe.network https://*.paddle.com https://securepubads.g.doubleclick.net https://*.googlesyndication.com https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://csi.gstatic.com https://www.googletagservices.com https://*.googletagservices.com https://public.profitwell.com https://*.profitwell.com  ; img-src 'self' data: https: http:; frame-ancestors 'none'; object-src 'self'; base-uri 'self';"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 19603,
+      "truncated": false,
+      "body_sha256": "dcd40f12f41d626aba61ce977145670a0f5e74286cf6158263073a783e6e384b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "URL Shortener, Branded Short Links & Analytics | TinyURL",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://tinyurl.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:50.618701+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://tinyurl.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "627f35c9623a02c9e4281db4b6caaade781c73eba803bd3c6ec7fb78238aa42e",
+      "body": "User-agent: *\nDisallow:\n\nSitemap: https://tinyurl.com/sitemap.xml\nSitemap: https://tinyurl.com/sitemap1.xml\nSitemap: https://tinyurl.com/blog/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "tinyurl.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.87
+}

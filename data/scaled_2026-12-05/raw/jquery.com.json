@@ -1,0 +1,501 @@
+{
+  "site": {
+    "rank": "593",
+    "domain": "jquery.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:46.163003+00:00",
+      "final_url": "https://jquery.com/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-a53cba4e2be704d7' code.jquery.com; style-src 'self' 'nonce-a53cba4e2be704d7' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 26421,
+      "truncated": false,
+      "body_sha256": "d24d047e74ae1fc7c52eef8bf7e0a33a6b5a33b0015533833daa51410f93b0e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/support/",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:01:46.670901+00:00",
+      "final_url": "https://jquery.com/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-432ee6e59f6452ae' code.jquery.com; style-src 'self' 'nonce-432ee6e59f6452ae' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 26412,
+      "truncated": false,
+      "body_sha256": "c46626aeb0c305ba30e193e2564dfa7385ca87cb09e24792f1696220f7b2cf9e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Support | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/download",
+      "depth": 2,
+      "parent_url": "https://jquery.com/support/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:01:47.987817+00:00",
+      "final_url": "https://jquery.com/download/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-dc1ada572991029d' code.jquery.com; style-src 'self' 'nonce-dc1ada572991029d' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 29244,
+      "truncated": false,
+      "body_sha256": "bd1c0d07545c9f63f387d0cd7fd842828d7f4819f96526311d63eb889b0c8bef",
+      "redirect_chain": [
+        {
+          "url": "https://jquery.com/download",
+          "status": 301,
+          "location": "https://jquery.com/download/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self'; script-src 'self' 'nonce-d643f06e4a9238b9' code.jquery.com; style-src 'self' 'nonce-d643f06e4a9238b9' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download jQuery | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide/",
+      "depth": 3,
+      "parent_url": "https://jquery.com/download/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:01:48.223865+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-6ff1a7ae96994d3c' code.jquery.com; style-src 'self' 'nonce-6ff1a7ae96994d3c' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 22958,
+      "truncated": false,
+      "body_sha256": "28243b13b1a00c80af20f545aac8c467da5b6c7c1f68df0340290b28736053dd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core Upgrade Guides | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/team",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:01:49.200603+00:00",
+      "final_url": "https://jquery.com/team/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-086280227b577044' code.jquery.com; style-src 'self' 'nonce-086280227b577044' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 26097,
+      "truncated": false,
+      "body_sha256": "d512f5607313e531c93762d9691b4112ea18c0134647e33508de12dd5d622a68",
+      "redirect_chain": [
+        {
+          "url": "https://jquery.com/team",
+          "status": 301,
+          "location": "https://jquery.com/team/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self'; script-src 'self' 'nonce-9306a529ee1f715f' code.jquery.com; style-src 'self' 'nonce-9306a529ee1f715f' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "The jQuery Team | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/browser-support/",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:01:49.743659+00:00",
+      "final_url": "https://jquery.com/browser-support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-e0af45b6d00ddea8' code.jquery.com; style-src 'self' 'nonce-e0af45b6d00ddea8' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 24349,
+      "truncated": false,
+      "body_sha256": "a0801e3a9d03bdf5b3c1bb0d95053b5c58e6ab370f6f21e6a4c62d34f5542895",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Browser Support | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/license/",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:01:50.252866+00:00",
+      "final_url": "https://jquery.com/license/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-9cee3276b09cab53' code.jquery.com; style-src 'self' 'nonce-9cee3276b09cab53' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 21559,
+      "truncated": false,
+      "body_sha256": "4265423924870dea5f7c5af400281e89241178c7e828d37cb6fed65d91f7897f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "License | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide/4.0/",
+      "depth": 4,
+      "parent_url": "https://jquery.com/upgrade-guide/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:01:50.716577+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/4.0/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-ff0f5051fe8e75ea' code.jquery.com; style-src 'self' 'nonce-ff0f5051fe8e75ea' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 56086,
+      "truncated": false,
+      "body_sha256": "e2ee1ccbc7dc3a15cb5d80c6392addab36ea0468a862461ede423b7bd1f321cd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core 4.0 Upgrade Guide | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/download/",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:01:51.385123+00:00",
+      "final_url": "https://jquery.com/download/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-dc1ada572991029d' code.jquery.com; style-src 'self' 'nonce-dc1ada572991029d' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 29244,
+      "truncated": false,
+      "body_sha256": "bd1c0d07545c9f63f387d0cd7fd842828d7f4819f96526311d63eb889b0c8bef",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download jQuery | jQuery",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/support",
+      "depth": 1,
+      "parent_url": "https://jquery.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:01:52.325605+00:00",
+      "final_url": "https://jquery.com/support/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-432ee6e59f6452ae' code.jquery.com; style-src 'self' 'nonce-432ee6e59f6452ae' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 26412,
+      "truncated": false,
+      "body_sha256": "c46626aeb0c305ba30e193e2564dfa7385ca87cb09e24792f1696220f7b2cf9e",
+      "redirect_chain": [
+        {
+          "url": "https://jquery.com/support",
+          "status": 301,
+          "location": "https://jquery.com/support/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self'; script-src 'self' 'nonce-6649d31eed37b355' code.jquery.com; style-src 'self' 'nonce-6649d31eed37b355' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Support | jQuery",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide",
+      "depth": 2,
+      "parent_url": "https://jquery.com/support/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:01:53.399930+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-6ff1a7ae96994d3c' code.jquery.com; style-src 'self' 'nonce-6ff1a7ae96994d3c' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 22958,
+      "truncated": false,
+      "body_sha256": "28243b13b1a00c80af20f545aac8c467da5b6c7c1f68df0340290b28736053dd",
+      "redirect_chain": [
+        {
+          "url": "https://jquery.com/upgrade-guide",
+          "status": 301,
+          "location": "https://jquery.com/upgrade-guide/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self'; script-src 'self' 'nonce-061a4813ede9a7c8' code.jquery.com; style-src 'self' 'nonce-061a4813ede9a7c8' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core Upgrade Guides | jQuery",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide/3.5/",
+      "depth": 4,
+      "parent_url": "https://jquery.com/upgrade-guide/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:01:53.910763+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/3.5/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-46135bef811d3f62' code.jquery.com; style-src 'self' 'nonce-46135bef811d3f62' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 28184,
+      "truncated": false,
+      "body_sha256": "ed363efdfc8d954d18a4c68bcf482cca5ef71c08a2677fa8c0bc413242897eea",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core 3.5 Upgrade Guide | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide/3.0/",
+      "depth": 4,
+      "parent_url": "https://jquery.com/upgrade-guide/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:01:54.384540+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/3.0/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-c8baca61ee103465' code.jquery.com; style-src 'self' 'nonce-c8baca61ee103465' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 95971,
+      "truncated": false,
+      "body_sha256": "dca060a949565aa263201abf58c1dceee6605e6fcd1c28d4593fc9e2b40c241d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core 3.0 Upgrade Guide | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "593",
+      "domain": "jquery.com",
+      "stratum": "101-1000",
+      "requested_url": "https://jquery.com/upgrade-guide/1.9/",
+      "depth": 4,
+      "parent_url": "https://jquery.com/upgrade-guide/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:01:55.062727+00:00",
+      "final_url": "https://jquery.com/upgrade-guide/1.9/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self'; script-src 'self' 'nonce-e0e785c6235e5bd0' code.jquery.com; style-src 'self' 'nonce-e0e785c6235e5bd0' code.jquery.com; style-src-attr 'unsafe-inline'; img-src 'self' data: secure.gravatar.com code.jquery.com; connect-src 'self' typesense.jquery.com; font-src 'self' data:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; block-all-mixed-content ; report-to csp-endpoint; report-uri https://csp-report-api.openjs-foundation.workers.dev/;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 52641,
+      "truncated": false,
+      "body_sha256": "afb0b7a899617bd921bfbc16eea1d4d74a2d58fb0338d1c8eb8eaae978a5589f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "jQuery Core 1.9 Upgrade Guide | jQuery",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://jquery.com/robots.txt",
+      "timestamp": "2026-12-06T02:01:46.162889+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://jquery.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "f827412c8b340e376171b45b40b44d8f9c9cc0b4c1020c0087048b8499f99566",
+      "body": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://jquery.com/wp-sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 11,
+  "canonical_origin": [
+    "https",
+    "jquery.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 9.42
+}

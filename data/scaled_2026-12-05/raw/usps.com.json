@@ -1,0 +1,745 @@
+{
+  "site": {
+    "rank": "842",
+    "domain": "usps.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://usps.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:52.902558+00:00",
+      "final_url": "https://www.usps.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 97963,
+      "truncated": false,
+      "body_sha256": "f5f5a3878619e3c4cf865e58ee1eaeee5c7a81f5167bd781f9e99d32ab9ffe6c",
+      "redirect_chain": [
+        {
+          "url": "https://usps.com/",
+          "status": 301,
+          "location": "https://www.usps.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000;includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Welcome | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/help/contact-us.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:53.564405+00:00",
+      "final_url": "https://www.usps.com/help/contact-us.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 132091,
+      "truncated": false,
+      "body_sha256": "08df7704b9175b33312b9c1400c808874c42217abf2c2298f3fe68b769caebcc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Contact Us | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/customer-service/customer-service.htm",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/help/contact-us.htm",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:53.938426+00:00",
+      "final_url": "https://www.usps.com/customer-service/customer-service.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 643,
+      "truncated": false,
+      "body_sha256": "fd777a67b6930cea748fce44e4b93e68fbda97a60c03d45457d8f52001b5ee0b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "USPS - Redirect to the United States Postal Service (U.S. Postal Service)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/service-standards/",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:54.416291+00:00",
+      "final_url": "https://www.usps.com/service-standards/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 95944,
+      "truncated": false,
+      "body_sha256": "002698a4fbb32b5d45d438ae095517140ea950b01560ed45f9c9bf0ce82f8ff3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Service Standards | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/myusps/welcome.htm",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/help/contact-us.htm",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:54.958153+00:00",
+      "final_url": "https://www.usps.com/myusps/welcome.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 562,
+      "truncated": false,
+      "body_sha256": "45618aa9572c4cbca1a71aa30df122ea5f277dd7c44db61f2a8569e4e83d39f1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "USPS - MyUSPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/manage/po-boxes.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:55.539435+00:00",
+      "final_url": "https://www.usps.com/manage/po-boxes.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 142183,
+      "truncated": false,
+      "body_sha256": "3744e58a3767b5a8e59dcb3a778702d24c75dea57c8266c297265dc273367063",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Rent a PO Box | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/emailus.usps.com/s/",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/help/contact-us.htm",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:56.178602+00:00",
+      "final_url": "https://www.usps.com/emailus.usps.com/s/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 55002,
+      "truncated": false,
+      "body_sha256": "44ea0e50039b6f496fa37fc013529842d60e204f6c7515f1e685c4c28eb0b2d3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/ship/",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:56.527339+00:00",
+      "final_url": "https://www.usps.com/ship/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 106749,
+      "truncated": false,
+      "body_sha256": "06753a7437192f5d2c4f04c0801140862c33fb9fb9c2e403464bb86aec480ab4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Send Mail & Packages | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/faqs/informeddelivery-faqs.htm",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/help/contact-us.htm",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:57.080337+00:00",
+      "final_url": "https://www.usps.com/faqs/informeddelivery-faqs.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 642,
+      "truncated": false,
+      "body_sha256": "14faf0b12e4a34150328ad0bd234dfff2764131ac31731e84f6734c228131997",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Informed Delivery | Frequently Asked Questions (FAQs)",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/smart-lockers/package-shippers.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:57.500941+00:00",
+      "final_url": "https://www.usps.com/smart-lockers/package-shippers.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 64583,
+      "truncated": false,
+      "body_sha256": "3e11e50e06617759163d776dd9bf1ff5b044f32e23a4a8180b2bef43389f59d9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Smart Lockers for Package Shippers | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/smallbusiness",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/manage/po-boxes.htm",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:58.518946+00:00",
+      "final_url": "https://www.usps.com/smallbusiness/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 97602,
+      "truncated": false,
+      "body_sha256": "521ee2c94067320c11cbe9fc8de6d6479c4b6765407644d028f31ab0017adfd9",
+      "redirect_chain": [
+        {
+          "url": "https://www.usps.com/smallbusiness",
+          "status": 301,
+          "location": "https://www.usps.com/smallbusiness/",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000 ; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Small Business | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/business/connect/ecommerce-merchants.htm",
+      "depth": 3,
+      "parent_url": "https://www.usps.com/smallbusiness/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:59.110712+00:00",
+      "final_url": "https://www.usps.com/business/connect/ecommerce-merchants.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 91541,
+      "truncated": false,
+      "body_sha256": "9f24f4266c8fe1d0529cc03bd8a8f1902bdd77e62c3ef494f43191083132649d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Connect eCommerce for Merchants / Sellers | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/pickup/",
+      "depth": 3,
+      "parent_url": "https://www.usps.com/smallbusiness/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:59.562333+00:00",
+      "final_url": "https://www.usps.com/pickup/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 689,
+      "truncated": false,
+      "body_sha256": "0d7fbbd4ed497fa31bfb44faa221353c4600cd9701db6055bee5eee3972937e4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Redirect to Schedule a Pickup",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/shop/money-orders.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:59.964057+00:00",
+      "final_url": "https://www.usps.com/shop/money-orders.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 109948,
+      "truncated": false,
+      "body_sha256": "2f19f81bdb584266c91791349cacb5612d7f60e2a3d0982a77d5bb82cf4beaee",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Money Orders | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/calculateretailpostage/welcome.htm",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/ship/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:00.585612+00:00",
+      "final_url": "https://www.usps.com/calculateretailpostage/welcome.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 477,
+      "truncated": false,
+      "body_sha256": "acec99c21d51148c967f7c96b01a7569b82b3d11d6db3ed476ac9c46a45b8315",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "USPS - Redirect to Postage Price Calculator",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/store/go-now.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:01.055233+00:00",
+      "final_url": "https://www.usps.com/store/go-now.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 613,
+      "truncated": false,
+      "body_sha256": "cd571e66e0a4bc6aad81b195748c5fc143e24c863e4609859ec610e761cbb913",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Go Now | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/buy-stamps.htm",
+      "depth": 2,
+      "parent_url": "https://www.usps.com/ship/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:01.604095+00:00",
+      "final_url": "https://www.usps.com/buy-stamps.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 635,
+      "truncated": false,
+      "body_sha256": "c57295dcb38308d82307a766419feebbecaed67488756d4a2520c33460048e1b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Buy Stamps at the Postal Store\u00ae",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/international/",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:02.045304+00:00",
+      "final_url": "https://www.usps.com/international/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 106262,
+      "truncated": false,
+      "body_sha256": "97683a011ea7bee2aa36db8cb02b790a9b85e6c31a9bf90cb510038085faaa31",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "International Shipping & Mailing | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/holiday/holiday-shipping-dates.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:02.760262+00:00",
+      "final_url": "https://www.usps.com/holiday/holiday-shipping-dates.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 84227,
+      "truncated": false,
+      "body_sha256": "177e1a0547fd4a01dd392c6509af6b623cedb3974cb52e39a866faa0e212290d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "2026 Holiday Shipping Deadlines | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/250/",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:03.343894+00:00",
+      "final_url": "https://www.usps.com/250/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 51408,
+      "truncated": false,
+      "body_sha256": "05d6da469d6da1274ba91b6be3efbdef7f41252793ce4ac9f8fc74bf0a5daebb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "250th Anniversary | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "842",
+      "domain": "usps.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.usps.com/globals/site-index.htm",
+      "depth": 1,
+      "parent_url": "https://www.usps.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:03.668614+00:00",
+      "final_url": "https://www.usps.com/globals/site-index.htm",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:;                                              connect-src 'self' https:;                                              font-src 'self' https: data:;                                              frame-src 'self' https:;                                              img-src 'self' https: data:; media-src 'self' https:;                                              object-src 'self' https:;                                              script-src 'self' 'unsafe-inline' 'unsafe-eval' https:;                                              style-src 'self' 'unsafe-inline' https:; "
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000 ; includeSubDomains"
+        ]
+      },
+      "body_bytes": 69906,
+      "truncated": false,
+      "body_sha256": "dc6fce297029c83df25d1043ca396057dd7258da121177ca70f88f1b174ca97a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Site Index | USPS",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://usps.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:52.572561+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.usps.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://usps.com/robots.txt",
+          "status": 301,
+          "location": "https://www.usps.com/robots.txt"
+        }
+      ],
+      "body_sha256": "1a0a3f1355a50c5f7e4519458957d4c765c4c29a880ac14b8f1fe04f52c73629",
+      "body": "User-agent: *\nDisallow: /ContentTemplates/\nDisallow: /root/\nDisallow: /business/global/\nDisallow: /manage/global/\nDisallow: /send/global/\nDisallow: /ship/global/\nDisallow: /shop/global/\nDisallow: /go/tools/po-locator/po-locator.html\nDisallow: /go/tools/track-confirm/quick-track.html\nDisallow: /go/tools/zip-code-lookup/quick-zip.html\nDisallow: /shippingassistant/\nDisallow: /business/shipping-assistant.htm\nDisallow: /leadingtogether/"
+    },
+    {
+      "url": "https://www.usps.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:52.902431+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.usps.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "1a0a3f1355a50c5f7e4519458957d4c765c4c29a880ac14b8f1fe04f52c73629",
+      "body": "User-agent: *\nDisallow: /ContentTemplates/\nDisallow: /root/\nDisallow: /business/global/\nDisallow: /manage/global/\nDisallow: /send/global/\nDisallow: /ship/global/\nDisallow: /shop/global/\nDisallow: /go/tools/po-locator/po-locator.html\nDisallow: /go/tools/track-confirm/quick-track.html\nDisallow: /go/tools/zip-code-lookup/quick-zip.html\nDisallow: /shippingassistant/\nDisallow: /business/shipping-assistant.htm\nDisallow: /leadingtogether/"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.usps.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 12.84
+}

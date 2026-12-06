@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "68",
+    "domain": "digicert.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "68",
+      "domain": "digicert.com",
+      "stratum": "1-100",
+      "requested_url": "https://digicert.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:17.109490+00:00",
+      "final_url": "https://www.digicert.com/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 5871,
+      "truncated": false,
+      "body_sha256": "f0ca8ad905c69dfbb5ce9c0b88f1fc1bbc88d48b102ce85f1f29743483a67b19",
+      "redirect_chain": [
+        {
+          "url": "https://digicert.com/",
+          "status": 301,
+          "location": "https://www.digicert.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Pardon Our Interruption",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://digicert.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:16.829921+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.digicert.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://digicert.com/robots.txt",
+          "status": 301,
+          "location": "https://www.digicert.com/robots.txt"
+        }
+      ],
+      "body_sha256": "a54fb2d2729303e9c3fe3b38d8be5112f7794d7423013e38d0234df03ed19bc5",
+      "body": "# Welcome to DigiCert\r\n# Think you have what it takes to join the best team in the world?\r\n# Check out our careers while you're here\r\n# https://www.digicert.com/careers\r\n# Or check out our YouTube channel for our latest\r\n# https://www.youtube.com/user/DigiCertSSL\r\n\r\nUser-agent: *\r\nDisallow: /account/sso/idp\r\nDisallow: */test/\r\nDisallow: */ni/\r\nDisallow: */gated-content-pdfs/\r\nDisallow: /content/dam/digicert/pdfs/ni/\r\nDisallow: /account/saml-guest-request/idp\r\nDisallow: /webinars/*\r\nDisallow: /seals/\r\nDisallow: /link/\r\nDisallow: /secure/*\r\nDisallow: /services/*\r\nDisallow: /in-console-ssm\r\nDisallow: /jp/sid-partner*\r\nDisallow: /ppc/\r\nDisallow: /ru/\r\nDisallow: /ar/\r\nDisallow: /dc/blog/*\r\nDisallow: /dc/news/*\r\nDisallow: /author/*\r\nDisallow: /tag/*\r\nDisallow: /clients/*\r\nDisallow: /voucher/*\r\nDisallow: /bios*\r\nDisallow: /direct/*\r\nDisallow: /*thank\r\nDisallow: /*.xls$\r\nDisallow: /*.docx$\r\nDisallow: /language-masters/*\r\nDisallow: /link*\r\nDisallow: /*feed\r\n\r\nAllow: /*.js\r\nAllow: /*.css\r\n\r\n# AI / answer-engine crawlers\r\n\r\nUser-agent: GPTBot\r\nAllow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nAllow: /\r\n\r\nUser-agent: ChatGPT-User\r\nAllow: /\r\n\r\nUser-agent: PerplexityBot\r\nAllow: /\r\n\r\nUser-agent: Perplexity-User\r\nAllow: /\r\n\r\nUser-agent: ClaudeBot\r\nAllow: /\r\n\r\nUser-agent: Claude-SearchBot\r\nAllow: /\r\n\r\nUser-agent: Claude-User\r\nAllow: /\r\n\r\nUser-agent: Googlebot-Image\r\nAllow: /\r\n\r\nUser-agent: AdsBot-Google\r\nAllow: /\r\n\r\nUser-agent: Google-Extended\r\nAllow: /\r\n\r\nSitemap: https://www.digicert.com/sitemap.xml\r\nSitemap: https://www.digicert.com/cn/sitemap.xml\r\nSitemap: https://www.digicert.com/de/sitemap.xml\r\nSitemap: https://www.digicert.com/es/sitemap.xml\r\nSitemap: https://www.digicert.com/fr/sitemap.xml\r\nSitemap: https://www.digicert.com/it/sitemap.xml\r\nSitemap: https://www.digicert.com/jp/sitemap.xml\r\nSitemap: https://www.digicert.com/kr/sitemap.xml\r\nSitemap: https://www.digicert.com/nl/sitemap.xml\r\nSitemap: https://www.digicert.com/tw/sitemap.xml\r\nSitemap: https://www.digicert.com/pt/sitemap.xml\r\nSitemap: https://www.digicert.com/faq/sitemap.xml\r\nSitemap: https://www.digicert.com/blog/sitemap.xml\r\nSitemap: https://www.digicert.com/eds-sitemap.xml\r\n\r\n# Bot Requests\r\n\r\nUser-agent: XoviBot\r\nDisallow: /\r\n\r\nUser-agent: BLEXBot\r\nDisallow: /\r\n\r\nUser-agent: DotBot\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Xenu's\r\nDisallow: /\r\n\r\nUser-agent: Xenu's Link Sleuth 1.1c\r\nDisallow: /\r\n\r\nUser-agent: Zeus\r\nDisallow: /\r\n\r\nUser-agent: Zeus 32297 Webster Pro V2.9 Win32\r\nDisallow: /\r\n\r\nUser-agent: Updownerbot\r\nDisallow: /\r\n\r\nUser-agent: Blekkobot\r\nDisallow: /\r\n\r\nUser-agent: 008\r\nDisallow: /"
+    },
+    {
+      "url": "https://www.digicert.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:17.108951+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.digicert.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "a54fb2d2729303e9c3fe3b38d8be5112f7794d7423013e38d0234df03ed19bc5",
+      "body": "# Welcome to DigiCert\r\n# Think you have what it takes to join the best team in the world?\r\n# Check out our careers while you're here\r\n# https://www.digicert.com/careers\r\n# Or check out our YouTube channel for our latest\r\n# https://www.youtube.com/user/DigiCertSSL\r\n\r\nUser-agent: *\r\nDisallow: /account/sso/idp\r\nDisallow: */test/\r\nDisallow: */ni/\r\nDisallow: */gated-content-pdfs/\r\nDisallow: /content/dam/digicert/pdfs/ni/\r\nDisallow: /account/saml-guest-request/idp\r\nDisallow: /webinars/*\r\nDisallow: /seals/\r\nDisallow: /link/\r\nDisallow: /secure/*\r\nDisallow: /services/*\r\nDisallow: /in-console-ssm\r\nDisallow: /jp/sid-partner*\r\nDisallow: /ppc/\r\nDisallow: /ru/\r\nDisallow: /ar/\r\nDisallow: /dc/blog/*\r\nDisallow: /dc/news/*\r\nDisallow: /author/*\r\nDisallow: /tag/*\r\nDisallow: /clients/*\r\nDisallow: /voucher/*\r\nDisallow: /bios*\r\nDisallow: /direct/*\r\nDisallow: /*thank\r\nDisallow: /*.xls$\r\nDisallow: /*.docx$\r\nDisallow: /language-masters/*\r\nDisallow: /link*\r\nDisallow: /*feed\r\n\r\nAllow: /*.js\r\nAllow: /*.css\r\n\r\n# AI / answer-engine crawlers\r\n\r\nUser-agent: GPTBot\r\nAllow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nAllow: /\r\n\r\nUser-agent: ChatGPT-User\r\nAllow: /\r\n\r\nUser-agent: PerplexityBot\r\nAllow: /\r\n\r\nUser-agent: Perplexity-User\r\nAllow: /\r\n\r\nUser-agent: ClaudeBot\r\nAllow: /\r\n\r\nUser-agent: Claude-SearchBot\r\nAllow: /\r\n\r\nUser-agent: Claude-User\r\nAllow: /\r\n\r\nUser-agent: Googlebot-Image\r\nAllow: /\r\n\r\nUser-agent: AdsBot-Google\r\nAllow: /\r\n\r\nUser-agent: Google-Extended\r\nAllow: /\r\n\r\nSitemap: https://www.digicert.com/sitemap.xml\r\nSitemap: https://www.digicert.com/cn/sitemap.xml\r\nSitemap: https://www.digicert.com/de/sitemap.xml\r\nSitemap: https://www.digicert.com/es/sitemap.xml\r\nSitemap: https://www.digicert.com/fr/sitemap.xml\r\nSitemap: https://www.digicert.com/it/sitemap.xml\r\nSitemap: https://www.digicert.com/jp/sitemap.xml\r\nSitemap: https://www.digicert.com/kr/sitemap.xml\r\nSitemap: https://www.digicert.com/nl/sitemap.xml\r\nSitemap: https://www.digicert.com/tw/sitemap.xml\r\nSitemap: https://www.digicert.com/pt/sitemap.xml\r\nSitemap: https://www.digicert.com/faq/sitemap.xml\r\nSitemap: https://www.digicert.com/blog/sitemap.xml\r\nSitemap: https://www.digicert.com/eds-sitemap.xml\r\n\r\n# Bot Requests\r\n\r\nUser-agent: XoviBot\r\nDisallow: /\r\n\r\nUser-agent: BLEXBot\r\nDisallow: /\r\n\r\nUser-agent: DotBot\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: Xenu's\r\nDisallow: /\r\n\r\nUser-agent: Xenu's Link Sleuth 1.1c\r\nDisallow: /\r\n\r\nUser-agent: Zeus\r\nDisallow: /\r\n\r\nUser-agent: Zeus 32297 Webster Pro V2.9 Win32\r\nDisallow: /\r\n\r\nUser-agent: Updownerbot\r\nDisallow: /\r\n\r\nUser-agent: Blekkobot\r\nDisallow: /\r\n\r\nUser-agent: 008\r\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.digicert.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.32
+}

@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "6324",
+    "domain": "quay.io",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6324",
+      "domain": "quay.io",
+      "stratum": "1001-10000",
+      "requested_url": "https://quay.io/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:08.425274+00:00",
+      "error": "robots_denied",
+      "final_url": "https://quay.io/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://quay.io/robots.txt",
+      "timestamp": "2026-12-06T02:07:08.615120+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://quay.io/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "efdb5938a9736727f5cce2b60355588e4fa541d19d022d222d8a09b8efd5dcce",
+      "body": "User-agent: *\nDisallow: /"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.19
+}

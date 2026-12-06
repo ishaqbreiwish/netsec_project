@@ -1,0 +1,88 @@
+{
+  "site": {
+    "rank": "3342",
+    "domain": "macys.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3342",
+      "domain": "macys.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://macys.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:16.017457+00:00",
+      "final_url": "https://www.macys.com/",
+      "status": 403,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [
+          "upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 9900,
+      "truncated": false,
+      "body_sha256": "11a2fccc4571106bcb9de131c94712383765a2eaa3e45ab4f536eee05f04812d",
+      "redirect_chain": [
+        {
+          "url": "https://macys.com/",
+          "status": 301,
+          "location": "https://www.macys.com/",
+          "headers": {
+            "content-security-policy": [
+              "upgrade-insecure-requests;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://macys.com/robots.txt",
+      "timestamp": "2026-12-06T02:05:11.160057+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.macys.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://macys.com/robots.txt",
+          "status": 301,
+          "location": "https://www.macys.com/robots.txt"
+        }
+      ],
+      "body_sha256": "072a50625fe9548e470383fcb29870e8a47ba01a318d2e95ec075f785e676704",
+      "body": "User-agent: AdsBot-Google\r\nDisallow:\r\n\r\nUser-agent: adidxbot\r\nDisallow:\r\n\r\nUser-agent: *\r\nDisallow: /compare\r\nDisallow: /registry/wedding/compare\r\nDisallow: /search*\r\nDisallow: /shop/search*\r\nDisallow: /shop/registry/wedding/search*\r\nDisallow: *natuzzi*\r\nDisallow: *Natuzzi*\r\nDisallow: /bag/add*\r\nDisallow: /bag/atbpage*\r\nDisallow: /shop/feedback*\r\nDisallow: /buy/*\r\nDisallow: /my/bag*\r\nDisallow: /*|*\r\nDisallow: /*%7C*\r\nDisallow: /*,*,*/*,*,*\r\nDisallow: /shop/b/*/*,*/*,*\r\nDisallow: *nocrawl*\r\nDisallow: *?ss=true\r\nDisallow: /shop/featured/*/*\r\nDisallow: /shop/sports-fan-shop/*/*,*/*,*\r\nDisallow: /shop/similar-products\r\nDisallow: */Sortby/*\r\nDisallow: *Price_discount_range\r\nDisallow: *Shipping_method\r\nDisallow: *Price/*\r\nDisallow: *Upc_bops_purchasable\r\nDisallow: *Custratings\r\nDisallow: *Productsperpage\r\nDisallow: /shop/all/*\r\nDisallow: *ids=\r\nDisallow: /sdp/rto/request/recommendations\r\nDisallow: /sitemonetization/\r\nDisallow: /userEventsConsumer/*\r\nDisallow: /EventsWar/*\r\nDisallow: /reviews/myReviews*\r\nDisallow: /catalog*\r\nDisallow: /pricingpolicy.ognc*\r\nDisallow: /account-xapi/*\r\nDisallow: /nosessioncookie.jsp\r\nDisallow: /cms/slp/2/*\r\nDisallow: /wgl/*\r\nDisallow: /v1/*\r\nDisallow: /campaign/affiliate*\r\nDisallow: /regsvc/*\r\nDisallow: /career-advice/*\r\nDisallow: /jobs*\r\nDisallow: /swipe/*\r\nDisallow: /shop/registry/wedding/product/*\r\nDisallow: *Available_for_registry*\r\nDisallow: /shop/*,*,*,*,*?*\r\nAllow: /shop/*/*,*,Pageindex/*,*\r\nDisallow: /shop/*/*,*,*,Pageindex/*,*\r\nDisallow: /*&*&*&*&*&*\r\nDisallow: /shop/own-your-style/*/*\r\nDisallow: /shop/the-workshop-at-macys/*/*\r\nDisallow: /contemporary*\r\nDisallow: *old-categories*\r\nDisallow: *old-dnu*\r\nDisallow: *isDlp=true*\r\nDisallow: */review/add*\r\nDisallow: /shop/new-trending/*,*\r\nDisallow: /shop/new-trending/*,*,Pageindex/*\r\nAllow: /shop/new-trending/*,Pageindex/*\r\nDisallow: /shop/wedding-shop*\r\nDisallow: *Upc-bops-purchasable\r\nDisallow: *Upc_sdd_purchasable\r\nDisallow: *Special_offers\r\nDisallow: *cm_re=*\r\nDisallow: *edge=*\r\nDisallow: *search/v1/conversation/get-token/public*\r\nDisallow: /2026/08/*\r\nDisallow: /commonlocations/v1/locations/*\r\n\r\nUser-agent: Twitterbot\r\nDisallow: /\r\nAllow: /shop/product\r\n\r\nUser-agent: ClaudeBot\r\nCrawl-delay: 5\r\nDisallow: /\r\nAllow: /$\r\nAllow: /shop/*\r\nAllow: /s/*\r\nAllow: /customer-service/*\r\n\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex.xml\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex_labs.xml\r\nSitemap: https://www.macys.com/stores/sitemap.xml"
+    },
+    {
+      "url": "https://www.macys.com/robots.txt",
+      "timestamp": "2026-12-06T02:05:16.013934+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.macys.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "072a50625fe9548e470383fcb29870e8a47ba01a318d2e95ec075f785e676704",
+      "body": "User-agent: AdsBot-Google\r\nDisallow:\r\n\r\nUser-agent: adidxbot\r\nDisallow:\r\n\r\nUser-agent: *\r\nDisallow: /compare\r\nDisallow: /registry/wedding/compare\r\nDisallow: /search*\r\nDisallow: /shop/search*\r\nDisallow: /shop/registry/wedding/search*\r\nDisallow: *natuzzi*\r\nDisallow: *Natuzzi*\r\nDisallow: /bag/add*\r\nDisallow: /bag/atbpage*\r\nDisallow: /shop/feedback*\r\nDisallow: /buy/*\r\nDisallow: /my/bag*\r\nDisallow: /*|*\r\nDisallow: /*%7C*\r\nDisallow: /*,*,*/*,*,*\r\nDisallow: /shop/b/*/*,*/*,*\r\nDisallow: *nocrawl*\r\nDisallow: *?ss=true\r\nDisallow: /shop/featured/*/*\r\nDisallow: /shop/sports-fan-shop/*/*,*/*,*\r\nDisallow: /shop/similar-products\r\nDisallow: */Sortby/*\r\nDisallow: *Price_discount_range\r\nDisallow: *Shipping_method\r\nDisallow: *Price/*\r\nDisallow: *Upc_bops_purchasable\r\nDisallow: *Custratings\r\nDisallow: *Productsperpage\r\nDisallow: /shop/all/*\r\nDisallow: *ids=\r\nDisallow: /sdp/rto/request/recommendations\r\nDisallow: /sitemonetization/\r\nDisallow: /userEventsConsumer/*\r\nDisallow: /EventsWar/*\r\nDisallow: /reviews/myReviews*\r\nDisallow: /catalog*\r\nDisallow: /pricingpolicy.ognc*\r\nDisallow: /account-xapi/*\r\nDisallow: /nosessioncookie.jsp\r\nDisallow: /cms/slp/2/*\r\nDisallow: /wgl/*\r\nDisallow: /v1/*\r\nDisallow: /campaign/affiliate*\r\nDisallow: /regsvc/*\r\nDisallow: /career-advice/*\r\nDisallow: /jobs*\r\nDisallow: /swipe/*\r\nDisallow: /shop/registry/wedding/product/*\r\nDisallow: *Available_for_registry*\r\nDisallow: /shop/*,*,*,*,*?*\r\nAllow: /shop/*/*,*,Pageindex/*,*\r\nDisallow: /shop/*/*,*,*,Pageindex/*,*\r\nDisallow: /*&*&*&*&*&*\r\nDisallow: /shop/own-your-style/*/*\r\nDisallow: /shop/the-workshop-at-macys/*/*\r\nDisallow: /contemporary*\r\nDisallow: *old-categories*\r\nDisallow: *old-dnu*\r\nDisallow: *isDlp=true*\r\nDisallow: */review/add*\r\nDisallow: /shop/new-trending/*,*\r\nDisallow: /shop/new-trending/*,*,Pageindex/*\r\nAllow: /shop/new-trending/*,Pageindex/*\r\nDisallow: /shop/wedding-shop*\r\nDisallow: *Upc-bops-purchasable\r\nDisallow: *Upc_sdd_purchasable\r\nDisallow: *Special_offers\r\nDisallow: *cm_re=*\r\nDisallow: *edge=*\r\nDisallow: *search/v1/conversation/get-token/public*\r\nDisallow: /2026/08/*\r\nDisallow: /commonlocations/v1/locations/*\r\n\r\nUser-agent: Twitterbot\r\nDisallow: /\r\nAllow: /shop/product\r\n\r\nUser-agent: ClaudeBot\r\nCrawl-delay: 5\r\nDisallow: /\r\nAllow: /$\r\nAllow: /shop/*\r\nAllow: /s/*\r\nAllow: /customer-service/*\r\n\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex.xml\r\nSitemap: https://www.macys.com/dyn_img/sitemap/mcom_sitemapindex_labs.xml\r\nSitemap: https://www.macys.com/stores/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.macys.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 10.4
+}

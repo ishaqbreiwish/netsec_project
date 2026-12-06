@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "5032",
+    "domain": "pythonhosted.org",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "5032",
+      "domain": "pythonhosted.org",
+      "stratum": "1001-10000",
+      "requested_url": "https://pythonhosted.org/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:16.080527+00:00",
+      "final_url": "https://pythonhosted.org/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 1853,
+      "truncated": false,
+      "body_sha256": "13ab279d520146a3401d56af946699ca40de062082cfe1d721c5afe301941971",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "PyPI Package and Documentation Storage",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://pythonhosted.org/robots.txt",
+      "timestamp": "2026-12-06T02:06:16.080519+00:00",
+      "status": 404,
+      "decision": "not_found",
+      "final_url": "https://pythonhosted.org/robots.txt/",
+      "redirect_chain": [
+        {
+          "url": "https://pythonhosted.org/robots.txt",
+          "status": 301,
+          "location": "https://pythonhosted.org/robots.txt/"
+        }
+      ],
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body": ""
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "pythonhosted.org",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.33
+}

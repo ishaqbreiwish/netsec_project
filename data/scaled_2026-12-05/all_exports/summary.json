@@ -1,0 +1,98 @@
+{
+  "measured_domains": 855,
+  "attempted_pages": 6705,
+  "eligible_pages": 5055,
+  "domains_with_eligible_homepage": 324,
+  "review_excluded_pages": 13,
+  "comparable_domains": 275,
+  "domains_with_40_pages": 0,
+  "errors": {
+    "robots_denied": 618,
+    "InvalidURL": 10,
+    "UnicodeEncodeError": 3,
+    "redirect_out_of_scope": 209,
+    "SiteBudgetExceeded": 9,
+    "redirect_limit": 1,
+    "timeout": 8,
+    "IncompleteRead": 1
+  },
+  "http_statuses": {
+    "200": 5436,
+    "": 650,
+    "403": 211,
+    "404": 101,
+    "302": 71,
+    "301": 125,
+    "307": 6,
+    "303": 2,
+    "202": 2,
+    "308": 5,
+    "429": 3,
+    "406": 1,
+    "500": 9,
+    "503": 9,
+    "400": 14,
+    "410": 1,
+    "418": 55,
+    "401": 3,
+    "402": 1
+  },
+  "strata": {
+    "1-100": {
+      "sampled": 100,
+      "eligible_homepage": 25,
+      "comparable": 20,
+      "eligible_pages": 366
+    },
+    "1001-10000": {
+      "sampled": 305,
+      "eligible_homepage": 137,
+      "comparable": 116,
+      "eligible_pages": 2161
+    },
+    "101-1000": {
+      "sampled": 450,
+      "eligible_homepage": 162,
+      "comparable": 139,
+      "eligible_pages": 2528
+    }
+  },
+  "headers": {
+    "csp": {
+      "eligible_page_denominator": 5055,
+      "pages_present": 2169,
+      "eligible_homepage_denominator": 324,
+      "homepages_present": 141,
+      "comparable_domain_denominator": 275,
+      "presence_mismatch": 41,
+      "raw_mismatch": 70,
+      "normalized_mismatch": 65,
+      "home_present_interior_absent": 28,
+      "home_absent_interior_present": 13
+    },
+    "csp_report_only": {
+      "eligible_page_denominator": 5055,
+      "pages_present": 332,
+      "eligible_homepage_denominator": 324,
+      "homepages_present": 25,
+      "comparable_domain_denominator": 275,
+      "presence_mismatch": 14,
+      "raw_mismatch": 19,
+      "normalized_mismatch": 18,
+      "home_present_interior_absent": 8,
+      "home_absent_interior_present": 6
+    },
+    "hsts": {
+      "eligible_page_denominator": 5055,
+      "pages_present": 3831,
+      "eligible_homepage_denominator": 324,
+      "homepages_present": 237,
+      "comparable_domain_denominator": 275,
+      "presence_mismatch": 23,
+      "raw_mismatch": 35,
+      "normalized_mismatch": 34,
+      "home_present_interior_absent": 16,
+      "home_absent_interior_present": 7
+    }
+  }
+}

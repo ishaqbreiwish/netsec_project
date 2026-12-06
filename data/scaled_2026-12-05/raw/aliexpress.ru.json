@@ -1,0 +1,71 @@
+{
+  "site": {
+    "rank": "4382",
+    "domain": "aliexpress.ru",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "4382",
+      "domain": "aliexpress.ru",
+      "stratum": "1001-10000",
+      "requested_url": "https://aliexpress.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:50.906123+00:00",
+      "final_url": "https://aliexpress.ru/",
+      "status": 302,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains",
+          "max-age=31536000"
+        ]
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://aliexpress.ru/",
+          "status": 302,
+          "location": "https://login.aliexpress.ru/aer-api/v2/bx/session/v1/web/aer-cookie/set-directly?cookie_sync_parameters=uQ9p4XjqcpcecWenXPWlE0aqpGC6xz1%2FYGI6TPvyDMcPsDa1zgyboA8uL3DJgnSxDKQ5N8tjVNvjDIIUl9%2F59FVcGzdn55mhcQ%2FyanhQlmbDBMTF6z4JmvjKx%2FMqq5GVV%2FeLhtDlWYim3PfFrA2bAA%3D%3D",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains",
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://aliexpress.ru/robots.txt",
+      "timestamp": "2026-12-06T02:05:50.905096+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://aliexpress.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "9e6ff7c650590c380c49fa901137380159e8ae552b2c91796f4ba953989de444",
+      "body": "User-agent: *\nAllow: /\nDisallow: /items/*\nDisallow: /bin/*\nDisallow: /search/*\nDisallow: /wholesale*\nDisallow: /productdetail/*\nDisallow: /api/*\nDisallow: /api*.do\nDisallow: /apps/*\nDisallow: /downloads/*\nDisallow: /wishlist/*\nDisallow: /shopcart/*\nDisallow: /premium/*\nDisallow: /cp/*\nDisallow: /item-img/*\nDisallow: /product/*\nDisallow: /p4p*list.html\nDisallow: /orderList.html\nDisallow: /ws*api-server.html$\nDisallow: /*mmend.htm$\nDisallow: /*Ajax.htm$\nDisallow: /*ajax.htm$\nDisallow: /store/*ajax.htm$\nDisallow: /detail/*Ajax.do$\nDisallow: /ajax*.do$\nDisallow: /seo/*\nDisallow: /cross-domain/*\nDisallow: /categories/*\nDisallow: /item-reviews/*\nDisallow: /store/productGroupsAjax.htm\nDisallow: /chat*\nDisallow: /top/search*\nDisallow: /one-price/search*\nDisallow: /aer-api/*\nDisallow: /aer-webapi/*\nDisallow: /aer-jsonapi/*\nDisallow: /category/*/w-*\nDisallow: /popular/*?city=*\nDisallow: /cheap/*\nDisallow: /one-price/info*\nDisallow: /popular/dr-martens\nDisallow: /popular/womens+dr+martins.html\nDisallow: /product-info\n\nUser-agent: AdsBot-Google\nDisallow: /bin/*\nDisallow: /search/*\nDisallow: /wholesale*\nDisallow: /productdetail/*\nDisallow: /api/*\nDisallow: /api*.do\nDisallow: /apps/*\nDisallow: /downloads/*\nDisallow: /wishlist/*\nDisallow: /shopcart/*\nDisallow: /premium/*\nDisallow: /cp/*\nDisallow: /item-img/*\nDisallow: /product/*\nDisallow: /p4p*list.html\nDisallow: /orderList.html\nDisallow: /categories/*\nDisallow: /item-reviews/*\nDisallow: /store/productGroupsAjax.htm\nDisallow: /chat*\nDisallow: /top/search*\nDisallow: /one-price/search*\nDisallow: /aer-api/*\nDisallow: /aer-webapi/*\nDisallow: /aer-jsonapi/*\nDisallow: /category/*/w-*\nDisallow: /popular/*?city=*\nDisallow: /cheap/*\nDisallow: /one-price/info*\nDisallow: /popular/dr-martens\nDisallow: /popular/womens+dr+martins.html\nDisallow: /product-info\nAllow: /*aff_fcid*\n\n\nUser-agent: Googlebot\nAllow: /\nDisallow: /bin/*\nDisallow: /search/*\nDisallow: /wholesale*\nDisallow: /productdetail/*\nDisallow: /api/*\nDisallow: /api*.do\nDisallow: /apps/*\nDisallow: /downloads/*\nDisallow: /wishlist/*\nDisallow: /shopcart/*\nDisallow: /premium/*\nDisallow: /cp/*\nDisallow: /item-img/*\nDisallow: /product/*\nDisallow: /p4p*list.html\nDisallow: /orderList.html\nDisallow: /ws*api-server.html$\nDisallow: /*mmend.htm$\nDisallow: /*Ajax.htm$\nDisallow: /*ajax.htm$\nDisallow: /store/*ajax.htm$\nDisallow: /detail/*Ajax.do$\nDisallow: /ajax*.do$\nDisallow: /seo/*\nDisallow: /cross-domain/*\nDisallow: /star/*\nDisallow: /af/\nDisallow: /*_reviews*\nDisallow: /catalog/*?*\nDisallow: /catalog/*&*\nDisallow: /*aff_fcid*\nDisallow: /store/feedback-score/\nDisallow: /popular/rank_\nDisallow: /categories/*\nDisallow: /item-reviews/*\nDisallow: /store/productGroupsAjax.htm\nDisallow: /chat*\nDisallow: /top/search*\nDisallow: /one-price/search*\nDisallow: /aer-api/*\nDisallow: /aer-webapi/*\nDisallow: /aer-jsonapi/*\nDisallow: /category/*/w-*\nDisallow: /popular/*?city=*\nDisallow: /cheap/*\nDisallow: /one-price/info*\nDisallow: /popular/dr-martens\nDisallow: /popular/womens+dr+martins.html\nDisallow: /product-info\n\nUser-agent: Yandex\nAllow: /\nDisallow: /bin/*\nDisallow: /search/*\nDisallow: /wholesale*\nDisallow: /productdetail/*\nDisallow: /api/*\nDisallow: /api*.do\nDisallow: /apps/*\nDisallow: /downloads/*\nDisallow: /wishlist/*\nDisallow: /shopcart/*\nDisallow: /premium/*\nDisallow: /cp/*\nDisallow: /item-img/*\nDisallow: /product/*\nDisallow: /p4p*list.html\nDisallow: /orderList.html\nDisallow: /ws*api-server.html$\nDisallow: /*mmend.htm$\nDisallow: /*Ajax.htm$\nDisallow: /*ajax.htm$\nDisallow: /store/*ajax.htm$\nDisallow: /detail/*Ajax.do$\nDisallow: /ajax*.do$\nDisallow: /seo/*\nDisallow: /*_reviews*\nDisallow: /af/\nDisallow: /catalog/*?*\nDisallow: /catalog/*&*\nDisallow: /*aff_fcid*\nDisallow: /cross-domain/*\nDisallow: /star/*\nDisallow: /store/feedback-score/\nDisallow: /popular/rank_\nDisallow: /aer-webapi/v1/recommend\nDisallow: /aer-api/v1/bx/countryRegions/2\nDisallow: /aer-api/v1/wishlist/add\nDisallow: /aer-api/v1/qa/pagination\nDisallow: /aer-api/v1/product/detail/freight\nDisallow: /aer-api/v1/product/detail/special_for_you\nDisallow: /aer-api/v1/seller/recommendation\nDisallow: /aer-api/v1/product/detail/not_found_recommend\nDisallow: /aer-api/v1/recommends/relative\nDisallow: /aer-api/v1/qa/more\nDisallow: /categories/*\nDisallow: /item-reviews/*\nDisallow: /store/productGroupsAjax.htm\nDisallow: /chat*\nDisallow: /top/search*\nDisallow: /one-price/search*\nDisallow: /aer-api/*\nDisallow: /aer-webapi/*\nDisallow: /aer-jsonapi/*\nDisallow: /category/*/w-*\nDisallow: /popular/*?city=*\nDisallow: /cheap/*\nDisallow: /one-price/info*\nDisallow: /popular/dr-martens\nDisallow: /popular/womens+dr+martins.html\nDisallow: /product-info\nClean-param: spm&aff_platform&aff_trace_key&acnt&slnk&device&mtctp&msclkid&cn&cv&edm_click_module&tracelog&rowan_id1&rowan_msg_id&ck /\nClean-param: path&tp1&_escaped_fragment_&route&spm&_escaped_fragment_&origin&SortType&categoryId&isFreeShip&tagResultChecked&g /store/*\nClean-param: s&ws_ab_test&spm&aff_platform&algo_pvid&algo_expid /i/*\nClean-param: CatId&SortType&page&isrefine&trafficChannel&catName&ltype&isFreeShip /category/*\nClean-param: pvId&needQuery&CatId&SearchText&attrRel&brandValueIds /cheap/*\nClean-param: site&CatId&needQuery&shipFromCountry&isNew&isBigSale&shipCompanies&needQuery&minPrice&isFreeShip&maxPrice&isFavorite /popular/*\nClean-param: templateName /promotion/*\nClean-param: CatId /w/*\nClean-param: categoryId&detailNewVersion&_t&spm&aff_platform&aff_trace_key&scm&scm_id&scm-url&pvid&utparam&algo_pvid&algo_expid&btsid&ws_ab_test&sku_id&origin&SortType&promotionType&_escaped_fragment&s&ad_pvid&gps-id&_randl_currency&_randl_shipto&_evo_buckets&currencyType&gps-id&pdp_ext_f /item/*\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.46
+}

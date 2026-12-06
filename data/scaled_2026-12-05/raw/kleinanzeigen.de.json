@@ -1,0 +1,982 @@
+{
+  "site": {
+    "rank": "810",
+    "domain": "kleinanzeigen.de",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://kleinanzeigen.de/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:43.735387+00:00",
+      "final_url": "https://www.kleinanzeigen.de/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 312087,
+      "truncated": false,
+      "body_sha256": "0f8159ecee7d3dd4678749a9134897345372070c678a558838b8cacf2bc2da03",
+      "redirect_chain": [
+        {
+          "url": "https://kleinanzeigen.de/",
+          "status": 301,
+          "location": "https://www.kleinanzeigen.de/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kleinanzeigen \u2013 fr\u00fcher eBay Kleinanzeigen. Anzeigen gratis inserieren mit Kleinanzeigen",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:44.708491+00:00",
+      "final_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "status": 200,
+      "content_type": "text/html;charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 65831,
+      "truncated": false,
+      "body_sha256": "ef5deb2c14f8c70a57de77d568fae44b270deaefad66b9bbc6100c3c3518da68",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen.",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-meine-anzeigen.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:44.933014+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen.html?targetUrl=%2Fm-meine-anzeigen.html",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/m-meine-anzeigen.html",
+          "status": 302,
+          "location": "/m-einloggen.html?targetUrl=%2Fm-meine-anzeigen.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/p-anzeige-aufgeben-schritt2.html",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:45.399929+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen.html?targetUrl=%2Fp-anzeige-aufgeben-schritt2.html",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/p-anzeige-aufgeben-schritt2.html",
+          "status": 302,
+          "location": "/m-einloggen.html?targetUrl=%2Fp-anzeige-aufgeben-schritt2.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-nachrichten.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:45.898763+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen-sso.html?targetUrl=/m-nachrichten.html",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/m-nachrichten.html",
+          "status": 302,
+          "location": "/m-einloggen-sso.html?targetUrl=/m-nachrichten.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/merkliste",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:46.482686+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb&targetUrl=%2Fmerkliste",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/merkliste",
+          "status": 302,
+          "location": "https://www.kleinanzeigen.de/einloggen?targetUrl=%2Fmerkliste",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.kleinanzeigen.de/einloggen?targetUrl=%2Fmerkliste",
+          "status": 302,
+          "location": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb&targetUrl=%2Fmerkliste",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-einstellungen.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:47.432778+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einstellungen.html",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/nachrichten",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:47.434355+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb&targetUrl=%2Fnachrichten",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/nachrichten",
+          "status": 302,
+          "location": "https://www.kleinanzeigen.de/einloggen?targetUrl=%2Fnachrichten",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        },
+        {
+          "url": "https://www.kleinanzeigen.de/einloggen?targetUrl=%2Fnachrichten",
+          "status": 302,
+          "location": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb&targetUrl=%2Fnachrichten",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-merkliste.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:48.498308+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-merkliste.html",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/anzeige-aufgeben",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:48.500122+00:00",
+      "final_url": "https://www.kleinanzeigen.de/anzeige-aufgeben",
+      "status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 30839,
+      "truncated": false,
+      "body_sha256": "c3db2436af4863cc834d00d0741ad5e2912cc2010591bb2cff7a7ac39b888237",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kleinanzeigen App f\u00fcr Android und iOS",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-meine-nutzer.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:48.970030+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-meine-nutzer.html",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-immobilien/c195",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:48.972079+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-immobilien/c195",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 762006,
+      "truncated": false,
+      "body_sha256": "1d7849a5bfcd47f0eb058b3392a47892bedeeb97a58846e45559257c7120cd15",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Kleinanzeigen f\u00fcr Immobilien | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/m-meine-suchen.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/m-benutzer-anmeldung.html",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:50.030551+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-meine-suchen.html",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-neubauprojekte/c403",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:50.038015+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-neubauprojekte/c403",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 1184942,
+      "truncated": false,
+      "body_sha256": "d1b7f1076cb5f15053135c8d045029dc5683e59737a2d16098656879f39f3a9a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Neubauprojekte | kleinanzeigen.dePreisfilter anwendenFilter anwenden: Wohnfl\u00e4cheFilter anwenden: ZimmerFilter anwenden: BaujahrFilter anwenden: Verf\u00fcgbar ab",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/p-anzeige-aufgeben.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/anzeige-aufgeben",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:50.775935+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen-sso.html?targetUrl=/p-anzeige-aufgeben.html",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/p-anzeige-aufgeben.html",
+          "status": 302,
+          "location": "/m-einloggen-sso.html?targetUrl=/p-anzeige-aufgeben.html",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-wohnung-mieten/c203",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:50.996127+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-wohnung-mieten/c203",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 957871,
+      "truncated": false,
+      "body_sha256": "ab75691cd827a6205867edd784a54929d11b81f40065d3ef770c1e618cef840e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mietwohnung | kleinanzeigen.dePreisfilter anwendenFilter anwenden: Wohnfl\u00e4cheFilter anwenden: ZimmerFilter anwenden: EtageFilter anwenden: Verf\u00fcgbar ab",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/einloggen",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/anzeige-aufgeben",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:51.756196+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb",
+      "redirect_chain": [
+        {
+          "url": "https://www.kleinanzeigen.de/einloggen",
+          "status": 302,
+          "location": "https://www.kleinanzeigen.de/m-einloggen-sso.html?source=mweb",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000 ; includeSubDomains ; preload"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-haus-mieten/c205",
+      "depth": 1,
+      "parent_url": "https://www.kleinanzeigen.de/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:51.977781+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-haus-mieten/c205",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 993285,
+      "truncated": false,
+      "body_sha256": "3777defc809ee848fea511badf1638f8fac0c2a218976d929af3514f772be913",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "H\u00e4user zur Miete | kleinanzeigen.dePreisfilter anwendenFilter anwenden: Wohnfl\u00e4cheFilter anwenden: ZimmerFilter anwenden: Verf\u00fcgbar ab",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "depth": 2,
+      "parent_url": "https://www.kleinanzeigen.de/s-immobilien/c195",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:53.121189+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 797069,
+      "truncated": false,
+      "body_sha256": "9b00061b89b5f4ad913156d2e3171279b01b117b48740a990a5d71704320c505",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen | KleinanzeigenPreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "depth": 3,
+      "parent_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:53.610285+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 1118581,
+      "truncated": false,
+      "body_sha256": "bd3dd21b60d48117e8deaaaafc34b4258842dd605d2843b0b80861610bb158df",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen | KleinanzeigenPreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "depth": 4,
+      "parent_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:55.476012+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 927608,
+      "truncated": false,
+      "body_sha256": "e6a44b47822fe1cebc9dd19654e1b5571fd79c3448e943f681bda96249aa1ea2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Familie, Kind & Baby | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-spielzeug/c23+global.farbe:schwarz",
+      "depth": 5,
+      "parent_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:02:56.233392+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-spielzeug/c23+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 954921,
+      "truncated": false,
+      "body_sha256": "abd1e102c204e832612ddc70787d05eeb43b17d4021bfda7dcca0cb25b555f80",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Spielzeug g\u00fcnstig gebraucht kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-+global.farbe:sonstige",
+      "depth": 3,
+      "parent_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:02:57.084894+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-+global.farbe:sonstige",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 969097,
+      "truncated": false,
+      "body_sha256": "188b95d73cccbb7d9daa56e8a860fc7f945b14767433f9a370c559136bdc63a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen | KleinanzeigenPreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-mode-beauty/c153+global.farbe:schwarz",
+      "depth": 4,
+      "parent_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:02:57.812563+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-mode-beauty/c153+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 908612,
+      "truncated": false,
+      "body_sha256": "a2b49050b4c8a90f24880e3b7e7bad866eefe533ee5b427aff84ee371c8fdb3e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Mode & Beauty | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-baby-kinderkleidung/c22+global.farbe:schwarz",
+      "depth": 5,
+      "parent_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:02:58.518380+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-baby-kinderkleidung/c22+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 1092606,
+      "truncated": false,
+      "body_sha256": "470ddb6981a8cca5840b6746037716ef83001d2718cee41168a81279cf975937",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Babykleidung gebraucht oder neu kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-+global.farbe:blau",
+      "depth": 3,
+      "parent_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:02:59.141316+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-+global.farbe:blau",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 1034788,
+      "truncated": false,
+      "body_sha256": "974ecc9231ef7b65528c1af0b14ba34dd6fe13c91c95208766d5d09f7927f6e5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen | KleinanzeigenPreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-haus-garten/c80+global.farbe:schwarz",
+      "depth": 4,
+      "parent_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "attempt": 27,
+      "timestamp": "2026-12-06T02:03:01.124094+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-haus-garten/c80+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 860194,
+      "truncated": false,
+      "body_sha256": "c29f1a0dc54e181fd7b477748479ad759332f1045f4a0e15daa0bddae8ddc82f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "M\u00f6bel gebraucht kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-baby-kinderschuhe/c19+global.farbe:schwarz",
+      "depth": 5,
+      "parent_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "attempt": 28,
+      "timestamp": "2026-12-06T02:03:01.990097+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-baby-kinderschuhe/c19+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 977878,
+      "truncated": false,
+      "body_sha256": "1b3c522c1f252d668f2f12c27ecb396f90bd90b3e403289c3a2a74e5be475314",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Gebrauchte Kinderschuhe kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-+global.farbe:wei%C3%9F",
+      "depth": 3,
+      "parent_url": "https://www.kleinanzeigen.de/s-suchen.html",
+      "attempt": 29,
+      "timestamp": "2026-12-06T02:03:02.506740+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-+global.farbe:wei%C3%9F",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 973781,
+      "truncated": false,
+      "body_sha256": "4421ed681e5f102551d68a8e413ff1647b6374b730de62c7a8a50ca202b3d5dd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "eBay Kleinanzeigen ist jetzt Kleinanzeigen | KleinanzeigenPreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-auto-rad-boot/c210+global.farbe:schwarz",
+      "depth": 4,
+      "parent_url": "https://www.kleinanzeigen.de/s-+global.farbe:schwarz",
+      "attempt": 30,
+      "timestamp": "2026-12-06T02:03:04.319068+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-auto-rad-boot/c210+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 1113576,
+      "truncated": false,
+      "body_sha256": "5d15523c623a70bbc1146dc15032e456d10acaacdfd1554dd1ad53d83e5bd3e0",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Auto, Rad & Boot kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "810",
+      "domain": "kleinanzeigen.de",
+      "stratum": "101-1000",
+      "requested_url": "https://www.kleinanzeigen.de/s-babyausstattung/c258+global.farbe:schwarz",
+      "depth": 5,
+      "parent_url": "https://www.kleinanzeigen.de/s-familie-kind-baby/c17+global.farbe:schwarz",
+      "attempt": 31,
+      "timestamp": "2026-12-06T02:03:04.889987+00:00",
+      "final_url": "https://www.kleinanzeigen.de/s-babyausstattung/c258+global.farbe:schwarz",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000 ; includeSubDomains ; preload"
+        ]
+      },
+      "body_bytes": 906714,
+      "truncated": false,
+      "body_sha256": "a832bdbe78c931e02090488bf0dd7d33b431bab9d85e966afa0a59f3a14cfc32",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Babyausstattung gebraucht kaufen | kleinanzeigen.dePreisfilter anwenden",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://kleinanzeigen.de/robots.txt",
+      "timestamp": "2026-12-06T02:02:43.233478+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.kleinanzeigen.de/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://kleinanzeigen.de/robots.txt",
+          "status": 301,
+          "location": "https://www.kleinanzeigen.de/robots.txt"
+        }
+      ],
+      "body_sha256": "e66af438e5b973e1e7a245e8f9fe6d4ba825dc8b5b02e527ece876b61e5f23d0",
+      "body": "User-agent: *\nAllow: /?utm_source=ekde$\nDisallow: /*?utm_source=ekde\nDisallow: /account/index.html\nDisallow: /ad/\nDisallow: /annonces/\nDisallow: /back-from-mobile.html\nDisallow: /boutiques/\nDisallow: /ck/\nDisallow: /classified/latest/\nDisallow: /dc/accessibilite\nDisallow: /dc/decisions_de_justice\nDisallow: /empfehlungen?keywords=\nDisallow: /entdecke/\nDisallow: /m-abmelden.html\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-anzeige-loeschen-mail.html\nDisallow: /m-anzeige-pausieren.html\nDisallow: /m-anzeige-verlaengern-mail.html\nDisallow: /m-benutzer-aktivierung.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-abgeschlossen.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-pp-rt.html\nDisallow: /m-suche-verwenden.html\nDisallow: /m-verkaufsschild-erstellen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /vergleich?\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /messages/\nDisallow: /zur-merkliste.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-feed.rss\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /poc-astro\nDisallow: /s-oac\nDisallow: /s-poac\nDisallow: /search\nDisallow: /SEARCH\nDisallow: /HOME\nDisallow: /BROWSE\nDisallow: /VIP\nDisallow: /PVIP\nDisallow: /MVIP\nDisallow: /EVIP\nDisallow: /DVIP\nDisallow: /facebook/\nDisallow: /*/topAds\nDisallow: /*/s-anzeige:gesuche\nDisallow: /*/anzeige:gesuche\nDisallow: /*/s-anzeige:angebote\nDisallow: /*/anzeige:angebote\nDisallow: /*/s-direktkaufen:aktiv\nDisallow: /s-direktkaufen:aktiv\nDisallow: /*/direktkaufen:aktiv\nDisallow: /s-paketdienst:*\nDisallow: /*/paketdienst:*\nDisallow: /*+options:*\nDisallow: /*/anbieter:*\nDisallow: /*/sortierung:*\nDisallow: /*sortierung:entfernung*\nDisallow: /*/preis:*\nDisallow: /*/k0*r30\nDisallow: /*/k0*r150\nDisallow: /*/l*r30\nDisallow: /*/l*r150\nDisallow: /*/c*r30\nDisallow: /*/c*r150\nDisallow: /*/k0*r5\nDisallow: /*/k0*r10\nDisallow: /*/k0*r20\nDisallow: /*/k0*r50\nDisallow: /*/k0*r100\nDisallow: /*/k0*r200\nDisallow: /*/l*r5\nDisallow: /*/l*r10\nDisallow: /*/l*r20\nDisallow: /*/l*r50\nDisallow: /*/l*r100\nDisallow: /*/l*r200\nDisallow: /*/c*r5\nDisallow: /*/c*r10\nDisallow: /*/c*r20\nDisallow: /*/c*r50\nDisallow: /*/c*r100\nDisallow: /*/c*r200\nDisallow: /*/k0*r1\nDisallow: /*/k0*r2\nDisallow: /*/k0*r15\nDisallow: /*/c*r1\nDisallow: /*/c*r2\nDisallow: /*/c*r15\nDisallow: /*/l*r1\nDisallow: /*/l*r2\nDisallow: /*/l*r15\nDisallow: /*.json\nDisallow: /*@lt\nDisallow: /*simcid=*\nDisallow: /*?cid=*\nDisallow: /*&cid=*\nDisallow: /api\nDisallow: /belen-gateway/*\nDisallow: /*autos.anzahl_tueren_s*\nDisallow: /*autos.km_i*\nDisallow: /*autos.ez_i*\nDisallow: /*autos.material_innenausstattung_s*\nDisallow: /*autos.power_i*\nDisallow: /*autos.schaden_s*\nDisallow: /*autos.schadstoffklasse_s*\nDisallow: /*autos.tuevy_i*\nDisallow: /*autos.umweltplakette_s*\nDisallow: /*versand_s*\nDisallow: /*versand:*\nDisallow: /*condition_s*\nDisallow: /*kleidung_herren.groesse_s*\nDisallow: /*kleidung_damen.groesse_s*\nDisallow: /*schuhe_damen.groesse_s*\nDisallow: /*schuhe_herren.groesse_s*\nDisallow: /*hunde.geimpft_s*\nDisallow: /*hunde.erlaubnis_s*\nDisallow: /*katzen.geimpft_s*\nDisallow: /*katzen.erlaubnis_s*\nDisallow: /*auf_zeit_wg.mietart_s*\nDisallow: /*auf_zeit_wg.rauchen_s*\nDisallow: /*ferienwohnung_ferienhaus.location_s*\nDisallow: /*garage_lagerraum.provision_s*\nDisallow: /*gewerbeimmobilien.provision_s*\nDisallow: /*grundstuecke_garten.provision_s*\nDisallow: /*grundstuecke_garten.type_s*\nDisallow: /*grundstuecke_garten.art_s*\nDisallow: /*haus_mieten.haustyp_s*\nDisallow: /*online_tour_s*\nDisallow: /*simcid=*\nDisallow: /*wohnung_mieten.swap_s*\nDisallow: /*work_experience_s*\nDisallow: /*working_hours_s*\nDisallow: /*vermisste_tiere.art_s*\nDisallow: /*zubehoer.type_s*\nDisallow: /*zubehoer.art_s*\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\nDisallow: /*wohnung_kaufen.etage_i*\nDisallow: /*wohnung_mieten.etage_i*\nDisallow: /*.qm_d*\nDisallow: /*.zimmer_d*\nDisallow: /*.verfuegbarm_i*\nDisallow: /*gewerbeimmobilien.preis_pro_qm_d*\nDisallow: /*auf_zeit_wg.anzahl_mitbewohner_i*\nDisallow: /*haus_kaufen.grundstuecksflaeche_d*\nDisallow: /*motorraeder_roller.km_i*\nDisallow: /*motorraeder_roller.ez_i*\nDisallow: /*motorraeder_roller.hubraum_i*\nDisallow: /*motorraeder_roller.leistung_i*\nDisallow: /*motorraeder_roller.tuevy_i*\nDisallow: /*wohnwagen_mobile.ez_i*\nDisallow: /*.wage_d*\nDisallow: /*.gehausegrosse_i*\nDisallow: /*.wearables.ringgrosse_i*\nDisallow: /*.*_s:(*,*\nDisallow: /*.*_s:(*%2C*\nDisallow: /*.*_s:(*%2c*\nDisallow: /*.*_i:(*,*\nDisallow: /*.*_i:(*%2C*\nDisallow: /*.*_i:(*%2c*\nDisallow: /*.*_d:(*,*\nDisallow: /*.*_d:(*%2C*\nDisallow: /*.*_d:(*%2c*\nDisallow: /*.*_b:(*,*\nDisallow: /*.*_b:(*%2C*\nDisallow: /*.*_b:(*%2c*\nDisallow: /*?*view=karte\nDisallow: /*%%E\nDisallow: /*%E8%AF%81\nDisallow: /*%E4%B8%9A%E8%AF%81\nDisallow: /*%E5%A4%A7\nDisallow: /*%E5%81%87\nDisallow: /*%E5%9F%9F\nDisallow: /*/seite:6*\nDisallow: /*/seite:7*\nDisallow: /*/seite:8*\nDisallow: /*/seite:9*\nDisallow: /*/seite:10*\nDisallow: /*/seite:11*\nDisallow: /*/seite:12*\nDisallow: /*/seite:13*\nDisallow: /*/seite:14*\nDisallow: /*/seite:15*\nDisallow: /*/seite:16*\nDisallow: /*/seite:17*\nDisallow: /*/seite:18*\nDisallow: /*/seite:19*\nDisallow: /*/seite:20*\nDisallow: /*/seite:21*\nDisallow: /*/seite:22*\nDisallow: /*/seite:23*\nDisallow: /*/seite:24*\nDisallow: /*/seite:25*\nDisallow: /*/seite:26*\nDisallow: /*/seite:27*\nDisallow: /*/seite:28*\nDisallow: /*/seite:29*\nDisallow: /*/seite:30*\nDisallow: /*/seite:31*\nDisallow: /*/seite:32*\nDisallow: /*/seite:33*\nDisallow: /*/seite:34*\nDisallow: /*/seite:35*\nDisallow: /*/seite:36*\nDisallow: /*/seite:37*\nDisallow: /*/seite:38*\nDisallow: /*/seite:39*\nDisallow: /*/seite:40*\nDisallow: /*/seite:41*\nDisallow: /*/seite:42*\nDisallow: /*/seite:43*\nDisallow: /*/seite:44*\nDisallow: /*/seite:45*\nDisallow: /*/seite:46*\nDisallow: /*/seite:47*\nDisallow: /*/seite:48*\nDisallow: /*/seite:49*\nDisallow: /*/seite:50*\nDisallow: /*/seite:51*\nDisallow: /*/seite:52*\nDisallow: /*/seite:53*\nDisallow: /*/seite:54*\nDisallow: /*/seite:55*\nDisallow: /*/seite:56*\nDisallow: /*/seite:57*\nDisallow: /*/seite:58*\nDisallow: /*/seite:59*\n\nUser-agent: Adsbot-Google\nDisallow:\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nUser-agent: zoomRank/2.0\nDisallow: /\n\nUser-agent: Google-Display-Ads-Bot\nDisallow:\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: AmazonAdBot\nDisallow:\n\nSitemap: https://www.kleinanzeigen.de/sitemap_index.xml\n"
+    },
+    {
+      "url": "https://www.kleinanzeigen.de/robots.txt",
+      "timestamp": "2026-12-06T02:02:43.734467+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.kleinanzeigen.de/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e66af438e5b973e1e7a245e8f9fe6d4ba825dc8b5b02e527ece876b61e5f23d0",
+      "body": "User-agent: *\nAllow: /?utm_source=ekde$\nDisallow: /*?utm_source=ekde\nDisallow: /account/index.html\nDisallow: /ad/\nDisallow: /annonces/\nDisallow: /back-from-mobile.html\nDisallow: /boutiques/\nDisallow: /ck/\nDisallow: /classified/latest/\nDisallow: /dc/accessibilite\nDisallow: /dc/decisions_de_justice\nDisallow: /empfehlungen?keywords=\nDisallow: /entdecke/\nDisallow: /m-abmelden.html\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-anzeige-loeschen-mail.html\nDisallow: /m-anzeige-pausieren.html\nDisallow: /m-anzeige-verlaengern-mail.html\nDisallow: /m-benutzer-aktivierung.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-abgeschlossen.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-pp-rt.html\nDisallow: /m-suche-verwenden.html\nDisallow: /m-verkaufsschild-erstellen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /vergleich?\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /messages/\nDisallow: /zur-merkliste.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-feed.rss\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /poc-astro\nDisallow: /s-oac\nDisallow: /s-poac\nDisallow: /search\nDisallow: /SEARCH\nDisallow: /HOME\nDisallow: /BROWSE\nDisallow: /VIP\nDisallow: /PVIP\nDisallow: /MVIP\nDisallow: /EVIP\nDisallow: /DVIP\nDisallow: /facebook/\nDisallow: /*/topAds\nDisallow: /*/s-anzeige:gesuche\nDisallow: /*/anzeige:gesuche\nDisallow: /*/s-anzeige:angebote\nDisallow: /*/anzeige:angebote\nDisallow: /*/s-direktkaufen:aktiv\nDisallow: /s-direktkaufen:aktiv\nDisallow: /*/direktkaufen:aktiv\nDisallow: /s-paketdienst:*\nDisallow: /*/paketdienst:*\nDisallow: /*+options:*\nDisallow: /*/anbieter:*\nDisallow: /*/sortierung:*\nDisallow: /*sortierung:entfernung*\nDisallow: /*/preis:*\nDisallow: /*/k0*r30\nDisallow: /*/k0*r150\nDisallow: /*/l*r30\nDisallow: /*/l*r150\nDisallow: /*/c*r30\nDisallow: /*/c*r150\nDisallow: /*/k0*r5\nDisallow: /*/k0*r10\nDisallow: /*/k0*r20\nDisallow: /*/k0*r50\nDisallow: /*/k0*r100\nDisallow: /*/k0*r200\nDisallow: /*/l*r5\nDisallow: /*/l*r10\nDisallow: /*/l*r20\nDisallow: /*/l*r50\nDisallow: /*/l*r100\nDisallow: /*/l*r200\nDisallow: /*/c*r5\nDisallow: /*/c*r10\nDisallow: /*/c*r20\nDisallow: /*/c*r50\nDisallow: /*/c*r100\nDisallow: /*/c*r200\nDisallow: /*/k0*r1\nDisallow: /*/k0*r2\nDisallow: /*/k0*r15\nDisallow: /*/c*r1\nDisallow: /*/c*r2\nDisallow: /*/c*r15\nDisallow: /*/l*r1\nDisallow: /*/l*r2\nDisallow: /*/l*r15\nDisallow: /*.json\nDisallow: /*@lt\nDisallow: /*simcid=*\nDisallow: /*?cid=*\nDisallow: /*&cid=*\nDisallow: /api\nDisallow: /belen-gateway/*\nDisallow: /*autos.anzahl_tueren_s*\nDisallow: /*autos.km_i*\nDisallow: /*autos.ez_i*\nDisallow: /*autos.material_innenausstattung_s*\nDisallow: /*autos.power_i*\nDisallow: /*autos.schaden_s*\nDisallow: /*autos.schadstoffklasse_s*\nDisallow: /*autos.tuevy_i*\nDisallow: /*autos.umweltplakette_s*\nDisallow: /*versand_s*\nDisallow: /*versand:*\nDisallow: /*condition_s*\nDisallow: /*kleidung_herren.groesse_s*\nDisallow: /*kleidung_damen.groesse_s*\nDisallow: /*schuhe_damen.groesse_s*\nDisallow: /*schuhe_herren.groesse_s*\nDisallow: /*hunde.geimpft_s*\nDisallow: /*hunde.erlaubnis_s*\nDisallow: /*katzen.geimpft_s*\nDisallow: /*katzen.erlaubnis_s*\nDisallow: /*auf_zeit_wg.mietart_s*\nDisallow: /*auf_zeit_wg.rauchen_s*\nDisallow: /*ferienwohnung_ferienhaus.location_s*\nDisallow: /*garage_lagerraum.provision_s*\nDisallow: /*gewerbeimmobilien.provision_s*\nDisallow: /*grundstuecke_garten.provision_s*\nDisallow: /*grundstuecke_garten.type_s*\nDisallow: /*grundstuecke_garten.art_s*\nDisallow: /*haus_mieten.haustyp_s*\nDisallow: /*online_tour_s*\nDisallow: /*simcid=*\nDisallow: /*wohnung_mieten.swap_s*\nDisallow: /*work_experience_s*\nDisallow: /*working_hours_s*\nDisallow: /*vermisste_tiere.art_s*\nDisallow: /*zubehoer.type_s*\nDisallow: /*zubehoer.art_s*\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\nDisallow: /*wohnung_kaufen.etage_i*\nDisallow: /*wohnung_mieten.etage_i*\nDisallow: /*.qm_d*\nDisallow: /*.zimmer_d*\nDisallow: /*.verfuegbarm_i*\nDisallow: /*gewerbeimmobilien.preis_pro_qm_d*\nDisallow: /*auf_zeit_wg.anzahl_mitbewohner_i*\nDisallow: /*haus_kaufen.grundstuecksflaeche_d*\nDisallow: /*motorraeder_roller.km_i*\nDisallow: /*motorraeder_roller.ez_i*\nDisallow: /*motorraeder_roller.hubraum_i*\nDisallow: /*motorraeder_roller.leistung_i*\nDisallow: /*motorraeder_roller.tuevy_i*\nDisallow: /*wohnwagen_mobile.ez_i*\nDisallow: /*.wage_d*\nDisallow: /*.gehausegrosse_i*\nDisallow: /*.wearables.ringgrosse_i*\nDisallow: /*.*_s:(*,*\nDisallow: /*.*_s:(*%2C*\nDisallow: /*.*_s:(*%2c*\nDisallow: /*.*_i:(*,*\nDisallow: /*.*_i:(*%2C*\nDisallow: /*.*_i:(*%2c*\nDisallow: /*.*_d:(*,*\nDisallow: /*.*_d:(*%2C*\nDisallow: /*.*_d:(*%2c*\nDisallow: /*.*_b:(*,*\nDisallow: /*.*_b:(*%2C*\nDisallow: /*.*_b:(*%2c*\nDisallow: /*?*view=karte\nDisallow: /*%%E\nDisallow: /*%E8%AF%81\nDisallow: /*%E4%B8%9A%E8%AF%81\nDisallow: /*%E5%A4%A7\nDisallow: /*%E5%81%87\nDisallow: /*%E5%9F%9F\nDisallow: /*/seite:6*\nDisallow: /*/seite:7*\nDisallow: /*/seite:8*\nDisallow: /*/seite:9*\nDisallow: /*/seite:10*\nDisallow: /*/seite:11*\nDisallow: /*/seite:12*\nDisallow: /*/seite:13*\nDisallow: /*/seite:14*\nDisallow: /*/seite:15*\nDisallow: /*/seite:16*\nDisallow: /*/seite:17*\nDisallow: /*/seite:18*\nDisallow: /*/seite:19*\nDisallow: /*/seite:20*\nDisallow: /*/seite:21*\nDisallow: /*/seite:22*\nDisallow: /*/seite:23*\nDisallow: /*/seite:24*\nDisallow: /*/seite:25*\nDisallow: /*/seite:26*\nDisallow: /*/seite:27*\nDisallow: /*/seite:28*\nDisallow: /*/seite:29*\nDisallow: /*/seite:30*\nDisallow: /*/seite:31*\nDisallow: /*/seite:32*\nDisallow: /*/seite:33*\nDisallow: /*/seite:34*\nDisallow: /*/seite:35*\nDisallow: /*/seite:36*\nDisallow: /*/seite:37*\nDisallow: /*/seite:38*\nDisallow: /*/seite:39*\nDisallow: /*/seite:40*\nDisallow: /*/seite:41*\nDisallow: /*/seite:42*\nDisallow: /*/seite:43*\nDisallow: /*/seite:44*\nDisallow: /*/seite:45*\nDisallow: /*/seite:46*\nDisallow: /*/seite:47*\nDisallow: /*/seite:48*\nDisallow: /*/seite:49*\nDisallow: /*/seite:50*\nDisallow: /*/seite:51*\nDisallow: /*/seite:52*\nDisallow: /*/seite:53*\nDisallow: /*/seite:54*\nDisallow: /*/seite:55*\nDisallow: /*/seite:56*\nDisallow: /*/seite:57*\nDisallow: /*/seite:58*\nDisallow: /*/seite:59*\n\nUser-agent: Adsbot-Google\nDisallow:\n\nUser-agent: Mediapartners-Google\nDisallow:\n\nUser-agent: zoomRank/2.0\nDisallow: /\n\nUser-agent: Google-Display-Ads-Bot\nDisallow:\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /m-anzeige-loeschen.html\nDisallow: /m-benutzer-aktivierungsmail.html\nDisallow: /m-bestellung-aufnehmen.html\nDisallow: /m-einspruch-erheben.html\nDisallow: /m-einstellungen.html\nDisallow: /m-nachrichten.html\nDisallow: /m-meine-anzeigen.html\nDisallow: /m-einstellungen-bearbeiten.html\nDisallow: /m-merkliste.html\nDisallow: /m-merkliste-bearbeiten.html\nDisallow: /m-nutzer-entfolgen-ajax.html\nDisallow: /m-nutzer-folgen-ajax.html\nDisallow: /m-passwort-erneuern.html\nDisallow: /m-passwort-vergessen.html\nDisallow: /m-meine-nutzer.html\nDisallow: /m-meine-suchen.html\nDisallow: /m-verifikation.html\nDisallow: /checkout.html\nDisallow: /loesungscenter.html\nDisallow: /wallet.html\nDisallow: /maklerempfehlung\nDisallow: /m-benutzer-anmeldung.html\nDisallow: /m-maklerempfehlung-abmelden.html\nDisallow: /m-maklerempfehlung-leaddaten.html\nDisallow: /p-anzeige-abschicken.html\nDisallow: /p-anzeige-aufgeben-bestaetigung.html\nDisallow: /p-anzeige-bearbeiten.html\nDisallow: /p-anzeige-vorschau.html\nDisallow: /p-bild-hochladen.html\nDisallow: /p-kategorie-aendern.html\nDisallow: /s-kategorie-baum.html\nDisallow: /s-bestandsliste.html\nDisallow: /s-suchanfrage.html\nDisallow: /m-einloggen.html\nDisallow: /m-einloggen-sso.html\nDisallow: /m-login-bestaetigen.html\nDisallow: /gdpr/*\nDisallow: /liberty/*\nDisallow: /bffstatic/*\n\nUser-agent: AmazonAdBot\nDisallow:\n\nSitemap: https://www.kleinanzeigen.de/sitemap_index.xml\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.kleinanzeigen.de",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 22.64
+}

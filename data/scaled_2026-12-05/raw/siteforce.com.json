@@ -1,0 +1,44 @@
+{
+  "site": {
+    "rank": "2612",
+    "domain": "siteforce.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "2612",
+      "domain": "siteforce.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://siteforce.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:44.053046+00:00",
+      "error": "robots_denied",
+      "final_url": "https://siteforce.com/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://siteforce.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:45.011502+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://siteforce.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e2480191399c2b563705a8237e43e1f2d7f768c9e90070198bd96edeb4fdca3e",
+      "body": "#\n# robots.txt for sfdc appservers.\n#\n# For use by salesforce.com\n#\nUser-agent: googlebot\nAllow: /\n\nUser-agent: *    # applies to all robots\nAllow: /?*un=*&pw=*\nAllow: /?*pw=*&un=*\nAllow: /secur/frontdoor.jsp?*sid=*\nAllow: /secur/contentDoor?*sid=*\nAllow: /secur/myDomainDoor?*sid=*\nAllow: /secur/LoginInterstitial.apexp\nAllow: /secur/login_portal.jsp?*pw=*\nAllow: /sserv/login.jsp?*pw=*\nAllow: /login.jsp?*pw=*\nAllow: /login/login.jsp?*pw=*\nAllow: /secur/login_page.jsp?*pw=*\nDisallow: /      # disallow indexing of all pages\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.96
+}

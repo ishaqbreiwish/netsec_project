@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "202",
+    "domain": "medium.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "202",
+      "domain": "medium.com",
+      "stratum": "101-1000",
+      "requested_url": "https://medium.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:32.609154+00:00",
+      "final_url": "https://medium.com/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 5592,
+      "truncated": false,
+      "body_sha256": "ef8fa78ed37a62c0621aa4a2f7b12e6d0d91bac270b16a89e75227c9572d2580",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://medium.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:32.608396+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://medium.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "fe87c9fc79edeba118b4f5184b2472913f4057172783cf4bd4dae7c997c16e74",
+      "body": "User-Agent: *\nDisallow: /m/\nDisallow: /me/\nDisallow: /@me$\nDisallow: /@me/\nDisallow: /*/edit$\nDisallow: /*/*/edit$\nDisallow: /media/\nDisallow: /p/*/share\nDisallow: /r/\nDisallow: /trending\nDisallow: /search?q$\nDisallow: /search?q=\nDisallow: /*/search?q=\nDisallow: /*/search/*?q=\nDisallow: /*/*source=\nAllow: /_/api/users/*/meta\nAllow: /_/api/users/*/profile/stream\nAllow: /_/api/posts/*/responses\nAllow: /_/api/posts/*/responsesStream\nAllow: /_/api/posts/*/related\nUser-Agent: Amazonbot\nUser-Agent: Applebot-Extended\nUser-Agent: Bytespider\nUser-Agent: ClaudeBot\nUser-Agent: FacebookBot\nUser-Agent: GoogleOther\nUser-Agent: GPTBot\nUser-Agent: meta-externalagent\nDisallow: /\nAllow: /about\nAllow: /business\nAllow: /earn\nAllow: /gift\nAllow: /membership\nAllow: /partner-program\nAllow: /verified-authors\nSitemap: https://medium.com/sitemap/sitemap.xml\nLicense: https://medium.com/license.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "medium.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.61
+}

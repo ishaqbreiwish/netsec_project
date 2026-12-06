@@ -1,0 +1,769 @@
+{
+  "site": {
+    "rank": "80",
+    "domain": "opera.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://opera.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:18.050546+00:00",
+      "final_url": "https://www.opera.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 193859,
+      "truncated": false,
+      "body_sha256": "c743ddaf5c00f39e1d47d1aced4afbcb707b5bc25a932c76e26ab21303d7d347",
+      "redirect_chain": [
+        {
+          "url": "https://opera.com/",
+          "status": 301,
+          "location": "https://www.opera.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Web Browser | Faster, Safer, Smarter | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/browsers",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:00:18.642803+00:00",
+      "final_url": "https://www.opera.com/browsers",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 201545,
+      "truncated": false,
+      "body_sha256": "da0c8b9814ad3e588445e47cb71594115dba5d5b87a2c49fb40b31cfbcbacd6c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Browsers for every device | Opera Web Browsers | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/features/flow",
+      "depth": 2,
+      "parent_url": "https://www.opera.com/browsers",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:00:19.182962+00:00",
+      "final_url": "https://www.opera.com/features/flow",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 176593,
+      "truncated": false,
+      "body_sha256": "c306f01fe7045ac996b078d75a1c6c60c4911e0be5544ac0fdc578834486155e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Flow | Send files between devices | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/opera",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:00:19.688174+00:00",
+      "final_url": "https://www.opera.com/opera",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 253875,
+      "truncated": false,
+      "body_sha256": "11b84a8445027e0e919524c29d6ed01d111ba0fb6fabb708576bf343b893db6c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera One | The browser built for beginnings | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/air",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:00:20.211973+00:00",
+      "final_url": "https://www.opera.com/air",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 139319,
+      "truncated": false,
+      "body_sha256": "9f84d9a227355368c0732248d0d325773ff5654ec812e8af4c3b66c4b76f6968",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Air | The Internet, With Less Noise",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/gx",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:00:20.983620+00:00",
+      "final_url": "https://www.opera.com/gx",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 233943,
+      "truncated": false,
+      "body_sha256": "e863fbde81d9e8ec7dfbf4ed88a8c9c1b69a3d56fc9b039134214a7a66534a06",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera GX | Gaming Browser",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/            /gx    ",
+      "depth": 2,
+      "parent_url": "https://www.opera.com/gx",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:00:21.279210+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/            /gx' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/        /gx    ",
+      "depth": 2,
+      "parent_url": "https://www.opera.com/gx",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:00:21.494364+00:00",
+      "error": "InvalidURL: URL can't contain control characters. '/        /gx' (found at least ' ')",
+      "eligible": false
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/mini",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:00:22.000387+00:00",
+      "final_url": "https://www.opera.com/mini",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 93458,
+      "truncated": false,
+      "body_sha256": "0170e008443c8ca87811cc7a75d1240a9f0a605d49ef9a74303f648e8556076a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Mini | Fast Mobile Browser with Data Savings",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/download",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:00:22.720728+00:00",
+      "final_url": "https://www.opera.com/download",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 240723,
+      "truncated": false,
+      "body_sha256": "46b37c6f5b78b8a92cc1198f9b4f8a6b8b92e3c5eac93f4dcd0d14bc2391322e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Download Opera | Download the Opera browser for computer, phone and tablet | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/mobile/basic-phones",
+      "depth": 2,
+      "parent_url": "https://www.opera.com/download",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:00:23.304466+00:00",
+      "final_url": "https://www.opera.com/mobile/basic-phones",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 147751,
+      "truncated": false,
+      "body_sha256": "38728076c0a3f5120d2daf808d10181e2c3eeff6983ecc2844663917e533d1fc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera for basic phones | Light and reliable browser for 2G phones | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/secure-private-browser",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:00:23.795901+00:00",
+      "final_url": "https://www.opera.com/secure-private-browser",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 165573,
+      "truncated": false,
+      "body_sha256": "0adf4ceb317dae95fb04452f7805df1e0c61934e08e6b24b2d4471df7fc75658",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Is Opera Browser safe? | Secure private browser | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/about",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:00:24.346100+00:00",
+      "final_url": "https://www.opera.com/about",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 168551,
+      "truncated": false,
+      "body_sha256": "fe9f79effbb57438c8d9a6687999efe214b72f1c8ee196b61f2efaf043ffdac6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "About Opera | 30 years of browser innovation",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/help",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:00:24.847814+00:00",
+      "final_url": "https://www.opera.com/help",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 159610,
+      "truncated": false,
+      "body_sha256": "b88a89c274b577112d0211a95e052397b154482862629a80dd5b1474fe7133c2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Browser Problems? We can help you! | Help & FAQ |\n    Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/one",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:00:25.806093+00:00",
+      "final_url": "https://www.opera.com/opera",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 253875,
+      "truncated": false,
+      "body_sha256": "11b84a8445027e0e919524c29d6ed01d111ba0fb6fabb708576bf343b893db6c",
+      "redirect_chain": [
+        {
+          "url": "https://www.opera.com/one",
+          "status": 301,
+          "location": "/opera",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000; includeSubdomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera One | The browser built for beginnings | Opera",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/products",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:00:26.480627+00:00",
+      "final_url": "https://www.opera.com/products",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 177645,
+      "truncated": false,
+      "body_sha256": "d2e43b07626a1c9e691322878ef03616a759d142bce4870c82439611b372bc47",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Products | Fintech, Gaming, News | Opera'",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/gaming",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:00:26.925600+00:00",
+      "final_url": "https://www.opera.com/gaming",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 152557,
+      "truncated": false,
+      "body_sha256": "1a195cdb51c5c9d64ad50bc4aa8717f604df31adf836da47577e4ebee9233b80",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera gaming products | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/ads",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:00:27.544648+00:00",
+      "final_url": "https://www.opera.com/ads",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 218724,
+      "truncated": false,
+      "body_sha256": "8b200c40ce685cb8b739014c7f4ddf6d92fe370a0e60116c582ad5d1fe0c692a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Ads - Reach, Engage, Convert with Opera Ads | Multiple Ways to Be Seen",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/programmatic",
+      "depth": 2,
+      "parent_url": "https://www.opera.com/ads",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:00:27.935173+00:00",
+      "final_url": "https://www.opera.com/programmatic",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 174036,
+      "truncated": false,
+      "body_sha256": "468cee7749821c9939fe88bce66c766999f5d36d7773b28c234ec31fd23b2767",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Opera Ads | Audience Solutions | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/ai/articles",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:00:28.557583+00:00",
+      "final_url": "https://www.opera.com/ai/articles",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 212959,
+      "truncated": false,
+      "body_sha256": "066c30faeb4a49eda280728026efe54303f462a8ffd208e8e048250f0554f937",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Artificial Intelligence Articles | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/switch-to-opera",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:00:28.921343+00:00",
+      "final_url": "https://www.opera.com/switch-to-opera",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 182854,
+      "truncated": false,
+      "body_sha256": "4d4fe528bd24ab3673ac4e968dff4fff2ea8c4aceb2e199dfd971ce59b701569",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Switch browsers from Chrome or Firefox | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/impressum",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:00:29.501643+00:00",
+      "final_url": "https://www.opera.com/impressum",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 114225,
+      "truncated": false,
+      "body_sha256": "69c8ce8b142f27d780eb9550cde43e81ddf0d6c570caf37d55fe9083fd04ed5b",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Impressum | Opera",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "80",
+      "domain": "opera.com",
+      "stratum": "1-100",
+      "requested_url": "https://www.opera.com/legal/privacy",
+      "depth": 1,
+      "parent_url": "https://www.opera.com/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:00:29.935043+00:00",
+      "final_url": "https://www.opera.com/legal/privacy",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "frame-ancestors 'self' https://*.opera.com https://*.operaneon.com; upgrade-insecure-requests;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000; includeSubdomains; preload"
+        ]
+      },
+      "body_bytes": 213868,
+      "truncated": false,
+      "body_sha256": "e0fea73b7a8e004fb23941d0c6714df9f5b0f344ea14108885977d282c7dd0a7",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Privacy Statement",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://opera.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:17.351218+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.opera.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://opera.com/robots.txt",
+          "status": 301,
+          "location": "https://www.opera.com/robots.txt"
+        }
+      ],
+      "body_sha256": "0c6b878d90d9783f0a0972e38888f8dfef8393e317be80a266a82f3da548f20f",
+      "body": "User-agent: *\nAllow: /help/tutorials/\nAllow: /browser/tutorials/\nAllow: /support/tutorials/\nAllow: /lp/br-themes\nAllow: /pt-br/lp/br-themes\nAllow: /lp/video-streaming\nAllow: /*/lp/video-streaming\nDisallow: /o/\nDisallow: /*/o/\nDisallow: /abtest/\nDisallow: /*/abtest/\nDisallow: /api/\nDisallow: /client/\nDisallow: /downloadassets/\nDisallow: /*/downloadassets/\nDisallow: /download/get*\nDisallow: /get$\nDisallow: /get/\nDisallow: /promoassets/\nDisallow: /*/promoassets/\nDisallow: /campaign/\nDisallow: /*/campaign/\nDisallow: /suite/\nDisallow: /*/suite/\nDisallow: /info/\nDisallow: /*/info/\nDisallow: /computer/thanks\nDisallow: /*/computer/thanks\nDisallow: /computer/thanks-partner\nDisallow: /*/computer/thanks-partner\nDisallow: /ofa/\nDisallow: /*/ofa/\nDisallow: /oma/\nDisallow: /*/oma/\nDisallow: */tlp/*\nDisallow: */lp/*\nDisallow: /tutorials\nDisallow: /*/tutorials\nDisallow: /opera/features\nDisallow: /*/opera/features\nDisallow: /opera-coupons-uninstall\nSitemap: https://www.opera.com/sitemap-index.xml"
+    },
+    {
+      "url": "https://www.opera.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:18.050433+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.opera.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0c6b878d90d9783f0a0972e38888f8dfef8393e317be80a266a82f3da548f20f",
+      "body": "User-agent: *\nAllow: /help/tutorials/\nAllow: /browser/tutorials/\nAllow: /support/tutorials/\nAllow: /lp/br-themes\nAllow: /pt-br/lp/br-themes\nAllow: /lp/video-streaming\nAllow: /*/lp/video-streaming\nDisallow: /o/\nDisallow: /*/o/\nDisallow: /abtest/\nDisallow: /*/abtest/\nDisallow: /api/\nDisallow: /client/\nDisallow: /downloadassets/\nDisallow: /*/downloadassets/\nDisallow: /download/get*\nDisallow: /get$\nDisallow: /get/\nDisallow: /promoassets/\nDisallow: /*/promoassets/\nDisallow: /campaign/\nDisallow: /*/campaign/\nDisallow: /suite/\nDisallow: /*/suite/\nDisallow: /info/\nDisallow: /*/info/\nDisallow: /computer/thanks\nDisallow: /*/computer/thanks\nDisallow: /computer/thanks-partner\nDisallow: /*/computer/thanks-partner\nDisallow: /ofa/\nDisallow: /*/ofa/\nDisallow: /oma/\nDisallow: /*/oma/\nDisallow: */tlp/*\nDisallow: */lp/*\nDisallow: /tutorials\nDisallow: /*/tutorials\nDisallow: /opera/features\nDisallow: /*/opera/features\nDisallow: /opera-coupons-uninstall\nSitemap: https://www.opera.com/sitemap-index.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.opera.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 14.06
+}

@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "6210",
+    "domain": "mydlink.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6210",
+      "domain": "mydlink.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://mydlink.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:06:56.058804+00:00",
+      "final_url": "https://www.mydlink.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 2415,
+      "truncated": false,
+      "body_sha256": "3c17b235a4a406961b8d107472923551832e5f09867b2a5c4f5c04991a05a53e",
+      "redirect_chain": [
+        {
+          "url": "https://mydlink.com/",
+          "status": 301,
+          "location": "https://www.mydlink.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "mydlink",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://mydlink.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:55.488224+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mydlink.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://mydlink.com/robots.txt",
+          "status": 301,
+          "location": "https://www.mydlink.com/robots.txt"
+        }
+      ],
+      "body_sha256": "4ab83a039d7f52b05aad5ed563ea8e2846b9389e4505e2dcaa851cf78380b7cc",
+      "body": "#User-agent: *\n#Disallow:\n"
+    },
+    {
+      "url": "https://www.mydlink.com/robots.txt",
+      "timestamp": "2026-12-06T02:06:56.058756+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.mydlink.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "4ab83a039d7f52b05aad5ed563ea8e2846b9389e4505e2dcaa851cf78380b7cc",
+      "body": "#User-agent: *\n#Disallow:\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.mydlink.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.02
+}

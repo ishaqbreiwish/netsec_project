@@ -1,0 +1,59 @@
+{
+  "site": {
+    "rank": "1414",
+    "domain": "ficbook.net",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "1414",
+      "domain": "ficbook.net",
+      "stratum": "1001-10000",
+      "requested_url": "https://ficbook.net/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:54.432789+00:00",
+      "final_url": "https://ficbook.net/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains; preload"
+        ]
+      },
+      "body_bytes": 31874,
+      "truncated": false,
+      "body_sha256": "87f0a01c8f240db3d9a7cfe33a93c964acaf537838c3dab51f96f3404cbf33e6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://ficbook.net/robots.txt",
+      "timestamp": "2026-12-06T02:03:54.430309+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://ficbook.net/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "6193a64462db4afbdbd2a4a9aba3516a39ee0d4b0dacc532029ec555720cffdc",
+      "body": "User-agent: *\nAllow: /sitenews?p=*\nAllow: /blog?p=*\nAllow: /fanfiction/*?p=*\nAllow: /tags?p=*\nDisallow: *group_id*\nDisallow: *rating*\nDisallow: /fanfiction/*premium=*\nDisallow: *achievements*\nDisallow: *tags?title=*\nDisallow: *utm_compaign=*\nDisallow: *status=*\nDisallow: *sort=*\nDisallow: *filter*\nDisallow: *fandom_filter=*\nDisallow: *find*\nDisallow: *search*\nDisallow: *show_comments=*\nDisallow: *genre=*\nDisallow: *[]=*\nDisallow: *download*\nDisallow: *randomfic*\nDisallow: *addfic*\nDisallow: *login*\nDisallow: *password_restore*\nDisallow: *support*\nDisallow: *presents*\nDisallow: /authors/*/presents*\nDisallow: /authors/*/favourites*\nDisallow: /authors/*/presents*\nDisallow: /authors/*/collections*\nDisallow: *give_present*\nDisallow: *premium?for*\nDisallow: *messaging?sendUserId=*\nDisallow: *tag-offers*\nDisallow: *comments*\nDisallow: /home*\nDisallow: *profile/beta*\nDisallow: *profile/gamma*\nDisallow: *profile/coauthor*\nDisallow: *profile/requests*\nDisallow: *show=collections*\nDisallow: *profile/works*\nDisallow: *show=comments*\nDisallow: *profile/coauthor*\nDisallow: /away*\nDisallow: *p=*\nDisallow: *show=requests*\nDisallow: *show=beta*\nDisallow: /*?*\nDisallow: *show=author\nDisallow: /password_change*\nDisallow: /collections/*/order*\nDisallow: *edit*\nDisallow: /adm*\nDisallow: *sendpm*\nDisallow: *admin*\nDisallow: *requests*\nDisallow: *list_banned*\nDisallow: /delete-me*\nDisallow: *thanks-author-page*\nDisallow: *from_promo*\nDisallow: *printfic*\nDisallow: *coauthor*\nDisallow: *beta*\nDisallow: *requests*\nDisallow: *rewards*\nDisallow: *comments*\nDisallow: *achievements*\nDisallow: *presents*\nSitemap: https://ficbook.net/sitemap.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "ficbook.net",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.67
+}

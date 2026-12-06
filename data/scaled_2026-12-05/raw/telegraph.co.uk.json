@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "645",
+    "domain": "telegraph.co.uk",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "645",
+      "domain": "telegraph.co.uk",
+      "stratum": "101-1000",
+      "requested_url": "https://telegraph.co.uk/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:08.242091+00:00",
+      "final_url": "https://www.telegraph.co.uk/",
+      "status": 402,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 1029,
+      "truncated": false,
+      "body_sha256": "7bb3e29cca44f1c7ed70b58f34fbdbd3d2cd30bc9f7b4c7b0ffb09693e30fbb4",
+      "redirect_chain": [
+        {
+          "url": "https://telegraph.co.uk/",
+          "status": 301,
+          "location": "https://www.telegraph.co.uk/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://telegraph.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:02:07.967272+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.telegraph.co.uk/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://telegraph.co.uk/robots.txt",
+          "status": 301,
+          "location": "https://www.telegraph.co.uk/robots.txt"
+        }
+      ],
+      "body_sha256": "dc090401c7a5eedcd71e20d3980dc6c66dd02a599c4d348488bcb445857465ea",
+      "body": "# Production Robots.txt file\n\nUser-agent: *\nUser-agent: Google-Extended\n# Special parameters\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/save-article.*.js\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/page-refresh.*.js\nDisallow: /*?mobile=true\nDisallow: /*?mobile=basic\nDisallow: /*?ModPagespeed=noscript\nDisallow: /*_jcr_content*\nDisallow: /*?source=rss\nDisallow: /puzzles/puzzle/*?source=\n\n# Internal Search\nDisallow: /search/\nAllow: /search/$\n\n# Special areas\nDisallow: /news/main.jhtml\nDisallow: /p/*/embed/\nDisallow: /secure/login/*\nDisallow: /content/telegraph/\nDisallow: /customer/secure/checkout/tesco/\nDisallow: /customer/secure/reset-password/\nDisallow: /telegraph/*\nDisallow: /news-app/*\nDisallow: /amp$\nDisallow: /application/*\nDisallow: /ixale/\nDisallow: /core/Content/\nDisallow: /promotions/emails/\nDisallow: /r/\nDisallow: /sponsored/travel/msc-cruises/\nDisallow: /travel/hotel/e/*\nDisallow: /travel/hotels/hotel-finder/\nDisallow: /podcasts-more/\nDisallow: /secure/register/\nAllow: /travel/hotels/hotel-finder/$\nDisallow: /martech/js/\nDisallow: /martech/css/\nDisallow: /martech-content/\nDisallow: /bin/telegraph/recombee-config\nDisallow: /*&p=\nDisallow: /customer/subscription/*?\nDisallow: /edge-redirection/\nAllow: /\n\n\n# Bots which make unnecessary bot traffic\nUser-agent: endeca\nDisallow: /archive/\nDisallow: /search/*\n\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: FriendlyCrawler\nUser-agent: Google-CloudVertexBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: Grok\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KunatoCrawler\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: Sidetrade indexer bot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: WRTNBot\nUser-agent: Claude-SearchBot\nUser-agent: DuckAssistBot\nUser-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Meta-ExternalFetcher\nUser-agent: MistralAI-User\nUser-agent: OAI-Operator\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /travel/explore-dubai/\nAllow: /travel/luxury-stays/\nAllow: /business/uk-business-growth/\nAllow: /ads.txt\nAllow: /bah-avis/usa-sports-road-trip-map\nAllow: /betting/\nAllow: /british-airways-holidays/cyprus-hotel-map\nAllow: /business/ai-era-job-skills/\nAllow: /business/ai-workflow-transformation/\nAllow: /business/future-hr-technology/\nAllow: /business/golf-dp-world-tour/\nAllow: /business/search-marketing/\nAllow: /business/waste-management/\nAllow: /deals/\nAllow: /environment/woodland-action/\nAllow: /fashion/joseph-ribkoff-autumn-collection/\nAllow: /financial-services/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/organic-range/\nAllow: /food-and-drink/maldon-salt-perfect-pyramid-challenge/\nAllow: /food-and-drink/spanish-dining-uk/\nAllow: /football/global-football-industry-awards/\nAllow: /health-fitness/how-to-choose-private-hospital-hca-healthcare/\nAllow: /interiors/next-home-autumn-interiors-trends/\nAllow: /junior-golf/\nAllow: /lifestyle-solutions/\nAllow: /lifestyle/apl-media/\nAllow: /branded-content/\nAllow: /money/investing/fc-investment-trust/long-term-investing/\nAllow: /branded-content/\nAllow: /rugby-union/grassroots-rugby-heroes/\nAllow: /rugby-union/levelling-the-playing-field/\nAllow: /sailgp/inside-f50-catamaran\nAllow: /seabourn/explore-the-mediterranean\nAllow: /sport/sailgp-championship/\nAllow: /travel/active-family-holidays/\nAllow: /travel/away-holidays/\nAllow: /travel/barbados-holiday-guide/\nAllow: /travel/british-airways-american-express/\nAllow: /travel/canadian-affair-holidays/rocky-mountaineer-train-route/\nAllow: /travel/croatia-holidays/\nAllow: /travel/cruises/holland-america-line-luxury-holidays/\nAllow: /travel/cruises/seabourn-luxury-cruises/\nAllow: /travel/discover-america/\nAllow: /travel/exclusiveoffers/\nAllow: /branded-content/\nAllow: /travel/florida-guide/\nAllow: /travel/fly-drive-holidays/\nAllow: /travel/grenada-guide/\nAllow: /travel/icons-of-the-sky/\nAllow: /travel/indian-ocean-escapes/\nAllow: /travel/indulge-in-ireland/\nAllow: /travel/jamaica-holiday-guide/\nAllow: /travel/japan-ninja-heritage/\nAllow: /travel/luxury-all-inclusive-resorts/affordable-caribbean-hotels/\nAllow: /travel/luxury-holidays/\nAllow: /travel/luxury-hotel-getaways/\nAllow: /travel/luxury-island-escapes/\nAllow: /travel/maldives-holiday-guide/\nAllow: /travel/ski-resorts-for-everyone/\nAllow: /travel/spark/best-of-switzerland/\nAllow: /travel/tailor-made-tours/\nAllow: /travel/tenerife-holidays/\nAllow: /travel/tips-for-visiting-spain/\nAllow: /travel/travel-counsellors/book-a-cruise-with-travel-counsellors/\nAllow: /travel/travel-solutions/\nAllow: /travel/visit-cayman-islands/\nAllow: /travel/why-choose-malta/\nAllow: /trusted-partners/\nAllow: /brand-usa\nAllow: /travel/visit-aarhus/\nAllow: /bespoke-content/\n\n# Sitemap URLs\nSitemap: https://www.telegraph.co.uk/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/authors/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/main-pages/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/daily-news/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/author-pages/sitemap.xml"
+    },
+    {
+      "url": "https://www.telegraph.co.uk/robots.txt",
+      "timestamp": "2026-12-06T02:02:08.241909+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.telegraph.co.uk/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "dc090401c7a5eedcd71e20d3980dc6c66dd02a599c4d348488bcb445857465ea",
+      "body": "# Production Robots.txt file\n\nUser-agent: *\nUser-agent: Google-Extended\n# Special parameters\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/save-article.*.js\nDisallow: /etc.clientlibs/settings/wcm/designs/telegraph/core/clientlibs/page-refresh.*.js\nDisallow: /*?mobile=true\nDisallow: /*?mobile=basic\nDisallow: /*?ModPagespeed=noscript\nDisallow: /*_jcr_content*\nDisallow: /*?source=rss\nDisallow: /puzzles/puzzle/*?source=\n\n# Internal Search\nDisallow: /search/\nAllow: /search/$\n\n# Special areas\nDisallow: /news/main.jhtml\nDisallow: /p/*/embed/\nDisallow: /secure/login/*\nDisallow: /content/telegraph/\nDisallow: /customer/secure/checkout/tesco/\nDisallow: /customer/secure/reset-password/\nDisallow: /telegraph/*\nDisallow: /news-app/*\nDisallow: /amp$\nDisallow: /application/*\nDisallow: /ixale/\nDisallow: /core/Content/\nDisallow: /promotions/emails/\nDisallow: /r/\nDisallow: /sponsored/travel/msc-cruises/\nDisallow: /travel/hotel/e/*\nDisallow: /travel/hotels/hotel-finder/\nDisallow: /podcasts-more/\nDisallow: /secure/register/\nAllow: /travel/hotels/hotel-finder/$\nDisallow: /martech/js/\nDisallow: /martech/css/\nDisallow: /martech-content/\nDisallow: /bin/telegraph/recombee-config\nDisallow: /*&p=\nDisallow: /customer/subscription/*?\nDisallow: /edge-redirection/\nAllow: /\n\n\n# Bots which make unnecessary bot traffic\nUser-agent: endeca\nDisallow: /archive/\nDisallow: /search/*\n\nUser-agent: AI2Bot\nUser-agent: Ai2Bot-Dolma\nUser-agent: Amazonbot\nUser-agent: anthropic-ai\nUser-agent: Applebot-Extended\nUser-agent: bedrockbot\nUser-agent: Bytespider\nUser-agent: CCBot\nUser-agent: ChatGLM-Spider\nUser-agent: ClaudeBot\nUser-agent: Claude-Web\nUser-agent: cohere-ai\nUser-agent: Cotoyogi\nUser-agent: DeepSeekBot\nUser-agent: Diffbot\nUser-agent: FacebookBot\nUser-agent: FriendlyCrawler\nUser-agent: Google-CloudVertexBot\nUser-agent: GoogleOther\nUser-agent: GoogleOther-Image\nUser-agent: GoogleOther-Video\nUser-agent: GPTBot\nUser-agent: Grok\nUser-agent: iaskspider/2.0\nUser-agent: ICC-Crawler\nUser-agent: ImagesiftBot\nUser-agent: img2dataset\nUser-agent: ISSCyberRiskCrawler\nUser-agent: Kangaroo Bot\nUser-agent: KunatoCrawler\nUser-agent: Meltwater\nUser-agent: Meta-ExternalAgent\nUser-agent: omgili\nUser-agent: omgilibot\nUser-agent: PanguBot\nUser-agent: PetalBot\nUser-agent: QualifiedBot\nUser-agent: Scrapy\nUser-agent: Seekr\nUser-agent: Sidetrade indexer bot\nUser-agent: TikTokSpider\nUser-agent: Timpibot\nUser-agent: VelenPublicWebCrawler\nUser-agent: WARDBot\nUser-agent: Webzio-Extended\nUser-agent: WRTNBot\nUser-agent: Claude-SearchBot\nUser-agent: DuckAssistBot\nUser-agent: OAI-SearchBot\nUser-agent: PerplexityBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-User\nUser-agent: Meta-ExternalFetcher\nUser-agent: MistralAI-User\nUser-agent: OAI-Operator\nUser-agent: Perplexity-User\nDisallow: /\nAllow: /travel/explore-dubai/\nAllow: /travel/luxury-stays/\nAllow: /business/uk-business-growth/\nAllow: /ads.txt\nAllow: /bah-avis/usa-sports-road-trip-map\nAllow: /betting/\nAllow: /british-airways-holidays/cyprus-hotel-map\nAllow: /business/ai-era-job-skills/\nAllow: /business/ai-workflow-transformation/\nAllow: /business/future-hr-technology/\nAllow: /business/golf-dp-world-tour/\nAllow: /business/search-marketing/\nAllow: /business/waste-management/\nAllow: /deals/\nAllow: /environment/woodland-action/\nAllow: /fashion/joseph-ribkoff-autumn-collection/\nAllow: /financial-services/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/\nAllow: /food-and-drink/m-and-s-seasonal-favourites/organic-range/\nAllow: /food-and-drink/maldon-salt-perfect-pyramid-challenge/\nAllow: /food-and-drink/spanish-dining-uk/\nAllow: /football/global-football-industry-awards/\nAllow: /health-fitness/how-to-choose-private-hospital-hca-healthcare/\nAllow: /interiors/next-home-autumn-interiors-trends/\nAllow: /junior-golf/\nAllow: /lifestyle-solutions/\nAllow: /lifestyle/apl-media/\nAllow: /branded-content/\nAllow: /money/investing/fc-investment-trust/long-term-investing/\nAllow: /branded-content/\nAllow: /rugby-union/grassroots-rugby-heroes/\nAllow: /rugby-union/levelling-the-playing-field/\nAllow: /sailgp/inside-f50-catamaran\nAllow: /seabourn/explore-the-mediterranean\nAllow: /sport/sailgp-championship/\nAllow: /travel/active-family-holidays/\nAllow: /travel/away-holidays/\nAllow: /travel/barbados-holiday-guide/\nAllow: /travel/british-airways-american-express/\nAllow: /travel/canadian-affair-holidays/rocky-mountaineer-train-route/\nAllow: /travel/croatia-holidays/\nAllow: /travel/cruises/holland-america-line-luxury-holidays/\nAllow: /travel/cruises/seabourn-luxury-cruises/\nAllow: /travel/discover-america/\nAllow: /travel/exclusiveoffers/\nAllow: /branded-content/\nAllow: /travel/florida-guide/\nAllow: /travel/fly-drive-holidays/\nAllow: /travel/grenada-guide/\nAllow: /travel/icons-of-the-sky/\nAllow: /travel/indian-ocean-escapes/\nAllow: /travel/indulge-in-ireland/\nAllow: /travel/jamaica-holiday-guide/\nAllow: /travel/japan-ninja-heritage/\nAllow: /travel/luxury-all-inclusive-resorts/affordable-caribbean-hotels/\nAllow: /travel/luxury-holidays/\nAllow: /travel/luxury-hotel-getaways/\nAllow: /travel/luxury-island-escapes/\nAllow: /travel/maldives-holiday-guide/\nAllow: /travel/ski-resorts-for-everyone/\nAllow: /travel/spark/best-of-switzerland/\nAllow: /travel/tailor-made-tours/\nAllow: /travel/tenerife-holidays/\nAllow: /travel/tips-for-visiting-spain/\nAllow: /travel/travel-counsellors/book-a-cruise-with-travel-counsellors/\nAllow: /travel/travel-solutions/\nAllow: /travel/visit-cayman-islands/\nAllow: /travel/why-choose-malta/\nAllow: /trusted-partners/\nAllow: /brand-usa\nAllow: /travel/visit-aarhus/\nAllow: /bespoke-content/\n\n# Sitemap URLs\nSitemap: https://www.telegraph.co.uk/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/authors/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/main-pages/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/daily-news/sitemap.xml\nSitemap: https://www.telegraph.co.uk/custom/author-pages/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.telegraph.co.uk",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.93
+}

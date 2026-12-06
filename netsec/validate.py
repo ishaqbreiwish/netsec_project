@@ -15,7 +15,7 @@ from .robots import robots_pattern_decision
 from .review import apply_review
 
 
-def validate(sample_path, run, archive, provenance):
+def validate(sample_path, run, archive, provenance, allow_partial=False):
     sample = list(csv.DictReader(sample_path.open()))
     lookup = {s['domain']: s for s in sample}
     errors, warnings, reviews = [], [], []
@@ -40,8 +40,9 @@ def validate(sample_path, run, archive, provenance):
         check(lo <= int(s['rank']) <= hi, f'rank outside stratum: {s}')
     check(len(lookup) == len(sample), 'duplicate sampled domain')
     files = {p.stem: p for p in run.glob('*.json') if p.name != 'metadata.json'}
-    check('last_completed_at' in meta, 'run not marked complete')
-    check(set(files) == set(lookup), 'missing or unexpected site result files')
+    partial = bool(allow_partial and meta.get('status') == 'stopped_by_user' and meta.get('stopped_at'))
+    check('last_completed_at' in meta or partial, 'run not marked complete or explicitly user-stopped')
+    check(set(files) <= set(lookup) if partial else set(files) == set(lookup), 'missing or unexpected site result files')
     total = eligible_total = cleaned_total = 0
     for domain, path in sorted(files.items()):
         data = json.loads(path.read_text())
@@ -83,7 +84,9 @@ def validate(sample_path, run, archive, provenance):
             if e['decision'] == 'parsed' and any('*' in line.partition(':')[2] or '$' in line.partition(':')[2] for line in e['body'].splitlines() if line.lower().startswith(('allow:', 'disallow:'))):
                 warnings.append(f'{domain}: robots contains wildcard/end-anchor rules; see supplemental audit')
     return {'passed': not errors, 'sampled_domains': len(sample), 'result_files': len(files),
-            'page_attempts': total, 'run_marked_complete': 'last_completed_at' in meta, 'collector_eligible_pages': eligible_total, 'cleaned_eligible_pages': cleaned_total,
+            'page_attempts': total, 'run_marked_complete': 'last_completed_at' in meta,
+            'partial_collection_accepted': partial, 'domains_without_completed_record': sorted(set(lookup)-set(files)),
+            'collector_eligible_pages': eligible_total, 'cleaned_eligible_pages': cleaned_total,
             'errors': errors, 'warnings': sorted(set(warnings)),
             'robots_pattern_review_pages': len(reviews)}, reviews
 
@@ -95,9 +98,10 @@ def main():
     p.add_argument('--archive', type=Path, default=Path('data/tranco-original.zip'))
     p.add_argument('--provenance', type=Path, default=Path('data/sample.provenance.json'))
     p.add_argument('--output', type=Path, default=Path('data/exports'))
+    p.add_argument('--allow-partial', action='store_true')
     a = p.parse_args()
     a.output.mkdir(parents=True, exist_ok=True)
-    report, reviews = validate(a.sample, a.run, a.archive, a.provenance)
+    report, reviews = validate(a.sample, a.run, a.archive, a.provenance, a.allow_partial)
     (a.output/'validation.json').write_text(json.dumps(report, indent=2) + '\n')
     write_csv(a.output/'robots_review.csv', reviews, ['domain', 'url', 'matched_disallow', 'issue', 'collector_eligible'])
     print(json.dumps(report, indent=2))

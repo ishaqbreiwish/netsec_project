@@ -1,0 +1,91 @@
+{
+  "site": {
+    "rank": "82",
+    "domain": "roblox.com",
+    "stratum": "1-100"
+  },
+  "rows": [
+    {
+      "rank": "82",
+      "domain": "roblox.com",
+      "stratum": "1-100",
+      "requested_url": "https://roblox.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:17.553342+00:00",
+      "final_url": "https://www.roblox.com/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "report-uri https://metrics.roblox.com/v1/csp/report?type=enforce; upgrade-insecure-requests;  script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' apis.roblox.com roblox.com apis.robloxapp.vnggames.com arkoselabs.robloxapp.vnggames.com *.evidon.com *.gigya.com *.google-analytics.com *.ns1p.net adservice.google.com challenges.cloudflare.com cdn.arkoselabs.com connect.facebook.net funcaptcha.com js.rbxcdn.com js.stripe.com long.open.weixin.qq.com midas.gtimg.cn radar.cedexis.com res.wx.qq.com roblox-api.arkoselabs.com arkoselabs.roblox.com roblox-load-generator-configuration.s3.us-east-2.amazonaws.com s.ytimg.com sb.scorecardresearch.com static.rbxcdn.com www.google.com www.gstatic.com www.youtube.com h.online-metrix.net request.eprotect.vantivcnp.com request.eprotect.vantivpostlive.com *.googletagmanager.com *.googleadservices.com googleads.g.doubleclick.net cdn.veriff.me *.lightstep.com client-api.arkoselabs.com api.arkoselabs.com *.sierra.chat sierra.chat sc-static.net *.sc-static.net *.snapchat.com *.tapad.com analytics.tiktok.com cdn.safecharge.com *.px-cloud.net *.px-cdn.net;  img-src 'self' data: *.cloudfront.net *.gilcdn.com *.gldcdn.com *.google-analytics.com *.google.com *.kaptcha.com *.openstreetmap.org *.rblx.org *.rbxcdn.com *.roblox.com *.robloxlabs.com googleads.g.doubleclick.net i.ytimg.com www.googletagmanager.com robloxcorp.s.llnwi.net roblox-poc.global.ssl.fastly.net d1unuk07s6td74.cloudfront.net *.sierra.chat sierra.chat *.stripe.com *.tarobicdn.com *.tarobidevsandboxcdn.com www.facebook.com *.snapchat.com *.safecharge.com *.px-cloud.net;  connect-src 'self' *.roblox.com *.robloxlabs.com *.rblx.org *.rbx.com *.rbxcdn.com *.roblox.cn *.robloxapp.vnggames.com *.rover.na.roblox.net *.simulpong.com *.lightstep.com *.ns1p.net *.arkoselabs.com *.kaptcha.com *.google.com *.google-analytics.com *.doubleclick.net *.sentry.io wss://realtime.roblox.com wss://realtime.sitetest1.robloxlabs.com wss://realtime.sitetest2.robloxlabs.com wss://realtime.sitetest3.robloxlabs.com wss://realtime-signalr.roblox.com wss://realtime-signalr.robloxapp.vnggames.com *.braintree-api.com *.braintreegateway.com d1q2u37vreaobr.cloudfront.net funcaptcha.com robloxcorp.s.llnwi.net roblox-poc.global.ssl.fastly.net d1unuk07s6td74.cloudfront.net *.sierra.chat sierra.chat sc-static.net *.sc-static.net *.snapchat.com *.tapad.com analytics.tiktok.com *.safecharge.com *.px-cloud.net *.px-cdn.net *.pxchk.net *.px-client.net *.perimeterx.net https://*.px-cloud.net https://*.perimeterx.net *.rbxinfra.com;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000",
+          "max-age=3600"
+        ]
+      },
+      "body_bytes": 59050,
+      "truncated": false,
+      "body_sha256": "b7e6a0a3141d5d6cf0af1a5fd92a5bfeab2bc893bb1d74a59c8d61d061e65e75",
+      "redirect_chain": [
+        {
+          "url": "https://roblox.com/",
+          "status": 308,
+          "location": "https://www.roblox.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains; preload"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Roblox: Play Free Online Games - Sign Up to Play!",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://roblox.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:17.043304+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.roblox.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://roblox.com/robots.txt",
+          "status": 308,
+          "location": "https://www.roblox.com/robots.txt"
+        }
+      ],
+      "body_sha256": "f5c52b75ce949831a002a1572f68cc23e8a22145c0685a41c95f87c6205f3dab",
+      "body": "user-agent: *\n\ndisallow: *.ashx\ndisallow: /abusereport/\ndisallow: /*/abusereport/\ndisallow: /admi/\ndisallow: /ads/\ndisallow: /catalog/contents\ndisallow: /catalog/html\ndisallow: /client-status\ndisallow: /data/\ndisallow: /error/\ndisallow: /forum/\ndisallow: /Forum/\ndisallow: /game/report-event\ndisallow: /game/report-stats\ndisallow: /ide/clienttoolbox\ndisallow: /javascript/\ndisallow: /reports/\ndisallow: /thumbnail/resolve-hash\ndisallow: /thumbnail_holder/g\ndisallow: /viewapp/\ndisallow: /error.html\ndisallow: /offline.html\ndisallow: /badges/\ndisallow: /*/badges/\ndisallow: /*.aspx$\ndisallow: /upgrades/checkout/success?giftPurchaseId=*\ndisallow: /report-abuse\ndisallow: /*/report-abuse\n\nSitemap: https://www.roblox.com/sitemap.xml\nSitemap: https://www.roblox.com/sitemap-games.xml\nSitemap: https://www.roblox.com/sitemap-ar.xml\nSitemap: https://www.roblox.com/sitemap-games-ar.xml\nSitemap: https://www.roblox.com/sitemap-de.xml\nSitemap: https://www.roblox.com/sitemap-games-de.xml\nSitemap: https://www.roblox.com/sitemap-es.xml\nSitemap: https://www.roblox.com/sitemap-games-es.xml\nSitemap: https://www.roblox.com/sitemap-fr.xml\nSitemap: https://www.roblox.com/sitemap-games-fr.xml\nSitemap: https://www.roblox.com/sitemap-hi.xml\nSitemap: https://www.roblox.com/sitemap-games-hi.xml\nSitemap: https://www.roblox.com/sitemap-id.xml\nSitemap: https://www.roblox.com/sitemap-games-id.xml\nSitemap: https://www.roblox.com/sitemap-it.xml\nSitemap: https://www.roblox.com/sitemap-games-it.xml\nSitemap: https://www.roblox.com/sitemap-ja.xml\nSitemap: https://www.roblox.com/sitemap-games-ja.xml\nSitemap: https://www.roblox.com/sitemap-ko.xml\nSitemap: https://www.roblox.com/sitemap-games-ko.xml\nSitemap: https://www.roblox.com/sitemap-nl.xml\nSitemap: https://www.roblox.com/sitemap-games-nl.xml\nSitemap: https://www.roblox.com/sitemap-pl.xml\nSitemap: https://www.roblox.com/sitemap-games-pl.xml\nSitemap: https://www.roblox.com/sitemap-pt.xml\nSitemap: https://www.roblox.com/sitemap-games-pt.xml\nSitemap: https://www.roblox.com/sitemap-th.xml\nSitemap: https://www.roblox.com/sitemap-games-th.xml\nSitemap: https://www.roblox.com/sitemap-tr.xml\nSitemap: https://www.roblox.com/sitemap-games-tr.xml\nSitemap: https://www.roblox.com/sitemap-vi.xml\nSitemap: https://www.roblox.com/sitemap-games-vi.xml\n"
+    },
+    {
+      "url": "https://www.roblox.com/robots.txt",
+      "timestamp": "2026-12-06T02:00:17.553149+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.roblox.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "f5c52b75ce949831a002a1572f68cc23e8a22145c0685a41c95f87c6205f3dab",
+      "body": "user-agent: *\n\ndisallow: *.ashx\ndisallow: /abusereport/\ndisallow: /*/abusereport/\ndisallow: /admi/\ndisallow: /ads/\ndisallow: /catalog/contents\ndisallow: /catalog/html\ndisallow: /client-status\ndisallow: /data/\ndisallow: /error/\ndisallow: /forum/\ndisallow: /Forum/\ndisallow: /game/report-event\ndisallow: /game/report-stats\ndisallow: /ide/clienttoolbox\ndisallow: /javascript/\ndisallow: /reports/\ndisallow: /thumbnail/resolve-hash\ndisallow: /thumbnail_holder/g\ndisallow: /viewapp/\ndisallow: /error.html\ndisallow: /offline.html\ndisallow: /badges/\ndisallow: /*/badges/\ndisallow: /*.aspx$\ndisallow: /upgrades/checkout/success?giftPurchaseId=*\ndisallow: /report-abuse\ndisallow: /*/report-abuse\n\nSitemap: https://www.roblox.com/sitemap.xml\nSitemap: https://www.roblox.com/sitemap-games.xml\nSitemap: https://www.roblox.com/sitemap-ar.xml\nSitemap: https://www.roblox.com/sitemap-games-ar.xml\nSitemap: https://www.roblox.com/sitemap-de.xml\nSitemap: https://www.roblox.com/sitemap-games-de.xml\nSitemap: https://www.roblox.com/sitemap-es.xml\nSitemap: https://www.roblox.com/sitemap-games-es.xml\nSitemap: https://www.roblox.com/sitemap-fr.xml\nSitemap: https://www.roblox.com/sitemap-games-fr.xml\nSitemap: https://www.roblox.com/sitemap-hi.xml\nSitemap: https://www.roblox.com/sitemap-games-hi.xml\nSitemap: https://www.roblox.com/sitemap-id.xml\nSitemap: https://www.roblox.com/sitemap-games-id.xml\nSitemap: https://www.roblox.com/sitemap-it.xml\nSitemap: https://www.roblox.com/sitemap-games-it.xml\nSitemap: https://www.roblox.com/sitemap-ja.xml\nSitemap: https://www.roblox.com/sitemap-games-ja.xml\nSitemap: https://www.roblox.com/sitemap-ko.xml\nSitemap: https://www.roblox.com/sitemap-games-ko.xml\nSitemap: https://www.roblox.com/sitemap-nl.xml\nSitemap: https://www.roblox.com/sitemap-games-nl.xml\nSitemap: https://www.roblox.com/sitemap-pl.xml\nSitemap: https://www.roblox.com/sitemap-games-pl.xml\nSitemap: https://www.roblox.com/sitemap-pt.xml\nSitemap: https://www.roblox.com/sitemap-games-pt.xml\nSitemap: https://www.roblox.com/sitemap-th.xml\nSitemap: https://www.roblox.com/sitemap-games-th.xml\nSitemap: https://www.roblox.com/sitemap-tr.xml\nSitemap: https://www.roblox.com/sitemap-games-tr.xml\nSitemap: https://www.roblox.com/sitemap-vi.xml\nSitemap: https://www.roblox.com/sitemap-games-vi.xml\n"
+    }
+  ],
+  "eligible_pages": 1,
+  "canonical_origin": [
+    "https",
+    "www.roblox.com",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.33
+}

@@ -1,0 +1,86 @@
+{
+  "site": {
+    "rank": "6885",
+    "domain": "work.ua",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "6885",
+      "domain": "work.ua",
+      "stratum": "1001-10000",
+      "requested_url": "https://work.ua/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:07:24.156528+00:00",
+      "final_url": "https://www.work.ua/",
+      "status": 403,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 12086,
+      "truncated": false,
+      "body_sha256": "793e57a34db64aa86ac4c463f5e00bfb736943e44b4ecf24acb70eb1cdfb5d26",
+      "redirect_chain": [
+        {
+          "url": "https://work.ua/",
+          "status": 301,
+          "location": "https://www.work.ua/",
+          "headers": {
+            "content-security-policy": [
+              "frame-ancestors 'self' https://crm.work.ua/"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://work.ua/robots.txt",
+      "timestamp": "2026-12-06T02:07:21.776077+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.work.ua/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://work.ua/robots.txt",
+          "status": 301,
+          "location": "https://www.work.ua/robots.txt"
+        }
+      ],
+      "body_sha256": "b476900c792b8f68f9829d839f4bec44300733ae3d6e5e9fa9678325afd92fca",
+      "body": "# robots.txt\nUser-agent: Linguee\nDisallow: /\n\nUser-agent: *\n\nAllow: /jobseeker/my/resumes/$\nAllow: /en/jobseeker/my/resumes/$\n\nAllow: /jobseeker/my/resumes/create/\nAllow: /en/jobseeker/my/resumes/create/\n\nAllow: /employer/my/jobs/create/\nAllow: /en/employer/my/jobs/create/\n\nAllow: /*/?*student=\n\nDisallow: /*/print/\nDisallow: /*/social-login/\nDisallow: /*/login/forgot-password/\nDisallow: /*/search-agent-edit/\nDisallow: /*/unsubscribe/\nDisallow: /*.php\nDisallow: /analytics/view-page/\nDisallow: /api/v*/poll/\nDisallow: /api/v*/jobs/*/phone-click/\nDisallow: /social/fb-counter/\nDisallow: /ajax/search/selected-regions/\nDisallow: /en/ajax/search/selected-regions/\nDisallow: /resume-file/*/view/pdf/\nDisallow: /en/resume-file/*/view/pdf/\nDisallow: /resume-file/*/download/\nDisallow: /en/resume-file/*/download/\n\nDisallow: /jobseeker/my/\nDisallow: /en/jobseeker/my/\n\nDisallow: /employer/my/\nDisallow: /en/employer/my/\n\nDisallow: /wizard/\nDisallow: /en/wizard/\n\nDisallow: /about-us/feedback/\nDisallow: /en/about-us/feedback/\n\nDisallow: /email-confirm/\nDisallow: /en/email-confirm/\n\nDisallow: /confirm/\nDisallow: /en/confirm/\n\nDisallow: /unsubscribe/\nDisallow: /en/unsubscribe/\n\nDisallow: /noscript/\nDisallow: /en/noscript/\n\nDisallow: /pwa/\nDisallow: /ru/pwa/\nDisallow: /en/pwa/\n\nDisallow: /complain/\nDisallow: /en/complain/\n\nDisallow: /jobs-*-/\nDisallow: /en/jobs-*-/\n\nDisallow: /jobseeker/registration-wizard/\nDisallow: /en/jobseeker/registration-wizard/\n\nDisallow: /api/v1/view-page/\nDisallow: /bot/viber/send-start-params/\nDisallow: /en/bot/viber/send-start-params/\nDisallow: /bot/telegram/send-start-params/\nDisallow: /en/bot/telegram/send-start-params/\n\nDisallow: /*/?*employment=\nDisallow: /*/?*salaryfrom=\nDisallow: /*/?*salaryto=\nDisallow: /*/?*nosalary=\nDisallow: /*/?*days=\nDisallow: /*/?*_pjax=\nDisallow: /*/?*sort=\nDisallow: /*/?*experience=\nDisallow: /*/?*noresume=\nDisallow: /*/?*regionId=\nDisallow: /*/?*retired=\nDisallow: /*/?*notitle=\nDisallow: /*/?*nosynonym=\nDisallow: /*/?*anyword=\nDisallow: /*/?*setlp=\nDisallow: /*/?*searchTitle=\nDisallow: /*/?*period=\nDisallow: /*/?*agefrom=\nDisallow: /*/?*ageto=\nDisallow: /*/?*gender=\nDisallow: /*/?*education=\nDisallow: /*/?*disability=\nDisallow: /*/?*photo=\nDisallow: /*/?*snowide=\nDisallow: /*/?*showAll=\nDisallow: /*/?*action=\nDisallow: /*/?*language_level=\n\n\nUser-agent: ClaudeBot\nCrawl-delay: 2\n\nAllow: /jobseeker/my/resumes/$\nAllow: /en/jobseeker/my/resumes/$\n\nAllow: /jobseeker/my/resumes/create/\nAllow: /en/jobseeker/my/resumes/create/\n\nAllow: /employer/my/jobs/create/\nAllow: /en/employer/my/jobs/create/\n\nAllow: /*/?*student=\n\nDisallow: /*/print/\nDisallow: /*/social-login/\nDisallow: /*/login/forgot-password/\nDisallow: /*/search-agent-edit/\nDisallow: /*/unsubscribe/\nDisallow: /*.php\nDisallow: /analytics/view-page/\nDisallow: /api/v*/poll/\nDisallow: /api/v*/jobs/*/phone-click/\nDisallow: /social/fb-counter/\nDisallow: /ajax/search/selected-regions/\nDisallow: /en/ajax/search/selected-regions/\nDisallow: /resume-file/*/view/pdf/\nDisallow: /en/resume-file/*/view/pdf/\nDisallow: /resume-file/*/download/\nDisallow: /en/resume-file/*/download/\n\nDisallow: /jobseeker/my/\nDisallow: /en/jobseeker/my/\n\nDisallow: /employer/my/\nDisallow: /en/employer/my/\n\nDisallow: /wizard/\nDisallow: /en/wizard/\n\nDisallow: /about-us/feedback/\nDisallow: /en/about-us/feedback/\n\nDisallow: /email-confirm/\nDisallow: /en/email-confirm/\n\nDisallow: /confirm/\nDisallow: /en/confirm/\n\nDisallow: /unsubscribe/\nDisallow: /en/unsubscribe/\n\nDisallow: /noscript/\nDisallow: /en/noscript/\n\nDisallow: /pwa/\nDisallow: /ru/pwa/\nDisallow: /en/pwa/\n\nDisallow: /complain/\nDisallow: /en/complain/\n\nDisallow: /jobs-*-/\nDisallow: /en/jobs-*-/\n\nDisallow: /jobseeker/registration-wizard/\nDisallow: /en/jobseeker/registration-wizard/\n\nDisallow: /api/v1/view-page/\nDisallow: /bot/viber/send-start-params/\nDisallow: /en/bot/viber/send-start-params/\nDisallow: /bot/telegram/send-start-params/\nDisallow: /en/bot/telegram/send-start-params/\n\nDisallow: /*/?*employment=\nDisallow: /*/?*salaryfrom=\nDisallow: /*/?*salaryto=\nDisallow: /*/?*nosalary=\nDisallow: /*/?*days=\nDisallow: /*/?*_pjax=\nDisallow: /*/?*sort=\nDisallow: /*/?*experience=\nDisallow: /*/?*noresume=\nDisallow: /*/?*regionId=\nDisallow: /*/?*retired=\nDisallow: /*/?*notitle=\nDisallow: /*/?*nosynonym=\nDisallow: /*/?*anyword=\nDisallow: /*/?*setlp=\nDisallow: /*/?*searchTitle=\nDisallow: /*/?*period=\nDisallow: /*/?*agefrom=\nDisallow: /*/?*ageto=\nDisallow: /*/?*gender=\nDisallow: /*/?*education=\nDisallow: /*/?*disability=\nDisallow: /*/?*photo=\nDisallow: /*/?*snowide=\nDisallow: /*/?*showAll=\nDisallow: /*/?*action=\nDisallow: /*/?*language_level=\n\nSitemap: https://www.work.ua/sitemap_index.xml\n"
+    },
+    {
+      "url": "https://www.work.ua/robots.txt",
+      "timestamp": "2026-12-06T02:07:24.155878+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.work.ua/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "b476900c792b8f68f9829d839f4bec44300733ae3d6e5e9fa9678325afd92fca",
+      "body": "# robots.txt\nUser-agent: Linguee\nDisallow: /\n\nUser-agent: *\n\nAllow: /jobseeker/my/resumes/$\nAllow: /en/jobseeker/my/resumes/$\n\nAllow: /jobseeker/my/resumes/create/\nAllow: /en/jobseeker/my/resumes/create/\n\nAllow: /employer/my/jobs/create/\nAllow: /en/employer/my/jobs/create/\n\nAllow: /*/?*student=\n\nDisallow: /*/print/\nDisallow: /*/social-login/\nDisallow: /*/login/forgot-password/\nDisallow: /*/search-agent-edit/\nDisallow: /*/unsubscribe/\nDisallow: /*.php\nDisallow: /analytics/view-page/\nDisallow: /api/v*/poll/\nDisallow: /api/v*/jobs/*/phone-click/\nDisallow: /social/fb-counter/\nDisallow: /ajax/search/selected-regions/\nDisallow: /en/ajax/search/selected-regions/\nDisallow: /resume-file/*/view/pdf/\nDisallow: /en/resume-file/*/view/pdf/\nDisallow: /resume-file/*/download/\nDisallow: /en/resume-file/*/download/\n\nDisallow: /jobseeker/my/\nDisallow: /en/jobseeker/my/\n\nDisallow: /employer/my/\nDisallow: /en/employer/my/\n\nDisallow: /wizard/\nDisallow: /en/wizard/\n\nDisallow: /about-us/feedback/\nDisallow: /en/about-us/feedback/\n\nDisallow: /email-confirm/\nDisallow: /en/email-confirm/\n\nDisallow: /confirm/\nDisallow: /en/confirm/\n\nDisallow: /unsubscribe/\nDisallow: /en/unsubscribe/\n\nDisallow: /noscript/\nDisallow: /en/noscript/\n\nDisallow: /pwa/\nDisallow: /ru/pwa/\nDisallow: /en/pwa/\n\nDisallow: /complain/\nDisallow: /en/complain/\n\nDisallow: /jobs-*-/\nDisallow: /en/jobs-*-/\n\nDisallow: /jobseeker/registration-wizard/\nDisallow: /en/jobseeker/registration-wizard/\n\nDisallow: /api/v1/view-page/\nDisallow: /bot/viber/send-start-params/\nDisallow: /en/bot/viber/send-start-params/\nDisallow: /bot/telegram/send-start-params/\nDisallow: /en/bot/telegram/send-start-params/\n\nDisallow: /*/?*employment=\nDisallow: /*/?*salaryfrom=\nDisallow: /*/?*salaryto=\nDisallow: /*/?*nosalary=\nDisallow: /*/?*days=\nDisallow: /*/?*_pjax=\nDisallow: /*/?*sort=\nDisallow: /*/?*experience=\nDisallow: /*/?*noresume=\nDisallow: /*/?*regionId=\nDisallow: /*/?*retired=\nDisallow: /*/?*notitle=\nDisallow: /*/?*nosynonym=\nDisallow: /*/?*anyword=\nDisallow: /*/?*setlp=\nDisallow: /*/?*searchTitle=\nDisallow: /*/?*period=\nDisallow: /*/?*agefrom=\nDisallow: /*/?*ageto=\nDisallow: /*/?*gender=\nDisallow: /*/?*education=\nDisallow: /*/?*disability=\nDisallow: /*/?*photo=\nDisallow: /*/?*snowide=\nDisallow: /*/?*showAll=\nDisallow: /*/?*action=\nDisallow: /*/?*language_level=\n\n\nUser-agent: ClaudeBot\nCrawl-delay: 2\n\nAllow: /jobseeker/my/resumes/$\nAllow: /en/jobseeker/my/resumes/$\n\nAllow: /jobseeker/my/resumes/create/\nAllow: /en/jobseeker/my/resumes/create/\n\nAllow: /employer/my/jobs/create/\nAllow: /en/employer/my/jobs/create/\n\nAllow: /*/?*student=\n\nDisallow: /*/print/\nDisallow: /*/social-login/\nDisallow: /*/login/forgot-password/\nDisallow: /*/search-agent-edit/\nDisallow: /*/unsubscribe/\nDisallow: /*.php\nDisallow: /analytics/view-page/\nDisallow: /api/v*/poll/\nDisallow: /api/v*/jobs/*/phone-click/\nDisallow: /social/fb-counter/\nDisallow: /ajax/search/selected-regions/\nDisallow: /en/ajax/search/selected-regions/\nDisallow: /resume-file/*/view/pdf/\nDisallow: /en/resume-file/*/view/pdf/\nDisallow: /resume-file/*/download/\nDisallow: /en/resume-file/*/download/\n\nDisallow: /jobseeker/my/\nDisallow: /en/jobseeker/my/\n\nDisallow: /employer/my/\nDisallow: /en/employer/my/\n\nDisallow: /wizard/\nDisallow: /en/wizard/\n\nDisallow: /about-us/feedback/\nDisallow: /en/about-us/feedback/\n\nDisallow: /email-confirm/\nDisallow: /en/email-confirm/\n\nDisallow: /confirm/\nDisallow: /en/confirm/\n\nDisallow: /unsubscribe/\nDisallow: /en/unsubscribe/\n\nDisallow: /noscript/\nDisallow: /en/noscript/\n\nDisallow: /pwa/\nDisallow: /ru/pwa/\nDisallow: /en/pwa/\n\nDisallow: /complain/\nDisallow: /en/complain/\n\nDisallow: /jobs-*-/\nDisallow: /en/jobs-*-/\n\nDisallow: /jobseeker/registration-wizard/\nDisallow: /en/jobseeker/registration-wizard/\n\nDisallow: /api/v1/view-page/\nDisallow: /bot/viber/send-start-params/\nDisallow: /en/bot/viber/send-start-params/\nDisallow: /bot/telegram/send-start-params/\nDisallow: /en/bot/telegram/send-start-params/\n\nDisallow: /*/?*employment=\nDisallow: /*/?*salaryfrom=\nDisallow: /*/?*salaryto=\nDisallow: /*/?*nosalary=\nDisallow: /*/?*days=\nDisallow: /*/?*_pjax=\nDisallow: /*/?*sort=\nDisallow: /*/?*experience=\nDisallow: /*/?*noresume=\nDisallow: /*/?*regionId=\nDisallow: /*/?*retired=\nDisallow: /*/?*notitle=\nDisallow: /*/?*nosynonym=\nDisallow: /*/?*anyword=\nDisallow: /*/?*setlp=\nDisallow: /*/?*searchTitle=\nDisallow: /*/?*period=\nDisallow: /*/?*agefrom=\nDisallow: /*/?*ageto=\nDisallow: /*/?*gender=\nDisallow: /*/?*education=\nDisallow: /*/?*disability=\nDisallow: /*/?*photo=\nDisallow: /*/?*snowide=\nDisallow: /*/?*showAll=\nDisallow: /*/?*action=\nDisallow: /*/?*language_level=\n\nSitemap: https://www.work.ua/sitemap_index.xml\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.work.ua",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 4.77
+}

@@ -1,0 +1,853 @@
+{
+  "site": {
+    "rank": "997",
+    "domain": "xing.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://xing.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:03:40.855239+00:00",
+      "final_url": "https://www.xing.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 342005,
+      "truncated": false,
+      "body_sha256": "b7f3c5178ad4c8acb8e781f09075c97bb59f167d0b063653207133cbaf734aee",
+      "redirect_chain": [
+        {
+          "url": "https://xing.com/",
+          "status": 301,
+          "location": "https://www.xing.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31556926"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING - Finde den Job, der zu Dir passt. Oder lass Dich finden!",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/jobs/search/ki",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:03:41.626679+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.xing.com/jobs/search/ki",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/pages/bmwgroup",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:03:41.627742+00:00",
+      "final_url": "https://www.xing.com/pages/bmwgroup",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 201810,
+      "truncated": false,
+      "body_sha256": "e3d8f6c5727e6ea268d0d6c36f1f21722dc4028733feb9182856f6f5aa0040da",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "BMW Group: Informationen und Neuigkeiten | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/profile/Saad_ARehman",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/pages/bmwgroup",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:03:42.350608+00:00",
+      "final_url": "https://www.xing.com/profile/Saad_ARehman",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 219830,
+      "truncated": false,
+      "body_sha256": "4a731f31159373f9c91a292f0a4ce2bbf6a256921a12ab6e99ab36d2f6674b9d",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Saad A. Rehman - Entwicklungsingenieur Lenksysteme  - BMW Group | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/people/a/",
+      "depth": 3,
+      "parent_url": "https://www.xing.com/profile/Saad_ARehman",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:03:43.332149+00:00",
+      "final_url": "https://www.xing.com/people/a",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 117991,
+      "truncated": false,
+      "body_sha256": "3b9b01d31953e68014a1a5b83381e968b006d4718a33bd3fdb5c8806e702411a",
+      "redirect_chain": [
+        {
+          "url": "https://www.xing.com/people/a/",
+          "status": 301,
+          "location": "/people/a",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nachnamen mit A auf xing.com | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/karriere-ratgeber",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:03:44.085209+00:00",
+      "final_url": "https://www.xing.com/karriere-ratgeber",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 247201,
+      "truncated": false,
+      "body_sha256": "8696f5bbd8453cebfa5598deb92c31d98a0442299bddf2d0702a9369d9c59095",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Der XING Karriere-Ratgeber \u25b7 Mach Dein XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/news/article/keine-gehaltserhoehung-seit-jahren-was-tun",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/karriere-ratgeber",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:03:44.505405+00:00",
+      "final_url": "https://www.xing.com/news/article/keine-gehaltserhoehung-seit-jahren-was-tun",
+      "status": 404,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1130,
+      "truncated": false,
+      "body_sha256": "5b94aaac40b2e9d23f9096bacaff89505bc246b4300afb4e61e261264a82b504",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/companies",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:03:44.958004+00:00",
+      "final_url": "https://www.xing.com/companies",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 262755,
+      "truncated": false,
+      "body_sha256": "32d5e597644c9d87f6714e21dd66e55a70a2cac9d3f6c445dc1f6fcd40c62d12",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Arbeitgeber auf XING | Jobs & Neuigkeiten | Kultur & Gehalt | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/legalnotice",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:03:45.764216+00:00",
+      "final_url": "https://www.xing.com/legalnotice",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 47391,
+      "truncated": false,
+      "body_sha256": "706ab1976b82617a823b3d711a8db193156b6927ca45493c2437ec8efad48c54",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/terms",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:03:45.967508+00:00",
+      "final_url": "https://www.xing.com/terms",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 52645,
+      "truncated": false,
+      "body_sha256": "475837cdb5b811744c49644935890aba0e2f960996f00cd09bfbc45976e802e3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/business-solutions",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/terms",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:03:46.536382+00:00",
+      "final_url": "https://www.xing.com/business-solutions",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 60177,
+      "truncated": false,
+      "body_sha256": "2d1bd5e22ba826ba3124cf797d3344b695ace2e76f384e19336117844a8e1888",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Business-L\u00f6sungen f\u00fcr Ihr Unternehmen | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/support/contact/memberships",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:03:47.113154+00:00",
+      "final_url": "https://www.xing.com/support/contact/memberships",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 52637,
+      "truncated": false,
+      "body_sha256": "bdf70230dbf66f68c20fd26babd73123d878df0e8817fcf8d634b5a7d5712c31",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/language",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:03:47.620710+00:00",
+      "final_url": "https://www.xing.com/language",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 52410,
+      "truncated": false,
+      "body_sha256": "d5f7f8c6b957426414a532fdcc5483e474b0f4607f32cdad76bce80c640fc484",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Sprache ausw\u00e4hlen | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/de",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/language",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:03:47.950299+00:00",
+      "final_url": "https://www.xing.com/de",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 347864,
+      "truncated": false,
+      "body_sha256": "d208a624227f484f2784571624c132478addf8021bb46f04b7afa33405da5faa",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING - Finde den Job, der zu Dir passt. Oder lass Dich finden!",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/en",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/language",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:03:48.842514+00:00",
+      "final_url": "https://www.xing.com/en",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 340951,
+      "truncated": false,
+      "body_sha256": "5803e04a2f6598618a4dadb5118f45bf27fbeabd6b1d022e35695ea75a4b410a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Find the right job for you. Or get found!",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/network",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:03:49.424631+00:00",
+      "final_url": "https://www.xing.com/network",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 58370,
+      "truncated": false,
+      "body_sha256": "8c4d1dd8b0bf80f7ac70276d75ba16bd19a3a0c20fb29a06d498a1143b363b51",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/people/a",
+      "depth": 4,
+      "parent_url": "https://www.xing.com/people/a",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:03:49.665073+00:00",
+      "final_url": "https://www.xing.com/people/a",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 119792,
+      "truncated": false,
+      "body_sha256": "09ea30fec03249c1cdcaee0d2775f73b1fe6d1075ad4607bd7b29b6534f5d5fb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nachnamen mit A auf xing.com | XING",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/pages/elanco",
+      "depth": 3,
+      "parent_url": "https://www.xing.com/profile/Saad_ARehman",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:03:50.365822+00:00",
+      "final_url": "https://www.xing.com/pages/elanco",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 252629,
+      "truncated": false,
+      "body_sha256": "45c2f0da9ded29a09d3de5d0c34b6d8a4f6f685e01f848042a0823a24f01c6d4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Elanco: Informationen und Neuigkeiten | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/jobs",
+      "depth": 4,
+      "parent_url": "https://www.xing.com/pages/elanco",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:03:51.329725+00:00",
+      "final_url": "https://www.xing.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 347891,
+      "truncated": false,
+      "body_sha256": "39df38373fee41ea85aab46b49988f7845ca158ae3d78c19ca1d59f9e312883b",
+      "redirect_chain": [
+        {
+          "url": "https://www.xing.com/jobs",
+          "status": 301,
+          "location": "/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING - Finde den Job, der zu Dir passt. Oder lass Dich finden!",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/profile/AlanJose_Mathews090068",
+      "depth": 3,
+      "parent_url": "https://www.xing.com/profile/Saad_ARehman",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:03:52.279026+00:00",
+      "final_url": "https://www.xing.com/profile/AlanJose_Mathews090068",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 232155,
+      "truncated": false,
+      "body_sha256": "6ceef037fa6553010873aa36410eeafee463ae52638bcaadcb6e165eb86ea2e5",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Alan Jose Mathews - Senior Engineer (Technical Sales & Service) - Royle Extrusion Systems Pvt Ltd | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/karriere-ratgeber/gehalt",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/karriere-ratgeber",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:03:52.962985+00:00",
+      "final_url": "https://www.xing.com/karriere-ratgeber/gehalt",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 144264,
+      "truncated": false,
+      "body_sha256": "91fef07f92f1dca250d8672465a657d77ca9a1c70ccde76053ddf6a2382c3e14",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Gehaltsverhandlung: Die besten Tipps f\u00fcr Deine Bewerbung | XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/news/article/gehaltsforderung-so-bestimmen-sie-ihren-marktwert",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/karriere-ratgeber",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:03:53.313563+00:00",
+      "final_url": "https://www.xing.com/news/article/gehaltsforderung-so-bestimmen-sie-ihren-marktwert",
+      "status": 404,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 1130,
+      "truncated": false,
+      "body_sha256": "5b94aaac40b2e9d23f9096bacaff89505bc246b4300afb4e61e261264a82b504",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/companies/industries",
+      "depth": 2,
+      "parent_url": "https://www.xing.com/companies",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:03:53.828016+00:00",
+      "final_url": "https://www.xing.com/companies/industries",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 51534,
+      "truncated": false,
+      "body_sha256": "14603bc7394f4471f30330490166c9105853fe9c6791a1ff9ae694e80337afdb",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:03:54.354091+00:00",
+      "final_url": "https://www.xing.com/",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 347900,
+      "truncated": false,
+      "body_sha256": "145668d0860793f44dd21edd5050a5d6b32116afc011d24d6b880f9f24c01f2a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING - Finde den Job, der zu Dir passt. Oder lass Dich finden!",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/support/contact/withdrawal",
+      "depth": 1,
+      "parent_url": "https://www.xing.com/",
+      "attempt": 25,
+      "timestamp": "2026-12-06T02:03:54.955341+00:00",
+      "final_url": "https://www.xing.com/support/contact/withdrawal",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 47434,
+      "truncated": false,
+      "body_sha256": "1e0e667bafc65020b5a5222e5460c45284f2442000489ed6575988d3c9c45f90",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "XING",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "997",
+      "domain": "xing.com",
+      "stratum": "101-1000",
+      "requested_url": "https://www.xing.com/people/b",
+      "depth": 4,
+      "parent_url": "https://www.xing.com/people/a",
+      "attempt": 26,
+      "timestamp": "2026-12-06T02:03:55.147341+00:00",
+      "final_url": "https://www.xing.com/people/b",
+      "status": 200,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 129169,
+      "truncated": false,
+      "body_sha256": "9072c9f6738a80ff9581b45a9b6fc77bf88495a3c0adc86f96bb255849244b86",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Nachnamen mit B auf xing.com | XING",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://xing.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:40.338291+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.xing.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://xing.com/robots.txt",
+          "status": 301,
+          "location": "https://www.xing.com/robots.txt"
+        }
+      ],
+      "body_sha256": "8a938edf4c6b8990badf8792485527ab393b24e9005169ec9c69b16de4113fe0",
+      "body": "User-agent: CrazyWebCrawler-Spider\nDisallow: /\n\nUser-agent: *\nDisallow: /img/users\nDisallow: /app/search\nDisallow: /cgi-bin/search.fpl\nDisallow: /patterns\nDisallow: /jobs/posting_clicks\nDisallow: /user-ass/jobs/posting_pdf\nDisallow: /publicsearch/\nDisallow: /search/\nDisallow: /people/search/\nDisallow: /r/\nDisallow: /xbp/search\nDisallow: /go/login\nDisallow: /ads/\nDisallow: /start/\nDisallow: /jobs/search/\nDisallow: /jobs/search?*\nAllow: /start/signup\nDisallow: /start/signup?*\nDisallow: /signup?*\nDisallow: /xing-one/api\nDisallow: /graphql/api\nDisallow: /social/share/\nDisallow: /analytics/\nDisallow: /spi/\nDisallow: /social_plugins/\nDisallow: /xas/api/\nDisallow: /graphql/\nDisallow: /cross-domain-bridge.html\nDisallow: */external-application\nDisallow: /pages/*:CSV2024*\nDisallow: /pages/\u4e70*\nDisallow: /pages/\u8d2d*\nDisallow: /pages/\u52a0*\nDisallow: /pages/\u8473*\nDisallow: /pages/\u836f*\nDisallow: /pages/\u8ff7*\nDisallow: /pages/\u54ea*\nDisallow: /pages/\u7f51*\nDisallow: /pages/\u91cc*\nDisallow: /pages/\u6c34*\nDisallow: /pages/\u60c5*\nDisallow: /pages/\u5356*\nDisallow: /pages/\u6709*\nDisallow: /pages/\u7684*\nDisallow: /pages/\u4e48*\nDisallow: /pages/\u50ac*\nDisallow: /pages/\u552e*\nDisallow: /pages/\u5230*\nDisallow: /pages/\u51fa*\nDisallow: /pages/\u6625*\nDisallow: /pages/\u5f3a*\nDisallow: /pages/\u4e56*\nDisallow: /pages/\u591a*\nDisallow: /pages/\u4e0a*\nDisallow: /pages/\u660f*\nDisallow: /pages/\u7528*\nDisallow: /pages/\u5728*\nDisallow: /pages/\u600e*\nDisallow: /pages/\u53e3*\nDisallow: /pages/\u5c11*\nDisallow: /pages/\u53ef*\nDisallow: /pages/\u9999*\nDisallow: /pages/\u94b1*\nDisallow: /pages/\u5e97*\nDisallow: /pages/\u5e7b*\nDisallow: /pages/\u4ee5*\nDisallow: /pages/\u6548*\nDisallow: /pages/\u8ba2*\nDisallow: /pages/\u7c89*\nDisallow: /pages/\u4f5c*\nDisallow: /pages/\u542c*\nDisallow: /pages/\u5242*\nDisallow: /pages/\u4eba*\nDisallow: /pages/\u8747*\nDisallow: /pages/\u82cd*\nDisallow: /pages/\u7720*\nDisallow: /pages/\u7ebf*\nDisallow: /pages/\u5973*\nDisallow: /pages/\u8bdd*\nDisallow: /pages/\u6b63*\nDisallow: /pages/\u55b7*\nDisallow: /pages/\u4ec0*\nDisallow: /pages/\u70df*\nDisallow: /pages/\u7761*\nDisallow: /pages/\u670d*\nDisallow: /pages/\u5978*\nDisallow: /pages/\u5236*\nDisallow: /pages/\u9c7c*\nDisallow: /pages/\u5b9d*\nDisallow: /pages/\u5931*\nDisallow: /pages/\u9b42*\nDisallow: /pages/\u5982*\nDisallow: /pages/\u4f55*\nDisallow: /pages/\u5b89*\nDisallow: /pages/\u7ad9*\nDisallow: /pages/\u54c1*\nDisallow: /pages/\u683c*\nDisallow: /pages/\u80fd*\nDisallow: /pages/\u6dd8*\nDisallow: /pages/\u6db2*\nDisallow: /pages/\u5a9a*\nDisallow: /pages/\u53d1*\nDisallow: /pages/\u4ef7*\nDisallow: /pages/\u4ed8*\nDisallow: /pages/\u4e13*\nDisallow: /pages/\u8054*\nDisallow: /pages/\u7cfb*\nDisallow: /pages/\u57ce*\nDisallow: /pages/\u5546*\nDisallow: /pages/\u6655*\nDisallow: /pages/\u4e09*\nDisallow: /pages/\u6ef4*\nDisallow: /pages/\u4f1f*\nDisallow: /pages/\u8ba9*\nDisallow: /pages/\u65b9*\nDisallow: /pages/\u6027*\nDisallow: /pages/\u529b*\nDisallow: /pages/\u4ed1*\nDisallow: /pages/\u95f2*\nDisallow: /pages/\u5fc6*\nDisallow: /pages/\u7247*\nDisallow: /pages/\u679c*\nDisallow: /pages/\u8fdb*\nDisallow: /pages/\u5361*\nDisallow: /pages/\u91d1*\nDisallow: /pages/\u80a9*\nDisallow: /pages/\u6700*\nDisallow: /pages/\u62cd*\nDisallow: /pages/\u5403*\nDisallow: /pages/\u53eb*\nDisallow: /pages/\u5012*\nDisallow: /pages/\u84dd*\nDisallow: /pages/\u5417*\nDisallow: /pages/\u53bb*\nDisallow: /pages/\u8d27*\nDisallow: /pages/\u6b3e*\nDisallow: /pages/\u5511*\nDisallow: /pages/\u54e5*\nDisallow: /pages/\u81f4*\nDisallow: /pages/\u66b4*\nDisallow: /pages/\u4e4b*\nDisallow: /pages/\u9192*\nDisallow: /pages/\u90ae*\nDisallow: /pages/\u7bb1*\nDisallow: /pages/\u5c9b*\nDisallow: /pages/\u4e0d*\nDisallow: /pages/\u795e*\nDisallow: /pages/\u591c*\nDisallow: /pages/\u5343*\nDisallow: /pages/\u4f1a*\nDisallow: /pages/\u9b54*\nDisallow: /pages/\u96fe*\nDisallow: /pages/\u7269*\nDisallow: /pages/\u5916*\nDisallow: /pages/\u54b8*\nDisallow: /pages/\u8273*\nDisallow: /pages/\u7f8e*\nDisallow: /pages/\u7cd6*\nDisallow: /pages/\u730e*\nDisallow: /pages/\u5f0f*\nDisallow: /pages/\u59e6*\nDisallow: /pages/\u4f7f*\nDisallow: /pages/\u4e86*\nDisallow: /pages/\u4e1c*\nDisallow: /pages/\u9500*\nDisallow: /pages/\u9053*\nDisallow: /pages/\u8eab*\nDisallow: /pages/\u8499*\nDisallow: /pages/\u7cbe*\nDisallow: /pages/\u7075*\nDisallow: /pages/\u6c57*\nDisallow: /pages/\u5fae*\nDisallow: /pages/\u5b97*\nDisallow: /pages/\u56fd*\nDisallow: /pages/\u526f*\nDisallow: /pages/\u9ebb*\nDisallow: /pages/\u9759*\nDisallow: /pages/\u9547*\nDisallow: /pages/\u771f*\nDisallow: /pages/\u6e20*\nDisallow: /pages/\u672c*\nDisallow: /pages/\u65e5*\nDisallow: /pages/\u5e73*\nDisallow: /pages/\u56e0*\nDisallow: /pages/\u53f0*\nDisallow: /pages/\u4fe1*\nDisallow: /pages/\u9ea6*\nDisallow: /pages/\u7279*\nDisallow: /pages/\u6f2b*\nDisallow: /pages/\u6bd4*\nDisallow: /pages/\u65f6*\nDisallow: /pages/\u62fc*\nDisallow: /pages/\u6076*\nDisallow: /pages/\u604b*\nDisallow: /pages/\u5f25*\nDisallow: /pages/\u5ef6*\nDisallow: /pages/\u5bb4*\nDisallow: /pages/\u5948*\nDisallow: /pages/\u5929*\nDisallow: /pages/\u4e18*\nDisallow: /pages/\u9a9a*\nDisallow: /pages/\u89c9*\nDisallow: /pages/\u70ed*\nDisallow: /pages/\u5b50*\nDisallow: /pages/\u52a9*\nDisallow: /pages/\u4eac*\nDisallow: /pages/\u9a6c*\nDisallow: /pages/\u9690*\nDisallow: /pages/\u8bf7*\nDisallow: /pages/\u7ea2*\nDisallow: /pages/\u73a9*\nDisallow: /pages/\u723d*\nDisallow: /pages/\u6d3b*\nDisallow: /pages/\u662f*\nDisallow: /pages/\u5feb*\nDisallow: /pages/\u578b*\nDisallow: /pages/\u897f*\nDisallow: /pages/\u8718*\nDisallow: /pages/\u86db*\nDisallow: /pages/\u751f*\nDisallow: /pages/\u60f3*\nDisallow: /pages/\u505a*\nDisallow: /api/unified-underdog\n\nUser-agent: pimeyes.com crawler\nDisallow: /\n\nUser-agent: GPTBot\nUser-agent: GPTUser\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nAllow: /jobs/search/\nAllow: /jobs/search?*\nDisallow: /img/users\nDisallow: /start/signup?*\nDisallow: /signup?*\nDisallow: /xing-one/api\nDisallow: /graphql/api\nDisallow: /social/share/\nDisallow: /analytics/\nDisallow: /spi/\nDisallow: /social_plugins/\nDisallow: /xas/api/\nDisallow: /graphql/\n\nSitemap: https://www.xing.com/sitemap.xml.gz\n"
+    },
+    {
+      "url": "https://www.xing.com/robots.txt",
+      "timestamp": "2026-12-06T02:03:40.854812+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.xing.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "8a938edf4c6b8990badf8792485527ab393b24e9005169ec9c69b16de4113fe0",
+      "body": "User-agent: CrazyWebCrawler-Spider\nDisallow: /\n\nUser-agent: *\nDisallow: /img/users\nDisallow: /app/search\nDisallow: /cgi-bin/search.fpl\nDisallow: /patterns\nDisallow: /jobs/posting_clicks\nDisallow: /user-ass/jobs/posting_pdf\nDisallow: /publicsearch/\nDisallow: /search/\nDisallow: /people/search/\nDisallow: /r/\nDisallow: /xbp/search\nDisallow: /go/login\nDisallow: /ads/\nDisallow: /start/\nDisallow: /jobs/search/\nDisallow: /jobs/search?*\nAllow: /start/signup\nDisallow: /start/signup?*\nDisallow: /signup?*\nDisallow: /xing-one/api\nDisallow: /graphql/api\nDisallow: /social/share/\nDisallow: /analytics/\nDisallow: /spi/\nDisallow: /social_plugins/\nDisallow: /xas/api/\nDisallow: /graphql/\nDisallow: /cross-domain-bridge.html\nDisallow: */external-application\nDisallow: /pages/*:CSV2024*\nDisallow: /pages/\u4e70*\nDisallow: /pages/\u8d2d*\nDisallow: /pages/\u52a0*\nDisallow: /pages/\u8473*\nDisallow: /pages/\u836f*\nDisallow: /pages/\u8ff7*\nDisallow: /pages/\u54ea*\nDisallow: /pages/\u7f51*\nDisallow: /pages/\u91cc*\nDisallow: /pages/\u6c34*\nDisallow: /pages/\u60c5*\nDisallow: /pages/\u5356*\nDisallow: /pages/\u6709*\nDisallow: /pages/\u7684*\nDisallow: /pages/\u4e48*\nDisallow: /pages/\u50ac*\nDisallow: /pages/\u552e*\nDisallow: /pages/\u5230*\nDisallow: /pages/\u51fa*\nDisallow: /pages/\u6625*\nDisallow: /pages/\u5f3a*\nDisallow: /pages/\u4e56*\nDisallow: /pages/\u591a*\nDisallow: /pages/\u4e0a*\nDisallow: /pages/\u660f*\nDisallow: /pages/\u7528*\nDisallow: /pages/\u5728*\nDisallow: /pages/\u600e*\nDisallow: /pages/\u53e3*\nDisallow: /pages/\u5c11*\nDisallow: /pages/\u53ef*\nDisallow: /pages/\u9999*\nDisallow: /pages/\u94b1*\nDisallow: /pages/\u5e97*\nDisallow: /pages/\u5e7b*\nDisallow: /pages/\u4ee5*\nDisallow: /pages/\u6548*\nDisallow: /pages/\u8ba2*\nDisallow: /pages/\u7c89*\nDisallow: /pages/\u4f5c*\nDisallow: /pages/\u542c*\nDisallow: /pages/\u5242*\nDisallow: /pages/\u4eba*\nDisallow: /pages/\u8747*\nDisallow: /pages/\u82cd*\nDisallow: /pages/\u7720*\nDisallow: /pages/\u7ebf*\nDisallow: /pages/\u5973*\nDisallow: /pages/\u8bdd*\nDisallow: /pages/\u6b63*\nDisallow: /pages/\u55b7*\nDisallow: /pages/\u4ec0*\nDisallow: /pages/\u70df*\nDisallow: /pages/\u7761*\nDisallow: /pages/\u670d*\nDisallow: /pages/\u5978*\nDisallow: /pages/\u5236*\nDisallow: /pages/\u9c7c*\nDisallow: /pages/\u5b9d*\nDisallow: /pages/\u5931*\nDisallow: /pages/\u9b42*\nDisallow: /pages/\u5982*\nDisallow: /pages/\u4f55*\nDisallow: /pages/\u5b89*\nDisallow: /pages/\u7ad9*\nDisallow: /pages/\u54c1*\nDisallow: /pages/\u683c*\nDisallow: /pages/\u80fd*\nDisallow: /pages/\u6dd8*\nDisallow: /pages/\u6db2*\nDisallow: /pages/\u5a9a*\nDisallow: /pages/\u53d1*\nDisallow: /pages/\u4ef7*\nDisallow: /pages/\u4ed8*\nDisallow: /pages/\u4e13*\nDisallow: /pages/\u8054*\nDisallow: /pages/\u7cfb*\nDisallow: /pages/\u57ce*\nDisallow: /pages/\u5546*\nDisallow: /pages/\u6655*\nDisallow: /pages/\u4e09*\nDisallow: /pages/\u6ef4*\nDisallow: /pages/\u4f1f*\nDisallow: /pages/\u8ba9*\nDisallow: /pages/\u65b9*\nDisallow: /pages/\u6027*\nDisallow: /pages/\u529b*\nDisallow: /pages/\u4ed1*\nDisallow: /pages/\u95f2*\nDisallow: /pages/\u5fc6*\nDisallow: /pages/\u7247*\nDisallow: /pages/\u679c*\nDisallow: /pages/\u8fdb*\nDisallow: /pages/\u5361*\nDisallow: /pages/\u91d1*\nDisallow: /pages/\u80a9*\nDisallow: /pages/\u6700*\nDisallow: /pages/\u62cd*\nDisallow: /pages/\u5403*\nDisallow: /pages/\u53eb*\nDisallow: /pages/\u5012*\nDisallow: /pages/\u84dd*\nDisallow: /pages/\u5417*\nDisallow: /pages/\u53bb*\nDisallow: /pages/\u8d27*\nDisallow: /pages/\u6b3e*\nDisallow: /pages/\u5511*\nDisallow: /pages/\u54e5*\nDisallow: /pages/\u81f4*\nDisallow: /pages/\u66b4*\nDisallow: /pages/\u4e4b*\nDisallow: /pages/\u9192*\nDisallow: /pages/\u90ae*\nDisallow: /pages/\u7bb1*\nDisallow: /pages/\u5c9b*\nDisallow: /pages/\u4e0d*\nDisallow: /pages/\u795e*\nDisallow: /pages/\u591c*\nDisallow: /pages/\u5343*\nDisallow: /pages/\u4f1a*\nDisallow: /pages/\u9b54*\nDisallow: /pages/\u96fe*\nDisallow: /pages/\u7269*\nDisallow: /pages/\u5916*\nDisallow: /pages/\u54b8*\nDisallow: /pages/\u8273*\nDisallow: /pages/\u7f8e*\nDisallow: /pages/\u7cd6*\nDisallow: /pages/\u730e*\nDisallow: /pages/\u5f0f*\nDisallow: /pages/\u59e6*\nDisallow: /pages/\u4f7f*\nDisallow: /pages/\u4e86*\nDisallow: /pages/\u4e1c*\nDisallow: /pages/\u9500*\nDisallow: /pages/\u9053*\nDisallow: /pages/\u8eab*\nDisallow: /pages/\u8499*\nDisallow: /pages/\u7cbe*\nDisallow: /pages/\u7075*\nDisallow: /pages/\u6c57*\nDisallow: /pages/\u5fae*\nDisallow: /pages/\u5b97*\nDisallow: /pages/\u56fd*\nDisallow: /pages/\u526f*\nDisallow: /pages/\u9ebb*\nDisallow: /pages/\u9759*\nDisallow: /pages/\u9547*\nDisallow: /pages/\u771f*\nDisallow: /pages/\u6e20*\nDisallow: /pages/\u672c*\nDisallow: /pages/\u65e5*\nDisallow: /pages/\u5e73*\nDisallow: /pages/\u56e0*\nDisallow: /pages/\u53f0*\nDisallow: /pages/\u4fe1*\nDisallow: /pages/\u9ea6*\nDisallow: /pages/\u7279*\nDisallow: /pages/\u6f2b*\nDisallow: /pages/\u6bd4*\nDisallow: /pages/\u65f6*\nDisallow: /pages/\u62fc*\nDisallow: /pages/\u6076*\nDisallow: /pages/\u604b*\nDisallow: /pages/\u5f25*\nDisallow: /pages/\u5ef6*\nDisallow: /pages/\u5bb4*\nDisallow: /pages/\u5948*\nDisallow: /pages/\u5929*\nDisallow: /pages/\u4e18*\nDisallow: /pages/\u9a9a*\nDisallow: /pages/\u89c9*\nDisallow: /pages/\u70ed*\nDisallow: /pages/\u5b50*\nDisallow: /pages/\u52a9*\nDisallow: /pages/\u4eac*\nDisallow: /pages/\u9a6c*\nDisallow: /pages/\u9690*\nDisallow: /pages/\u8bf7*\nDisallow: /pages/\u7ea2*\nDisallow: /pages/\u73a9*\nDisallow: /pages/\u723d*\nDisallow: /pages/\u6d3b*\nDisallow: /pages/\u662f*\nDisallow: /pages/\u5feb*\nDisallow: /pages/\u578b*\nDisallow: /pages/\u897f*\nDisallow: /pages/\u8718*\nDisallow: /pages/\u86db*\nDisallow: /pages/\u751f*\nDisallow: /pages/\u60f3*\nDisallow: /pages/\u505a*\nDisallow: /api/unified-underdog\n\nUser-agent: pimeyes.com crawler\nDisallow: /\n\nUser-agent: GPTBot\nUser-agent: GPTUser\nUser-agent: ClaudeBot\nUser-agent: Claude-User\nUser-agent: Claude-SearchBot\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nAllow: /jobs/search/\nAllow: /jobs/search?*\nDisallow: /img/users\nDisallow: /start/signup?*\nDisallow: /signup?*\nDisallow: /xing-one/api\nDisallow: /graphql/api\nDisallow: /social/share/\nDisallow: /analytics/\nDisallow: /spi/\nDisallow: /social_plugins/\nDisallow: /xas/api/\nDisallow: /graphql/\n\nSitemap: https://www.xing.com/sitemap.xml.gz\n"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.xing.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 15.88
+}

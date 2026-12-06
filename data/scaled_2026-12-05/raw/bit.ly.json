@@ -1,0 +1,65 @@
+{
+  "site": {
+    "rank": "116",
+    "domain": "bit.ly",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "116",
+      "domain": "bit.ly",
+      "stratum": "101-1000",
+      "requested_url": "https://bit.ly/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:00:21.777173+00:00",
+      "final_url": "https://bit.ly/",
+      "status": 302,
+      "content_type": "text/html",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://bit.ly/",
+          "status": 302,
+          "location": "https://bitly.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bit.ly/robots.txt",
+      "timestamp": "2026-12-06T02:00:21.777136+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://bit.ly/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "aeddaf37d71afe500676c334c63a84340d99c91651b9d41bc0c4b2f9437d6cd8",
+      "body": "# Welcome to Bitly =)\n# robots welcome;\n# API documentation can be found at https://dev.bitly.com/\nUser-Agent: *\nDisallow:\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 0.59
+}

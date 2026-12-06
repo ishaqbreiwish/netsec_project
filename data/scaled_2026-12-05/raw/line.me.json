@@ -1,0 +1,67 @@
+{
+  "site": {
+    "rank": "424",
+    "domain": "line.me",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "424",
+      "domain": "line.me",
+      "stratum": "101-1000",
+      "requested_url": "https://line.me/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:01:10.249481+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.line.me/en/",
+      "redirect_chain": [
+        {
+          "url": "https://line.me/",
+          "status": 302,
+          "location": "https://www.line.me/en/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=43200"
+            ]
+          }
+        }
+      ],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://line.me/robots.txt",
+      "timestamp": "2026-12-06T02:01:11.459647+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://line.me/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "238a5714cec095cbec743614bbc0458c5ed4f00ac43303cd61252d9380808a4c",
+      "body": "User-agent: Twitterbot\nDisallow: *\nAllow: /ti/g2/\n\nUser-agent: Mediapartners-Google\nDisallow: /app/\nDisallow: /cs/\nDisallow: /R/\nDisallow: /ti/\nDisallow: /msg/\nDisallow: /au/\nDisallow: /run/\nAllow: /ti/p/\nAllow: /R/ti/p/\nAllow: /ti/g2/\nAllow: /ads.txt\nAllow: /app-ads.txt\n\nUser-agent: *\nDisallow: /app/\nDisallow: /cs/\nDisallow: /R/\nDisallow: /ti/\nDisallow: /msg/\nDisallow: /au/\nDisallow: /run/\nAllow: /ti/p/\nAllow: /R/ti/p/\nAllow: /ti/g/\nAllow: /R/ti/g/\n"
+    },
+    {
+      "url": "https://www.line.me/robots.txt",
+      "timestamp": "2026-12-06T02:01:13.104027+00:00",
+      "status": 403,
+      "decision": "conservative_block_status_403",
+      "final_url": "https://www.line.me/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "fe83cc8c05fc74da708d475e7bc0d4372eb1daf57eced00a6e4aa2d82085cc38",
+      "body": "<!DOCTYPE html>\n<html dir=\"ltr\" prefix=\"fb: https://www.facebook.com/2008/fbml\" lang=\"en\">\n\n<head>\n    <meta charset=\"UTF-8\">\n    <title>Page not found | LINE</title>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=10\">\n    <meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1\">\n    <meta name=\"format-detection\" content=\"telephone=no\">\n    <meta name=\"description\" content=\"description\">\n    <meta name=\"keywords\" content=\"keywords\">\n    <!--[OGP] -->\n    <meta property=\"og:title\" content=\"Page not found | LINE\">\n    <meta property=\"og:description\" content=\"Page not found.\">\n    <meta property=\"og:image\" content=\"https://d.line-scdn.net/n/line_lp/img/ogp.png\">\n    <meta property=\"og:url\" content=\"https://line.me/en/\">\n    <meta property=\"og:type\" content=\"article\">\n    <meta property=\"og:site_name\" content=\"LINE\">\n    <meta property=\"fb:app_id\" content=\"136895609724349\">\n    <meta name=\"twitter:card\" content=\"summary\">\n    <meta name=\"twitter:site\" content=\"@LINEjp_official\">\n    <link rel=\"shortcut icon\" type=\"image/x-icon\" href=\"https://d.line-scdn.net/n/line_lp/img/favicon.ico\">\n    <script src=\"https://d.line-scdn.net/n/line_lp/js/html5_1392629137.js\"></script>\n    <link href='https://fonts.googleapis.com/css?family=Roboto:700,300,400,100,500' rel='stylesheet' type='text/css'>\n    <style type=\"text/css\">\n        @charset \"UTF-8\";\n\n        html,\n        body,\n        div,\n        span,\n        object,\n        iframe,\n        h1,\n        h2,\n        h3,\n        h4,\n        h5,\n        h6,\n        p,\n        blockquote,\n        pre,\n        abbr,\n        address,\n        cite,\n        code,\n        del,\n        dfn,\n        em,\n        img,\n        ins,\n        kbd,\n        q,\n        samp,\n        small,\n        strong,\n        sub,\n        sup,\n        var,\n        b,\n        i,\n        dl,\n        dt,\n        dd,\n        ol,\n        ul,\n        li,\n        fieldset,\n        form,\n        label,\n        legend,\n        textarea,\n        table,\n        caption,\n        tbody,\n        tfoot,\n        thead,\n        tr,\n        th,\n        td,\n        article,\n        aside,\n        canvas,\n        details,\n        figcaption,\n        figure,\n        footer,\n        header,\n        hgroup,\n        menu,\n        nav,\n        section,\n        summary,\n        time,\n        mark,\n        audio,\n        video {\n            margin: 0;\n            padding: 0;\n            font-size: 100%\n        }\n\n        html {\n            overflow-y: scroll\n        }\n\n        article,\n        aside,\n        details,\n        figcaption,\n        figure,\n        footer,\n        header,\n        hgroup,\n        menu,\n        nav,\n        section {\n            display: block\n        }\n\n        b,\n        strong {\n            font-weight: bold\n        }\n\n        nav,\n        ol,\n        ul {\n            list-style: none\n        }\n\n        img {\n            border: 0;\n            vertical-align: top\n        }\n\n        table {\n            border-collapse: collapse;\n            border-spacing: 0\n        }\n\n        input,\n        button,\n        textarea {\n            color: #444;\n            line-height: 1.231;\n            font-family: 'Meiryo', sans-serif;\n            font-family: 'MS PGothic', arial, sans-serif\\0/;\n            font-size: 13px;\n            -webkit-text-size-adjust: none\n        }\n\n        select,\n        input,\n        button {\n            font-size: 100%;\n            margin: 0;\n            vertical-align: baseline\n        }\n\n        button,\n        input {\n            line-height: normal\n        }\n\n        button,\n        html input[type=\"button\"],\n        input[type=\"reset\"],\n        input[type=\"submit\"] {\n            cursor: pointer\n        }\n\n        input[type=\"checkbox\"],\n        input[type=\"radio\"] {\n            box-sizing: border-box;\n            padding: 0\n        }\n\n        textarea {\n            overflow-x: hidden;\n            overflow-y: auto;\n            vertical-align: top\n        }\n\n        :focus {\n            outline: 0\n        }\n\n        h1,\n        h2,\n        h3,\n        h4,\n        h5,\n        h6 {\n            font-weight: normal\n        }\n\n        em,\n        cite {\n            font-style: normal\n        }\n\n        table,\n        th,\n        td {\n            border: none\n        }\n\n        fieldset {\n            border: none\n        }\n\n        fieldset legend {\n            position: absolute;\n            left: -9999px;\n            width: 0;\n            height: 0;\n            overflow: hidden;\n            margin: 0;\n            padding: 0\n        }\n\n        hr {\n            display: none\n        }\n\n        input,\n        button,\n        textarea {\n            border: 0\n        }\n\n        body {\n            color: #444;\n            line-height: 1.231;\n            font-family: 'Meiryo', sans-serif;\n            font-family: 'MS PGothic', arial, sans-serif\\0/;\n            font-size: 13px;\n            -webkit-text-size-adjust: none;\n            font-family: arial, sans-serif\n        }\n\n        a:link,\n        a:visited {\n            color: #00e;\n            text-decoration: underline\n        }\n\n        a:hover,\n        a:active,\n        a:focus {\n            color: #00e;\n            text-decoration: none\n        }\n\n        .MdGHD03Select {\n            font-family: \"Roboto\", sans-serif;\n            font-weight: 300\n        }\n\n        .MdCF:after {\n            content: \"\";\n            display: block;\n            clear: both\n        }\n\n        .MdHide {\n            position: absolute;\n            left: -9999px\n        }\n\n        .MdNonDisp {\n            display: none !important\n        }\n\n        .MdFontB {\n            font-weight: bold !important\n        }\n\n        .MdFontN {\n            font-weight: normal !important\n        }\n\n        .MdLink01,\n        .MdLink01:link,\n        .MdLink01:visited,\n        .MdLink01:hover,\n        .MdLink01:active,\n        .MdLink01:focus {\n            text-decoration: underline !important\n        }\n\n        .MdLink02,\n        .MdLink02:link,\n        .MdLink02:visited,\n        .MdLink02:hover,\n        .MdLink02:active,\n        .MdLink02:focus {\n            text-decoration: none !important\n        }\n\n        .MdLink03,\n        .MdLink03:link,\n        .MdLink03:visited {\n            text-decoration: underline !important\n        }\n\n        .MdLink03:hover,\n        .MdLink03:active,\n        .MdLink03:focus {\n            text-decoration: none !important\n        }\n\n        .MdLink04,\n        .MdLink04:link,\n        .MdLink04:visited {\n            text-decoration: none !important\n        }\n\n        .MdLink04:hover,\n        .MdLink04:active,\n        .MdLink04:focus {\n            text-decoration: underline !important\n        }\n\n        .MdGHD01Head {\n            height: 43px;\n            border-bottom: 3px solid #3b3b3b\n        }\n\n        .MdGHD01Head .mdGHD01Wrap {\n            margin: 0 auto;\n            width: 960px\n        }\n\n        .MdGHD01Head h1 a {\n            margin: 23px 0 0 15px;\n            text-indent: -9999px;\n            display: block;\n            width: 58px;\n            height: 20px;\n            background: url(\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADoAAAAUCAMAAADrw95cAAAAWlBMVEUdzQCi65ad6pFg3Etn3lMp0A6F5HX///8r0BCJ5Xp04GK68bHJ9MJ+424hzgTa99Xx/PCx7qeN5n5Y2kOq7Z8u0RNt31o71CLF8r7U9s+V6IhI1zHo+uT7/vqcuBlOAAAA/ElEQVQ4y5WU23KDMAxENw5hTcPNXEOS/v9vVuAEM0Q17XkxDzrWjNAarrftkytVYW1Sy4ecBV/UibXNfLZ2pXcoASRBbSBkpIPwdjsIuVyHgIgXAOegphCGd1XHBQPBkS22LGqyU7/IzN88BfVKnrGhiasY6w+1OM2YnAcq2g+1oudQRbpXpz+rcDvV5DO3KqqWFz8qfUwm2jVdakd2moqoeqp7CEP2fzXjDTO9opbmQOUdHnVMcZVDULWfM0RUPuDRV+Lhd6t7amolFb8tYmCsFJVXQF//EhsGmjV0Ia93qKELqm83vbp1m7gy0aPuervS1tJCeWC+1QfmB0usFgYOFk7DAAAAAElFTkSuQmCC\") 0 0 no-repeat\n        }\n\n        .MdError {\n            text-align: center;\n            margin-top: 246px\n        }\n\n        .MdError .mdErrorTxt01 {\n            font-size: 50px;\n            color: #444;\n            font-weight: 300\n        }\n\n        .MdError .mdErrorTxt02 {\n            margin-top: 7px;\n            font-size: 14px;\n            color: #999\n        }\n\n        .MdError .mdErrorLink {\n            margin-top: 26px\n        }\n\n        .MdError .mdErrorLink a {\n            margin: 0 11px;\n            color: #999;\n            font-size: 14px;\n            text-decoration: underline;\n            cursor: pointer\n        }\n\n        body.ExDeviceSP .mdGHD01Wrap {\n            width: 100%\n        }\n\n        body.ExDeviceSP .MdError {\n            margin-top: 123px\n        }\n\n        body.ExDeviceSP .MdError .mdErrorTxt01 {\n            font-size: 25px\n        }\n\n        body.ExDeviceSP .MdError .mdErrorTxt02 {\n            font-size: 11px\n        }\n\n        body.ExDeviceSP .MdError .mdErrorLink {\n            margin-top: 26px\n        }\n\n        body.ExDeviceSP .MdError .mdErrorLink a {\n            margin: 0 11px;\n            font-size: 11px\n        }\n\n        body {\n            font-family: \"Roboto\", sans-serif\n        }\n    </style>\n</head>\n\n<body class=\"ExDevicePC\">\n    <div class=\"LyWrap\">\n        <!--HEADER-AREA-->\n        <header class=\"LyHead\" role=\"banner\">\n            <div class=\"MdGHD01Head\">\n                <div class=\"mdGHD01Wrap\">\n                    <h1>\n                        <a href=\"/\">LINE</a>\n                    </h1>\n                    <!--/mdGHD01Wrap-->\n                </div>\n                <!--/MdGHD01Head-->\n            </div>\n            <!--/LyHead-->\n        </header>\n        <!--/HEADER-AREA-->\n        <!--CONTENTS-AREA-->\n        <div class=\"LyContents\" role=\"main\">\n            <div class=\"MdError\">\n                <p class=\"mdErrorTxt01\">404. Page not found</p>\n                <p class=\"mdErrorTxt02\">The page either does not exist, or you have no network connection.</p>\n                <p class=\"mdErrorLink\">\n                    <a href=\"/\">Home</a>\n                    <a onClick=\"history.back();\">Back</a>\n                </p>\n            </div>\n            <!--/LyContents-->\n        </div>\n        <!--/CONTENTS-AREA-->\n        <!--/LyWrap-->\n    </div>\n</body>\n\n</html>"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.85
+}

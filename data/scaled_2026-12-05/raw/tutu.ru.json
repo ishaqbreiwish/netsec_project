@@ -1,0 +1,50 @@
+{
+  "site": {
+    "rank": "3345",
+    "domain": "tutu.ru",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "3345",
+      "domain": "tutu.ru",
+      "stratum": "1001-10000",
+      "requested_url": "https://tutu.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:05:10.788718+00:00",
+      "error": "robots_denied",
+      "final_url": "https://tutu.ru/",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://tutu.ru/robots.txt",
+      "timestamp": "2026-12-06T02:05:12.284835+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.tutu.ru/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://tutu.ru/robots.txt",
+          "status": 301,
+          "location": "https://www.tutu.ru/robots.txt"
+        }
+      ],
+      "body_sha256": "7ee484349c731550f8f8a8e273621742ba152342dfe88c78a1d9e2ce9b77d14c",
+      "body": "User-Agent: *\nDisallow: /*/mini/\nDisallow: /*/mini/a/*\nDisallow: /*/mini/b/*\nDisallow: /*/mini_\nDisallow: /*/file/\nDisallow: /*&utm_\nDisallow: /*?utm_\nDisallow: /browse.php\nDisallow: /ajax/\nDisallow: /order/\nDisallow: /*date=\nDisallow: /*order=\nDisallow: /*nosimple=\nDisallow: /*noblue=\nDisallow: /*nogreen=\nDisallow: /*rasp_change.php\nDisallow: /*view_c.php\nDisallow: /*search\nDisallow: /*referrer=\nDisallow: /*autocomplete\nDisallow: /*charter/order\nDisallow: /*date_from=\nDisallow: /*date_forward=\nDisallow: /avia/offers/\nDisallow: /avia/online/\nDisallow: /avia/basket/\nDisallow: /avia/partners_get_link.php\nDisallow: /*calendar_day=\nDisallow: /?\nDisallow: /main/\nDisallow: /msk/?\nDisallow: /avia/?\nDisallow: /spb/?\nDisallow: /metro/?\nDisallow: /poezda/?\nDisallow: /poezda/offers/\nDisallow: /poezda/order/\nDisallow: /poezda/rasp_d*no_rrr=\nDisallow: /poezda/vkz_old/*\nDisallow: /poezda/wizard/\nDisallow: /plans/\nDisallow: /*&print=yes\nDisallow: /*/print/\nDisallow: /*&filterTrainType=\nDisallow: /*&ring=\nDisallow: /*&list=\nDisallow: /*&order\nDisallow: /*?order\nDisallow: /*show=trains\nDisallow: /*active_form=\nDisallow: /*letter=\nDisallow: /*letter_preview/\nDisallow: /*openstat\nDisallow: /*rasp_lp.php\nDisallow: /poezda/*&list=\nDisallow: /*&firmOnly=\nDisallow: /*newseason\nDisallow: /*iframe=\nDisallow: /*admitad_uid\nDisallow: /note/\nDisallow: /*dagent=\nDisallow: /*forceFullVersion=\nDisallow: /*forceMobileVersion=\nDisallow: /*showForm=\nDisallow: /*activeDirection=\nDisallow: /poezda/feedback/\nDisallow: /feedback_grade/\nDisallow: /*onlyMap=\nDisallow: /*date_second=\nDisallow: /*?source\nDisallow: /browser_upgrade/\nDisallow: /news.php?*\nDisallow:/*?page=\nDisallow: /mistake/\nDisallow: /poezda/api/travelpayouts/\nDisallow: /auth/*\nDisallow: /fiscal_registrar/\nDisallow: /captcha\nDisallow: /s/\nDisallow: /mobile_app_adv\nDisallow: /trip/\nDisallow: /*&isRedirect=\nDisallow: /*&amp=\nDisallow: /*?login=\nDisallow: /*&login=\nDisallow: /*?backurl=\nDisallow: /*&backurl=\nDisallow: /*email=\nDisallow: /*hash=\nDisallow: /*check=\nDisallow: /*ved=\nDisallow: /*gbraid=\nDisallow: *json=*\nDisallow: *ecode=*\nDisallow: /feedback_grade_avia_csat/\nDisallow: /geo/*/radar/\nDisallow: /geo/*?\nDisallow: /geo_old*\nDisallow: /old_geo*\nDisallow: /poezda/trip_review/\nDisallow: *timeFrom=\nDisallow: /prigorod/tariffs/\nDisallow: /luggage/?\nDisallow: *&*/$\nDisallow: *?*/$\nDisallow: *&$\nDisallow: *=$\nDisallow: /user/\nDisallow: *k50id=\nDisallow: *backUrl=\nDisallow: *button=\nDisallow: *city=\nDisallow: *&date$\nDisallow: /*?list=\nDisallow: *&amp;\nDisallow: /metro/*?\nDisallow: /redirect?\nDisallow: /feedback/form.php*\nDisallow: /car/offers\nClean-param: isRedirect\n\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 1.5
+}

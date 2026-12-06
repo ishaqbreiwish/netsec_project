@@ -1,0 +1,829 @@
+{
+  "site": {
+    "rank": "2070",
+    "domain": "iubenda.com",
+    "stratum": "1001-10000"
+  },
+  "rows": [
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://iubenda.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:04:28.450916+00:00",
+      "final_url": "https://www.iubenda.com/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 375812,
+      "truncated": false,
+      "body_sha256": "14d38d2c5b05a040cd6497f25b1e7e0f7269d6968d7cccbb6b5b1953b855547c",
+      "redirect_chain": [
+        {
+          "url": "https://iubenda.com/",
+          "status": 301,
+          "location": "https://www.iubenda.com/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        },
+        {
+          "url": "https://www.iubenda.com/",
+          "status": 301,
+          "location": "https://www.iubenda.com/en/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Compliance Solutions for Websites, Apps and Organizations | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/en/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:04:29.103164+00:00",
+      "final_url": "https://www.iubenda.com/en/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 375812,
+      "truncated": false,
+      "body_sha256": "14d38d2c5b05a040cd6497f25b1e7e0f7269d6968d7cccbb6b5b1953b855547c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Compliance Solutions for Websites, Apps and Organizations | iubenda",
+      "duplicate_final": true,
+      "eligible": false
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/da/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:04:29.478387+00:00",
+      "final_url": "https://www.iubenda.com/da/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 367621,
+      "truncated": false,
+      "body_sha256": "c89a4ed1cff5a45c56c26de84544c16d82860b1f26cf44e584ae3fe446d7f1c3",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Compliancel\u00f8sninger til hjemmesider, apps og organisationer | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/app/da/start-generating",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/da/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:04:30.871772+00:00",
+      "final_url": "https://www.iubenda.com/app/da/signup?to=%2Fapp%2Fda%2Fonboarding",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:; connect-src 'self' https: *.iubenda.com s.swiftypecdn.com *.appcues.com *.appcues.net wss://*.appcues.com wss://*.appcues.net global.frcapi.com eu.frcapi.com properties: data: *.cardinaltrusted.com; base-uri 'self'; font-src 'self' https: fonts.gstatic.com data:; frame-src 'self' https: *.appcues.com; img-src 'self' https: *.iubenda.com cc.swiftype.com *.appcues.com *.appcues.net res.cloudinary.com cdn.jsdelivr.net heapanalytics.com blob: data:; object-src 'none'; script-src 'self' https: http: 'unsafe-eval' 'strict-dynamic' 'unsafe-inline' 'report-sample' 'nonce-8e0d5aaa210d611747c03dcd926239bbe8f886c92d2b2f966c87448b67dd956e'; style-src 'self' https: 'unsafe-inline' *.iubenda.com fast.wistia.net s.swiftypecdn.com *.appcues.com *.appcues.net fonts.googleapis.com fonts.google.com; media-src 'self' https: blob: data:; report-uri /app/csp_reports"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 51209,
+      "truncated": false,
+      "body_sha256": "38ad8a06b50b2e90a7d531c5d3a56ad6c96f1cdee67bedf680c1187aacdbfe8e",
+      "redirect_chain": [
+        {
+          "url": "https://www.iubenda.com/app/da/start-generating",
+          "status": 302,
+          "location": "https://www.iubenda.com/app/da/generer",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' https:; connect-src 'self' https: *.iubenda.com s.swiftypecdn.com *.appcues.com *.appcues.net wss://*.appcues.com wss://*.appcues.net global.frcapi.com eu.frcapi.com properties: data: *.cardinaltrusted.com; base-uri 'self'; font-src 'self' https: fonts.gstatic.com data:; frame-src 'self' https: *.appcues.com; img-src 'self' https: *.iubenda.com cc.swiftype.com *.appcues.com *.appcues.net res.cloudinary.com cdn.jsdelivr.net heapanalytics.com blob: data:; object-src 'none'; script-src 'self' https: http: 'unsafe-eval' 'strict-dynamic' 'unsafe-inline' 'report-sample' 'nonce-a859a1ae123d508b212bf8ff4d401782392b71065f7f19b86e1a29b0e2823c42'; style-src 'self' https: 'unsafe-inline' *.iubenda.com fast.wistia.net s.swiftypecdn.com *.appcues.com *.appcues.net fonts.googleapis.com fonts.google.com; media-src 'self' https: blob: data:; report-uri /app/csp_reports"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        },
+        {
+          "url": "https://www.iubenda.com/app/da/generer",
+          "status": 302,
+          "location": "https://www.iubenda.com/app/da/signup?to=%2Fapp%2Fda%2Fonboarding",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' https:; connect-src 'self' https: *.iubenda.com s.swiftypecdn.com *.appcues.com *.appcues.net wss://*.appcues.com wss://*.appcues.net global.frcapi.com eu.frcapi.com properties: data: *.cardinaltrusted.com; base-uri 'self'; font-src 'self' https: fonts.gstatic.com data:; frame-src 'self' https: *.appcues.com; img-src 'self' https: *.iubenda.com cc.swiftype.com *.appcues.com *.appcues.net res.cloudinary.com cdn.jsdelivr.net heapanalytics.com blob: data:; object-src 'none'; script-src 'self' https: http: 'unsafe-eval' 'strict-dynamic' 'unsafe-inline' 'report-sample' 'nonce-a0b32dd69e95472bc0d5f426b77683c06d5f23799db3ec0975d8a4434d67822d'; style-src 'self' https: 'unsafe-inline' *.iubenda.com fast.wistia.net s.swiftypecdn.com *.appcues.com *.appcues.net fonts.googleapis.com fonts.google.com; media-src 'self' https: blob: data:; report-uri /app/csp_reports"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Tilmeld dig | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/privacy-policy/98211962",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/da/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:04:31.458267+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.iubenda.com/privacy-policy/98211962",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/de/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:04:31.458969+00:00",
+      "final_url": "https://www.iubenda.com/de/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 364612,
+      "truncated": false,
+      "body_sha256": "add5cff3b85bef4af46fadaa25c24285de07972f350b5da4993e48481b3f5c27",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Datenschutz-Software & Consent Management Plattform | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/es/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:04:31.935315+00:00",
+      "final_url": "https://www.iubenda.com/es/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 365515,
+      "truncated": false,
+      "body_sha256": "6e382b2bb63b8921f97d33a745f7b8b4df507860f6672ff756ec5657f432e685",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Soluciones de conformidad para sitios web, apps y organizaciones | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/fr/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:04:32.450708+00:00",
+      "final_url": "https://www.iubenda.com/fr/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 366190,
+      "truncated": false,
+      "body_sha256": "26c8c0a1c7a6ab20c3ccdc71b65411a9320cc4b1747a7060a286769578e95ea2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Solutions de conformit\u00e9 pour vos sites web, applications et organisations | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/it/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:04:32.960591+00:00",
+      "final_url": "https://www.iubenda.com/it/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 363196,
+      "truncated": false,
+      "body_sha256": "f799899dd53f96ad5bfd08afda353ddd9b72a3398d2839413cacd2207c5708dd",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Homepage - iubenda - Compliance Solutions for Websites, Apps and Organizations | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/nl/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:04:33.466812+00:00",
+      "final_url": "https://www.iubenda.com/nl/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 365218,
+      "truncated": false,
+      "body_sha256": "1320fcfa29b0384981940b97761f9dacbc7a6752e4f2d524de2de815279d0dbc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Compliance-oplossingen voor websites, apps en organisaties | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/pt-br/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:04:33.980279+00:00",
+      "final_url": "https://www.iubenda.com/pt-br/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 363012,
+      "truncated": false,
+      "body_sha256": "26adb2e11ae9ec00f2d42deff96de7aa2138bec90a4ab55fdd80680cccb70808",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Solu\u00e7\u00f5es de conformidade para sites, aplicativos e organiza\u00e7\u00f5es | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/pt-pt/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:04:34.509635+00:00",
+      "final_url": "https://www.iubenda.com/pt-pt/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 364509,
+      "truncated": false,
+      "body_sha256": "ca2aa0964e6a621aeb0ce89bda63189c74452662a0a3801e1d0aa1717175e18a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Solu\u00e7\u00f5es de Conformidade para websites, aplica\u00e7\u00f5es e organiza\u00e7\u00f5es | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/terms-and-conditions/39701710",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:04:35.033077+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.iubenda.com/terms-and-conditions/39701710",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/blog/",
+      "depth": 1,
+      "parent_url": "https://www.iubenda.com/en/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:04:36.279849+00:00",
+      "final_url": "https://www.iubenda.com/en/blog/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 291539,
+      "truncated": false,
+      "body_sha256": "03af2a4c478b91c20155e400e5720adf3f7bb6dd0387525bcf3041d7212551de",
+      "redirect_chain": [
+        {
+          "url": "https://www.iubenda.com/blog/",
+          "status": 301,
+          "location": "/en/blog/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Blog | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/app/da",
+      "depth": 3,
+      "parent_url": "https://www.iubenda.com/app/da/signup?to=%2Fapp%2Fda%2Fonboarding",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:04:37.154919+00:00",
+      "final_url": "https://www.iubenda.com/app/da/login",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src 'self' https:; connect-src 'self' https: *.iubenda.com s.swiftypecdn.com *.appcues.com *.appcues.net wss://*.appcues.com wss://*.appcues.net global.frcapi.com eu.frcapi.com properties: data: *.cardinaltrusted.com; base-uri 'self'; font-src 'self' https: fonts.gstatic.com data:; frame-src 'self' https: *.appcues.com; img-src 'self' https: *.iubenda.com cc.swiftype.com *.appcues.com *.appcues.net res.cloudinary.com cdn.jsdelivr.net heapanalytics.com blob: data:; object-src 'none'; script-src 'self' https: http: 'unsafe-eval' 'strict-dynamic' 'unsafe-inline' 'report-sample' 'nonce-21138ac1b3ffc6af5559d6aa9788fc805573af8eb354798e1c61fb86d3f92d9d'; style-src 'self' https: 'unsafe-inline' *.iubenda.com fast.wistia.net s.swiftypecdn.com *.appcues.com *.appcues.net fonts.googleapis.com fonts.google.com; media-src 'self' https: blob: data:; report-uri /app/csp_reports"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=31536000; includeSubDomains"
+        ]
+      },
+      "body_bytes": 48162,
+      "truncated": false,
+      "body_sha256": "b3e6f98c962225ea5b23e0a9d6a8d828fc9f3e5a8862db4e5536bf35c649f725",
+      "redirect_chain": [
+        {
+          "url": "https://www.iubenda.com/app/da",
+          "status": 302,
+          "location": "https://www.iubenda.com/app/da/login",
+          "headers": {
+            "content-security-policy": [
+              "default-src 'self' https:; connect-src 'self' https: *.iubenda.com s.swiftypecdn.com *.appcues.com *.appcues.net wss://*.appcues.com wss://*.appcues.net global.frcapi.com eu.frcapi.com properties: data: *.cardinaltrusted.com; base-uri 'self'; font-src 'self' https: fonts.gstatic.com data:; frame-src 'self' https: *.appcues.com; img-src 'self' https: *.iubenda.com cc.swiftype.com *.appcues.com *.appcues.net res.cloudinary.com cdn.jsdelivr.net heapanalytics.com blob: data:; object-src 'none'; script-src 'self' https: http: 'unsafe-eval' 'strict-dynamic' 'unsafe-inline' 'report-sample' 'nonce-79167169de8396c033d0d98419f96f92a71fe8c904d6107a707f9349293a8cf5'; style-src 'self' https: 'unsafe-inline' *.iubenda.com fast.wistia.net s.swiftypecdn.com *.appcues.com *.appcues.net fonts.googleapis.com fonts.google.com; media-src 'self' https: blob: data:; report-uri /app/csp_reports"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=31536000; includeSubDomains"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Log p\u00e5 | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/da/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/da/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:04:37.646752+00:00",
+      "final_url": "https://www.iubenda.com/da/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 247487,
+      "truncated": false,
+      "body_sha256": "7ce6353dc74b11626ab9a36b6da5df9d0bb3894708e4eb5c1900e70e48f80352",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/de/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/de/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:04:38.138399+00:00",
+      "final_url": "https://www.iubenda.com/de/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 248396,
+      "truncated": false,
+      "body_sha256": "505a68be4de8d6a7be2b6c15b438cce9df716352c3034a3963769d2a4086ad34",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/privacy-policy/78728009",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/de/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:04:41.121533+00:00",
+      "error": "robots_denied",
+      "final_url": "https://www.iubenda.com/privacy-policy/78728009",
+      "redirect_chain": [],
+      "html": false,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/es/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/es/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:04:41.124106+00:00",
+      "final_url": "https://www.iubenda.com/es/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 248042,
+      "truncated": false,
+      "body_sha256": "538394429b870e752c246ee540a8ac26aef652d8b30331db7c9130dba7fefbe4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/fr/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/fr/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:04:41.446462+00:00",
+      "final_url": "https://www.iubenda.com/fr/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 249117,
+      "truncated": false,
+      "body_sha256": "f901970995f6985d9ed1938dbe0d149385430bce2512591ab2927396cb9a8275",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/en/app-developers/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/fr/",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:04:43.303917+00:00",
+      "final_url": "https://www.iubenda.com/en/mobile/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 295000,
+      "truncated": false,
+      "body_sha256": "f7fb3031012892f8935bfb0a7617e8ba97c4367281e196becf6d76b6a681703d",
+      "redirect_chain": [
+        {
+          "url": "https://www.iubenda.com/en/app-developers/",
+          "status": 301,
+          "location": "/en/mobile/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": [
+              "max-age=63072000"
+            ]
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Compliance Solutions for Mobile Apps | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/it/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/it/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:04:43.687488+00:00",
+      "final_url": "https://www.iubenda.com/it/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 250107,
+      "truncated": false,
+      "body_sha256": "3567131ded9f0904865050f1d20c5412f9978f3f33cdd78edf80eb79e2d1b1a6",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | Compliance Solutions for Websites, Apps and Organizations | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/nl/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/nl/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:04:44.170670+00:00",
+      "final_url": "https://www.iubenda.com/nl/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 248249,
+      "truncated": false,
+      "body_sha256": "6e70bb25cc6abb2816be5ed2d4bb367303e35b524c01495e28e1999728cea90a",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "2070",
+      "domain": "iubenda.com",
+      "stratum": "1001-10000",
+      "requested_url": "https://www.iubenda.com/pt-br/help/",
+      "depth": 2,
+      "parent_url": "https://www.iubenda.com/pt-br/",
+      "attempt": 24,
+      "timestamp": "2026-12-06T02:04:46.952794+00:00",
+      "final_url": "https://www.iubenda.com/pt-br/help/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": [
+          "max-age=63072000"
+        ]
+      },
+      "body_bytes": 247968,
+      "truncated": false,
+      "body_sha256": "2ef06226f583431e936641f95707e08eb907df472c0104e2f9690dca150ef0cf",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "Help Articles | iubenda",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://iubenda.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:26.665320+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.iubenda.com/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://iubenda.com/robots.txt",
+          "status": 301,
+          "location": "https://www.iubenda.com/robots.txt"
+        }
+      ],
+      "body_sha256": "fee1bf0b44d52164e012d1b2d3308ad76727a1a09105cf1ab2114ef1ad441893",
+      "body": "# Do not add a named User-agent group without copying every rule into it.\n# Re-validate with a Google-spec parser before shipping.\nUser-agent: *\n# --- Blog feeds, comments, trackbacks ---\n# Keep the $ anchors and the trailing-slash pairs.\nDisallow: /*/blog/feed$\nDisallow: /*/blog/feed/\nDisallow: /*/blog/*/feed$\nDisallow: /*/blog/*/feed/\nDisallow: /*/blog/comments$\nDisallow: /*/blog/comments/\nDisallow: /*/blog/*/comments$\nDisallow: /*/blog/*/comments/\nDisallow: /*/blog/trackback$\nDisallow: /*/blog/trackback/\nDisallow: /*/blog/*/trackback$\nDisallow: /*/blog/*/trackback/\nDisallow: /blog/cgi-bin\n# --- Admin ---\nDisallow: /wp-admin/\nDisallow: /*/wp-admin/\nAllow: /wp-admin/admin-ajax.php\nAllow: /*/wp-admin/admin-ajax.php\n# --- Internal paths ---\n# Do not remove these lines.\nDisallow: /dummy/\nDisallow: /whistleblowing-form/\nDisallow: /private-promo/\nDisallow: /*/private-promo/\n# --- Document generator ---\n# Keep the trailing slashes. Do not enumerate locales.\nDisallow: /app/*/privacy-policy-generator/\nDisallow: /app/*/generatore-privacy-policy/\nDisallow: /app/*/genera-tus-documentos/\n# --- App ---\n# Do not add a blanket Disallow: /app/ and do not block login, signup or pricing paths.\nDisallow: /app/*/account\nDisallow: /app/*/billing/\nDisallow: /app/*/cookie-analytics\nDisallow: /app/*/dashboard\nDisallow: /app/*/flow/\nDisallow: /app/*/love_and_rewards\nDisallow: /app/*/purchase\nDisallow: /app/*/recover_pwd\nDisallow: /app/*/redemption\nDisallow: /*/cookie_solutions/new\n# --- App URL parameters ---\nDisallow: /app/*?*redirectUrl=\nDisallow: /app/*?*wizard=true\nDisallow: /app/*?*appcues_flow=\nDisallow: /app/*?*appcue=\n# --- User-generated client documents ---\n# Interim measure.\nDisallow: /privacy-policy/\nDisallow: /cookie-policy/\nDisallow: /terms-and-conditions/\nDisallow: /termini-e-condizioni/\nDisallow: /condiciones-de-uso/\nDisallow: /conditions-generales/\nDisallow: /nutzungsbedingungen/\nDisallow: /termos-e-condicoes/\nDisallow: /gebruiksvoorwaarden/\nDisallow: /polozhyeniya-i-usloviya/\nDisallow: /vilkar-og-betingelser/\nDisallow: /villkor-och-bestammelse/\nDisallow: /zasady-i-warunki/\nDisallow: /roi-kai-propothsei/\nDisallow: /podminky/\n# --- Sitemaps ---\nSitemap: https://www.iubenda.com/sitemap_index.xml"
+    },
+    {
+      "url": "https://www.iubenda.com/robots.txt",
+      "timestamp": "2026-12-06T02:04:27.154020+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.iubenda.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "fee1bf0b44d52164e012d1b2d3308ad76727a1a09105cf1ab2114ef1ad441893",
+      "body": "# Do not add a named User-agent group without copying every rule into it.\n# Re-validate with a Google-spec parser before shipping.\nUser-agent: *\n# --- Blog feeds, comments, trackbacks ---\n# Keep the $ anchors and the trailing-slash pairs.\nDisallow: /*/blog/feed$\nDisallow: /*/blog/feed/\nDisallow: /*/blog/*/feed$\nDisallow: /*/blog/*/feed/\nDisallow: /*/blog/comments$\nDisallow: /*/blog/comments/\nDisallow: /*/blog/*/comments$\nDisallow: /*/blog/*/comments/\nDisallow: /*/blog/trackback$\nDisallow: /*/blog/trackback/\nDisallow: /*/blog/*/trackback$\nDisallow: /*/blog/*/trackback/\nDisallow: /blog/cgi-bin\n# --- Admin ---\nDisallow: /wp-admin/\nDisallow: /*/wp-admin/\nAllow: /wp-admin/admin-ajax.php\nAllow: /*/wp-admin/admin-ajax.php\n# --- Internal paths ---\n# Do not remove these lines.\nDisallow: /dummy/\nDisallow: /whistleblowing-form/\nDisallow: /private-promo/\nDisallow: /*/private-promo/\n# --- Document generator ---\n# Keep the trailing slashes. Do not enumerate locales.\nDisallow: /app/*/privacy-policy-generator/\nDisallow: /app/*/generatore-privacy-policy/\nDisallow: /app/*/genera-tus-documentos/\n# --- App ---\n# Do not add a blanket Disallow: /app/ and do not block login, signup or pricing paths.\nDisallow: /app/*/account\nDisallow: /app/*/billing/\nDisallow: /app/*/cookie-analytics\nDisallow: /app/*/dashboard\nDisallow: /app/*/flow/\nDisallow: /app/*/love_and_rewards\nDisallow: /app/*/purchase\nDisallow: /app/*/recover_pwd\nDisallow: /app/*/redemption\nDisallow: /*/cookie_solutions/new\n# --- App URL parameters ---\nDisallow: /app/*?*redirectUrl=\nDisallow: /app/*?*wizard=true\nDisallow: /app/*?*appcues_flow=\nDisallow: /app/*?*appcue=\n# --- User-generated client documents ---\n# Interim measure.\nDisallow: /privacy-policy/\nDisallow: /cookie-policy/\nDisallow: /terms-and-conditions/\nDisallow: /termini-e-condizioni/\nDisallow: /condiciones-de-uso/\nDisallow: /conditions-generales/\nDisallow: /nutzungsbedingungen/\nDisallow: /termos-e-condicoes/\nDisallow: /gebruiksvoorwaarden/\nDisallow: /polozhyeniya-i-usloviya/\nDisallow: /vilkar-og-betingelser/\nDisallow: /villkor-och-bestammelse/\nDisallow: /zasady-i-warunki/\nDisallow: /roi-kai-propothsei/\nDisallow: /podminky/\n# --- Sitemaps ---\nSitemap: https://www.iubenda.com/sitemap_index.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.iubenda.com",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 23.68
+}

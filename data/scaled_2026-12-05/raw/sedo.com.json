@@ -1,0 +1,37 @@
+{
+  "site": {
+    "rank": "759",
+    "domain": "sedo.com",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "759",
+      "domain": "sedo.com",
+      "stratum": "101-1000",
+      "requested_url": "https://sedo.com/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:36.292460+00:00",
+      "error": "timeout: The read operation timed out",
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://sedo.com/robots.txt",
+      "timestamp": "2026-12-06T02:02:36.903308+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://sedo.com/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "0d10cf2911f16a17d3f6d56a8041a2082ca1319fe8f54762284539411e28fc59",
+      "body": "Sitemap: https://sedo.com/fileadmin/sitemaps/sitemap.xml\n\nUser-agent: *\nDisallow: /datenbank\nDisallow: /logs\nDisallow: /img\nDisallow: /cgi-bin\nDisallow: /auction\nDisallow: /search\nDisallow: /auth\nDisallow: /store\nAllow: /search/details/\n\nUser-agent: Riddler\nDisallow: /\n"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": null,
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 13.31
+}

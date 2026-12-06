@@ -1,0 +1,84 @@
+{
+  "site": {
+    "rank": "844",
+    "domain": "focus.de",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "844",
+      "domain": "focus.de",
+      "stratum": "101-1000",
+      "requested_url": "https://focus.de/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:54.283118+00:00",
+      "final_url": "https://www.focus.de/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "headers": {
+        "content-security-policy": [],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "510970822bdcf8be00891b0a2e610b4814f583ab497c7cb1232820252620c645",
+      "redirect_chain": [
+        {
+          "url": "https://focus.de/",
+          "status": 301,
+          "location": "https://www.focus.de/",
+          "headers": {
+            "content-security-policy": [],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://focus.de/robots.txt",
+      "timestamp": "2026-12-06T02:02:53.823506+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.focus.de/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://focus.de/robots.txt",
+          "status": 301,
+          "location": "https://www.focus.de/robots.txt"
+        }
+      ],
+      "body_sha256": "69aa6be1f5c7ec6a591cc738b51dc60546bc6728ed1a2054d2bd41688c2ae912",
+      "body": "# robots.txt for https://www.focus.de .\n# Gibt an, welche Unterverzeichnisse nicht durch Crawler durchsucht werden sollen\n\nUser-agent: *\nDisallow: /test/\nDisallow: /*/test/\nDisallow: /service/archiv/\nDisallow: /incoming/\nAllow: /incoming/*.ece$\nAllow: /incoming/archiv/*_id_*.html$\nDisallow: /apple-app-site-association\nDisallow: /src/js/spmsg*\n\nUser-agent: Mediapartners-Google\nAllow: /\n\n# Block shady crawlers\n# Block MegaIndex.ru crawler\nUser-agent: MegaIndex.ru\nDisallow: /\n# Block trendkite-akashic-crawler\nUser-agent: trendkite-akashic-crawler\nDisallow: /\n\n# ===========================================\n# Blocked AI crawlers used for model training\n# ===========================================\nUser-agent: Amazonbot\nDisallow: /\nUser-agent: Anchor Browser\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: Google-CloudVertexBot\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: meta-externalagent\nDisallow: /\nUser-agent: Novellum\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\nUser-agent: ProRataInc\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\n\n# ===========================================\n# Allowed AI crawlers (chat interfaces, search,\n# or explicit exceptions like Google-Extended, Alexa)\n# ===========================================\n#Googlebot\n#Bingbot\n#ChatGPT-User\n#Claude-SearchBot\n#Claude-User\n#Applebot\n#PerplexityBot\n#OAI-SearchBot\n#archive.org_bot\n#DuckAssistBot\n#MistralAI-User\n#Manus Bot\n#Perplexity-User\n#Google-Extended\n#AlexaWebCrawler\n#AlexaCrawler\n#Meta-ExternalFetcher\n\nSitemap: https://gutscheine.focus.de/sitemap.xml"
+    },
+    {
+      "url": "https://www.focus.de/robots.txt",
+      "timestamp": "2026-12-06T02:02:54.283008+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.focus.de/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "69aa6be1f5c7ec6a591cc738b51dc60546bc6728ed1a2054d2bd41688c2ae912",
+      "body": "# robots.txt for https://www.focus.de .\n# Gibt an, welche Unterverzeichnisse nicht durch Crawler durchsucht werden sollen\n\nUser-agent: *\nDisallow: /test/\nDisallow: /*/test/\nDisallow: /service/archiv/\nDisallow: /incoming/\nAllow: /incoming/*.ece$\nAllow: /incoming/archiv/*_id_*.html$\nDisallow: /apple-app-site-association\nDisallow: /src/js/spmsg*\n\nUser-agent: Mediapartners-Google\nAllow: /\n\n# Block shady crawlers\n# Block MegaIndex.ru crawler\nUser-agent: MegaIndex.ru\nDisallow: /\n# Block trendkite-akashic-crawler\nUser-agent: trendkite-akashic-crawler\nDisallow: /\n\n# ===========================================\n# Blocked AI crawlers used for model training\n# ===========================================\nUser-agent: Amazonbot\nDisallow: /\nUser-agent: Anchor Browser\nDisallow: /\nUser-agent: Bytespider\nDisallow: /\nUser-agent: CCBot\nDisallow: /\nUser-agent: ClaudeBot\nDisallow: /\nUser-agent: FacebookBot\nDisallow: /\nUser-agent: Google-CloudVertexBot\nDisallow: /\nUser-agent: GPTBot\nDisallow: /\nUser-agent: meta-externalagent\nDisallow: /\nUser-agent: Novellum\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\nUser-agent: ProRataInc\nDisallow: /\nUser-agent: Timpibot\nDisallow: /\nUser-agent: FriendlyCrawler\nDisallow: /\n\n# ===========================================\n# Allowed AI crawlers (chat interfaces, search,\n# or explicit exceptions like Google-Extended, Alexa)\n# ===========================================\n#Googlebot\n#Bingbot\n#ChatGPT-User\n#Claude-SearchBot\n#Claude-User\n#Applebot\n#PerplexityBot\n#OAI-SearchBot\n#archive.org_bot\n#DuckAssistBot\n#MistralAI-User\n#Manus Bot\n#Perplexity-User\n#Google-Extended\n#AlexaWebCrawler\n#AlexaCrawler\n#Meta-ExternalFetcher\n\nSitemap: https://gutscheine.focus.de/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 0,
+  "canonical_origin": [
+    "https",
+    "www.focus.de",
+    443
+  ],
+  "stop_reason": "frontier_exhausted",
+  "elapsed_seconds": 2.53
+}

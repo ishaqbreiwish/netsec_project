@@ -1,0 +1,789 @@
+{
+  "site": {
+    "rank": "637",
+    "domain": "bitrix24.ru",
+    "stratum": "101-1000"
+  },
+  "rows": [
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://bitrix24.ru/",
+      "depth": 0,
+      "parent_url": "",
+      "attempt": 1,
+      "timestamp": "2026-12-06T02:02:07.139053+00:00",
+      "final_url": "https://www.bitrix24.ru/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 626117,
+      "truncated": false,
+      "body_sha256": "dd903934c128e8e4017f296fa62074d95342cec87ab66b28a11ca34d67656c6f",
+      "redirect_chain": [
+        {
+          "url": "https://bitrix24.ru/",
+          "status": 301,
+          "location": "https://www.bitrix24.ru/",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u043f\u043e\u043c\u043e\u0433\u0430\u0435\u0442 \u0431\u0438\u0437\u043d\u0435\u0441\u0443 \u0440\u0430\u0431\u043e\u0442\u0430\u0442\u044c",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/create.php",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 2,
+      "timestamp": "2026-12-06T02:02:08.306774+00:00",
+      "final_url": "https://www.bitrix24.ru/create.php",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.bitrix24.ru/create.php",
+          "status": 301,
+          "location": "https://auth2.bitrix24.net/create/?user_lang=ru&client_id=site.53889571c72cf8.19427820&bx_guest_id=422665142&bx_user_agent=HeaderConsistencyResearch%2F1.0+%28public-page+academic+measurement%3B+no+login%29",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/auth.php",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 3,
+      "timestamp": "2026-12-06T02:02:08.974277+00:00",
+      "final_url": "https://www.bitrix24.ru/auth.php",
+      "status": 301,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 0,
+      "truncated": false,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "redirect_chain": [
+        {
+          "url": "https://www.bitrix24.ru/auth.php",
+          "status": 301,
+          "location": "https://auth2.bitrix24.net/authorization/?client_id=site.53889571c72cf8.19427820",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "error": "redirect_out_of_scope",
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/features/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 4,
+      "timestamp": "2026-12-06T02:02:09.246644+00:00",
+      "final_url": "https://www.bitrix24.ru/features/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 571180,
+      "truncated": false,
+      "body_sha256": "765700864511b4372b6478b12f080606c2f11dfcd8514faf8eade3c012a9e924",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u0412\u043e\u0437\u043c\u043e\u0436\u043d\u043e\u0441\u0442\u0438 \u0438 \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u0435, \u0447\u0442\u043e \u0432\u0445\u043e\u0434\u0438\u0442, \u0444\u0443\u043d\u043a\u0446\u0438\u0438",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/apps/category/sites/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 5,
+      "timestamp": "2026-12-06T02:02:10.637358+00:00",
+      "final_url": "https://www.bitrix24.ru/apps/category/sites/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 817687,
+      "truncated": false,
+      "body_sha256": "cebff6441497ee412ae8c0af5cf44939b53675a93698ab1cb0636062cbee5071",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u041c\u0430\u0440\u043a\u0435\u0442\u043f\u043b\u0435\u0439\u0441: \u0421\u0430\u0439\u0442\u044b \u0438 \u043c\u0430\u0433\u0430\u0437\u0438\u043d\u044b",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/solutions/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 6,
+      "timestamp": "2026-12-06T02:02:11.671463+00:00",
+      "final_url": "https://www.bitrix24.ru/solutions/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 514237,
+      "truncated": false,
+      "body_sha256": "77b5fb845ae1244980c2d7f085f53b88cbc064e6938ca229d2f525c6898a4062",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0420\u0435\u0448\u0435\u043d\u0438\u044f \u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u0434\u043b\u044f \u0431\u0438\u0437\u043d\u0435\u0441\u0430 \u2014 CRM, \u0437\u0430\u0434\u0430\u0447\u0438, \u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u0438 \u0438 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0430\u0446\u0438\u044f",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/enterprise/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 7,
+      "timestamp": "2026-12-06T02:02:12.650528+00:00",
+      "final_url": "https://www.bitrix24.ru/enterprise/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 496376,
+      "truncated": false,
+      "body_sha256": "c8ddd5f28de76d0bbba71d7039e5eda443ee948575ae241d0c9ec2115df2ea54",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u042d\u043d\u0442\u0435\u0440\u043f\u0440\u0430\u0439\u0437: \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430 \u0434\u043b\u044f \u043a\u0440\u0443\u043f\u043d\u043e\u0433\u043e \u0431\u0438\u0437\u043d\u0435\u0441\u0430",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/partners/cases/type__ent/",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/enterprise/",
+      "attempt": 8,
+      "timestamp": "2026-12-06T02:02:13.276569+00:00",
+      "final_url": "https://www.bitrix24.ru/partners/cases/type__ent/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 455610,
+      "truncated": false,
+      "body_sha256": "438b4ed3e20008fb015e841a97a87631eda00be6255acd618972c04fb23282f9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u041a\u0435\u0439\u0441\u044b \u0432\u043d\u0435\u0434\u0440\u0435\u043d\u0438\u044f \u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u042d\u043d\u0442\u0435\u0440\u043f\u0440\u0430\u0439\u0437",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/prices/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 9,
+      "timestamp": "2026-12-06T02:02:13.793450+00:00",
+      "final_url": "https://www.bitrix24.ru/prices/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 2000001,
+      "truncated": true,
+      "body_sha256": "52fe6d0e0db0447e3906b010d5c17e5b3121175f45e921d354b832f04ff41fe1",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "",
+      "duplicate_final": false,
+      "eligible": false
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/reviews/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 10,
+      "timestamp": "2026-12-06T02:02:16.355699+00:00",
+      "final_url": "https://www.bitrix24.ru/reviews/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 583406,
+      "truncated": false,
+      "body_sha256": "02ea1507d90bc1dbd039bd46a16dc5dc1d53d151880b313c10fa1c7c718ccee4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u041e\u0442\u0437\u044b\u0432\u044b \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u0435\u0439 \u043e \u0411\u0438\u0442\u0440\u0438\u043a\u044124",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/journal/vaybkoding-bukhgalterii-avtomatizatsiya-raschetov/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 11,
+      "timestamp": "2026-12-06T02:02:17.530122+00:00",
+      "final_url": "https://www.bitrix24.ru/journal/vaybkoding-bukhgalterii-avtomatizatsiya-raschetov/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 549957,
+      "truncated": false,
+      "body_sha256": "c48ff0ea63f3306d91c4009849b215256145b7ed6872db39d3a8267f28326a14",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0412\u0430\u0439\u0431\u043a\u043e\u0434\u0438\u043d\u0433 \u0432 \u0431\u0443\u0445\u0433\u0430\u043b\u0442\u0435\u0440\u0438\u0438: \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0437\u0430\u0446\u0438\u044f \u0440\u0430\u0441\u0447\u0435\u0442\u043e\u0432 \u0441 \u0418\u0418",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/training/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 12,
+      "timestamp": "2026-12-06T02:02:18.489043+00:00",
+      "final_url": "https://www.bitrix24.ru/training/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 475568,
+      "truncated": false,
+      "body_sha256": "4bbfdb53da014a5ec5b10cbaa810c674e066f1360b9216538e79fe5a529aa82e",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u043e\u0435 \u043e\u043d\u043b\u0430\u0439\u043d-\u043e\u0431\u0443\u0447\u0435\u043d\u0438\u0435 CRM \u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u043a\u0443\u0440\u0441\u044b \u0434\u043b\u044f \u044d\u0444\u0444\u0435\u043a\u0442\u0438\u0432\u043d\u043e\u0439 \u0440\u0430\u0431\u043e\u0442\u044b",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/about/subscribe.php",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/training/",
+      "attempt": 13,
+      "timestamp": "2026-12-06T02:02:19.489852+00:00",
+      "final_url": "https://www.bitrix24.ru/about/subscribe.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 457301,
+      "truncated": false,
+      "body_sha256": "27d950afb80f4698f566c02040b39a477565cf4a0b6b6d598d32d5047d5fc294",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u041f\u043e\u0434\u043f\u0438\u0441\u043a\u0430",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/support/webinars.php",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 14,
+      "timestamp": "2026-12-06T02:02:20.567172+00:00",
+      "final_url": "https://www.bitrix24.ru/support/webinars.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 460666,
+      "truncated": false,
+      "body_sha256": "30232dda7944624be24f14a44f5421329e91de0fc3bc09e0f890cd8c13ee92dc",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0435 \u0432\u0435\u0431\u0438\u043d\u0430\u0440\u044b \u043f\u043e \u0411\u0438\u0442\u0440\u0438\u043a\u044124",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/events/webinars/meetup-08122026.php",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/support/webinars.php",
+      "attempt": 15,
+      "timestamp": "2026-12-06T02:02:21.566233+00:00",
+      "final_url": "https://www.bitrix24.ru/events/webinars/meetup-08122026.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 455218,
+      "truncated": false,
+      "body_sha256": "ac9dcea02deee011654f00f07b0f139b33626c17b04f51265433052882b7c1c4",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u041e\u043d\u043b\u0430\u0439\u043d-\u043c\u0438\u0442\u0430\u043f \u00ab\u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u041a\u043e\u0432\u043e\u0440\u043a/\u041a\u043e\u0434: \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u044f \u043f\u043e\u0434 \u0441\u0432\u043e\u0439 \u0431\u0438\u0437\u043d\u0435\u0441\u00bb 8 \u0434\u0435\u043a\u0430\u0431\u0440\u044f, \u0441 11:00 \u0434\u043e 12:00 \u043f\u043e \u041c\u043e\u0441\u043a\u0432\u0435 | \u0411\u0438\u0442\u0440\u0438\u043a\u044124",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/security/",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 16,
+      "timestamp": "2026-12-06T02:02:22.666204+00:00",
+      "final_url": "https://www.bitrix24.ru/security/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 532224,
+      "truncated": false,
+      "body_sha256": "70b03a8c234e878199d327469e97a9fa8205774bc4fcae50071abf2447b0f51f",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0435\u0437\u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u044c \u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u2014 \u0437\u0430\u0449\u0438\u0442\u0430 \u0434\u0430\u043d\u043d\u044b\u0445 \u0438 \u0438\u043d\u0444\u0440\u0430\u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u044b \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0438",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/abuse/sites.php",
+      "depth": 1,
+      "parent_url": "https://www.bitrix24.ru/",
+      "attempt": 17,
+      "timestamp": "2026-12-06T02:02:23.641025+00:00",
+      "final_url": "https://www.bitrix24.ru/about/sites.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 459206,
+      "truncated": false,
+      "body_sha256": "6cb6c16cec8e701236825ac041f87b90a04e9f3f7c5a0b6a0d7a0405f3c61345",
+      "redirect_chain": [
+        {
+          "url": "https://www.bitrix24.ru/abuse/sites.php",
+          "status": 301,
+          "location": "https://www.bitrix24.ru/about/sites.php",
+          "headers": {
+            "content-security-policy": [
+              "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+            ],
+            "content-security-policy-report-only": [],
+            "strict-transport-security": []
+          }
+        }
+      ],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u041f\u0440\u0430\u0432\u0438\u043b\u0430 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0411\u0438\u0442\u0440\u0438\u043a\u044124.\u0421\u0430\u0439\u0442\u044b | \u0411\u0438\u0442\u0440\u0438\u043a\u044124",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/partners/cases/video.php",
+      "depth": 3,
+      "parent_url": "https://www.bitrix24.ru/partners/cases/type__ent/",
+      "attempt": 18,
+      "timestamp": "2026-12-06T02:02:24.218342+00:00",
+      "final_url": "https://www.bitrix24.ru/partners/cases/video.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 516092,
+      "truncated": false,
+      "body_sha256": "34f271b614cd4c744b96446efcd0863adbadf87b5a341136f3607f1d64691f35",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0412\u0438\u0434\u0435\u043e\u043a\u0435\u0439\u0441\u044b \u043f\u0430\u0440\u0442\u043d\u0435\u0440\u043e\u0432 \u043f\u043e \u0432\u043d\u0435\u0434\u0440\u0435\u043d\u0438\u044e \u0411\u0438\u0442\u0440\u0438\u043a\u044124",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/apps/category/integrations/",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/apps/category/sites/",
+      "attempt": 19,
+      "timestamp": "2026-12-06T02:02:25.235026+00:00",
+      "final_url": "https://www.bitrix24.ru/apps/category/integrations/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 809642,
+      "truncated": false,
+      "body_sha256": "15e83d07152aaed12348c21c8cab9ece2f1f9f9f939529dd7470c32ca0533cc9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124 \u041c\u0430\u0440\u043a\u0435\u0442\u043f\u043b\u0435\u0439\u0441: \u0411\u0435\u0441\u043f\u043b\u0430\u0442\u043d\u044b\u0435 \u0440\u0435\u0448\u0435\u043d\u0438\u044f",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/features/box/box.php",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/solutions/",
+      "attempt": 20,
+      "timestamp": "2026-12-06T02:02:26.323798+00:00",
+      "final_url": "https://www.bitrix24.ru/features/box/box.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 533706,
+      "truncated": false,
+      "body_sha256": "cb1c11fef5d225d77c289900d88a418522e688102cdc1628c0bc312622250876",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u041a\u043e\u0440\u043e\u0431\u043e\u0447\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f \u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u0434\u043b\u044f \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438 \u041f\u041e \u0432 \u043a\u043e\u0440\u043e\u0431\u043a\u0435 \u043d\u0430 \u0441\u0432\u043e\u0435\u043c \u0441\u0435\u0440\u0432\u0435\u0440\u0435",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/prices/try_biz.php",
+      "depth": 3,
+      "parent_url": "https://www.bitrix24.ru/features/box/box.php",
+      "attempt": 21,
+      "timestamp": "2026-12-06T02:02:27.337662+00:00",
+      "final_url": "https://www.bitrix24.ru/prices/try_biz.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors *; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 452359,
+      "truncated": false,
+      "body_sha256": "bd0d3aba76c6060da0ac3ca2fef2524c8e4d05861f3d47eb7740194dd65ce7c9",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u041f\u0440\u043e\u0431\u043d\u0430\u044f \u0432\u0435\u0440\u0441\u0438\u044f \u043d\u0430 30 \u0434\u043d\u0435\u0439",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/reviews/lesnoy-peyzazh.php",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/reviews/",
+      "attempt": 22,
+      "timestamp": "2026-12-06T02:02:28.415695+00:00",
+      "final_url": "https://www.bitrix24.ru/reviews/lesnoy-peyzazh.php",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 466197,
+      "truncated": false,
+      "body_sha256": "d57bcb49500059a11325b7d65747a66b6db918a3bc4db657852b1acb352f70a2",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0438\u0442\u0440\u0438\u043a\u044124: \u041e\u0442\u0437\u044b\u0432 \u043e\u0442 \u043f\u043e\u0441\u0435\u043b\u043e\u043a \u00ab\u041b\u0435\u0441\u043d\u043e\u0439 \u041f\u0435\u0439\u0437\u0430\u0436\u00bb",
+      "duplicate_final": false,
+      "eligible": true
+    },
+    {
+      "rank": "637",
+      "domain": "bitrix24.ru",
+      "stratum": "101-1000",
+      "requested_url": "https://www.bitrix24.ru/journal/bukhgalteriya/",
+      "depth": 2,
+      "parent_url": "https://www.bitrix24.ru/journal/vaybkoding-bukhgalterii-avtomatizatsiya-raschetov/",
+      "attempt": 23,
+      "timestamp": "2026-12-06T02:02:29.437610+00:00",
+      "final_url": "https://www.bitrix24.ru/journal/bukhgalteriya/",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "headers": {
+        "content-security-policy": [
+          "default-src https: blob:; connect-src https: wss: blob:; font-src https: data:; frame-src https:; frame-ancestors 'self'; img-src https: blob: data:; media-src https: blob:; object-src https:; script-src 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'unsafe-inline' https:;"
+        ],
+        "content-security-policy-report-only": [],
+        "strict-transport-security": []
+      },
+      "body_bytes": 471302,
+      "truncated": false,
+      "body_sha256": "baf864dd678e9c042343b345fb351aba81bb3891269e3fa65d2d0de16bf9490c",
+      "redirect_chain": [],
+      "html": true,
+      "challenge_suspected": false,
+      "meta_csp": [],
+      "title": "\u0411\u0443\u0445\u0433\u0430\u043b\u0442\u0435\u0440\u0438\u044f | \u0411\u0438\u0442\u0440\u0438\u043a\u0441 24",
+      "duplicate_final": false,
+      "eligible": true
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://bitrix24.ru/robots.txt",
+      "timestamp": "2026-12-06T02:02:06.189559+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bitrix24.ru/robots.txt",
+      "redirect_chain": [
+        {
+          "url": "https://bitrix24.ru/robots.txt",
+          "status": 301,
+          "location": "https://www.bitrix24.ru/robots.txt"
+        }
+      ],
+      "body_sha256": "e1e88b45bfd15cdccc3aeeb0d24c8428b296e8b8bf572bb41c0221ab1aa206ed",
+      "body": "User-agent: *\nDisallow: /*?\nDisallow: /*&\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nAllow: /bitrix/cache/\nAllow: /bitrix/blocks/\nAllow: /bitrix/components/\nAllow: /bitrix/content_fonts/\nAllow: /bitrix/content_vendors/\nAllow: /bitrix/css/\nAllow: /bitrix/js/\nAllow: /bitrix/images/\nAllow: /bitrix/templates/\nAllow: /bitrix/panel/\nAllow: /local/components/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nSitemap: https://www.bitrix24.ru/sitemap.xml\n\nUser-agent: Yandex\nDisallow: /*?\nDisallow: /*&\nDisallow: /amp/\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nAllow: /bitrix/cache/\nAllow: /bitrix/blocks/\nAllow: /bitrix/components/\nAllow: /bitrix/content_fonts/\nAllow: /bitrix/content_vendors/\nAllow: /bitrix/css/\nAllow: /bitrix/js/\nAllow: /bitrix/images/\nAllow: /bitrix/templates/\nAllow: /bitrix/panel/\nAllow: /local/components/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nClean-param: PAGEN&c&pid&gclid&ID&category&partner_id&APP_SID&AUIClients&b24form_user&back_url_pub&back&citi&city&clid&competence&country&ELEMENT_CODE&etext&EVENT_TASK_ID&EVENT_TYPE&fbclid&from&ga&hl&h&ipoe&login&max_price&meeting_id&mess_code&min_price&module&nbsp&nm&order_product&orderId&original&p&p1&page&paymentId&poster_url&preset&q&redirect_uri&ref&response_type&shortlink&sig&siteId&spell&spm&tpclid&USER_CHECKWORD&ved&week_start&wprid&y_ref&yhid&sap-outbound-id&logout&SKIP_MOBILE&type&_gl /\nClean-param: free&mobile_compatible&installs&theme&level&office&country[]&city[] /\nClean-param: _ga&_gac&_se&access&action&activity&ajax_action&amp&bx_sender_conversion_id&bitrix_include_areas&error_description&help_project_type&analyticsLabel&back_url_admin&order_progress /\nClean-param: %3Bcity%5B0%5D&%3Fp&_&_currency&_dognoseId&_lang&_r&_ym_debug&a&account_number&advert&ajax&app&apps&b24_type&bitrix24_integrations&bitrix24_subscription&bxmode&bxrand&cat&cc&change_password&city%255B%255D&city%255B0%255D&city%5B%5D&city%5B0%5D&city%5B1%5D&city%5B2%5D&city%5B3%5D&city%5B4%5D&city%5B5%5D&city%5B6%5D&city%5B7%5D&city[]559&city[0]&city_&clear_cache&code&country%5B%5D&country%5B0%5D&country%5B1%5D&country%5B2%5D&country%5B3%5D&country%5B4%5D&country[0]&currency&current_fieldset&domain\nClean-param: dsp_click_id&earch&email&filter_plus&gbraid&gtm_debug&help&hidden_buy&how&hs&IFRAME&interface_lang&ivk_sa&lang&list&martleads_sid&mc_cid&mc_eid&medal&msclkid&ncc&nis&opened_from_alice&ormresult&p1036351&page_n&PAGEN_1&PAGEN_2&product&r&region&RESULT_ID&romApp&search&secret&show_portal_auth_b24_qr&sign&skip_local_redirect&smartleads_pid&smartleads_src&source&sphrase_id&state&statusBarHeight&tag[0]&tag[1]&tags&u&USER_LOGIN&utm_custom&utm_from&WEB_FORM_ID&x&yadclid&yadordid&yclid&year /\nSitemap: https://www.bitrix24.ru/sitemap.xml\n\n#AI User-agents\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nDisallow: /*?\nDisallow: /*&\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nDisallow: /bitrix/cache/\nDisallow: /bitrix/blocks/\nDisallow: /bitrix/components/\nDisallow: /bitrix/content_fonts/\nDisallow: /bitrix/content_vendors/\nDisallow: /bitrix/css/\nDisallow: /bitrix/js/\nDisallow: /bitrix/templates/\nDisallow: /bitrix/panel/\nDisallow: /local/components/\nAllow: /bitrix/images/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nSitemap: https://www.bitrix24.ru/sitemap.xml"
+    },
+    {
+      "url": "https://www.bitrix24.ru/robots.txt",
+      "timestamp": "2026-12-06T02:02:07.138904+00:00",
+      "status": 200,
+      "decision": "parsed",
+      "final_url": "https://www.bitrix24.ru/robots.txt",
+      "redirect_chain": [],
+      "body_sha256": "e1e88b45bfd15cdccc3aeeb0d24c8428b296e8b8bf572bb41c0221ab1aa206ed",
+      "body": "User-agent: *\nDisallow: /*?\nDisallow: /*&\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nAllow: /bitrix/cache/\nAllow: /bitrix/blocks/\nAllow: /bitrix/components/\nAllow: /bitrix/content_fonts/\nAllow: /bitrix/content_vendors/\nAllow: /bitrix/css/\nAllow: /bitrix/js/\nAllow: /bitrix/images/\nAllow: /bitrix/templates/\nAllow: /bitrix/panel/\nAllow: /local/components/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nSitemap: https://www.bitrix24.ru/sitemap.xml\n\nUser-agent: Yandex\nDisallow: /*?\nDisallow: /*&\nDisallow: /amp/\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nAllow: /bitrix/cache/\nAllow: /bitrix/blocks/\nAllow: /bitrix/components/\nAllow: /bitrix/content_fonts/\nAllow: /bitrix/content_vendors/\nAllow: /bitrix/css/\nAllow: /bitrix/js/\nAllow: /bitrix/images/\nAllow: /bitrix/templates/\nAllow: /bitrix/panel/\nAllow: /local/components/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nClean-param: PAGEN&c&pid&gclid&ID&category&partner_id&APP_SID&AUIClients&b24form_user&back_url_pub&back&citi&city&clid&competence&country&ELEMENT_CODE&etext&EVENT_TASK_ID&EVENT_TYPE&fbclid&from&ga&hl&h&ipoe&login&max_price&meeting_id&mess_code&min_price&module&nbsp&nm&order_product&orderId&original&p&p1&page&paymentId&poster_url&preset&q&redirect_uri&ref&response_type&shortlink&sig&siteId&spell&spm&tpclid&USER_CHECKWORD&ved&week_start&wprid&y_ref&yhid&sap-outbound-id&logout&SKIP_MOBILE&type&_gl /\nClean-param: free&mobile_compatible&installs&theme&level&office&country[]&city[] /\nClean-param: _ga&_gac&_se&access&action&activity&ajax_action&amp&bx_sender_conversion_id&bitrix_include_areas&error_description&help_project_type&analyticsLabel&back_url_admin&order_progress /\nClean-param: %3Bcity%5B0%5D&%3Fp&_&_currency&_dognoseId&_lang&_r&_ym_debug&a&account_number&advert&ajax&app&apps&b24_type&bitrix24_integrations&bitrix24_subscription&bxmode&bxrand&cat&cc&change_password&city%255B%255D&city%255B0%255D&city%5B%5D&city%5B0%5D&city%5B1%5D&city%5B2%5D&city%5B3%5D&city%5B4%5D&city%5B5%5D&city%5B6%5D&city%5B7%5D&city[]559&city[0]&city_&clear_cache&code&country%5B%5D&country%5B0%5D&country%5B1%5D&country%5B2%5D&country%5B3%5D&country%5B4%5D&country[0]&currency&current_fieldset&domain\nClean-param: dsp_click_id&earch&email&filter_plus&gbraid&gtm_debug&help&hidden_buy&how&hs&IFRAME&interface_lang&ivk_sa&lang&list&martleads_sid&mc_cid&mc_eid&medal&msclkid&ncc&nis&opened_from_alice&ormresult&p1036351&page_n&PAGEN_1&PAGEN_2&product&r&region&RESULT_ID&romApp&search&secret&show_portal_auth_b24_qr&sign&skip_local_redirect&smartleads_pid&smartleads_src&source&sphrase_id&state&statusBarHeight&tag[0]&tag[1]&tags&u&USER_LOGIN&utm_custom&utm_from&WEB_FORM_ID&x&yadclid&yadordid&yclid&year /\nSitemap: https://www.bitrix24.ru/sitemap.xml\n\n#AI User-agents\nUser-agent: OAI-SearchBot\nUser-agent: ChatGPT-User\nUser-agent: Claude-SearchBot\nUser-agent: Claude-User\nUser-agent: PerplexityBot\nUser-agent: Perplexity-User\nUser-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: Google-Extended\nDisallow: /*?\nDisallow: /*&\nDisallow: /auth/\nDisallow: /bitrix/\nDisallow: /landing/\nDisallow: /features/landing/\nDisallow: /bitrix/cache/\nDisallow: /bitrix/blocks/\nDisallow: /bitrix/components/\nDisallow: /bitrix/content_fonts/\nDisallow: /bitrix/content_vendors/\nDisallow: /bitrix/css/\nDisallow: /bitrix/js/\nDisallow: /bitrix/templates/\nDisallow: /bitrix/panel/\nDisallow: /local/components/\nAllow: /bitrix/images/\nAllow: /images/\nAllow: /upload/\nAllow: /*?PAGEN\nAllow: /*&PAGEN\nSitemap: https://www.bitrix24.ru/sitemap.xml"
+    }
+  ],
+  "eligible_pages": 20,
+  "canonical_origin": [
+    "https",
+    "www.bitrix24.ru",
+    443
+  ],
+  "stop_reason": "page_budget",
+  "elapsed_seconds": 25.39
+}
